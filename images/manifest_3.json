@@ -229,5 +229,21 @@
    "h": 1541,
    "q": "Batu Ryazan siege miniature"
   }
+ ],
+ "battle_ice": [
+  {
+   "file": "images/battle_ice/0.jpg",
+   "title": "File:Stamp of Russia 2004 No 952 Painting by S Prisekin.jpg",
+   "w": 1567,
+   "h": 797,
+   "q": "Battle on the Ice painting"
+  },
+  {
+   "file": "images/battle_ice/1.jpg",
+   "title": "File:The French cavalry take the battle fleet caught in the ice in the waters of Texel, 21 January 1795 (by Charles Louis Mozin).jpg",
+   "w": 2265,
+   "h": 3200,
+   "q": "Battle on the Ice painting"
+  }
  ]
 }

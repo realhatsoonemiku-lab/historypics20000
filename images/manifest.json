@@ -38,10 +38,49 @@
    "q": "Monument to Vladimir the Great Moscow 2016"
   }
  ],
- "invitation_varangians": [],
- "guests_overseas": [],
- "rurik": [],
- "constantinople": [],
+ "invitation_varangians": [
+  {
+   "file": "images/invitation_varangians/0.jpg",
+   "title": "File:\u0412\u0430\u0440\u044f\u0433\u0438.jpg",
+   "w": 3425,
+   "h": 2418,
+   "q": "Vasnetsov Invitation of the Varangians"
+  }
+ ],
+ "guests_overseas": [
+  {
+   "file": "images/guests_overseas/0.jpg",
+   "title": "File:Nicholas Roerich, Guests from Overseas.jpg",
+   "w": 2048,
+   "h": 1545,
+   "q": "Roerich Guests from Overseas"
+  },
+  {
+   "file": "images/guests_overseas/1.jpg",
+   "title": "File:Nicholas Roerich, Guests from Overseas (corrected colour).jpg",
+   "w": 900,
+   "h": 637,
+   "q": "Roerich Guests from Overseas"
+  }
+ ],
+ "rurik": [
+  {
+   "file": "images/rurik/0.jpg",
+   "title": "File:Rurik titularnik.jpg",
+   "w": 473,
+   "h": 567,
+   "q": "Rurik Tsarsky titulyarnik"
+  }
+ ],
+ "constantinople": [
+  {
+   "file": "images/constantinople/0.jpg",
+   "title": "File:Map of Constantinople (1422) by Florentine cartographer Cristoforo Buondelmonte.jpg",
+   "w": 592,
+   "h": 746,
+   "q": "Map of Constantinople 1422 Buondelmonti"
+  }
+ ],
  "chronicle": [],
  "kyiv_hills": [],
  "olga": [],

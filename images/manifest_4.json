@@ -257,5 +257,21 @@
    "h": 600,
    "q": "Siege of Kiev 1240"
   }
+ ],
+ "kremlin_kalita": [
+  {
+   "file": "images/kremlin_kalita/0.jpg",
+   "title": "File:Vasnetsov Kreml pri Ivane kalite.jpg",
+   "w": 1000,
+   "h": 712,
+   "q": "Apollinary Vasnetsov Moscow Kremlin Ivan Kalita"
+  },
+  {
+   "file": "images/kremlin_kalita/1.jpg",
+   "title": "File:Moskovskiy Kreml pri Ivane Kalite.jpg",
+   "w": 1300,
+   "h": 913,
+   "q": "Apollinary Vasnetsov Moscow Kremlin Ivan Kalita"
+  }
  ]
 }

@@ -312,5 +312,35 @@
    "h": 480,
    "q": "Wedding of Ivan III and Sophia"
   }
+ ],
+ "tomos": [
+  {
+   "file": "images/tomos/0.jpg",
+   "title": "File:Tomos PZU.jpg",
+   "w": 753,
+   "h": 1185,
+   "q": "Tomos of autocephaly Orthodox Church of Ukraine 2019"
+  },
+  {
+   "file": "images/tomos/1.jpg",
+   "title": "File:Signing of the tomos of autocephaly of the Orthodox Church of Ukraine 9.jpeg",
+   "w": 4672,
+   "h": 3115,
+   "q": "Tomos of autocephaly Orthodox Church of Ukraine 2019"
+  },
+  {
+   "file": "images/tomos/2.jpg",
+   "title": "File:Participation of the President of Ukraine in the festive Christmas liturgy in Saint Sophia, Kiev 26.jpeg",
+   "w": 4187,
+   "h": 2887,
+   "q": "Epiphanius Tomos 2019 Kyiv"
+  },
+  {
+   "file": "images/tomos/3.jpg",
+   "title": "File:Participation of the President of Ukraine in the festive Christmas liturgy in Saint Sophia, Kiev 12.jpeg",
+   "w": 4247,
+   "h": 2809,
+   "q": "Epiphanius Tomos 2019 Kyiv"
+  }
  ]
 }

@@ -273,5 +273,21 @@
    "h": 2322,
    "q": "Saint Peter of Moscow icon"
   }
+ ],
+ "ivan_iii": [
+  {
+   "file": "images/ivan_iii/0.jpg",
+   "title": "File:Ivan III of Russia 3.jpg",
+   "w": 640,
+   "h": 850,
+   "q": "Ivan III of Russia portrait"
+  },
+  {
+   "file": "images/ivan_iii/1.jpg",
+   "title": "File:Ivan III of Russia.jpg",
+   "w": 2187,
+   "h": 3068,
+   "q": "Ivan III of Russia portrait"
+  }
  ]
 }

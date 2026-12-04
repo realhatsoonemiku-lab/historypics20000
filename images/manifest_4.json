@@ -241,5 +241,21 @@
    "h": 4324,
    "q": "Saint Sophia Cathedral Kyiv Oranta mosaic"
   }
+ ],
+ "kyiv_1240": [
+  {
+   "file": "images/kyiv_1240/0.jpg",
+   "title": "File:Siege of Kiev (1240).png",
+   "w": 496,
+   "h": 829,
+   "q": "Siege of Kiev 1240"
+  },
+  {
+   "file": "images/kyiv_1240/1.jpg",
+   "title": "File:Siege of Kiev (1240) (cropped).png",
+   "w": 480,
+   "h": 600,
+   "q": "Siege of Kiev 1240"
+  }
  ]
 }

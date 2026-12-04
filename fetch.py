@@ -30,7 +30,7 @@ for key, qs in Q.items():
             if t in seen: continue
             ii = p.get("imageinfo", [{}])[0]
             if ii.get("mime") not in ("image/jpeg", "image/png", "image/tiff", "image/webp"): continue
-            url = ii.get("thumburl") or ii.get("url")
+            url = ii.get("url") if (ii.get("width") or 9999) <= 3200 and ii.get("mime") != "image/tiff" else (ii.get("thumburl") or ii.get("url"))
             seen.add(t)
             os.makedirs(f"images/{key}", exist_ok=True)
             fn = f"images/{key}/{len(out)}.jpg"
@@ -38,10 +38,13 @@ for key, qs in Q.items():
                 open(fn, "wb").write(get(url)); out.append(dict(file=fn, title=t, w=ii.get("width"), h=ii.get("height"), q=q))
             except Exception as e:
                 print("ERR dl", key, t, e)
-            time.sleep(2.5)
+            time.sleep(4)
     manifest[key] = out
     print(key, len(out), flush=True)
     os.makedirs("images", exist_ok=True)
     json.dump(manifest, open("images/manifest.json", "w"), indent=1)
+    done = sum(1 for v in manifest.values() if v)
+    if done % 6 == 0:
+        os.system('git add images && git commit -qm "partial" && git push -q || true')
 os.makedirs("images", exist_ok=True)
 json.dump(manifest, open("images/manifest.json", "w"), indent=1)

@@ -261,5 +261,35 @@
    "h": 744,
    "q": "Dmitry Donskoy on Kulikovo Field Sazonov"
   }
+ ],
+ "double_eagle": [
+  {
+   "file": "images/double_eagle/0.jpg",
+   "title": "File:Russian Empire-Full coat of arms.3.jpg",
+   "w": 1392,
+   "h": 1971,
+   "q": "Coat of arms of Russia"
+  },
+  {
+   "file": "images/double_eagle/1.jpg",
+   "title": "File:Coat of Arms of the Russian Federation.jpg",
+   "w": 2040,
+   "h": 2550,
+   "q": "Coat of arms of Russia"
+  },
+  {
+   "file": "images/double_eagle/2.jpg",
+   "title": "File:Seal of Ivan 3.png",
+   "w": 800,
+   "h": 396,
+   "q": "Double-headed eagle Ivan III seal"
+  },
+  {
+   "file": "images/double_eagle/3.jpg",
+   "title": "File:Lob gerb ivan3.png",
+   "w": 554,
+   "h": 601,
+   "q": "Double-headed eagle Ivan III seal"
+  }
  ]
 }

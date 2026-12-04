@@ -13,8 +13,15 @@ def get(url, tries=6):
             raise
 import urllib.error
 Q = json.load(open("queries.json"))
-manifest = json.load(open("images/manifest.json")) if os.path.exists("images/manifest.json") else {}
-for key, qs in Q.items():
+import sys
+SH, NSH = int(sys.argv[1]), int(sys.argv[2])
+base = json.load(open("images/manifest.json")) if os.path.exists("images/manifest.json") else {}
+MF = f"images/manifest_{SH}.json"
+manifest = json.load(open(MF)) if os.path.exists(MF) else {}
+for k, v in base.items():
+    if v: manifest.setdefault(k, v)
+for ki, (key, qs) in enumerate(Q.items()):
+    if ki % NSH != SH: continue
     if manifest.get(key): continue
     out = []; seen = set()
     for q in qs:
@@ -42,9 +49,7 @@ for key, qs in Q.items():
     manifest[key] = out
     print(key, len(out), flush=True)
     os.makedirs("images", exist_ok=True)
-    json.dump(manifest, open("images/manifest.json", "w"), indent=1)
-    done = sum(1 for v in manifest.values() if v)
-    if done % 6 == 0:
-        os.system('git add images && git commit -qm "partial" && git push -q || true')
+    json.dump(manifest, open(MF, "w"), indent=1)
+    os.system('git add images && git commit -qm "shard %d" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 3; done' % SH)
 os.makedirs("images", exist_ok=True)
-json.dump(manifest, open("images/manifest.json", "w"), indent=1)
+json.dump(manifest, open(MF, "w"), indent=1)

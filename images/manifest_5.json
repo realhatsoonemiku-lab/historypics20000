@@ -257,5 +257,21 @@
    "h": 810,
    "q": "\u0411\u0430\u0441\u043a\u0430\u043a\u0438 \u0418\u0432\u0430\u043d\u043e\u0432"
   }
+ ],
+ "metropolitan_peter": [
+  {
+   "file": "images/metropolitan_peter/0.jpg",
+   "title": "File:Saints Peter of Moscow and Natalia Icon. Rublev Museum.jpg",
+   "w": 844,
+   "h": 960,
+   "q": "Saint Peter of Moscow icon"
+  },
+  {
+   "file": "images/metropolitan_peter/1.jpg",
+   "title": "File:Saints Peter, Metropolitan of Moscow and Leonty, Bishop of Rostov and Saint Theodosius of the Caves Vladimir-Suzdal Museum.jpg",
+   "w": 1896,
+   "h": 2322,
+   "q": "Saint Peter of Moscow icon"
+  }
  ]
 }

@@ -273,5 +273,35 @@
    "h": 913,
    "q": "Apollinary Vasnetsov Moscow Kremlin Ivan Kalita"
   }
+ ],
+ "fall_constantinople": [
+  {
+   "file": "images/fall_constantinople/0.jpg",
+   "title": "File:Zonaro GatesofConst.jpg",
+   "w": 903,
+   "h": 1224,
+   "q": "Fall of Constantinople Zonaro"
+  },
+  {
+   "file": "images/fall_constantinople/1.jpg",
+   "title": "File:Conquest of Constantinople, Zonaro.jpg",
+   "w": 1600,
+   "h": 1112,
+   "q": "Fall of Constantinople Zonaro"
+  },
+  {
+   "file": "images/fall_constantinople/2.jpg",
+   "title": "File:Benjamin-Constant-The Entry of Mahomet II into Constantinople-1876.jpg",
+   "w": 3150,
+   "h": 4126,
+   "q": "Entry of Mehmed II into Constantinople Benjamin-Constant"
+  },
+  {
+   "file": "images/fall_constantinople/3.jpg",
+   "title": "File:Benjamin-Constant Entr\u00e9e du sultan Mehmet II \u00e0 Constantinople (2004 1 140).jpg",
+   "w": 611,
+   "h": 800,
+   "q": "Entry of Mehmed II into Constantinople Benjamin-Constant"
+  }
  ]
 }

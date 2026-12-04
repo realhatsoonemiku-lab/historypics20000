@@ -289,5 +289,28 @@
    "h": 1780,
    "q": "\u0411\u043b\u0430\u0433\u043e\u0441\u043b\u043e\u0432\u0435\u043d\u0438\u0435 \u0414\u043c\u0438\u0442\u0440\u0438\u044f \u0414\u043e\u043d\u0441\u043a\u043e\u0433\u043e \u0421\u0435\u0440\u0433\u0438\u0435\u043c \u0420\u0430\u0434\u043e\u043d\u0435\u0436\u0441\u043a\u0438\u043c"
   }
+ ],
+ "sophia_palaiologina": [
+  {
+   "file": "images/sophia_palaiologina/0.jpg",
+   "title": "File:Sophia Palaiologina reconstruction02.JPG",
+   "w": 727,
+   "h": 792,
+   "q": "Sophia Palaiologina"
+  },
+  {
+   "file": "images/sophia_palaiologina/1.jpg",
+   "title": "File:Facial Chronicle - b.15, p. 364 - Sophia Palaiologina going to Moscow.jpg",
+   "w": 828,
+   "h": 1528,
+   "q": "Sophia Palaiologina"
+  },
+  {
+   "file": "images/sophia_palaiologina/2.jpg",
+   "title": "File:Ivan III and portrait of Sophia Palaiologina by Viktor Muyzhel.jpg",
+   "w": 413,
+   "h": 480,
+   "q": "Wedding of Ivan III and Sophia"
+  }
  ]
 }

@@ -221,5 +221,35 @@
    "h": 1360,
    "q": "Mongol siege Vladimir 1238 miniature"
   }
+ ],
+ "nevsky": [
+  {
+   "file": "images/nevsky/0.jpg",
+   "title": "File:1967 CPA 3589.jpg",
+   "w": 239,
+   "h": 382,
+   "q": "Alexander Nevsky Korin"
+  },
+  {
+   "file": "images/nevsky/1.jpg",
+   "title": "File:\u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u041d\u0435\u0432\u0441\u043a\u0438\u0439 \u0445\u0443\u0434\u043e\u0436\u043d\u0438\u043a \u041f \u0414 \u041a\u043e\u0440\u0438\u043d.jpg",
+   "w": 526,
+   "h": 1024,
+   "q": "Alexander Nevsky Korin"
+  },
+  {
+   "file": "images/nevsky/2.jpg",
+   "title": "File:Alexander Nevsky in Pskov, after they victory over the Germans (Grigoriy Ugryumov).jpg",
+   "w": 1000,
+   "h": 628,
+   "q": "Alexander Nevsky Ugryumov"
+  },
+  {
+   "file": "images/nevsky/3.jpg",
+   "title": "File:The Soviet Union 1964 CPA 3142 stamp (Kremlin Armoury. Michael I of Russia Jerico cap) large resolution cancelled.jpg",
+   "w": 1266,
+   "h": 1278,
+   "q": "Alexander Nevsky Ugryumov"
+  }
  ]
 }

@@ -245,5 +245,21 @@
    "h": 3200,
    "q": "Battle on the Ice painting"
   }
+ ],
+ "donskoy": [
+  {
+   "file": "images/donskoy/0.jpg",
+   "title": "File:\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u0414\u043e\u043d\u0441\u043a\u043e\u0439 \u043d\u0430 \u041a\u0443\u043b\u0438\u043a\u043e\u0432\u043e\u043c \u043f\u043e\u043b\u0435.jpg",
+   "w": 1134,
+   "h": 757,
+   "q": "Dmitry Donskoy on Kulikovo Field Sazonov"
+  },
+  {
+   "file": "images/donskoy/1.jpg",
+   "title": "File:\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u0414\u043e\u043d\u0441\u043a\u043e\u0439 \u043d\u0430 \u041a\u0443\u043b\u0438\u043a\u043e\u0432\u043e\u043c \u043f\u043e\u043b\u0435 detail 02.jpg",
+   "w": 576,
+   "h": 744,
+   "q": "Dmitry Donskoy on Kulikovo Field Sazonov"
+  }
  ]
 }

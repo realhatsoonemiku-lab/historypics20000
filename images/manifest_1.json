@@ -212,5 +212,28 @@
    "q": "Hagia Sophia interior"
   }
  ],
- "baptism_kievans": []
+ "baptism_kievans": [],
+ "bogolyubsky": [
+  {
+   "file": "images/bogolyubsky/0.jpg",
+   "title": "File:Andrey Bogolyubsky - Vladimir Historical Museum.jpg",
+   "w": 3237,
+   "h": 3237,
+   "q": "Andrey Bogolyubsky Gerasimov reconstruction"
+  },
+  {
+   "file": "images/bogolyubsky/1.jpg",
+   "title": "File:Andrew I Bogolyubsky - fresco 1644.jpg",
+   "w": 304,
+   "h": 700,
+   "q": "Andrei Bogolyubsky"
+  },
+  {
+   "file": "images/bogolyubsky/2.jpg",
+   "title": "File:Prince Andrei I Bogolyubsky, fresco.jpg",
+   "w": 1602,
+   "h": 2400,
+   "q": "Andrei Bogolyubsky"
+  }
+ ]
 }

@@ -1,17 +1,25 @@
 import json, os, time, urllib.parse, urllib.request
 UA = "HistoryClipsFetcher/1.0 (personal non-commercial project)"
 API = "https://commons.wikimedia.org/w/api.php"
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r: return r.read()
+def get(url, tries=6):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r: return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and i < tries - 1:
+                ra = e.headers.get("Retry-After")
+                time.sleep(float(ra) if ra and ra.isdigit() else 10 * (i + 1)); continue
+            raise
+import urllib.error
 Q = json.load(open("queries.json"))
 manifest = json.load(open("images/manifest.json")) if os.path.exists("images/manifest.json") else {}
 for key, qs in Q.items():
-    if key in manifest: continue
+    if manifest.get(key): continue
     out = []; seen = set()
     for q in qs:
         params = dict(action="query", format="json", generator="search", gsrsearch=q + " filetype:bitmap",
-                      gsrnamespace="6", gsrlimit="4", prop="imageinfo", iiprop="url|size|mime", iiurlwidth="2400")
+                      gsrnamespace="6", gsrlimit="4", prop="imageinfo", iiprop="url|size|mime", iiurlwidth="1920")
         try:
             data = json.loads(get(API + "?" + urllib.parse.urlencode(params)))
         except Exception as e:
@@ -30,8 +38,10 @@ for key, qs in Q.items():
                 open(fn, "wb").write(get(url)); out.append(dict(file=fn, title=t, w=ii.get("width"), h=ii.get("height"), q=q))
             except Exception as e:
                 print("ERR dl", key, t, e)
-            time.sleep(0.5)
+            time.sleep(2.5)
     manifest[key] = out
     print(key, len(out), flush=True)
+    os.makedirs("images", exist_ok=True)
+    json.dump(manifest, open("images/manifest.json", "w"), indent=1)
 os.makedirs("images", exist_ok=True)
 json.dump(manifest, open("images/manifest.json", "w"), indent=1)

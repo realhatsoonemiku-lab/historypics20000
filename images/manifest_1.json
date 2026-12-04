@@ -235,5 +235,28 @@
    "h": 2400,
    "q": "Andrei Bogolyubsky"
   }
+ ],
+ "trinity_rublev": [
+  {
+   "file": "images/trinity_rublev/0.jpg",
+   "title": "File:Andrey Rublev - \u0421\u0432. \u0422\u0440\u043e\u0438\u0446\u0430 - Google Art Project.jpg",
+   "w": 3231,
+   "h": 4000,
+   "q": "Rublev Trinity icon"
+  },
+  {
+   "file": "images/trinity_rublev/1.jpg",
+   "title": "File:Rublev trinity riza.jpg",
+   "w": 1634,
+   "h": 1976,
+   "q": "Rublev Trinity icon"
+  },
+  {
+   "file": "images/trinity_rublev/2.jpg",
+   "title": "File:Hall N59 (icons) Tretyakov gallery - Rublev 02 by shakko.jpg",
+   "w": 4498,
+   "h": 2632,
+   "q": "Andrei Rublev Trinity Tretyakov"
+  }
  ]
 }

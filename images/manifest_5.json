@@ -1131,5 +1131,35 @@
    "h": 1402,
    "q": "Brest-Litovsk 1918 delegation"
   }
+ ],
+ "holodomor_memorial": [
+  {
+   "file": "images/holodomor_memorial/0.jpg",
+   "title": "File:HolodomorKyivSvichky.jpg",
+   "w": 450,
+   "h": 300,
+   "q": "Holodomor memorial Kyiv"
+  },
+  {
+   "file": "images/holodomor_memorial/1.jpg",
+   "title": "File:U.S. Ambassador Brink visits Holodomor Memorial in Kyiv, June 1, 2022 (52113767752).jpg",
+   "w": 3462,
+   "h": 2730,
+   "q": "Holodomor memorial Kyiv"
+  },
+  {
+   "file": "images/holodomor_memorial/2.jpg",
+   "title": "File:Holodomor victims Memorial.jpg",
+   "w": 6016,
+   "h": 4000,
+   "q": "Memorial to Holodomor victims Kyiv candle"
+  },
+  {
+   "file": "images/holodomor_memorial/3.jpg",
+   "title": "File:\"The Memory Candle\" monument to the victims of Holodomor - \u201cThe Memorial in Commemoration of Famines\u2019 Victims in Ukraine\u201d museum (8601805294).jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Memorial to Holodomor victims Kyiv candle"
+  }
  ]
 }

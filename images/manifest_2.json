@@ -1177,5 +1177,35 @@
    "h": 346,
    "q": "Moscow trials 1937"
   }
+ ],
+ "immortal_regiment": [
+  {
+   "file": "images/immortal_regiment/0.jpg",
+   "title": "File:Vu\u010di\u0107, Netanyahu & Putin - Immortal Regiment in Moscow (2018-05-09) 04.jpg",
+   "w": 3628,
+   "h": 2414,
+   "q": "Immortal Regiment Moscow"
+  },
+  {
+   "file": "images/immortal_regiment/1.jpg",
+   "title": "File:Immortal Regiment in Moscow (2019) 11.jpg",
+   "w": 1010,
+   "h": 505,
+   "q": "Immortal Regiment Moscow"
+  },
+  {
+   "file": "images/immortal_regiment/2.jpg",
+   "title": "File:2018 Immortal Regiment in Yerevan 04.jpg",
+   "w": 1000,
+   "h": 666,
+   "q": "Immortal Regiment march"
+  },
+  {
+   "file": "images/immortal_regiment/3.jpg",
+   "title": "File:Immortal Regiment in Moscow (2017-05-09) 11.jpg",
+   "w": 773,
+   "h": 1160,
+   "q": "Immortal Regiment march"
+  }
  ]
 }

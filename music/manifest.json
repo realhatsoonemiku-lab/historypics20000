@@ -877,5 +877,49 @@
    "length": 251.63755102040815,
    "q": "Leningrad Symphony"
   }
+ ],
+ "shostakovich5": [
+  {
+   "file": "music/shostakovich5_0.ogg",
+   "title": "File:Mahler Symphony No. 5, IV. Adagietto.ogg",
+   "size": 7716298,
+   "length": 621.2712698412698,
+   "q": "Shostakovich Symphony 5"
+  },
+  {
+   "file": "music/shostakovich5_1.ogg",
+   "title": "File:Mahler Symphony No. 5, I. Trauermarsch.ogg",
+   "size": 9898175,
+   "length": 764.4484126984127,
+   "q": "Shostakovich Symphony 5"
+  },
+  {
+   "file": "music/shostakovich5_2.ogg",
+   "title": "File:Mahler Symphony No. 5, V. Rondo Finale.ogg",
+   "size": 13716838,
+   "length": 1028.9643310657596,
+   "q": "Shostakovich Symphony 5"
+  },
+  {
+   "file": "music/shostakovich5_3.ogg",
+   "title": "File:Mahler Symphony No. 5, III. Scherzo.ogg",
+   "size": 12729400,
+   "length": 1001.7186167800453,
+   "q": "Shostakovich 5"
+  },
+  {
+   "file": "music/shostakovich5_4.oga",
+   "title": "File:Tchaikovsky - Symphony No.5, E minor, Op.64 - van Kempen - Primo movimento.oga",
+   "size": 15011937,
+   "length": 820.7731519274377,
+   "q": "Shostakovich 5"
+  },
+  {
+   "file": "music/shostakovich5_5.ogg",
+   "title": "File:Mahler Symphony No. 5, II. St\u00fcrmisch bewegt, mit gr\u00f6\u00dfter Vehemenz.ogg",
+   "size": 11147620,
+   "length": 837.8002494331066,
+   "q": "Shostakovich 5"
+  }
  ]
 }

@@ -476,5 +476,49 @@
    "length": 85.86453258803188,
    "q": "Internationale"
   }
+ ],
+ "pathetique": [
+  {
+   "file": "music/pathetique_0.flac",
+   "title": "File:Tchaikovsky - Symphony No. 6 in B minor, Op. 74 'Path\u00e9tique' - II. Allegro con grazia (Musopen Symphony).flac",
+   "size": 72084637,
+   "length": 496.0795625,
+   "q": "Tchaikovsky Symphony No. 6 Pathetique"
+  },
+  {
+   "file": "music/pathetique_1.flac",
+   "title": "File:Tchaikovsky - Symphony No. 6 in B minor, Op. 74 'Path\u00e9tique' - IV. Finale \u2013 Adagio lamentoso (Musopen Symphony).flac",
+   "size": 84418166,
+   "length": 618.972,
+   "q": "Tchaikovsky Symphony No. 6 Pathetique"
+  },
+  {
+   "file": "music/pathetique_2.ogg",
+   "title": "File:Tchaikovsky, Symphony No. 6 in B minor, Op. 74, 'Pathetique' - III. Allegro molto vivace.ogg",
+   "size": 13743421,
+   "length": 592.9795918367347,
+   "q": "Tchaikovsky Symphony No. 6 Pathetique"
+  },
+  {
+   "file": "music/pathetique_3.ogg",
+   "title": "File:Tchaikovsky, Symphony No. 6 in B minor, Op. 74, 'Pathetique' - II. Allegro con gracia.ogg",
+   "size": 12095530,
+   "length": 496.0391836734694,
+   "q": "Path\u00e9tique Symphony"
+  },
+  {
+   "file": "music/pathetique_4.ogg",
+   "title": "File:Tchaikovsky, Symphony No. 6 in B minor, Op. 74, 'Pathetique' - IV. Finale Adagio lamentoso.ogg",
+   "size": 14351349,
+   "length": 618.9191836734694,
+   "q": "Path\u00e9tique Symphony"
+  },
+  {
+   "file": "music/pathetique_5.ogg",
+   "title": "File:Tchaikovsky, Theme from Symphony No. 6 In B Minor, Op. 74, 'Pathetique' - I. Adagio, Allegro Non Troppo.ogg",
+   "size": 2389462,
+   "length": 100.62036281179138,
+   "q": "Path\u00e9tique Symphony"
+  }
  ]
 }

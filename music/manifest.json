@@ -686,5 +686,89 @@
    "length": 132.41,
    "q": "Varshavianka"
   }
+ ],
+ "km_gathering_darkness": [
+  {
+   "file": "music/km_gathering_darkness.mp3",
+   "title": "Gathering Darkness",
+   "size": 10600574
+  }
+ ],
+ "km_stormfront": [
+  {
+   "file": "music/km_stormfront.mp3",
+   "title": "Stormfront",
+   "size": 13364350
+  }
+ ],
+ "km_night_of_chaos": [
+  {
+   "file": "music/km_night_of_chaos.mp3",
+   "title": "Night of Chaos",
+   "size": 8405279
+  }
+ ],
+ "km_dark_fog": [
+  {
+   "file": "music/km_dark_fog.mp3",
+   "title": "Dark Fog",
+   "size": 9564075
+  }
+ ],
+ "km_majestic_hills": [
+  {
+   "file": "music/km_majestic_hills.mp3",
+   "title": "Majestic Hills",
+   "size": 8087743
+  }
+ ],
+ "km_hero_down": [
+  {
+   "file": "music/km_hero_down.mp3",
+   "title": "Hero Down",
+   "size": 8565154
+  }
+ ],
+ "km_crossing_the_chasm": [
+  {
+   "file": "music/km_crossing_the_chasm.mp3",
+   "title": "Crossing the Chasm",
+   "size": 6301717
+  }
+ ],
+ "km_phantom_from_space": [
+  {
+   "file": "music/km_phantom_from_space.mp3",
+   "title": "Phantom from Space",
+   "size": 5006916
+  }
+ ],
+ "km_dreams_become_real": [
+  {
+   "file": "music/km_dreams_become_real.mp3",
+   "title": "Dreams Become Real",
+   "size": 13124519
+  }
+ ],
+ "km_sad_trio": [
+  {
+   "file": "music/km_sad_trio.mp3",
+   "title": "Sad Trio",
+   "size": 10198774
+  }
+ ],
+ "km_lasting_hope": [
+  {
+   "file": "music/km_lasting_hope.mp3",
+   "title": "Lasting Hope",
+   "size": 5866781
+  }
+ ],
+ "km_interloper": [
+  {
+   "file": "music/km_interloper.mp3",
+   "title": "Interloper",
+   "size": 10639852
+  }
  ]
 }

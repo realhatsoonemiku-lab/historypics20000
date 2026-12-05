@@ -1429,5 +1429,49 @@
    "h": 2574,
    "q": "Khrushchev Kennedy Vienna 1961"
   }
+ ],
+ "invasion_2022": [
+  {
+   "file": "images/invasion_2022/0.jpg",
+   "title": "File:Demonstration of broken Russian military equipment near the monument to Princess Olga, sheltered from Russian shelling. Kyiv, July 2022.jpg",
+   "w": 5842,
+   "h": 3823,
+   "q": "Russian invasion of Ukraine 2022 Kyiv destroyed"
+  },
+  {
+   "file": "images/invasion_2022/1.jpg",
+   "title": "File:Outskirts of Kyiv after Russian invasion of Ukraine 2.jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "Russian invasion of Ukraine 2022 Kyiv destroyed"
+  },
+  {
+   "file": "images/invasion_2022/2.jpg",
+   "title": "File:Destroyed column of Russian armoured vehicles, School 134, Kharkiv, Ukraine.jpg",
+   "w": 1280,
+   "h": 960,
+   "q": "Russian military column 2022 Ukraine"
+  },
+  {
+   "file": "images/invasion_2022/3.jpg",
+   "title": "File:Bervytsia after Russian occupation (03).jpg",
+   "w": 2048,
+   "h": 1365,
+   "q": "Russian military column 2022 Ukraine"
+  },
+  {
+   "file": "images/invasion_2022/4.jpg",
+   "title": "File:Battle of Ivankiv (2022).png",
+   "w": 973,
+   "h": 990,
+   "q": "2022 Russian invasion of Ukraine tanks"
+  },
+  {
+   "file": "images/invasion_2022/5.jpg",
+   "title": "File:Destruction of Russian tanks by Ukrainian troops in Mariupol (1).jpg",
+   "w": 960,
+   "h": 1280,
+   "q": "2022 Russian invasion of Ukraine tanks"
+  }
  ]
 }

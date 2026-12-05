@@ -1244,5 +1244,42 @@
    "h": 327,
    "q": "Stalingrad Red October"
   }
+ ],
+ "cuban_missile": [
+  {
+   "file": "images/cuban_missile/0.jpg",
+   "title": "File:U2 Image of Cuban Missile Crisis.jpg",
+   "w": 591,
+   "h": 468,
+   "q": "Cuban missile crisis reconnaissance photo"
+  },
+  {
+   "file": "images/cuban_missile/1.jpg",
+   "title": "File:LeMay Cuban Missile Crisis.jpg",
+   "w": 3000,
+   "h": 3000,
+   "q": "Cuban missile crisis reconnaissance photo"
+  },
+  {
+   "file": "images/cuban_missile/2.jpg",
+   "title": "File:Cuban missiles.jpg",
+   "w": 1160,
+   "h": 1121,
+   "q": "San Cristobal missile site 1962"
+  },
+  {
+   "file": "images/cuban_missile/3.jpg",
+   "title": "File:Antiaircraft Site East of San Cristobal MRBM Site 1 27 October 1962 - NARA - 193929.tif",
+   "w": 3000,
+   "h": 2537,
+   "q": "San Cristobal missile site 1962"
+  },
+  {
+   "file": "images/cuban_missile/4.jpg",
+   "title": "File:U-2 photo during Cuban Missile Crisis.jpg",
+   "w": 1800,
+   "h": 1480,
+   "q": "Cuban Missile Crisis U-2"
+  }
  ]
 }

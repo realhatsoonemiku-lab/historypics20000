@@ -1343,5 +1343,42 @@
    "h": 1888,
    "q": "Mikhail Khodorkovsky"
   }
+ ],
+ "little_green_men": [
+  {
+   "file": "images/little_green_men/0.jpg",
+   "title": "File:VOA-Crimea-Simferopol-airport.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Little green men Crimea 2014"
+  },
+  {
+   "file": "images/little_green_men/1.jpg",
+   "title": "File:VOA-armed men 01-03-14.jpg",
+   "w": 1843,
+   "h": 1033,
+   "q": "Little green men Crimea 2014"
+  },
+  {
+   "file": "images/little_green_men/2.jpg",
+   "title": "File:2014-03-09 - Perevalne military base - 0116.JPG",
+   "w": 4608,
+   "h": 3072,
+   "q": "Russian soldiers Crimea 2014 Perevalne"
+  },
+  {
+   "file": "images/little_green_men/3.jpg",
+   "title": "File:2014-03-09 - Perevalne military base - 0162.JPG",
+   "w": 4608,
+   "h": 3072,
+   "q": "Russian soldiers Crimea 2014 Perevalne"
+  },
+  {
+   "file": "images/little_green_men/4.jpg",
+   "title": "File:VOA-Crimea-unmarked-soldiers.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "Crimea 2014 unmarked soldiers"
+  }
  ]
 }

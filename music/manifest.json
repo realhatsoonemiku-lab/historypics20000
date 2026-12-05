@@ -931,5 +931,28 @@
    "length": 1523.9935,
    "q": "Tchaikovsky Serenade for Strings"
   }
+ ],
+ "rach_symph2": [
+  {
+   "file": "music/rach_symph2_0.ogg",
+   "title": "File:Sergei Rachmaninoff - Concerto 1 in F sharp minor, 1st movement.ogg",
+   "size": 14499489,
+   "length": 772.52,
+   "q": "Rachmaninoff Symphony No. 2"
+  },
+  {
+   "file": "music/rach_symph2_1.ogg",
+   "title": "File:Sergei Rachmaninoff - Concerto 1 in F sharp minor, 2nd movement.ogg",
+   "size": 6793059,
+   "length": 368.18666666666667,
+   "q": "Rachmaninoff Symphony No. 2"
+  },
+  {
+   "file": "music/rach_symph2_2.ogg",
+   "title": "File:Sergei Rachmaninoff - Concerto 1 in F sharp minor, 3rd movement.ogg",
+   "size": 9012323,
+   "length": 479.6533333333333,
+   "q": "Rachmaninoff Symphony No. 2"
+  }
  ]
 }

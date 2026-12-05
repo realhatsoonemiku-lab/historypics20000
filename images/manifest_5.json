@@ -1251,5 +1251,21 @@
    "h": 540,
    "q": "Chernobyl nuclear power plant 1986"
   }
+ ],
+ "sputnik": [
+  {
+   "file": "images/sputnik/0.jpg",
+   "title": "File:Sputnik 1 satellite replica.png",
+   "w": 666,
+   "h": 460,
+   "q": "Sputnik 1 replica"
+  },
+  {
+   "file": "images/sputnik/1.jpg",
+   "title": "File:Sputnik 1 satellite model.png",
+   "w": 332,
+   "h": 442,
+   "q": "Sputnik 1 replica"
+  }
  ]
 }

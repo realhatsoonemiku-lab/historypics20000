@@ -1371,5 +1371,49 @@
    "h": 1583,
    "q": "K-141 Kursk"
   }
+ ],
+ "euromaidan": [
+  {
+   "file": "images/euromaidan/0.jpg",
+   "title": "File:Euromaidan 2014 in Kyiv. Guard of Maidan.jpg",
+   "w": 2190,
+   "h": 2693,
+   "q": "Euromaidan Kyiv"
+  },
+  {
+   "file": "images/euromaidan/1.jpg",
+   "title": "File:Euromaidan 2014 in Kyiv. Protester.jpg",
+   "w": 3040,
+   "h": 2732,
+   "q": "Euromaidan Kyiv"
+  },
+  {
+   "file": "images/euromaidan/2.jpg",
+   "title": "File:Civil funeral of one of the protesters killed during clashes on February 20. Euromaidan, Kyiv, Ukraine, Events of February 21, 2014..jpg",
+   "w": 3000,
+   "h": 2003,
+   "q": "Euromaidan February 2014 clashes"
+  },
+  {
+   "file": "images/euromaidan/3.jpg",
+   "title": "File:Berkut officer addressing a protester during clashes in Kyiv, Ukraine. Events of February 18, 2014.jpg",
+   "w": 1200,
+   "h": 801,
+   "q": "Euromaidan February 2014 clashes"
+  },
+  {
+   "file": "images/euromaidan/4.jpg",
+   "title": "File:Maidan 2.jpg",
+   "w": 3920,
+   "h": 2204,
+   "q": "Maidan Nezalezhnosti 2014 protest"
+  },
+  {
+   "file": "images/euromaidan/5.jpg",
+   "title": "File:Ukrainian journalist (mask of Maidan) 2013.jpg",
+   "w": 1000,
+   "h": 675,
+   "q": "Maidan Nezalezhnosti 2014 protest"
+  }
  ]
 }

@@ -937,5 +937,28 @@
    "h": 2328,
    "q": "Streltsy uprising 1698"
   }
+ ],
+ "kazan_1552": [
+  {
+   "file": "images/kazan_1552/0.jpg",
+   "title": "File:Capture of Kazan.jpg",
+   "w": 491,
+   "h": 850,
+   "q": "Capture of Kazan 1552"
+  },
+  {
+   "file": "images/kazan_1552/1.jpg",
+   "title": "File:Ivan Grozni monument in Kazan.JPG",
+   "w": 3648,
+   "h": 2736,
+   "q": "Capture of Kazan 1552"
+  },
+  {
+   "file": "images/kazan_1552/2.jpg",
+   "title": "File:Kazan 1552.png",
+   "w": 1132,
+   "h": 887,
+   "q": "Siege of Kazan 1552"
+  }
  ]
 }

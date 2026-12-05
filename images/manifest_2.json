@@ -831,5 +831,35 @@
    "h": 3830,
    "q": "Saint Basil's Cathedral Red Square"
   }
+ ],
+ "boris_godunov": [
+  {
+   "file": "images/boris_godunov/0.jpg",
+   "title": "File:Boris Godunov from Titulyarnik (17th c., GIM).jpg",
+   "w": 3181,
+   "h": 4887,
+   "q": "Boris Godunov portrait"
+  },
+  {
+   "file": "images/boris_godunov/1.jpg",
+   "title": "File:Portrait of Boris Godunov.jpg",
+   "w": 1599,
+   "h": 2048,
+   "q": "Boris Godunov portrait"
+  },
+  {
+   "file": "images/boris_godunov/2.jpg",
+   "title": "File:Tsar Boris Fyodorovich Godunov - miniature.jpg",
+   "w": 867,
+   "h": 1200,
+   "q": "Boris Godunov tsar"
+  },
+  {
+   "file": "images/boris_godunov/3.jpg",
+   "title": "File:Boris Godunov by anonim (17th c., GIM).jpg",
+   "w": 606,
+   "h": 750,
+   "q": "Boris Godunov tsar"
+  }
  ]
 }

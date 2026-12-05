@@ -183,5 +183,13 @@
   }
  ],
  "slavsya": [],
- "easter_overture": []
+ "easter_overture": [
+  {
+   "file": "music/easter_overture_0.ogg",
+   "title": "File:Rimsky-Korsakov, Russian Easter Festival Overture, Op. 36.ogg",
+   "size": 24384947,
+   "length": 934.6448333333333,
+   "q": "Russian Easter Festival Overture"
+  }
+ ]
 }

@@ -914,5 +914,28 @@
    "h": 1096,
    "q": "Battle of Borodino 1812"
   }
+ ],
+ "mazepa": [
+  {
+   "file": "images/mazepa/0.jpg",
+   "title": "File:Hetman Ivan Mazepa 1690.jpg",
+   "w": 708,
+   "h": 1022,
+   "q": "Ivan Mazepa portrait"
+  },
+  {
+   "file": "images/mazepa/1.jpg",
+   "title": "File:Ivan Mazepa (Portrait, 1840s, Stepan Zemlyukov).jpg",
+   "w": 874,
+   "h": 1080,
+   "q": "Ivan Mazepa portrait"
+  },
+  {
+   "file": "images/mazepa/2.jpg",
+   "title": "File:Portret Mazepa.jpg",
+   "w": 400,
+   "h": 589,
+   "q": "Hetman Mazepa"
+  }
  ]
 }

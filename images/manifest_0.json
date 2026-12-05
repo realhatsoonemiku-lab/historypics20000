@@ -1385,5 +1385,49 @@
    "h": 1024,
    "q": "Ukrainian flag 1990 Kyiv rally"
   }
+ ],
+ "khrushchev": [
+  {
+   "file": "images/khrushchev/0.jpg",
+   "title": "File:Nikita Khrushchev TASS Portrait Trim.jpg",
+   "w": 3711,
+   "h": 5078,
+   "q": "Nikita Khrushchev portrait"
+  },
+  {
+   "file": "images/khrushchev/1.jpg",
+   "title": "File:Nikita Khruchchev Colour.jpg",
+   "w": 427,
+   "h": 545,
+   "q": "Nikita Khrushchev portrait"
+  },
+  {
+   "file": "images/khrushchev/2.jpg",
+   "title": "File:Fidel Castro and Nikita Khrushchev hug at United Nations 1960.jpg",
+   "w": 2048,
+   "h": 1704,
+   "q": "Khrushchev 1960 United Nations"
+  },
+  {
+   "file": "images/khrushchev/3.jpg",
+   "title": "File:Nikita Khrushchev 1960.jpg",
+   "w": 2442,
+   "h": 3697,
+   "q": "Khrushchev 1960 United Nations"
+  },
+  {
+   "file": "images/khrushchev/4.jpg",
+   "title": "File:John Kennedy, Nikita Khrushchev 1961.jpg",
+   "w": 2894,
+   "h": 2315,
+   "q": "Khrushchev Kennedy Vienna 1961"
+  },
+  {
+   "file": "images/khrushchev/5.jpg",
+   "title": "File:1961 John F. Kennedy, Nikita Khrushchev, Jacqueline Kennedy.jpg",
+   "w": 2241,
+   "h": 2574,
+   "q": "Khrushchev Kennedy Vienna 1961"
+  }
  ]
 }

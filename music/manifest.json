@@ -409,5 +409,28 @@
    "title": "Hitman",
    "size": 8035387
   }
+ ],
+ "farewell_slavianka": [
+  {
+   "file": "music/farewell_slavianka_0.mp3",
+   "title": "File:USCG Band performing \"Farewell of Slavianka\" in 2006.mp3",
+   "size": 4072290,
+   "length": 173.24412150676253,
+   "q": "Farewell of Slavianka"
+  },
+  {
+   "file": "music/farewell_slavianka_1.ogg",
+   "title": "File:Farewell of Slavianka clear.ogg",
+   "size": 1919134,
+   "length": 171.65931972789116,
+   "q": "Farewell of Slavianka"
+  },
+  {
+   "file": "music/farewell_slavianka_2.ogg",
+   "title": "File:Farewell of Slavianka (USCGB).ogg",
+   "size": 1722819,
+   "length": 174.0546485260771,
+   "q": "Farewell of Slavianka"
+  }
  ]
 }

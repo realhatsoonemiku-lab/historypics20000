@@ -150,7 +150,22 @@
    "q": "God Save the Tsar"
   }
  ],
- "bald_mountain": [],
+ "bald_mountain": [
+  {
+   "file": "music/bald_mountain_0.ogg",
+   "title": "File:MM Night on Bald Mountain attribution.ogg",
+   "size": 241786,
+   "length": 22.453125,
+   "q": "Night on Bald Mountain"
+  },
+  {
+   "file": "music/bald_mountain_1.ogg",
+   "title": "File:Modest Mussorgsky - night on bald mountain.ogg",
+   "size": 12865200,
+   "length": 733.2,
+   "q": "Night on Bald Mountain"
+  }
+ ],
  "steppes": [],
  "slavsya": [],
  "easter_overture": []

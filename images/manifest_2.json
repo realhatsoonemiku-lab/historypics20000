@@ -877,5 +877,42 @@
    "h": 3708,
    "q": "Transfer of Crimea 1954"
   }
+ ],
+ "borodino": [
+  {
+   "file": "images/borodino/0.jpg",
+   "title": "File:Battle of Borodino.jpg",
+   "w": 3000,
+   "h": 2412,
+   "q": "Battle of Borodino Lejeune"
+  },
+  {
+   "file": "images/borodino/1.jpg",
+   "title": "File:Battle of Borodino 1812.png",
+   "w": 2000,
+   "h": 1596,
+   "q": "Battle of Borodino Lejeune"
+  },
+  {
+   "file": "images/borodino/2.jpg",
+   "title": "File:Battle of Borodino part of panorama by Franz Roubaud.jpg",
+   "w": 3764,
+   "h": 340,
+   "q": "Borodino Roubaud panorama"
+  },
+  {
+   "file": "images/borodino/3.jpg",
+   "title": "File:Franz Roubaud - In the Bay.jpg",
+   "w": 800,
+   "h": 496,
+   "q": "Borodino Roubaud panorama"
+  },
+  {
+   "file": "images/borodino/4.jpg",
+   "title": "File:Battle of Borodino 1812 map.jpg",
+   "w": 1524,
+   "h": 1096,
+   "q": "Battle of Borodino 1812"
+  }
  ]
 }

@@ -1103,5 +1103,35 @@
    "h": 1000,
    "q": "Lenin Mausoleum 1924"
   }
+ ],
+ "trotsky": [
+  {
+   "file": "images/trotsky/0.jpg",
+   "title": "File:Self-Portrait Dedicated to Leon Trotsky with frame.jpg",
+   "w": 2669,
+   "h": 3146,
+   "q": "Leon Trotsky portrait"
+  },
+  {
+   "file": "images/trotsky/1.jpg",
+   "title": "File:Self-Portrait Dedicated to Leon Trotsky - closeup.jpg",
+   "w": 3024,
+   "h": 4032,
+   "q": "Leon Trotsky portrait"
+  },
+  {
+   "file": "images/trotsky/2.jpg",
+   "title": "File:Leon Trotsky (3x4 cropped).jpg",
+   "w": 1076,
+   "h": 1436,
+   "q": "Trotsky 1920s photograph"
+  },
+  {
+   "file": "images/trotsky/3.jpg",
+   "title": "File:Leon Trotsky (3x4 close cropped).jpg",
+   "w": 685,
+   "h": 910,
+   "q": "Trotsky 1920s photograph"
+  }
  ]
 }

@@ -53,8 +53,12 @@ for key, qs in M["commons"].items():
             seen.add(t); n += 1
             ext = t.rsplit(".", 1)[-1].lower()
             fn = f"music/{key}_{len(out)}.{ext}"
+            rc = subprocess.run(["curl", "-sSfL", "--retry", "6", "--retry-delay", "30", "--retry-all-errors", "--max-time", "900", "-A", UA, "-o", fn, ii["url"]]).returncode
+            if rc != 0 or not os.path.exists(fn) or os.path.getsize(fn) < 100000:
+                print("ERR dl", t, rc, flush=True)
+                if os.path.exists(fn): os.remove(fn)
+                time.sleep(15); continue
             try:
-                open(fn, "wb").write(get(ii["url"]))
                 out.append(dict(file=fn, title=t, size=ii.get("size"), length=ln, q=q))
             except Exception as e: print("ERR dl", t, e)
             time.sleep(4)

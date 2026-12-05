@@ -1292,5 +1292,42 @@
    "h": 480,
    "q": "Katyn 1943 exhumation"
   }
+ ],
+ "budapest_1956": [
+  {
+   "file": "images/budapest_1956/0.jpg",
+   "title": "File:Hungarian Revolution of 1956 collage.jpg",
+   "w": 1088,
+   "h": 1452,
+   "q": "Hungarian Revolution 1956 Budapest tank"
+  },
+  {
+   "file": "images/budapest_1956/1.jpg",
+   "title": "File:Soviet tank in Budapest 1956.jpg",
+   "w": 960,
+   "h": 684,
+   "q": "Hungarian Revolution 1956 Budapest tank"
+  },
+  {
+   "file": "images/budapest_1956/2.jpg",
+   "title": "File:Russian T-34-85 Tank Wreck Damaged Apartment Budapest Uprising 1956.jpg",
+   "w": 2463,
+   "h": 2497,
+   "q": "Soviet tanks Budapest 1956"
+  },
+  {
+   "file": "images/budapest_1956/3.jpg",
+   "title": "File:1956 Hungarian Revolution Memorial, Saanich, British Columbia, Canada 09.jpg",
+   "w": 5402,
+   "h": 3880,
+   "q": "Hungarian Revolution of 1956"
+  },
+  {
+   "file": "images/budapest_1956/4.jpg",
+   "title": "File:Hungarian Revolution of 1956.png",
+   "w": 2400,
+   "h": 3000,
+   "q": "Hungarian Revolution of 1956"
+  }
  ]
 }

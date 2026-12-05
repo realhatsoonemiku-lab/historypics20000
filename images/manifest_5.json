@@ -833,5 +833,35 @@
    "h": 1589,
    "q": "Ivan the Terrible and His Son Ivan Repin"
   }
+ ],
+ "michael_romanov": [
+  {
+   "file": "images/michael_romanov/0.jpg",
+   "title": "File:Equestrian portrait of Michael I of Russia (17th c., GIM).jpg",
+   "w": 525,
+   "h": 728,
+   "q": "Michael I of Russia portrait"
+  },
+  {
+   "file": "images/michael_romanov/1.jpg",
+   "title": "File:Michael I of Russia by J.Benner (1821).jpg",
+   "w": 429,
+   "h": 541,
+   "q": "Michael I of Russia portrait"
+  },
+  {
+   "file": "images/michael_romanov/2.jpg",
+   "title": "File:Mikhail Fyodorovich (cropped).jpg",
+   "w": 1794,
+   "h": 2428,
+   "q": "Mikhail Fyodorovich Romanov"
+  },
+  {
+   "file": "images/michael_romanov/3.jpg",
+   "title": "File:Mikhail Fyodorovich.jpg",
+   "w": 2874,
+   "h": 3802,
+   "q": "Mikhail Fyodorovich Romanov"
+  }
  ]
 }

@@ -1262,5 +1262,35 @@
    "h": 250,
    "q": "Gorbachev portrait 1980s"
   }
+ ],
+ "katyn": [
+  {
+   "file": "images/katyn/0.jpg",
+   "title": "File:Sady \u017boliborskie, Warszawa, Poland - panoramio - Roman Eugeniusz (1).jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Katyn massacre memorial"
+  },
+  {
+   "file": "images/katyn/1.jpg",
+   "title": "File:Military Cemetery in Warsaw - Katy\u0144 memorial (2023).jpg",
+   "w": 4128,
+   "h": 3096,
+   "q": "Katyn massacre memorial"
+  },
+  {
+   "file": "images/katyn/2.jpg",
+   "title": "File:Stewart and Gilder review exhumed documents at the Katyn grave site.jpg",
+   "w": 196,
+   "h": 257,
+   "q": "Katyn 1943 exhumation"
+  },
+  {
+   "file": "images/katyn/3.jpg",
+   "title": "File:Katyn massacre 5.jpg",
+   "w": 600,
+   "h": 480,
+   "q": "Katyn 1943 exhumation"
+  }
  ]
 }

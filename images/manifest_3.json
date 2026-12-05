@@ -981,5 +981,35 @@
    "h": 1486,
    "q": "Ostrog Siberia"
   }
+ ],
+ "nicholas_i": [
+  {
+   "file": "images/nicholas_i/0.jpg",
+   "title": "File:Botman - Emperor Nicholas I (cropped).jpg",
+   "w": 2000,
+   "h": 2435,
+   "q": "Nicholas I of Russia portrait Botman"
+  },
+  {
+   "file": "images/nicholas_i/1.jpg",
+   "title": "File:Nicholas I of Russia by E.Botman (1856).jpg",
+   "w": 1502,
+   "h": 2203,
+   "q": "Nicholas I of Russia portrait Botman"
+  },
+  {
+   "file": "images/nicholas_i/2.jpg",
+   "title": "File:Franz Kr\u00fcger (1797-1857) - Nicholas I, Emperor of Russia (1796-1855) - RCIN 406814 - Royal Collection.jpg",
+   "w": 1119,
+   "h": 1650,
+   "q": "Nicholas I of Russia Kr\u00fcger"
+  },
+  {
+   "file": "images/nicholas_i/3.jpg",
+   "title": "File:Franz Kr\u00fcger - Portrait of Emperor Nicholas I - WGA12289.jpg",
+   "w": 1104,
+   "h": 1465,
+   "q": "Nicholas I of Russia Kr\u00fcger"
+  }
  ]
 }

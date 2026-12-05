@@ -997,5 +997,35 @@
    "h": 674,
    "q": "Decembrists Senate Square painting"
   }
+ ],
+ "assassination": [
+  {
+   "file": "images/assassination/0.jpg",
+   "title": "File:Attentat mortal Alexander II (1881).jpg",
+   "w": 1543,
+   "h": 1024,
+   "q": "Assassination of Alexander II 1881"
+  },
+  {
+   "file": "images/assassination/1.jpg",
+   "title": "File:The assassination of Alexander II of Russia on March 1 1881.jpg",
+   "w": 4304,
+   "h": 2920,
+   "q": "Assassination of Alexander II 1881"
+  },
+  {
+   "file": "images/assassination/2.jpg",
+   "title": "File:Aleksanteri IIn surmapaikka Pietarissa.jpg",
+   "w": 2686,
+   "h": 2086,
+   "q": "Alexander II assassination illustration"
+  },
+  {
+   "file": "images/assassination/3.jpg",
+   "title": "File:Juhlavalaistus Helsingiss\u00e4 vuonna 1879.jpg",
+   "w": 2702,
+   "h": 2149,
+   "q": "Alexander II assassination illustration"
+  }
  ]
 }

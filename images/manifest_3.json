@@ -861,5 +861,35 @@
    "h": 1536,
    "q": "Last minutes of False Dmitry"
   }
+ ],
+ "peter_portrait": [
+  {
+   "file": "images/peter_portrait/0.jpg",
+   "title": "File:Hamburg, Kunsthalle, Paul Delaroche, Bildnis Peter der Gro\u00dfe.jpg",
+   "w": 2011,
+   "h": 2650,
+   "q": "Peter the Great Paul Delaroche"
+  },
+  {
+   "file": "images/peter_portrait/1.jpg",
+   "title": "File:Louis-Pierre Henriquel after Paul Delaroche, Peter the Great of Russia, NGA 39746.jpg",
+   "w": 2846,
+   "h": 4000,
+   "q": "Peter the Great Paul Delaroche"
+  },
+  {
+   "file": "images/peter_portrait/2.jpg",
+   "title": "File:Peter I after Kneller (engraving) 01.jpg",
+   "w": 1197,
+   "h": 1680,
+   "q": "Peter I of Russia portrait Kneller"
+  },
+  {
+   "file": "images/peter_portrait/3.jpg",
+   "title": "File:Peter I after Kneller (engraving) 02.jpg",
+   "w": 1082,
+   "h": 1626,
+   "q": "Peter I of Russia portrait Kneller"
+  }
  ]
 }

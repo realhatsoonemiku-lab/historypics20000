@@ -520,5 +520,14 @@
    "length": 100.62036281179138,
    "q": "Path\u00e9tique Symphony"
   }
+ ],
+ "marche_slave": [
+  {
+   "file": "music/marche_slave_0.ogg",
+   "title": "File:Marche Slave, Op. 31 - Pyotr Ilyich Tchaikovsky.ogg",
+   "size": 10758549,
+   "length": 664.9935,
+   "q": "Marche slave Tchaikovsky"
+  }
  ]
 }

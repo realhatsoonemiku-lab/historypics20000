@@ -1221,5 +1221,35 @@
    "h": 1280,
    "q": "Nikita Khrushchev 1960"
   }
+ ],
+ "chernobyl": [
+  {
+   "file": "images/chernobyl/0.jpg",
+   "title": "File:IAEA 02790015 (5613115146).jpg",
+   "w": 1328,
+   "h": 2040,
+   "q": "Chernobyl disaster aerial"
+  },
+  {
+   "file": "images/chernobyl/1.jpg",
+   "title": "File:IAEA 02790015 (5613115146) (cropped).jpg",
+   "w": 2126,
+   "h": 2834,
+   "q": "Chernobyl disaster aerial"
+  },
+  {
+   "file": "images/chernobyl/2.jpg",
+   "title": "File:Chernobyl Power Station aerial view.jpg",
+   "w": 1763,
+   "h": 1080,
+   "q": "Chernobyl nuclear power plant 1986"
+  },
+  {
+   "file": "images/chernobyl/3.jpg",
+   "title": "File:Chernobyl Nuclear Power Plant, April 1997.jpg",
+   "w": 540,
+   "h": 540,
+   "q": "Chernobyl nuclear power plant 1986"
+  }
  ]
 }

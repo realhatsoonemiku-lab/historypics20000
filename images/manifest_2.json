@@ -1207,5 +1207,28 @@
    "h": 1160,
    "q": "Immortal Regiment march"
   }
+ ],
+ "brezhnev": [
+  {
+   "file": "images/brezhnev/0.jpg",
+   "title": "File:Leonid Brezjnev, leider van de Sovjet-Unie, Bestanddeelnr 925-6564.jpg",
+   "w": 1653,
+   "h": 2260,
+   "q": "Leonid Brezhnev portrait"
+  },
+  {
+   "file": "images/brezhnev/1.jpg",
+   "title": "File:Leonid Brezhnev Portrait (1).jpg",
+   "w": 518,
+   "h": 735,
+   "q": "Leonid Brezhnev portrait"
+  },
+  {
+   "file": "images/brezhnev/2.jpg",
+   "title": "File:Pahlavi meets Brezhnev in 1970.jpg",
+   "w": 956,
+   "h": 735,
+   "q": "Brezhnev 1970s"
+  }
  ]
 }

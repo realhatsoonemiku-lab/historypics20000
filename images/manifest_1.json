@@ -847,5 +847,28 @@
    "h": 3456,
    "q": "Surikov Yermak"
   }
+ ],
+ "khmelnytsky": [
+  {
+   "file": "images/khmelnytsky/0.jpg",
+   "title": "File:Pic I V Ivasiuk Mykola Bohdan Khmelnytskys Entry to Kyiv.jpg",
+   "w": 2048,
+   "h": 1298,
+   "q": "Bohdan Khmelnytsky entry into Kyiv Ivasyuk"
+  },
+  {
+   "file": "images/khmelnytsky/1.jpg",
+   "title": "File:Anonymous Bohdan Khmelnytsky.jpg",
+   "w": 490,
+   "h": 655,
+   "q": "Bohdan Khmelnytsky portrait"
+  },
+  {
+   "file": "images/khmelnytsky/2.jpg",
+   "title": "File:Bohdan Khmelnytsky (Portrait, 1840s, Stepan Zemlyukov).jpg",
+   "w": 1456,
+   "h": 1708,
+   "q": "Bohdan Khmelnytsky portrait"
+  }
  ]
 }

@@ -833,5 +833,49 @@
    "q": "Katyusha"
   }
  ],
- "moscow_nights": []
+ "moscow_nights": [],
+ "shostakovich7": [
+  {
+   "file": "music/shostakovich7_0.ogg",
+   "title": "File:Gustav Mahler- Symphony No. 7- 2 Nachtmusik.ogg",
+   "size": 11750163,
+   "length": 938.2676145833333,
+   "q": "Shostakovich Symphony 7 Leningrad"
+  },
+  {
+   "file": "music/shostakovich7_1.wav",
+   "title": "File:Mahler Symphony No. 7 concluding bars 01.wav",
+   "size": 1998892,
+   "length": 11.331337868480725,
+   "q": "Shostakovich Symphony 7 Leningrad"
+  },
+  {
+   "file": "music/shostakovich7_2.ogg",
+   "title": "File:Gustav Mahler- Symphony No. 7- 5 Rondo Finale.ogg",
+   "size": 12771732,
+   "length": 1027.0650416666667,
+   "q": "Shostakovich Symphony 7 Leningrad"
+  },
+  {
+   "file": "music/shostakovich7_3.ogg",
+   "title": "File:Gustav Mahler- Symphony No. 7- 1 Langsam Allegro.ogg",
+   "size": 15902808,
+   "length": 1279.89509375,
+   "q": "Leningrad Symphony"
+  },
+  {
+   "file": "music/shostakovich7_4.ogg",
+   "title": "File:Gustav Mahler- Symphony Number 7- 4 Nachtmusik II.ogg",
+   "size": 10100007,
+   "length": 820.1732916666666,
+   "q": "Leningrad Symphony"
+  },
+  {
+   "file": "music/shostakovich7_5.ogg",
+   "title": "File:Paul De Bra - Haydn's Symphony No. 7 in C major, Hob.I-7 - V. Finale allegro (accordion orchestra).ogg",
+   "size": 3733693,
+   "length": 251.63755102040815,
+   "q": "Leningrad Symphony"
+  }
+ ]
 }

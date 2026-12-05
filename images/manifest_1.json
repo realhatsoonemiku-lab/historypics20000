@@ -824,5 +824,28 @@
    "h": 763,
    "q": "Ivan IV crowned tsar 1547"
   }
+ ],
+ "yermak": [
+  {
+   "file": "images/yermak/0.jpg",
+   "title": "File:Vasily Surikov - Yermak's Conquest of Siberia - Google Art Project.jpg",
+   "w": 21167,
+   "h": 9856,
+   "q": "Conquest of Siberia by Yermak Surikov"
+  },
+  {
+   "file": "images/yermak/1.jpg",
+   "title": "File:Vasily Ivanovich Surikov - preparatory study from the conquest of Siberia by Yermak.jpg",
+   "w": 1649,
+   "h": 1994,
+   "q": "Conquest of Siberia by Yermak Surikov"
+  },
+  {
+   "file": "images/yermak/2.jpg",
+   "title": "File:Paintings by Surikov (GRM) 01 by shakko.jpg",
+   "w": 4608,
+   "h": 3456,
+   "q": "Surikov Yermak"
+  }
  ]
 }

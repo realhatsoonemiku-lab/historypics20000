@@ -794,5 +794,21 @@
    "h": 709,
    "q": "Novgorod veche bell"
   }
+ ],
+ "oprichniki": [
+  {
+   "file": "images/oprichniki/0.jpg",
+   "title": "File:0NevrevNV Oprichniki BISH.jpg",
+   "w": 2003,
+   "h": 1350,
+   "q": "Oprichniki Nevrev"
+  },
+  {
+   "file": "images/oprichniki/1.jpg",
+   "title": "File:0NevrevNV Oprichniki BISHFXD.jpg",
+   "w": 2003,
+   "h": 1350,
+   "q": "Oprichniki Nevrev"
+  }
  ]
 }

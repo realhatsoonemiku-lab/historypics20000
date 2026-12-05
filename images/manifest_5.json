@@ -1290,5 +1290,35 @@
    "h": 317,
    "q": "Dnieper Hydroelectric Station 1932"
   }
+ ],
+ "grozny_1995": [
+  {
+   "file": "images/grozny_1995/0.jpg",
+   "title": "File:War and Faith Oleg Klimov 2023.jpg",
+   "w": 1900,
+   "h": 1225,
+   "q": "First Chechen War Grozny"
+  },
+  {
+   "file": "images/grozny_1995/1.jpg",
+   "title": "File:Evstafiev-chechnya-iternal-praying.jpg",
+   "w": 700,
+   "h": 457,
+   "q": "First Chechen War Grozny"
+  },
+  {
+   "file": "images/grozny_1995/2.jpg",
+   "title": "File:Grozny-lenin30.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Grozny destroyed"
+  },
+  {
+   "file": "images/grozny_1995/3.jpg",
+   "title": "File:Grozny station 1.jpg",
+   "w": 1475,
+   "h": 1248,
+   "q": "Grozny destroyed"
+  }
  ]
 }

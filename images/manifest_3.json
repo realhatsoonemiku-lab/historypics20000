@@ -801,5 +801,35 @@
    "h": 2298,
    "q": "Battle of the Kalka River"
   }
+ ],
+ "ivan_iv_portrait": [
+  {
+   "file": "images/ivan_iv_portrait/0.jpg",
+   "title": "File:Vasnetsov Ioann 4.jpg",
+   "w": 1600,
+   "h": 2996,
+   "q": "Ivan the Terrible Vasnetsov"
+  },
+  {
+   "file": "images/ivan_iv_portrait/1.jpg",
+   "title": "File:Ivan the Terrible by Vasnetsov 01 by shakko.jpg",
+   "w": 1581,
+   "h": 2069,
+   "q": "Ivan the Terrible Vasnetsov"
+  },
+  {
+   "file": "images/ivan_iv_portrait/2.jpg",
+   "title": "File:Profile portrait of Ivan IV of Russia (engraving).jpg",
+   "w": 1103,
+   "h": 1680,
+   "q": "Ivan IV of Russia portrait"
+  },
+  {
+   "file": "images/ivan_iv_portrait/3.jpg",
+   "title": "File:Ivan IV of Russia (Alexandrova Sloboda).jpg",
+   "w": 450,
+   "h": 571,
+   "q": "Ivan IV of Russia portrait"
+  }
  ]
 }

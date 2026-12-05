@@ -1073,5 +1073,35 @@
    "h": 1247,
    "q": "Lenin speaking"
   }
+ ],
+ "lenin_funeral": [
+  {
+   "file": "images/lenin_funeral/0.jpg",
+   "title": "File:Iljitsj Oeljanov Lenin Het opgebaarde gebalsemde lijk van de communistische revolutionaire en, SFA001007963.jpg",
+   "w": 3294,
+   "h": 1841,
+   "q": "Lenin funeral 1924"
+  },
+  {
+   "file": "images/lenin_funeral/1.jpg",
+   "title": "File:19240209-lenin funeral transport from gorki to moscow.jpg",
+   "w": 1220,
+   "h": 898,
+   "q": "Lenin funeral 1924"
+  },
+  {
+   "file": "images/lenin_funeral/2.jpg",
+   "title": "File:Lenin Mausoleum by Isaak Brodsky (1924).jpg",
+   "w": 800,
+   "h": 527,
+   "q": "Lenin Mausoleum 1924"
+  },
+  {
+   "file": "images/lenin_funeral/3.jpg",
+   "title": "File:\u0414\u0435\u043b\u0435\u0433\u0430\u0442\u044b V \u041a\u043e\u043d\u0433\u0440\u0435\u0441\u0441\u0430 \u041a\u043e\u043c\u0438\u043d\u0442\u0435\u0440\u043d\u0430 \u0443 \u043c\u0430\u0432\u0437\u043e\u043b\u0435\u044f \u041b\u0435\u043d\u0438\u043d\u0430.1924.jpg",
+   "w": 1250,
+   "h": 1000,
+   "q": "Lenin Mausoleum 1924"
+  }
  ]
 }

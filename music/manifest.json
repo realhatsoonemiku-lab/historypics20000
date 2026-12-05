@@ -1,0 +1,86 @@
+{
+ "km_lightless_dawn": [
+  {
+   "file": "music/km_lightless_dawn.mp3",
+   "title": "Lightless Dawn",
+   "size": 15197957
+  }
+ ],
+ "km_heroic_age": [
+  {
+   "file": "music/km_heroic_age.mp3",
+   "title": "Heroic Age",
+   "size": 3902611
+  }
+ ],
+ "km_darkest_child": [
+  {
+   "file": "music/km_darkest_child.mp3",
+   "title": "Darkest Child",
+   "size": 9551329
+  }
+ ],
+ "km_five_armies": [
+  {
+   "file": "music/km_five_armies.mp3",
+   "title": "Five Armies",
+   "size": 6235982
+  }
+ ],
+ "km_impact_prelude": [
+  {
+   "file": "music/km_impact_prelude.mp3",
+   "title": "Impact Prelude",
+   "size": 8122953
+  }
+ ],
+ "km_crypto": [
+  {
+   "file": "music/km_crypto.mp3",
+   "title": "Crypto",
+   "size": 6532455
+  }
+ ],
+ "km_volatile_reaction": [
+  {
+   "file": "music/km_volatile_reaction.mp3",
+   "title": "Volatile Reaction",
+   "size": 5293585
+  }
+ ],
+ "km_ossuary_6__air": [
+  {
+   "file": "music/km_ossuary_6__air.mp3",
+   "title": "Ossuary 6 - Air",
+   "size": 8004526
+  }
+ ],
+ "km_dark_times": [
+  {
+   "file": "music/km_dark_times.mp3",
+   "title": "Dark Times",
+   "size": 7349969
+  }
+ ],
+ "km_the_descent": [
+  {
+   "file": "music/km_the_descent.mp3",
+   "title": "The Descent",
+   "size": 7672813
+  }
+ ],
+ "km_unseen_horrors": [
+  {
+   "file": "music/km_unseen_horrors.mp3",
+   "title": "Unseen Horrors",
+   "size": 8036245
+  }
+ ],
+ "km_rynos_theme": [
+  {
+   "file": "music/km_rynos_theme.mp3",
+   "title": "Rynos Theme",
+   "size": 5943945
+  }
+ ]
+}

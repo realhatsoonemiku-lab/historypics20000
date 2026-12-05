@@ -976,5 +976,42 @@
    "h": 2160,
    "q": "\u041f\u0430\u043c\u044f\u0442\u043d\u0438\u043a \u0418\u0432\u0430\u043d\u0443 \u0413\u0440\u043e\u0437\u043d\u043e\u043c\u0443 \u041e\u0440\u0451\u043b"
   }
+ ],
+ "romanov_family": [
+  {
+   "file": "images/romanov_family/0.jpg",
+   "title": "File:Russian imperial family (Romanov, Nicholas II, OT, Alexandrovna) - bathing - Livadia-Livadiya, 1913 (2 of 6).jpg",
+   "w": 2019,
+   "h": 2005,
+   "q": "Romanov family 1913"
+  },
+  {
+   "file": "images/romanov_family/1.jpg",
+   "title": "File:Russian imperial family (Romanov, Nicholas II, OT, Alexandrovna) - bathing - Livadia-Livadiya, 1913 (1 of 6).jpg",
+   "w": 2019,
+   "h": 2003,
+   "q": "Romanov family 1913"
+  },
+  {
+   "file": "images/romanov_family/2.jpg",
+   "title": "File:Russian Imperial Family 1913.jpg",
+   "w": 3711,
+   "h": 3281,
+   "q": "Nicholas II family photograph"
+  },
+  {
+   "file": "images/romanov_family/3.jpg",
+   "title": "File:Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2).jpg",
+   "w": 3721,
+   "h": 3945,
+   "q": "Nicholas II family photograph"
+  },
+  {
+   "file": "images/romanov_family/4.jpg",
+   "title": "File:House of Romanov family tree (emigrees males with sons, 1914-2014) by shakko (RU).jpg",
+   "w": 7020,
+   "h": 2934,
+   "q": "Romanov family 1914"
+  }
  ]
 }

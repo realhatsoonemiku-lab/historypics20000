@@ -235,5 +235,42 @@
    "length": 209.00571428571428,
    "q": "Swan Lake"
   }
+ ],
+ "great_gate": [
+  {
+   "file": "music/great_gate_0.ogg",
+   "title": "File:Modest Mussorgsky - pictures at an exhibition - x. la grande porte de kiev - allegro alla breve. maestoso. con grandezza.ogg",
+   "size": 6986122,
+   "length": 328.2,
+   "q": "Great Gate of Kiev"
+  },
+  {
+   "file": "music/great_gate_1.ogg",
+   "title": "File:Mussorgsky Pictures at an Exhibition Part8.ogg",
+   "size": 8228923,
+   "length": 441.53333333333336,
+   "q": "Great Gate of Kiev"
+  },
+  {
+   "file": "music/great_gate_2.ogg",
+   "title": "File:Mussorgsky Pictures at an Exhibition Part3.ogg",
+   "size": 1653803,
+   "length": 87.49807256235827,
+   "q": "Pictures at an Exhibition"
+  },
+  {
+   "file": "music/great_gate_3.ogg",
+   "title": "File:Mussorgsky Pictures at an Exhibition Part2.ogg",
+   "size": 5180649,
+   "length": 277.9526530612245,
+   "q": "Pictures at an Exhibition"
+  },
+  {
+   "file": "music/great_gate_4.ogg",
+   "title": "File:Mussorgsky Pictures at an Exhibition Part4.ogg",
+   "size": 3138055,
+   "length": 170.97489795918366,
+   "q": "Pictures at an Exhibition"
+  }
  ]
 }

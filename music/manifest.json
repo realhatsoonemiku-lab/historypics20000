@@ -126,5 +126,28 @@
    "length": 43.46775510204082,
    "q": "Tchaikovsky 1812"
   }
+ ],
+ "god_save_tsar": [
+  {
+   "file": "music/god_save_tsar_0.ogg",
+   "title": "File:God Save the Tsar! and Hail, Pennsylvania! music box.ogg",
+   "size": 1103280,
+   "length": 79.87201814058957,
+   "q": "God Save the Tsar"
+  },
+  {
+   "file": "music/god_save_tsar_1.opus",
+   "title": "File:God Save the Tsar 1903.opus",
+   "size": 3228630,
+   "length": 179.341,
+   "q": "God Save the Tsar"
+  },
+  {
+   "file": "music/god_save_tsar_2.ogg",
+   "title": "File:\u0411\u043e\u0436\u0435, \u0426\u0430\u0440\u044f \u0445\u0440\u0430\u043d\u0438!.ogg",
+   "size": 1423686,
+   "length": 166.11555555555555,
+   "q": "God Save the Tsar"
+  }
  ]
 }

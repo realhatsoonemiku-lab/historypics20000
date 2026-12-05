@@ -1410,5 +1410,49 @@
    "h": 4608,
    "q": "Irpin 2022 destroyed"
   }
+ ],
+ "drone_war": [
+  {
+   "file": "images/drone_war/0.jpg",
+   "title": "File:The Russians fired at Hlukhiv from FPV drones, 2024-08-22.jpg",
+   "w": 980,
+   "h": 704,
+   "q": "FPV drone Ukraine war"
+  },
+  {
+   "file": "images/drone_war/1.jpg",
+   "title": "File:The Russians fired at Hlukhiv from FPV drones, 2024-08-22(1).jpg",
+   "w": 1600,
+   "h": 1200,
+   "q": "FPV drone Ukraine war"
+  },
+  {
+   "file": "images/drone_war/2.jpg",
+   "title": "File:Ukrainian woman drone operator Ksena.jpg",
+   "w": 1350,
+   "h": 1080,
+   "q": "Ukrainian drone operator"
+  },
+  {
+   "file": "images/drone_war/3.jpg",
+   "title": "File:Ukrainian woman drone operator Miroslava.jpg",
+   "w": 2048,
+   "h": 1365,
+   "q": "Ukrainian drone operator"
+  },
+  {
+   "file": "images/drone_war/4.jpg",
+   "title": "File:Remains of Shahed drone in Kyiv Oblast, 2024-08-22 (02).webp",
+   "w": 2000,
+   "h": 1125,
+   "q": "Shahed drone Kyiv"
+  },
+  {
+   "file": "images/drone_war/5.jpg",
+   "title": "File:Remains of Shahed drone in Kyiv Oblast, 2024-08-22 (01).webp",
+   "w": 2000,
+   "h": 1125,
+   "q": "Shahed drone Kyiv"
+  }
  ]
 }

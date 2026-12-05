@@ -951,5 +951,35 @@
    "h": 190,
    "q": "Potemkin"
   }
+ ],
+ "siberia_land": [
+  {
+   "file": "images/siberia_land/0.jpg",
+   "title": "File:Lake Baikal, Pine forest, Siberian taiga, Siberia, Russia.jpg",
+   "w": 4912,
+   "h": 3264,
+   "q": "Siberian taiga landscape"
+  },
+  {
+   "file": "images/siberia_land/1.jpg",
+   "title": "File:Lake Baikal, Siberian taiga forest, Siberia, Russia.jpg",
+   "w": 4912,
+   "h": 3264,
+   "q": "Siberian taiga landscape"
+  },
+  {
+   "file": "images/siberia_land/2.jpg",
+   "title": "File:Fur Tribute (Jasak) paid at Siberian Ostrog.jpg",
+   "w": 1971,
+   "h": 2150,
+   "q": "Ostrog Siberia"
+  },
+  {
+   "file": "images/siberia_land/3.jpg",
+   "title": "File:Siberia and the exile system (1891) (14759868956).jpg",
+   "w": 2048,
+   "h": 1486,
+   "q": "Ostrog Siberia"
+  }
  ]
 }

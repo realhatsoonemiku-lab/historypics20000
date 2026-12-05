@@ -82,5 +82,49 @@
    "title": "Rynos Theme",
    "size": 5943945
   }
+ ],
+ "overture_1812": [
+  {
+   "file": "music/overture_1812_0.ogg",
+   "title": "File:1812 Overture, Op. 48 - Pyotr Ilyich Tchaikovsky.ogg",
+   "size": 14012737,
+   "length": 872.9935,
+   "q": "1812 Overture Tchaikovsky"
+  },
+  {
+   "file": "music/overture_1812_1.ogg",
+   "title": "File:Pyotr Ilyich Tchaikovsky - 1812 overture.ogg",
+   "size": 17204095,
+   "length": 999.144,
+   "q": "1812 Overture Tchaikovsky"
+  },
+  {
+   "file": "music/overture_1812_2.opus",
+   "title": "File:1812 Overture - United States Marine Band.opus",
+   "size": 12999461,
+   "length": 754.641,
+   "q": "1812 Overture Tchaikovsky"
+  },
+  {
+   "file": "music/overture_1812_3.ogg",
+   "title": "File:Tchaikovsky - Op.49 Ouverture solennelle 1812.ogg",
+   "size": 9546349,
+   "length": 881.0,
+   "q": "Tchaikovsky 1812"
+  },
+  {
+   "file": "music/overture_1812_4.ogg",
+   "title": "File:1812 Overture.ogg",
+   "size": 10797056,
+   "length": 988.8914285714286,
+   "q": "Tchaikovsky 1812"
+  },
+  {
+   "file": "music/overture_1812_5.ogg",
+   "title": "File:1812.ogg",
+   "size": 706231,
+   "length": 43.46775510204082,
+   "q": "Tchaikovsky 1812"
+  }
  ]
 }

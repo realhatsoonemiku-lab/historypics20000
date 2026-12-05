@@ -817,5 +817,21 @@
    "h": 985,
    "q": "Kozelsk 1238"
   }
+ ],
+ "ivan_son": [
+  {
+   "file": "images/ivan_son/0.jpg",
+   "title": "File:Moscou, galerie Tretiakov Ivan le Terrible et son fils, par Ilya Repine.jpg",
+   "w": 2495,
+   "h": 1916,
+   "q": "Ivan the Terrible and His Son Ivan Repin"
+  },
+  {
+   "file": "images/ivan_son/1.jpg",
+   "title": "File:Iv\u00e1n el Terrible y su hijo, por Ili\u00e1 Repin.jpg",
+   "w": 2023,
+   "h": 1589,
+   "q": "Ivan the Terrible and His Son Ivan Repin"
+  }
  ]
 }

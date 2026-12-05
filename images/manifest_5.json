@@ -1101,5 +1101,35 @@
    "h": 1024,
    "q": "Red Army poster 1919"
   }
+ ],
+ "brest_litovsk": [
+  {
+   "file": "images/brest_litovsk/0.jpg",
+   "title": "File:Brest-litovsk treaty.jpg",
+   "w": 1024,
+   "h": 703,
+   "q": "Treaty of Brest-Litovsk signing"
+  },
+  {
+   "file": "images/brest_litovsk/1.jpg",
+   "title": "File:Map Treaty Brest-Litovsk ru.png",
+   "w": 788,
+   "h": 1526,
+   "q": "Treaty of Brest-Litovsk signing"
+  },
+  {
+   "file": "images/brest_litovsk/2.jpg",
+   "title": "File:At the Peace Conference in Brest-Litovsk (arrival of the Russian delegation).jpg",
+   "w": 2707,
+   "h": 1896,
+   "q": "Brest-Litovsk 1918 delegation"
+  },
+  {
+   "file": "images/brest_litovsk/3.jpg",
+   "title": "File:Brest-litovsk-feb-9-1918c.jpg",
+   "w": 2200,
+   "h": 1402,
+   "q": "Brest-Litovsk 1918 delegation"
+  }
  ]
 }

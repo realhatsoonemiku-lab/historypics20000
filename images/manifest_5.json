@@ -1057,5 +1057,49 @@
    "h": 645,
    "q": "Pyotr Stolypin"
   }
+ ],
+ "civil_war_poster": [
+  {
+   "file": "images/civil_war_poster/0.jpg",
+   "title": "File:Bolshevik Poster - You, have you volunteered yet?.jpg",
+   "w": 2650,
+   "h": 3750,
+   "q": "Have you volunteered Moor poster"
+  },
+  {
+   "file": "images/civil_war_poster/1.jpg",
+   "title": "File:\u041c\u043e\u043e\u0440. \u0422\u044b \u0437\u0430\u043f\u0438\u0441\u0430\u043b\u0441\u044f \u0434\u043e\u0431\u0440\u043e\u0432\u043e\u043b\u044c\u0446\u0435\u043c.jpg",
+   "w": 4154,
+   "h": 6219,
+   "q": "Have you volunteered Moor poster"
+  },
+  {
+   "file": "images/civil_war_poster/2.jpg",
+   "title": "File:Russian Civil War poster (cropped).jpg",
+   "w": 875,
+   "h": 1021,
+   "q": "Russian Civil War poster 1920"
+  },
+  {
+   "file": "images/civil_war_poster/3.jpg",
+   "title": "File:Russian Civil War poster.jpg",
+   "w": 2219,
+   "h": 3236,
+   "q": "Russian Civil War poster 1920"
+  },
+  {
+   "file": "images/civil_war_poster/4.jpg",
+   "title": "File:Nemes-Lamp\u00e9rth - In! Recruitment poster for the Hungarian Red Army, 1919.jpg",
+   "w": 2368,
+   "h": 3099,
+   "q": "Red Army poster 1919"
+  },
+  {
+   "file": "images/civil_war_poster/5.jpg",
+   "title": "File:\u041d\u0430 \u043e\u0441\u0432\u043e\u0431\u043e\u0436\u0434\u0435\u043d\u0438\u0435 \u0411\u0435\u0441\u0441\u0430\u0440\u0430\u0431\u0438\u0438, Soviet of Working Deputies of Odessa poster, 1919.png",
+   "w": 768,
+   "h": 1024,
+   "q": "Red Army poster 1919"
+  }
  ]
 }

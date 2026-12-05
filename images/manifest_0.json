@@ -1094,5 +1094,49 @@
    "h": 1015,
    "q": "Russian peasants 1900 photograph"
   }
+ ],
+ "wwi_russian": [
+  {
+   "file": "images/wwi_russian/0.jpg",
+   "title": "File:Weltkrieg 1914 16 (World War 1914 1916), Full Set - Installment Postcard (10223775313).jpg",
+   "w": 2982,
+   "h": 4687,
+   "q": "Russian soldiers 1914 trench"
+  },
+  {
+   "file": "images/wwi_russian/1.jpg",
+   "title": "File:Fighting on the Russian Front, Where the Hardship of War are Aggravated by the Bitter Cold of Winter LOC 6331261973.jpg",
+   "w": 6600,
+   "h": 4868,
+   "q": "Russian soldiers 1914 trench"
+  },
+  {
+   "file": "images/wwi_russian/2.jpg",
+   "title": "File:RUSSIAN ARMOURED MOTOR-CAR IN USE ON THE GALICIAN FRONT, c. 1915.png",
+   "w": 1525,
+   "h": 1605,
+   "q": "Russian army 1915 photograph"
+  },
+  {
+   "file": "images/wwi_russian/3.jpg",
+   "title": "File:Russian army diver at ss Bore II.jpg",
+   "w": 3543,
+   "h": 2556,
+   "q": "Russian army 1915 photograph"
+  },
+  {
+   "file": "images/wwi_russian/4.jpg",
+   "title": "File:Eastern Front (World War I).jpg",
+   "w": 3060,
+   "h": 3350,
+   "q": "Russian infantry World War I"
+  },
+  {
+   "file": "images/wwi_russian/5.jpg",
+   "title": "File:Russian imperial infantry write letters 1914-1920.jpg",
+   "w": 800,
+   "h": 491,
+   "q": "Russian infantry World War I"
+  }
  ]
 }

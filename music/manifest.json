@@ -575,5 +575,49 @@
    "length": 1676.991,
    "q": "Isle of the Dead Rachmaninoff"
   }
+ ],
+ "scheherazade": [
+  {
+   "file": "music/scheherazade_0.ogg",
+   "title": "File:Rimsky-Korsakov - Scheherazade - 1. Largo e maestoso for Piano solo.ogg",
+   "size": 14282691,
+   "length": 537.0514285714286,
+   "q": "Scheherazade Rimsky-Korsakov"
+  },
+  {
+   "file": "music/scheherazade_1.ogg",
+   "title": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 03 The Young Prince And Princess.ogg",
+   "size": 4418901,
+   "length": 495.90421768707483,
+   "q": "Scheherazade Rimsky-Korsakov"
+  },
+  {
+   "file": "music/scheherazade_2.ogg",
+   "title": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 04 Festival At Baghdad The Sea.ogg",
+   "size": 6346031,
+   "length": 700.7477551020409,
+   "q": "Scheherazade Rimsky-Korsakov"
+  },
+  {
+   "file": "music/scheherazade_3.ogg",
+   "title": "File:Shortstory039 thousandandsecondtaleofscheherazade gam.ogg",
+   "size": 31695306,
+   "length": 3277.7186394557825,
+   "q": "Scheherazade"
+  },
+  {
+   "file": "music/scheherazade_4.ogg",
+   "title": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 01 The Sea And Sinbads Ship.ogg",
+   "size": 4458872,
+   "length": 498.8009070294785,
+   "q": "Scheherazade"
+  },
+  {
+   "file": "music/scheherazade_5.ogg",
+   "title": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 02 The Story Of The Kalandar Prince.ogg",
+   "size": 5641424,
+   "length": 625.680544217687,
+   "q": "Scheherazade"
+  }
  ]
 }

@@ -191,5 +191,49 @@
    "length": 934.6448333333333,
    "q": "Russian Easter Festival Overture"
   }
+ ],
+ "swan_lake": [
+  {
+   "file": "music/swan_lake_0.flac",
+   "title": "File:Pyotr Ilyich Tchaikovsky- Swan Lake- Extract from Act 4.flac",
+   "size": 5259375,
+   "length": 259.2366875,
+   "q": "Swan Lake Tchaikovsky"
+  },
+  {
+   "file": "music/swan_lake_1.ogg",
+   "title": "File:Peter Ilyich Tchaikovsky-Swan Lake- Extract from Act 3.ogg",
+   "size": 998375,
+   "length": 82.52371875,
+   "q": "Swan Lake Tchaikovsky"
+  },
+  {
+   "file": "music/swan_lake_2.ogg",
+   "title": "File:Peter Ilyich Tchaikovsky- Swan Lake- Extract from Act 2.ogg",
+   "size": 4572944,
+   "length": 392.21986458333333,
+   "q": "Swan Lake Tchaikovsky"
+  },
+  {
+   "file": "music/swan_lake_3.ogg",
+   "title": "File:Peter Ilyich Tchaikovsky- Swan Lake- Extract from Act 4.ogg",
+   "size": 1770608,
+   "length": 150.37242708333332,
+   "q": "Swan Lake"
+  },
+  {
+   "file": "music/swan_lake_4.ogg",
+   "title": "File:Peter Ilyich Tchaikovsky- Swan Lake- Extract from Act 1.ogg",
+   "size": 1941212,
+   "length": 160.00870833333335,
+   "q": "Swan Lake"
+  },
+  {
+   "file": "music/swan_lake_5.ogg",
+   "title": "File:Growth of Swan in eyes of the little girl - Wenxi, Zhang.ogg",
+   "size": 2889732,
+   "length": 209.00571428571428,
+   "q": "Swan Lake"
+  }
  ]
 }

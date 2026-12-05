@@ -1170,5 +1170,35 @@
    "h": 2239,
    "q": "Joseph Stalin"
   }
+ ],
+ "gulag": [
+  {
+   "file": "images/gulag/0.jpg",
+   "title": "File:Canal Mer Blanche.jpg",
+   "w": 1162,
+   "h": 945,
+   "q": "Belomorkanal construction prisoners"
+  },
+  {
+   "file": "images/gulag/1.jpg",
+   "title": "File:Canal Mer Blanche (retouch\u00e9).jpg",
+   "w": 1168,
+   "h": 952,
+   "q": "Belomorkanal construction prisoners"
+  },
+  {
+   "file": "images/gulag/2.jpg",
+   "title": "File:Gulag camp, Olkhon, 08-2008 - panoramio.jpg",
+   "w": 2016,
+   "h": 1512,
+   "q": "Gulag camp photograph"
+  },
+  {
+   "file": "images/gulag/3.jpg",
+   "title": "File:Ruins of the Gulag camp, Olkhon, 08-2008 - panoramio.jpg",
+   "w": 2016,
+   "h": 1512,
+   "q": "Gulag camp photograph"
+  }
  ]
 }

@@ -1184,5 +1184,42 @@
    "h": 4526,
    "q": "Yuri Gagarin 1961"
   }
+ ],
+ "afghanistan_soviet": [
+  {
+   "file": "images/afghanistan_soviet/0.jpg",
+   "title": "File:RIAN archive 660671 Pullout of Soviet troops contingent from Afghanistan.jpg",
+   "w": 1024,
+   "h": 688,
+   "q": "Soviet troops Afghanistan 1988"
+  },
+  {
+   "file": "images/afghanistan_soviet/1.jpg",
+   "title": "File:RIAN archive 642790 Soviet troop withdrawal from Afghanistan.jpg",
+   "w": 1024,
+   "h": 705,
+   "q": "Soviet troops Afghanistan 1988"
+  },
+  {
+   "file": "images/afghanistan_soviet/2.jpg",
+   "title": "File:RIAN archive 58833 Withdrawal of Soviet troops from Afghanistan.jpg",
+   "w": 749,
+   "h": 1024,
+   "q": "Soviet withdrawal Afghanistan 1988"
+  },
+  {
+   "file": "images/afghanistan_soviet/3.jpg",
+   "title": "File:Afghanistan \u2013 Soviet tank at the firing position.jpg",
+   "w": 720,
+   "h": 410,
+   "q": "Soviet army Afghanistan"
+  },
+  {
+   "file": "images/afghanistan_soviet/4.jpg",
+   "title": "File:Afghanistan \u2013 Soviet convoy of supplies on the move.jpg",
+   "w": 1024,
+   "h": 634,
+   "q": "Soviet army Afghanistan"
+  }
  ]
 }

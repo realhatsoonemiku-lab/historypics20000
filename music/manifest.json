@@ -954,5 +954,49 @@
    "length": 479.6533333333333,
    "q": "Rachmaninoff Symphony No. 2"
   }
+ ],
+ "tchaik_symph4": [
+  {
+   "file": "music/tchaik_symph4_0.ogg",
+   "title": "File:Finale Tchaikovsky Symphony No 4.ogg",
+   "size": 27336709,
+   "length": 572.7085714285714,
+   "q": "Tchaikovsky Symphony No. 4"
+  },
+  {
+   "file": "music/tchaik_symph4_1.ogg",
+   "title": "File:Tchaikovsky - Symphony No 4 - Thomas Beecham (1957).ogg",
+   "size": 32352993,
+   "length": 2547.905306122449,
+   "q": "Tchaikovsky Symphony No. 4"
+  },
+  {
+   "file": "music/tchaik_symph4_2.ogg",
+   "title": "File:P.I. Tchaikovsky Symphony No.4 in F minor Op.36 III. Scherzo (Tchaikovsky) European Archive.ogg",
+   "size": 8984891,
+   "length": 343.93396825396826,
+   "q": "Tchaikovsky Symphony No. 4"
+  },
+  {
+   "file": "music/tchaik_symph4_3.flac",
+   "title": "File:Tchaikovsky - Symphony No. 6 in B minor, Op. 74 'Path\u00e9tique' - IV. Finale \u2013 Adagio lamentoso (Musopen Symphony).flac",
+   "size": 84418166,
+   "length": 618.972,
+   "q": "Tchaikovsky symphony 4 finale"
+  },
+  {
+   "file": "music/tchaik_symph4_4.ogg",
+   "title": "File:P.I. Tchalkovsky Symphony No.4 in F Minor Op.36 IV. Finale Allegro con fuocco (Tchaikovsky) European Archive.ogg",
+   "size": 14880128,
+   "length": 527.4209977324263,
+   "q": "Tchaikovsky symphony 4 finale"
+  },
+  {
+   "file": "music/tchaik_symph4_5.ogg",
+   "title": "File:Tchaikovsky Symphony No.3 in D major V. Finale Allegro con fuoco (Tchaikovsky) European Archive.ogg",
+   "size": 13439966,
+   "length": 487.1546485260771,
+   "q": "Tchaikovsky symphony 4 finale"
+  }
  ]
 }

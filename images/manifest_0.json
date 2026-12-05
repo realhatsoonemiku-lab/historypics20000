@@ -1311,5 +1311,35 @@
    "h": 1900,
    "q": "Berlin Wall November 1989 crowd"
   }
+ ],
+ "tank_t34": [
+  {
+   "file": "images/tank_t34/0.jpg",
+   "title": "File:Soviet troops and T-34 tanks counterattacking Kursk Voronezh Front July 1943.jpg",
+   "w": 2525,
+   "h": 1428,
+   "q": "T-34 Kursk 1943"
+  },
+  {
+   "file": "images/tank_t34/1.jpg",
+   "title": "File:T-34 Prochorovka.jpg",
+   "w": 1815,
+   "h": 2310,
+   "q": "T-34 Kursk 1943"
+  },
+  {
+   "file": "images/tank_t34/2.jpg",
+   "title": "File:World War II - Battle of Kursk 1943 - German Army Group South - Order of Battle Diagram.png",
+   "w": 1862,
+   "h": 945,
+   "q": "Battle of Kursk 1943"
+  },
+  {
+   "file": "images/tank_t34/3.jpg",
+   "title": "File:Ilya Vlasenko Konstantin Simonov near Ponyri. Battle of Kursk. 1943.jpg",
+   "w": 3378,
+   "h": 2245,
+   "q": "Battle of Kursk 1943"
+  }
  ]
 }

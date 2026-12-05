@@ -1161,5 +1161,28 @@
    "h": 1373,
    "q": "Barbarossa 1941 photograph"
   }
+ ],
+ "gagarin": [
+  {
+   "file": "images/gagarin/0.jpg",
+   "title": "File:Yuri Gagarin (1961) - Restoration.jpg",
+   "w": 2213,
+   "h": 2767,
+   "q": "Yuri Gagarin portrait"
+  },
+  {
+   "file": "images/gagarin/1.jpg",
+   "title": "File:Yuri Gagarin with awards.jpg",
+   "w": 1920,
+   "h": 2987,
+   "q": "Yuri Gagarin portrait"
+  },
+  {
+   "file": "images/gagarin/2.jpg",
+   "title": "File:Yuri Gagarin in Finland 1961 (902K 06; JOKAHBL3E B02-13).tif",
+   "w": 4533,
+   "h": 4526,
+   "q": "Yuri Gagarin 1961"
+  }
  ]
 }

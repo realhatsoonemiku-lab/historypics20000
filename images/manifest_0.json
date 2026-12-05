@@ -854,5 +854,35 @@
    "h": 3274,
    "q": "Monument to Ivan the Terrible Oryol"
   }
+ ],
+ "boyarina_morozova": [
+  {
+   "file": "images/boyarina_morozova/0.jpg",
+   "title": "File:Vasily Surikov - \u0411\u043e\u044f\u0440\u044b\u043d\u044f \u041c\u043e\u0440\u043e\u0437\u043e\u0432\u0430 - Google Art Project.jpg",
+   "w": 4000,
+   "h": 2059,
+   "q": "Boyarina Morozova Surikov"
+  },
+  {
+   "file": "images/boyarina_morozova/1.jpg",
+   "title": "File:Boyarina Morozova de V.Surikov galerie Tretyakov.jpg",
+   "w": 4696,
+   "h": 2446,
+   "q": "Boyarina Morozova Surikov"
+  },
+  {
+   "file": "images/boyarina_morozova/2.jpg",
+   "title": "File:Boyarynya Morozova grave.jpg",
+   "w": 308,
+   "h": 428,
+   "q": "Boyarynya Morozova"
+  },
+  {
+   "file": "images/boyarina_morozova/3.jpg",
+   "title": "File:Boyaryna Morozova by V.Surikov (1884-1887, Tretyakov gallery) detail 01.jpg",
+   "w": 752,
+   "h": 682,
+   "q": "Boyarynya Morozova"
+  }
  ]
 }

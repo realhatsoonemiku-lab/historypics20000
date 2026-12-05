@@ -1267,5 +1267,28 @@
    "h": 442,
    "q": "Sputnik 1 replica"
   }
+ ],
+ "magnitogorsk": [
+  {
+   "file": "images/magnitogorsk/0.jpg",
+   "title": "File:Magnitogorsk steel production facility 1930s.jpg",
+   "w": 393,
+   "h": 600,
+   "q": "Magnitogorsk Iron and Steel Works 1930s"
+  },
+  {
+   "file": "images/magnitogorsk/1.jpg",
+   "title": "File:Rus Stamp-Dneproges-1932.jpg",
+   "w": 452,
+   "h": 322,
+   "q": "Dnieper Hydroelectric Station 1932"
+  },
+  {
+   "file": "images/magnitogorsk/2.jpg",
+   "title": "File:Stamp Soviet Union 1932 398A.png",
+   "w": 448,
+   "h": 317,
+   "q": "Dnieper Hydroelectric Station 1932"
+  }
  ]
 }

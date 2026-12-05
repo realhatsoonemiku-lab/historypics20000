@@ -1184,5 +1184,21 @@
    "h": 765,
    "q": "Kremlin flag 1991"
   }
+ ],
+ "magnitogorsk": [
+  {
+   "file": "images/magnitogorsk/0.jpg",
+   "title": "File:Rus Stamp-Dneproges-1932.jpg",
+   "w": 452,
+   "h": 322,
+   "q": "Dneproges 1932"
+  },
+  {
+   "file": "images/magnitogorsk/1.jpg",
+   "title": "File:DneproGES 1947.JPG",
+   "w": 1338,
+   "h": 845,
+   "q": "Dneproges 1932"
+  }
  ]
 }

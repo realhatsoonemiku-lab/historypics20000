@@ -1,58 +1,60 @@
 {
  "commons": {
-  "overture_1812": [
-   "1812 Overture Tchaikovsky",
-   "Tchaikovsky 1812"
+  "farewell_slavianka": [
+   "Farewell of Slavianka",
+   "Proshchanie slavyanki"
   ],
-  "god_save_tsar": [
-   "God Save the Tsar",
-   "Bozhe Tsarya khrani"
+  "internationale": [
+   "Internationale Russian",
+   "Internationale"
   ],
-  "bald_mountain": [
-   "Night on Bald Mountain",
-   "Mussorgsky Bald Mountain"
+  "pathetique": [
+   "Tchaikovsky Symphony No. 6 Pathetique",
+   "Path\u00e9tique Symphony"
   ],
-  "steppes": [
-   "In the Steppes of Central Asia",
-   "Borodin Steppes"
+  "marche_slave": [
+   "Marche slave Tchaikovsky",
+   "Slavonic March Tchaikovsky"
   ],
-  "slavsya": [
-   "Glinka Slavsya",
-   "A Life for the Tsar Glinka"
+  "rach_prelude": [
+   "Rachmaninoff Prelude C sharp minor",
+   "Rachmaninov Prelude Op. 3 No. 2"
   ],
-  "easter_overture": [
-   "Russian Easter Festival Overture",
-   "Rimsky-Korsakov Easter Overture"
+  "isle_dead": [
+   "Isle of the Dead Rachmaninoff",
+   "Rachmaninoff Isle of the Dead"
   ],
-  "swan_lake": [
-   "Swan Lake Tchaikovsky",
-   "Swan Lake"
+  "scheherazade": [
+   "Scheherazade Rimsky-Korsakov",
+   "Scheherazade"
   ],
-  "great_gate": [
-   "Great Gate of Kiev",
-   "Pictures at an Exhibition"
+  "rach_concerto2": [
+   "Rachmaninoff Piano Concerto No. 2",
+   "Rachmaninov Concerto 2"
   ],
-  "polovtsian": [
-   "Polovtsian Dances",
-   "Borodin Prince Igor"
+  "varshavianka": [
+   "Varshavianka",
+   "Warszawianka 1905"
   ],
   "boris_coronation": [
    "Boris Godunov coronation scene",
    "Mussorgsky Boris Godunov"
+  ],
+  "polovtsian": [
+   "Polovtsian Dances",
+   "Borodin Prince Igor"
   ]
  },
  "incompetech": [
-  "Lightless Dawn",
-  "Heroic Age",
-  "Darkest Child",
-  "Five Armies",
-  "Impact Prelude",
-  "Crypto",
-  "Volatile Reaction",
-  "Ossuary 6 - Air",
-  "Dark Times",
-  "The Descent",
-  "Unseen Horrors",
-  "Rynos Theme"
+  "Oppressive Gloom",
+  "Heavy Interlude",
+  "Prelude and Action",
+  "Ghost Story",
+  "Dark Walk",
+  "Echoes of Time v2",
+  "Long Note Four",
+  "Despair and Triumph",
+  "Clash Defiant",
+  "Hitman"
  ]
 }

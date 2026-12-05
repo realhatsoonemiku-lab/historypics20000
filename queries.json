@@ -1,11 +1,133 @@
 {
- "ivan_monument2": [
-  "Monument to Ivan the Terrible in Oryol",
-  "Памятник Ивану Грозному Орёл",
-  "Ivan the Terrible monument Oryol"
+ "romanov_family": [
+  "Romanov family 1913",
+  "Nicholas II family photograph",
+  "Romanov family 1914"
  ],
- "potemkin2": [
-  "Grigory Potemkin portrait Lampi",
-  "Potemkin portrait"
+ "ipatiev_house": [
+  "Ipatiev House Yekaterinburg",
+  "Ipatiev house basement"
+ ],
+ "decembrists": [
+  "Decembrist revolt Kolman",
+  "Senate Square 14 December 1825",
+  "Decembrists Senate Square painting"
+ ],
+ "nicholas_i": [
+  "Nicholas I of Russia portrait Botman",
+  "Nicholas I of Russia Krüger"
+ ],
+ "sevastopol_siege": [
+  "Defence of Sevastopol Roubaud panorama",
+  "Siege of Sevastopol 1854 painting",
+  "Malakhov Kurgan Roubaud"
+ ],
+ "alexander_ii": [
+  "Alexander II of Russia portrait",
+  "Alexander II Russia Lavrov"
+ ],
+ "emancipation": [
+  "Reading of the manifesto 1861 Myasoyedov",
+  "Emancipation reform 1861 painting",
+  "Kustodiev liberation peasants"
+ ],
+ "barge_haulers": [
+  "Barge Haulers on the Volga Repin",
+  "Repin Burlaki"
+ ],
+ "assassination": [
+  "Assassination of Alexander II 1881",
+  "Alexander II assassination illustration"
+ ],
+ "spilled_blood": [
+  "Church of the Savior on Spilled Blood",
+  "Church of the Saviour on Blood Saint Petersburg"
+ ],
+ "shevchenko": [
+  "Taras Shevchenko self-portrait",
+  "Taras Shevchenko portrait Kramskoi"
+ ],
+ "trans_siberian": [
+  "Trans-Siberian Railway construction",
+  "Trans-Siberian railway 1900 photograph",
+  "Prokudin-Gorsky railway"
+ ],
+ "peasants_1900": [
+  "Prokudin-Gorsky peasant",
+  "Prokudin-Gorsky peasant girls",
+  "Russian peasants 1900 photograph"
+ ],
+ "bloody_sunday": [
+  "Bloody Sunday 1905 Saint Petersburg",
+  "Bloody Sunday 1905 Vladimir Makovsky",
+  "9 January 1905"
+ ],
+ "tsushima": [
+  "Battle of Tsushima painting",
+  "Battle of Tsushima"
+ ],
+ "nicholas_ii": [
+  "Nicholas II of Russia portrait Serov",
+  "Nicholas II coronation portrait",
+  "Nicholas II of Russia"
+ ],
+ "rasputin": [
+  "Grigori Rasputin photograph",
+  "Rasputin 1910"
+ ],
+ "stolypin": [
+  "Pyotr Stolypin portrait",
+  "Pyotr Stolypin"
+ ],
+ "wwi_russian": [
+  "Russian soldiers 1914 trench",
+  "Russian army 1915 photograph",
+  "Russian infantry World War I"
+ ],
+ "february_1917": [
+  "February Revolution 1917 Petrograd",
+  "February revolution demonstration 1917"
+ ],
+ "lenin_speech": [
+  "Lenin speech 1920 Sverdlov Square",
+  "Lenin addresses crowd 1920",
+  "Lenin speaking"
+ ],
+ "winter_palace_storm": [
+  "Storming of the Winter Palace",
+  "Winter Palace 1917 October"
+ ],
+ "lenin_portrait": [
+  "Lenin 1920 photograph",
+  "Vladimir Lenin portrait 1918"
+ ],
+ "civil_war_poster": [
+  "Have you volunteered Moor poster",
+  "Russian Civil War poster 1920",
+  "Red Army poster 1919"
+ ],
+ "hrushevsky": [
+  "Mykhailo Hrushevsky",
+  "Central Rada 1917 Kyiv"
+ ],
+ "famine_1921": [
+  "Russian famine 1921",
+  "Povolzhye famine 1921 children"
+ ],
+ "lenin_funeral": [
+  "Lenin funeral 1924",
+  "Lenin Mausoleum 1924"
+ ],
+ "alexander_iii": [
+  "Alexander III of Russia portrait",
+  "Alexander III Kramskoi"
+ ],
+ "kerensky": [
+  "Alexander Kerensky 1917",
+  "Kerensky portrait"
+ ],
+ "brest_litovsk": [
+  "Treaty of Brest-Litovsk signing",
+  "Brest-Litovsk 1918 delegation"
  ]
 }

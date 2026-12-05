@@ -1,58 +1,24 @@
 {
  "commons": {
-  "soviet_anthem": [
-   "State Anthem of the Soviet Union instrumental",
-   "National anthem of the USSR band"
-  ],
-  "holy_war": [
-   "Sacred War song 1941",
-   "Svyashchennaya voyna"
-  ],
-  "katyusha": [
-   "Katyusha song",
-   "Katyusha"
-  ],
-  "moscow_nights": [
-   "Moscow Nights",
-   "Podmoskovnye vechera"
-  ],
-  "shostakovich7": [
-   "Shostakovich Symphony 7 Leningrad",
-   "Leningrad Symphony"
-  ],
-  "shostakovich5": [
-   "Shostakovich Symphony 5",
-   "Shostakovich 5"
-  ],
-  "rach_symph2": [
-   "Rachmaninoff Symphony No. 2 Adagio",
-   "Rachmaninov Symphony 2"
-  ],
   "rach_vespers": [
    "Rachmaninoff Vespers",
-   "All-Night Vigil Rachmaninoff"
+   "All-Night Vigil Rachmaninoff Nunc dimittis"
   ],
   "tchaik_serenade": [
-   "Tchaikovsky Serenade for Strings Elegy",
-   "Tchaikovsky Serenade for Strings"
+   "Tchaikovsky Serenade for Strings",
+   "Tchaikovsky Serenade Elegy"
   ],
-  "rach_concerto3": [
-   "Rachmaninoff Piano Concerto 3",
-   "Rachmaninov Concerto 3"
+  "rach_symph2": [
+   "Rachmaninoff Symphony No. 2",
+   "Rachmaninov symphony 2 adagio"
+  ],
+  "tchaik_symph4": [
+   "Tchaikovsky Symphony No. 4",
+   "Tchaikovsky symphony 4 finale"
+  ],
+  "romeo_juliet": [
+   "Tchaikovsky Romeo and Juliet overture"
   ]
  },
- "incompetech": [
-  "Gathering Darkness",
-  "Stormfront",
-  "Night of Chaos",
-  "Dark Fog",
-  "Majestic Hills",
-  "Hero Down",
-  "Crossing the Chasm",
-  "Phantom from Space",
-  "Dreams Become Real",
-  "Sad Trio",
-  "Lasting Hope",
-  "Interloper"
- ]
+ "incompetech": []
 }

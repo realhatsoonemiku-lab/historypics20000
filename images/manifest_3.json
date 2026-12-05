@@ -1154,5 +1154,35 @@
    "h": 4000,
    "q": "kolkhoz poster"
   }
+ ],
+ "molotov_ribbentrop": [
+  {
+   "file": "images/molotov_ribbentrop/0.jpg",
+   "title": "File:Molotov\u2013Ribbentrop Pact Page 2.jpg",
+   "w": 650,
+   "h": 960,
+   "q": "Molotov Ribbentrop Pact signing 1939"
+  },
+  {
+   "file": "images/molotov_ribbentrop/1.jpg",
+   "title": "File:Molotov\u2013Ribbentrop Pact Page 1.jpg",
+   "w": 642,
+   "h": 960,
+   "q": "Molotov Ribbentrop Pact signing 1939"
+  },
+  {
+   "file": "images/molotov_ribbentrop/2.jpg",
+   "title": "File:Soviet Foreign Minister Molotov signs the German-Soviet non-aggression pact, Joachim von Ribbentrop and Josef Stalin sta - NARA - 540196.tif",
+   "w": 2431,
+   "h": 3000,
+   "q": "Molotov signs German\u2013Soviet pact Stalin Ribbentrop"
+  },
+  {
+   "file": "images/molotov_ribbentrop/3.jpg",
+   "title": "File:Molotov-Ribbentrop Pact showing the new German-Soviet border Sept 28 1939.png",
+   "w": 1505,
+   "h": 1999,
+   "q": "Molotov signs German\u2013Soviet pact Stalin Ribbentrop"
+  }
  ]
 }

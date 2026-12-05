@@ -339,5 +339,75 @@
    "length": 175.934693877551,
    "q": "Mussorgsky Boris Godunov"
   }
+ ],
+ "km_oppressive_gloom": [
+  {
+   "file": "music/km_oppressive_gloom.mp3",
+   "title": "Oppressive Gloom",
+   "size": 7977933
+  }
+ ],
+ "km_heavy_interlude": [
+  {
+   "file": "music/km_heavy_interlude.mp3",
+   "title": "Heavy Interlude",
+   "size": 2205324
+  }
+ ],
+ "km_prelude_and_action": [
+  {
+   "file": "music/km_prelude_and_action.mp3",
+   "title": "Prelude and Action",
+   "size": 3956095
+  }
+ ],
+ "km_ghost_story": [
+  {
+   "file": "music/km_ghost_story.mp3",
+   "title": "Ghost Story",
+   "size": 12785490
+  }
+ ],
+ "km_dark_walk": [
+  {
+   "file": "music/km_dark_walk.mp3",
+   "title": "Dark Walk",
+   "size": 3538605
+  }
+ ],
+ "km_echoes_of_time_v2": [
+  {
+   "file": "music/km_echoes_of_time_v2.mp3",
+   "title": "Echoes of Time v2",
+   "size": 11408320
+  }
+ ],
+ "km_long_note_four": [
+  {
+   "file": "music/km_long_note_four.mp3",
+   "title": "Long Note Four",
+   "size": 24210492
+  }
+ ],
+ "km_despair_and_triumph": [
+  {
+   "file": "music/km_despair_and_triumph.mp3",
+   "title": "Despair and Triumph",
+   "size": 11431326
+  }
+ ],
+ "km_clash_defiant": [
+  {
+   "file": "music/km_clash_defiant.mp3",
+   "title": "Clash Defiant",
+   "size": 12021086
+  }
+ ],
+ "km_hitman": [
+  {
+   "file": "music/km_hitman.mp3",
+   "title": "Hitman",
+   "size": 8035387
+  }
  ]
 }

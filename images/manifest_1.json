@@ -1080,5 +1080,35 @@
    "h": 2101,
    "q": "9 January 1905"
   }
+ ],
+ "february_1917": [
+  {
+   "file": "images/february_1917/0.jpg",
+   "title": "File:Street fighting in Petrograd - Students and soldiers firing at police across the Moika Canal (Feb, 1917).png",
+   "w": 1107,
+   "h": 1250,
+   "q": "February Revolution 1917 Petrograd"
+  },
+  {
+   "file": "images/february_1917/1.jpg",
+   "title": "File:CP Petrograd Leaders of February Revolution at Funeral of its Victims.JPG",
+   "w": 832,
+   "h": 530,
+   "q": "February Revolution 1917 Petrograd"
+  },
+  {
+   "file": "images/february_1917/2.jpg",
+   "title": "File:A popular demonstration in Erivan Square, Tiflis. February, 1917.jpg",
+   "w": 3097,
+   "h": 2053,
+   "q": "February revolution demonstration 1917"
+  },
+  {
+   "file": "images/february_1917/3.jpg",
+   "title": "File:\u0420\u0435\u0432\u043e\u043b\u044e\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u043c\u0438\u0442\u0438\u043d\u0433 1917 (2).jpg",
+   "w": 1230,
+   "h": 729,
+   "q": "February revolution demonstration 1917"
+  }
  ]
 }

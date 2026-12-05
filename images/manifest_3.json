@@ -1209,5 +1209,49 @@
    "h": 2448,
    "q": "Soviet shortage queue"
   }
+ ],
+ "yeltsin_tank": [
+  {
+   "file": "images/yeltsin_tank/0.jpg",
+   "title": "File:Yeltsin's tanks (8000380340).jpg",
+   "w": 2170,
+   "h": 1567,
+   "q": "Yeltsin tank August 1991"
+  },
+  {
+   "file": "images/yeltsin_tank/1.jpg",
+   "title": "File:Image0 ST.jpg",
+   "w": 565,
+   "h": 424,
+   "q": "Yeltsin tank August 1991"
+  },
+  {
+   "file": "images/yeltsin_tank/2.jpg",
+   "title": "File:1991 coup attempt1.jpg",
+   "w": 750,
+   "h": 496,
+   "q": "August 1991 coup Moscow tanks"
+  },
+  {
+   "file": "images/yeltsin_tank/3.jpg",
+   "title": "File:T-72 tank in Moscow, August 1991.jpg",
+   "w": 1501,
+   "h": 1006,
+   "q": "August 1991 coup Moscow tanks"
+  },
+  {
+   "file": "images/yeltsin_tank/4.jpg",
+   "title": "File:Barricades near the White House (8000383073).jpg",
+   "w": 2283,
+   "h": 1543,
+   "q": "White House Moscow 1991 barricades"
+  },
+  {
+   "file": "images/yeltsin_tank/5.jpg",
+   "title": "File:Climbing the barricades (8000380622).jpg",
+   "w": 2288,
+   "h": 1550,
+   "q": "White House Moscow 1991 barricades"
+  }
  ]
 }

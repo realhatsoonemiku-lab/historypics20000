@@ -1013,5 +1013,35 @@
    "h": 2630,
    "q": "Rasputin 1910"
   }
+ ],
+ "lenin_portrait": [
+  {
+   "file": "images/lenin_portrait/0.jpg",
+   "title": "File:Vladimir Lenin in July 1920 by Pavel Zhukov.jpg",
+   "w": 1432,
+   "h": 1945,
+   "q": "Lenin 1920 photograph"
+  },
+  {
+   "file": "images/lenin_portrait/1.jpg",
+   "title": "File:Lenin in 1920 (3x4 cropped).jpg",
+   "w": 1561,
+   "h": 2084,
+   "q": "Lenin 1920 photograph"
+  },
+  {
+   "file": "images/lenin_portrait/2.jpg",
+   "title": "File:Vladimir Lenin at a meeting of the Council of People's Commissars.jpg",
+   "w": 160,
+   "h": 173,
+   "q": "Vladimir Lenin portrait 1918"
+  },
+  {
+   "file": "images/lenin_portrait/3.jpg",
+   "title": "File:Lenin portrait cropped.jpg",
+   "w": 216,
+   "h": 216,
+   "q": "Vladimir Lenin portrait 1918"
+  }
  ]
 }

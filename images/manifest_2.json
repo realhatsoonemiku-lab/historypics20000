@@ -1133,5 +1133,49 @@
    "h": 910,
    "q": "Trotsky 1920s photograph"
   }
+ ],
+ "terror_1937": [
+  {
+   "file": "images/terror_1937/0.jpg",
+   "title": "File:Valieryj Marakou (1937, NKVD).jpg",
+   "w": 472,
+   "h": 640,
+   "q": "Great Purge 1937 NKVD"
+  },
+  {
+   "file": "images/terror_1937/1.jpg",
+   "title": "File:Todar Kliasztorny (1937, NKVD).jpg",
+   "w": 936,
+   "h": 576,
+   "q": "Great Purge 1937 NKVD"
+  },
+  {
+   "file": "images/terror_1937/2.jpg",
+   "title": "File:Butovo Soviet mass murders site 34.jpg",
+   "w": 6936,
+   "h": 9248,
+   "q": "Butovo firing range"
+  },
+  {
+   "file": "images/terror_1937/3.jpg",
+   "title": "File:Butovo Soviet mass murders site 93.jpg",
+   "w": 9248,
+   "h": 6936,
+   "q": "Butovo firing range"
+  },
+  {
+   "file": "images/terror_1937/4.jpg",
+   "title": "File:The Second Moscow Trial.jpg",
+   "w": 440,
+   "h": 288,
+   "q": "Moscow trials 1937"
+  },
+  {
+   "file": "images/terror_1937/5.jpg",
+   "title": "File:Radek's action.jpg",
+   "w": 400,
+   "h": 346,
+   "q": "Moscow trials 1937"
+  }
  ]
 }

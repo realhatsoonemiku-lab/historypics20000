@@ -1595,5 +1595,49 @@
    "h": 1160,
    "q": "Witkoff Putin Kremlin meeting"
   }
+ ],
+ "navalny": [
+  {
+   "file": "images/navalny/0.jpg",
+   "title": "File:Alexei Navalny 2017.jpg",
+   "w": 2225,
+   "h": 3166,
+   "q": "Alexei Navalny 2017"
+  },
+  {
+   "file": "images/navalny/1.jpg",
+   "title": "File:Alexei Navalny marching in 2017.jpg",
+   "w": 4177,
+   "h": 2785,
+   "q": "Alexei Navalny 2017"
+  },
+  {
+   "file": "images/navalny/2.jpg",
+   "title": "File:Alexei Navalny close-up (cropped).jpg",
+   "w": 484,
+   "h": 756,
+   "q": "Alexei Navalny portrait"
+  },
+  {
+   "file": "images/navalny/3.jpg",
+   "title": "File:Alexei Navalny marching in 2017 (cropped 2).jpg",
+   "w": 838,
+   "h": 1143,
+   "q": "Alexei Navalny portrait"
+  },
+  {
+   "file": "images/navalny/4.jpg",
+   "title": "File:Alexey Navalny (cropped) 2.jpg",
+   "w": 2112,
+   "h": 2792,
+   "q": "Navalny"
+  },
+  {
+   "file": "images/navalny/5.jpg",
+   "title": "File:Navalny vs Pamfilova1 (cropped).jpg",
+   "w": 753,
+   "h": 1004,
+   "q": "Navalny"
+  }
  ]
 }

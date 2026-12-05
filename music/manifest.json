@@ -619,5 +619,49 @@
    "length": 625.680544217687,
    "q": "Scheherazade"
   }
+ ],
+ "rach_concerto2": [
+  {
+   "file": "music/rach_concerto2_0.ogg",
+   "title": "File:Sergei Rachmaninoff - piano concerto no. 2 in c minor, op. 18 - i. moderato.ogg",
+   "size": 11066516,
+   "length": 654.408,
+   "q": "Rachmaninoff Piano Concerto No. 2"
+  },
+  {
+   "file": "music/rach_concerto2_1.ogg",
+   "title": "File:Sergei Rachmaninoff - piano concerto no. 2 in c minor, op. 18 - iii. allegro scherzando.ogg",
+   "size": 19819419,
+   "length": 1152.096,
+   "q": "Rachmaninoff Piano Concerto No. 2"
+  },
+  {
+   "file": "music/rach_concerto2_2.ogg",
+   "title": "File:Sergei Rachmaninoff - piano concerto no. 2 in c minor, op. 18 - ii. adagio sostenuto.ogg",
+   "size": 11540066,
+   "length": 664.104,
+   "q": "Rachmaninoff Piano Concerto No. 2"
+  },
+  {
+   "file": "music/rach_concerto2_3.opus",
+   "title": "File:Saint-Saens - Piano Concerto No. 2 - III. Presto - UI.opus",
+   "size": 7212247,
+   "length": 412.0135,
+   "q": "Rachmaninov Concerto 2"
+  },
+  {
+   "file": "music/rach_concerto2_4.opus",
+   "title": "File:Saint-Saens - Piano Concerto No. 2 - I. Andante sostenuto - UI.opus",
+   "size": 11936954,
+   "length": 669.0135,
+   "q": "Rachmaninov Concerto 2"
+  },
+  {
+   "file": "music/rach_concerto2_5.opus",
+   "title": "File:Saint-Saens - Piano Concerto No. 2 - II. Allegro scherzando - UI.opus",
+   "size": 6224257,
+   "length": 355.0135,
+   "q": "Rachmaninov Concerto 2"
+  }
  ]
 }

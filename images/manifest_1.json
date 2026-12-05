@@ -1410,5 +1410,49 @@
    "h": 334,
    "q": "Vladimir Putin inauguration 2000"
   }
+ ],
+ "bolotnaya": [
+  {
+   "file": "images/bolotnaya/0.jpg",
+   "title": "File:Moscow rally at the Bolotnaya square 10 Dec 2011 4.jpg",
+   "w": 1200,
+   "h": 798,
+   "q": "Bolotnaya Square protest 2011"
+  },
+  {
+   "file": "images/bolotnaya/1.jpg",
+   "title": "File:Moscow rally at the Bolotnaya square 10 Dec 2011 1.jpg",
+   "w": 1200,
+   "h": 798,
+   "q": "Bolotnaya Square protest 2011"
+  },
+  {
+   "file": "images/bolotnaya/2.jpg",
+   "title": "File:RT covering protests in Moscow on 1012.JPG",
+   "w": 4000,
+   "h": 3000,
+   "q": "Moscow protests December 2011"
+  },
+  {
+   "file": "images/bolotnaya/3.jpg",
+   "title": "File:Moscow rally 10 December 2011.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Moscow protests December 2011"
+  },
+  {
+   "file": "images/bolotnaya/4.jpg",
+   "title": "File:Rally \u00abFor Fair Elections\u00bb (6566565911).jpg",
+   "w": 3372,
+   "h": 2244,
+   "q": "For Fair Elections rally 2012"
+  },
+  {
+   "file": "images/bolotnaya/5.jpg",
+   "title": "File:Rally \u00abFor Fair Elections\u00bb (6566567795).jpg",
+   "w": 3792,
+   "h": 2492,
+   "q": "For Fair Elections rally 2012"
+  }
  ]
 }

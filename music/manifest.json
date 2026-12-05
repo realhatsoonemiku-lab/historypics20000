@@ -272,5 +272,42 @@
    "length": 170.97489795918366,
    "q": "Pictures at an Exhibition"
   }
+ ],
+ "polovtsian": [
+  {
+   "file": "music/polovtsian_0.ogg",
+   "title": "File:Daniel Bautista - Weirdos And Classics - Some Polovtsian Dances (Borodin).ogg",
+   "size": 4780219,
+   "length": 95.83297052154195,
+   "q": "Polovtsian Dances"
+  },
+  {
+   "file": "music/polovtsian_1.ogg",
+   "title": "File:Ru-Konstantin Rodzaevsky (intro).ogg",
+   "size": 4423635,
+   "length": 85.80319727891157,
+   "q": "Polovtsian Dances"
+  },
+  {
+   "file": "music/polovtsian_2.ogg",
+   "title": "File:Aria of Galitsky from Prince Igor.ogg",
+   "size": 1847274,
+   "length": 158.49247165532879,
+   "q": "Borodin Prince Igor"
+  },
+  {
+   "file": "music/polovtsian_3.ogg",
+   "title": "File:Pirogov AS - Ariya Galitzkogo - 1937.ogg",
+   "size": 2245178,
+   "length": 202.61732426303854,
+   "q": "Borodin Prince Igor"
+  },
+  {
+   "file": "music/polovtsian_4.ogg",
+   "title": "File:\u0424.163 \u043e\u043f.1\u0433 \u21161 (1).ogg",
+   "size": 2973600,
+   "length": 73.46793650793651,
+   "q": "Borodin Prince Igor"
+  }
  ]
 }

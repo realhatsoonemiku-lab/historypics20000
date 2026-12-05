@@ -1050,5 +1050,28 @@
    "h": 1417,
    "q": "Battle of Tsushima"
   }
+ ],
+ "lenin_speech": [
+  {
+   "file": "images/lenin_speech/0.jpg",
+   "title": "File:After Lenin Speech 1920.jpg",
+   "w": 5315,
+   "h": 3560,
+   "q": "Lenin speech 1920 Sverdlov Square"
+  },
+  {
+   "file": "images/lenin_speech/1.jpg",
+   "title": "File:Lenin halka hitap ederken.jpg",
+   "w": 3288,
+   "h": 2301,
+   "q": "Lenin speaking"
+  },
+  {
+   "file": "images/lenin_speech/2.jpg",
+   "title": "File:The Soviet Union 1968 CPA 3625 stamp (Lenin Speaking from Lorry during Parade (1918.11.07)).png",
+   "w": 894,
+   "h": 1247,
+   "q": "Lenin speaking"
+  }
  ]
 }

@@ -1161,5 +1161,49 @@
    "h": 2848,
    "q": "Memorial to Holodomor victims Kyiv candle"
   }
+ ],
+ "leningrad_siege": [
+  {
+   "file": "images/leningrad_siege/0.jpg",
+   "title": "File:Leningrad Siege May 1942 - January 1943.png",
+   "w": 1058,
+   "h": 684,
+   "q": "Siege of Leningrad 1942"
+  },
+  {
+   "file": "images/leningrad_siege/1.jpg",
+   "title": "File:Siege of Leningrad by mos.ru 04.jpg",
+   "w": 1600,
+   "h": 2003,
+   "q": "Siege of Leningrad 1942"
+  },
+  {
+   "file": "images/leningrad_siege/2.jpg",
+   "title": "File:Blockade loudspeaker memorial 1.jpg",
+   "w": 1920,
+   "h": 1080,
+   "q": "Leningrad blockade Nevsky Prospect"
+  },
+  {
+   "file": "images/leningrad_siege/3.jpg",
+   "title": "File:RIAN archive 907 Leningradians queueing up for water.jpg",
+   "w": 3000,
+   "h": 2178,
+   "q": "Leningrad blockade Nevsky Prospect"
+  },
+  {
+   "file": "images/leningrad_siege/4.jpg",
+   "title": "File:Memory of the siege of Leningrad (2024-03-05) 03.jpg",
+   "w": 5152,
+   "h": 3864,
+   "q": "Siege of Leningrad photograph"
+  },
+  {
+   "file": "images/leningrad_siege/5.jpg",
+   "title": "File:Memory of the siege of Leningrad (2024-03-05) 09.jpg",
+   "w": 5152,
+   "h": 3864,
+   "q": "Siege of Leningrad photograph"
+  }
  ]
 }

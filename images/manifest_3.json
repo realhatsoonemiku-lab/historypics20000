@@ -1200,5 +1200,14 @@
    "h": 2239,
    "q": "Yalta Conference 1945 Churchill Roosevelt Stalin"
   }
+ ],
+ "soviet_queue": [
+  {
+   "file": "images/soviet_queue/0.jpg",
+   "title": "File:GUM department store.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Soviet shortage queue"
+  }
  ]
 }

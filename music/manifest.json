@@ -432,5 +432,49 @@
    "length": 174.0546485260771,
    "q": "Farewell of Slavianka"
   }
+ ],
+ "internationale": [
+  {
+   "file": "music/internationale_0.flac",
+   "title": "File:Toscanini - The Internationale (Russian version, 1944).flac",
+   "size": 6425158,
+   "length": 74.26522916666667,
+   "q": "Internationale Russian"
+  },
+  {
+   "file": "music/internationale_1.ogg",
+   "title": "File:Internationale orchestral arrangement.ogg",
+   "size": 4138977,
+   "length": 86.99687074829932,
+   "q": "Internationale Russian"
+  },
+  {
+   "file": "music/internationale_2.ogg",
+   "title": "File:Internationale-ka.ogg",
+   "size": 8824492,
+   "length": 236.7428344671202,
+   "q": "Internationale Russian"
+  },
+  {
+   "file": "music/internationale_3.ogg",
+   "title": "File:Internationale-Vi.ogg",
+   "size": 1911619,
+   "length": 155.66657596371883,
+   "q": "Internationale"
+  },
+  {
+   "file": "music/internationale_4.ogg",
+   "title": "File:Internationale.ogg",
+   "size": 1356274,
+   "length": 72.91065759637188,
+   "q": "Internationale"
+  },
+  {
+   "file": "music/internationale_5.mp3",
+   "title": "File:\uc778\ud130\ub0b4\uc154\ub110\uac00 (1988\ub144 \ub178\ucc3e\uc0ac \ucc45 \ubc84\uc804) - \uac00\uc218 \ubc31\uc790 -\ubbfc\uc911\uac00\uc694.mp3",
+   "size": 1192494,
+   "length": 85.86453258803188,
+   "q": "Internationale"
+  }
  ]
 }

@@ -937,5 +937,28 @@
    "h": 589,
    "q": "Hetman Mazepa"
   }
+ ],
+ "serfs": [
+  {
+   "file": "images/serfs/0.jpg",
+   "title": "File:Orlov Trotter Smetanka.jpg",
+   "w": 644,
+   "h": 521,
+   "q": "Serfs Russia painting 18th century"
+  },
+  {
+   "file": "images/serfs/1.jpg",
+   "title": "File:Peasant with bread by Venetsianov (1820s, Russian museum).jpg",
+   "w": 2042,
+   "h": 2609,
+   "q": "Russian peasants Venetsianov"
+  },
+  {
+   "file": "images/serfs/2.jpg",
+   "title": "File:Venetsianov peasant heads.jpg",
+   "w": 678,
+   "h": 781,
+   "q": "Russian peasants Venetsianov"
+  }
  ]
 }

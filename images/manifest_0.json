@@ -1057,5 +1057,42 @@
    "h": 1200,
    "q": "Kustodiev liberation peasants"
   }
+ ],
+ "peasants_1900": [
+  {
+   "file": "images/peasants_1900/0.jpg",
+   "title": "File:Russian peasant girls in front of a traditional wooden house in Kirillov.jpg",
+   "w": 3320,
+   "h": 2873,
+   "q": "Prokudin-Gorsky peasant"
+  },
+  {
+   "file": "images/peasants_1900/1.jpg",
+   "title": "File:Group of workers harvesting tea Chakva Prokudin-Gorsky.jpg",
+   "w": 3232,
+   "h": 2829,
+   "q": "Prokudin-Gorsky peasant"
+  },
+  {
+   "file": "images/peasants_1900/2.jpg",
+   "title": "File:Russian Peasant Girls-retouched.jpg",
+   "w": 1660,
+   "h": 1436,
+   "q": "Prokudin-Gorsky peasant girls"
+  },
+  {
+   "file": "images/peasants_1900/3.jpg",
+   "title": "File:Old peasant with dagger and long smoking pipe, Mestia, Svanetia, Georgia (Republic).jpg",
+   "w": 2986,
+   "h": 3659,
+   "q": "Russian peasants 1900 photograph"
+  },
+  {
+   "file": "images/peasants_1900/4.jpg",
+   "title": "File:Peasant girls. (Russian Empire) LOC 9628210381.jpg",
+   "w": 1024,
+   "h": 1015,
+   "q": "Russian peasants 1900 photograph"
+  }
  ]
 }

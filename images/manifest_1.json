@@ -801,5 +801,28 @@
    "h": 1016,
    "q": "Ivan III of Russia"
   }
+ ],
+ "ivan_iv_coronation": [
+  {
+   "file": "images/ivan_iv_coronation/0.jpg",
+   "title": "File:Coronation of Ivan the Terrible by Metropolitan Macarius with the Cap of Monomakh.jpg",
+   "w": 579,
+   "h": 768,
+   "q": "Coronation of Ivan the Terrible"
+  },
+  {
+   "file": "images/ivan_iv_coronation/1.jpg",
+   "title": "File:Facial Chronicle - b.20, p. 270 - Coronation Ivan IV.jpg",
+   "w": 856,
+   "h": 1597,
+   "q": "Coronation of Ivan the Terrible"
+  },
+  {
+   "file": "images/ivan_iv_coronation/2.jpg",
+   "title": "File:Ivan IV by anonim (18th c., Kremlin).jpg",
+   "w": 580,
+   "h": 763,
+   "q": "Ivan IV crowned tsar 1547"
+  }
  ]
 }

@@ -1027,5 +1027,35 @@
    "h": 2672,
    "q": "Prokudin-Gorsky railway"
   }
+ ],
+ "stolypin": [
+  {
+   "file": "images/stolypin/0.jpg",
+   "title": "File:Stolypin deathbed.jpg",
+   "w": 1587,
+   "h": 692,
+   "q": "Pyotr Stolypin portrait"
+  },
+  {
+   "file": "images/stolypin/1.jpg",
+   "title": "File:Stamp of Russia 2012 No 1568 Pyotr Stolypin.jpg",
+   "w": 1825,
+   "h": 1821,
+   "q": "Pyotr Stolypin portrait"
+  },
+  {
+   "file": "images/stolypin/2.jpg",
+   "title": "File:Pyotr Stolypin LOC 07327.jpg",
+   "w": 480,
+   "h": 650,
+   "q": "Pyotr Stolypin"
+  },
+  {
+   "file": "images/stolypin/3.jpg",
+   "title": "File:Pyotr Stolypin1.jpg",
+   "w": 1564,
+   "h": 645,
+   "q": "Pyotr Stolypin"
+  }
  ]
 }

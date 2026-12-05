@@ -663,5 +663,28 @@
    "length": 355.0135,
    "q": "Rachmaninov Concerto 2"
   }
+ ],
+ "varshavianka": [
+  {
+   "file": "music/varshavianka_0.ogg",
+   "title": "File:Jan Stern - Warszawianka 1905.ogg",
+   "size": 1956940,
+   "length": 146.15866213151926,
+   "q": "Varshavianka"
+  },
+  {
+   "file": "music/varshavianka_1.opus",
+   "title": "File:Whirlwinds of Danger - Warszawianka 1905 (piano-vocals).opus",
+   "size": 2243420,
+   "length": 134.301,
+   "q": "Varshavianka"
+  },
+  {
+   "file": "music/varshavianka_2.ogg",
+   "title": "File:Whirlwinds of Danger from Lansbury's Labour Weekly.ogg",
+   "size": 1570759,
+   "length": 132.41,
+   "q": "Varshavianka"
+  }
  ]
 }

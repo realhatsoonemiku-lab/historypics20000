@@ -1505,5 +1505,49 @@
    "h": 1704,
    "q": "Orange Revolution Maidan"
   }
+ ],
+ "donbas_war": [
+  {
+   "file": "images/donbas_war/0.jpg",
+   "title": "File:Situation in the Donbas Region (August 22 2014).png",
+   "w": 5985,
+   "h": 7500,
+   "q": "War in Donbas 2014"
+  },
+  {
+   "file": "images/donbas_war/1.jpg",
+   "title": "File:Map of war in eastern Ukraine in 08.08.14.png",
+   "w": 2000,
+   "h": 2638,
+   "q": "War in Donbas 2014"
+  },
+  {
+   "file": "images/donbas_war/2.jpg",
+   "title": "File:Ruins of Donetsk International airport (16).jpg",
+   "w": 857,
+   "h": 382,
+   "q": "Donetsk airport 2014 destroyed"
+  },
+  {
+   "file": "images/donbas_war/3.jpg",
+   "title": "File:Ruins of Donetsk International airport (33).jpg",
+   "w": 857,
+   "h": 555,
+   "q": "Donetsk airport 2014 destroyed"
+  },
+  {
+   "file": "images/donbas_war/4.jpg",
+   "title": "File:Battle of Debaltseve 09.02.2015.png",
+   "w": 379,
+   "h": 258,
+   "q": "Debaltseve 2015"
+  },
+  {
+   "file": "images/donbas_war/5.jpg",
+   "title": "File:Battle of Debaltseve Aftermath.png",
+   "w": 472,
+   "h": 277,
+   "q": "Debaltseve 2015"
+  }
  ]
 }

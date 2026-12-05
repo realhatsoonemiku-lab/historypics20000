@@ -937,5 +937,35 @@
    "h": 6890,
    "q": "Yemelyan Pugachev"
   }
+ ],
+ "sevastopol_siege": [
+  {
+   "file": "images/sevastopol_siege/0.jpg",
+   "title": "File:Siege of Sevastopol fragment 2012 G01.jpg",
+   "w": 7100,
+   "h": 3280,
+   "q": "Defence of Sevastopol Roubaud panorama"
+  },
+  {
+   "file": "images/sevastopol_siege/1.jpg",
+   "title": "File:Siege of Sevastopol fragment 2012 G02.jpg",
+   "w": 10000,
+   "h": 3368,
+   "q": "Defence of Sevastopol Roubaud panorama"
+  },
+  {
+   "file": "images/sevastopol_siege/2.jpg",
+   "title": "File:Siege of Sevastopol 1855.jpg",
+   "w": 1134,
+   "h": 798,
+   "q": "Siege of Sevastopol 1854 painting"
+  },
+  {
+   "file": "images/sevastopol_siege/3.jpg",
+   "title": "File:Plan of the Siege of Sebastopol by the Allied Armies in 1854-5.png",
+   "w": 11897,
+   "h": 8016,
+   "q": "Siege of Sevastopol 1854 painting"
+  }
  ]
 }

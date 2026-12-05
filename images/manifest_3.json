@@ -1087,5 +1087,35 @@
    "h": 586,
    "q": "Winter Palace 1917 October"
   }
+ ],
+ "alexander_iii": [
+  {
+   "file": "images/alexander_iii/0.jpg",
+   "title": "File:Khudoyarov - Grand Duke Alexander Alexandrovich, 1870s-1880s.jpg",
+   "w": 1259,
+   "h": 1476,
+   "q": "Alexander III of Russia portrait"
+  },
+  {
+   "file": "images/alexander_iii/1.jpg",
+   "title": "File:Alexander III. Czar Of Russia Nadar (colorized).jpg",
+   "w": 2974,
+   "h": 4096,
+   "q": "Alexander III of Russia portrait"
+  },
+  {
+   "file": "images/alexander_iii/2.jpg",
+   "title": "File:Kramskoy Alexander III (1).jpg",
+   "w": 1118,
+   "h": 1572,
+   "q": "Alexander III Kramskoi"
+  },
+  {
+   "file": "images/alexander_iii/3.jpg",
+   "title": "File:Kramskoy Alexander III.jpg",
+   "w": 1200,
+   "h": 1712,
+   "q": "Alexander III Kramskoi"
+  }
  ]
 }

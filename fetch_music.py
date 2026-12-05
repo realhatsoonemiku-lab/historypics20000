@@ -8,7 +8,7 @@ def get(url, tries=6):
             with urllib.request.urlopen(req, timeout=120) as r: return r.read()
         except urllib.error.HTTPError as e:
             if e.code == 429 and i < tries - 1:
-                time.sleep(10 * (i + 1)); continue
+                print("429 wait", flush=True); time.sleep(20 * (i + 1)); continue
             raise
 M = json.load(open("music.json"))
 os.makedirs("music", exist_ok=True)
@@ -34,9 +34,11 @@ for key, qs in M["commons"].items():
     for q in qs:
         params = dict(action="query", format="json", generator="search", gsrsearch=q + " filetype:audio",
                       gsrnamespace="6", gsrlimit="8", prop="imageinfo", iiprop="url|size|mime|metadata")
+        time.sleep(3)
         try: data = json.loads(get(API + "?" + urllib.parse.urlencode(params)))
         except Exception as e: print("ERR search", key, e); continue
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        print("search", q, len(pages), [p["title"] for p in pages][:8], flush=True)
         n = 0
         for p in pages:
             t = p["title"]

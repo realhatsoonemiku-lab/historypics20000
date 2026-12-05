@@ -914,5 +914,21 @@
    "h": 6498,
    "q": "Catherine II of Russia"
   }
+ ],
+ "zaporozhian": [
+  {
+   "file": "images/zaporozhian/0.jpg",
+   "title": "File:Repin Cossacks.jpg",
+   "w": 2202,
+   "h": 1300,
+   "q": "Reply of the Zaporozhian Cossacks Repin"
+  },
+  {
+   "file": "images/zaporozhian/1.jpg",
+   "title": "File:Ilja Jefimowitsch Repin - Reply of the Zaporozhian Cossacks - Yorck.jpg",
+   "w": 4122,
+   "h": 2437,
+   "q": "Reply of the Zaporozhian Cossacks Repin"
+  }
  ]
 }

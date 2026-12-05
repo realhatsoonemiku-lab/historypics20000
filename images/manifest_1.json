@@ -930,5 +930,21 @@
    "h": 2437,
    "q": "Reply of the Zaporozhian Cossacks Repin"
   }
+ ],
+ "kutuzov": [
+  {
+   "file": "images/kutuzov/0.jpg",
+   "title": "File:Kutuzov2 by Daw.jpg",
+   "w": 2222,
+   "h": 3840,
+   "q": "Mikhail Kutuzov portrait"
+  },
+  {
+   "file": "images/kutuzov/1.jpg",
+   "title": "File:Oleszkiewicz-Micha\u0142 Kutzow.jpg",
+   "w": 1544,
+   "h": 1919,
+   "q": "Mikhail Kutuzov portrait"
+  }
  ]
 }

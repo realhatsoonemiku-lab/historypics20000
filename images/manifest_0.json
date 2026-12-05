@@ -1482,5 +1482,28 @@
    "h": 448,
    "q": "Clinton Yeltsin Kravchuk 1994"
   }
+ ],
+ "orange_revolution": [
+  {
+   "file": "images/orange_revolution/0.jpg",
+   "title": "File:Orange Revolution, 2004.jpg",
+   "w": 4037,
+   "h": 2737,
+   "q": "Orange Revolution Kyiv 2004"
+  },
+  {
+   "file": "images/orange_revolution/1.jpg",
+   "title": "File:Kiev Independence Square Orange Revolution 22-11-2004.jpg",
+   "w": 800,
+   "h": 600,
+   "q": "Orange Revolution Kyiv 2004"
+  },
+  {
+   "file": "images/orange_revolution/2.jpg",
+   "title": "File:Maidan Nezalezhnosti 11-21-2004 (Orange revolution) - panoramio.jpg",
+   "w": 2272,
+   "h": 1704,
+   "q": "Orange Revolution Maidan"
+  }
  ]
 }

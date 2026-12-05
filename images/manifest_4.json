@@ -1283,5 +1283,35 @@
    "h": 2237,
    "q": "Munich Security Conference 2007"
   }
+ ],
+ "crimea_2014": [
+  {
+   "file": "images/crimea_2014/0.jpg",
+   "title": "File:2014 Crimean referendum ballot.png",
+   "w": 2120,
+   "h": 3000,
+   "q": "2014 Crimean status referendum"
+  },
+  {
+   "file": "images/crimea_2014/1.jpg",
+   "title": "File:2014 Crimean Referendum Russian Soldiers.png",
+   "w": 2940,
+   "h": 1654,
+   "q": "2014 Crimean status referendum"
+  },
+  {
+   "file": "images/crimea_2014/2.jpg",
+   "title": "File:Ceremony signing the laws on admitting Crimea and Sevastopol to the Russian Federation 1.jpg",
+   "w": 650,
+   "h": 434,
+   "q": "Sevastopol 2014 Russian flag"
+  },
+  {
+   "file": "images/crimea_2014/3.jpg",
+   "title": "File:Stamp of Russia 2014 No 1839 Medal For the Defence of Sevastopol.png",
+   "w": 799,
+   "h": 1562,
+   "q": "Sevastopol 2014 Russian flag"
+  }
  ]
 }

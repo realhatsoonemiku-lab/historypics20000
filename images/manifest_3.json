@@ -1027,5 +1027,42 @@
    "h": 2883,
    "q": "Church of the Savior on Spilled Blood"
   }
+ ],
+ "nicholas_ii": [
+  {
+   "file": "images/nicholas_ii/0.jpg",
+   "title": "File:George V and Nicholas II in Berlin, 1913.jpg",
+   "w": 3562,
+   "h": 4995,
+   "q": "Nicholas II of Russia portrait Serov"
+  },
+  {
+   "file": "images/nicholas_ii/1.jpg",
+   "title": "File:\u0412\u0430\u043b\u0435\u043d\u0442\u0438\u043d \u0410. \u0421\u0435\u0440\u043e\u0432 - \u041f\u043e\u0440\u0442\u0440\u0435\u0442 \u041d\u0438\u043a\u043e\u043b\u0430\u044f II (\u0422\u0440\u0435\u0442\u044c\u044f\u043a\u043e\u0432\u0441\u043a\u0430\u044f \u0433\u0430\u043b\u0435\u0440\u0435\u044f).jpg",
+   "w": 1647,
+   "h": 2000,
+   "q": "Nicholas II of Russia portrait Serov"
+  },
+  {
+   "file": "images/nicholas_ii/2.jpg",
+   "title": "File:Nicholas II coronation portrait.jpg",
+   "w": 168,
+   "h": 303,
+   "q": "Nicholas II coronation portrait"
+  },
+  {
+   "file": "images/nicholas_ii/3.jpg",
+   "title": "File:Nicholas II coronation robes.jpg",
+   "w": 349,
+   "h": 524,
+   "q": "Nicholas II coronation portrait"
+  },
+  {
+   "file": "images/nicholas_ii/4.jpg",
+   "title": "File:Tsar Nicholas II -1898.jpg",
+   "w": 1890,
+   "h": 2683,
+   "q": "Nicholas II of Russia"
+  }
  ]
 }

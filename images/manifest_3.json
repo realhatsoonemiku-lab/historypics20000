@@ -921,5 +921,35 @@
    "h": 740,
    "q": "Cossacks in Paris 1814"
   }
+ ],
+ "potemkin": [
+  {
+   "file": "images/potemkin/0.jpg",
+   "title": "File:Russia Grigory Potemkin with a miniature of Catherine II.jpg",
+   "w": 1813,
+   "h": 2335,
+   "q": "Grigory Potemkin portrait"
+  },
+  {
+   "file": "images/potemkin/1.jpg",
+   "title": "File:Unknown - Portrait of Prince Grigory Aleksandrovich Potemkin (1739\u20131791) - M.Ob.783 - National Museum in Warsaw.jpg",
+   "w": 3198,
+   "h": 4000,
+   "q": "Grigory Potemkin portrait"
+  },
+  {
+   "file": "images/potemkin/2.jpg",
+   "title": "File:006954 Potemkin - orbit-viewer-snapshot.png",
+   "w": 1366,
+   "h": 768,
+   "q": "Potemkin"
+  },
+  {
+   "file": "images/potemkin/3.jpg",
+   "title": "File:Knyaz'Potemkin-Tavricheskiy1905-Q81552.jpg",
+   "w": 300,
+   "h": 190,
+   "q": "Potemkin"
+  }
  ]
 }

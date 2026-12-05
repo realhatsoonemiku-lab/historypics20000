@@ -1027,5 +1027,28 @@
    "h": 2149,
    "q": "Alexander II assassination illustration"
   }
+ ],
+ "tsushima": [
+  {
+   "file": "images/tsushima/0.jpg",
+   "title": "File:Battle of Tsushima, 1905 by T\u014dj\u014d Sh\u014dtar\u014d.jpg",
+   "w": 900,
+   "h": 652,
+   "q": "Battle of Tsushima painting"
+  },
+  {
+   "file": "images/tsushima/1.jpg",
+   "title": "File:Battle of Tsushima by T\u014dj\u014d Sh\u014dtar\u014d.jpg",
+   "w": 1496,
+   "h": 603,
+   "q": "Battle of Tsushima painting"
+  },
+  {
+   "file": "images/tsushima/2.jpg",
+   "title": "File:Mikasa-Bridge-Painting-by-Tojo-Shotaro.png",
+   "w": 1863,
+   "h": 1417,
+   "q": "Battle of Tsushima"
+  }
  ]
 }

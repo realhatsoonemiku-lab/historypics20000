@@ -983,5 +983,49 @@
    "h": 1200,
    "q": "Alexander II Russia Lavrov"
   }
+ ],
+ "trans_siberian": [
+  {
+   "file": "images/trans_siberian/0.jpg",
+   "title": "File:Construction of the Transsiberian Railway.jpg",
+   "w": 1200,
+   "h": 832,
+   "q": "Trans-Siberian Railway construction"
+  },
+  {
+   "file": "images/trans_siberian/1.jpg",
+   "title": "File:Russian prisoners at work at the Amur Railway.jpg",
+   "w": 1015,
+   "h": 825,
+   "q": "Trans-Siberian Railway construction"
+  },
+  {
+   "file": "images/trans_siberian/2.jpg",
+   "title": "File:Trans-siberian-carriage-expo-paris-1900.jpg",
+   "w": 2048,
+   "h": 1392,
+   "q": "Trans-Siberian railway 1900 photograph"
+  },
+  {
+   "file": "images/trans_siberian/3.jpg",
+   "title": "File:Transsiberian expo paris 1900.jpg",
+   "w": 1000,
+   "h": 730,
+   "q": "Trans-Siberian railway 1900 photograph"
+  },
+  {
+   "file": "images/trans_siberian/4.jpg",
+   "title": "File:Prokudin-Gorsky - Perm. Headquarters of the Ural Railway Administration.jpg",
+   "w": 3296,
+   "h": 2672,
+   "q": "Prokudin-Gorsky railway"
+  },
+  {
+   "file": "images/trans_siberian/5.jpg",
+   "title": "File:Prokudin-Gorsky - Perm. Headquarters of the Ural Railway Administration edit.jpg",
+   "w": 3296,
+   "h": 2672,
+   "q": "Prokudin-Gorsky railway"
+  }
  ]
 }

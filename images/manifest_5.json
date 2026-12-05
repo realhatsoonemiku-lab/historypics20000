@@ -1205,5 +1205,21 @@
    "h": 3864,
    "q": "Siege of Leningrad photograph"
   }
+ ],
+ "khrushchev": [
+  {
+   "file": "images/khrushchev/0.jpg",
+   "title": "File:Nikita Khrushchev 1960.jpg",
+   "w": 2442,
+   "h": 3697,
+   "q": "Nikita Khrushchev 1960"
+  },
+  {
+   "file": "images/khrushchev/1.jpg",
+   "title": "File:Nikita Khrushchev September 1960 Killenworth.jpg",
+   "w": 851,
+   "h": 1280,
+   "q": "Nikita Khrushchev 1960"
+  }
  ]
 }

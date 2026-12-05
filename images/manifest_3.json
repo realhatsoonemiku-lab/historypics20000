@@ -891,5 +891,35 @@
    "h": 1626,
    "q": "Peter I of Russia portrait Kneller"
   }
+ ],
+ "paris_1814": [
+  {
+   "file": "images/paris_1814/0.jpg",
+   "title": "File:1814 Rhein\u00fcbergang, Mannheim \u2013 Denkmal.jpg",
+   "w": 2358,
+   "h": 3144,
+   "q": "Russian troops enter Paris 1814"
+  },
+  {
+   "file": "images/paris_1814/1.jpg",
+   "title": "File:1814 Rhein\u00fcbergang Denkmal, Mannheim.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Russian troops enter Paris 1814"
+  },
+  {
+   "file": "images/paris_1814/2.jpg",
+   "title": "File:Russian cossacks in Paris streets in 1814.JPG",
+   "w": 496,
+   "h": 680,
+   "q": "Cossacks in Paris 1814"
+  },
+  {
+   "file": "images/paris_1814/3.jpg",
+   "title": "File:Russian Cossacks in Paris by Opiz 7.jpg",
+   "w": 519,
+   "h": 740,
+   "q": "Cossacks in Paris 1814"
+  }
  ]
 }

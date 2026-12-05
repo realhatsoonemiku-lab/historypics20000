@@ -907,5 +907,35 @@
    "h": 901,
    "q": "Napoleon's retreat from Moscow"
   }
+ ],
+ "pugachev": [
+  {
+   "file": "images/pugachev/0.jpg",
+   "title": "File:Assault of Kazan by Pugachev by Moller.jpg",
+   "w": 1200,
+   "h": 970,
+   "q": "Pugachev rebellion painting"
+  },
+  {
+   "file": "images/pugachev/1.jpg",
+   "title": "File:Simonov Pugachev.jpg",
+   "w": 808,
+   "h": 596,
+   "q": "Pugachev rebellion painting"
+  },
+  {
+   "file": "images/pugachev/2.jpg",
+   "title": "File:Yemelyan Pugachev (2).jpg",
+   "w": 299,
+   "h": 438,
+   "q": "Yemelyan Pugachev"
+  },
+  {
+   "file": "images/pugachev/3.jpg",
+   "title": "File:Yemelyan Pugachev, Execution.jpg",
+   "w": 8555,
+   "h": 6890,
+   "q": "Yemelyan Pugachev"
+  }
  ]
 }

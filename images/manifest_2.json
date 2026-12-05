@@ -1415,5 +1415,49 @@
    "h": 675,
    "q": "Maidan Nezalezhnosti 2014 protest"
   }
+ ],
+ "bucha": [
+  {
+   "file": "images/bucha/0.jpg",
+   "title": "File:The city of Bucha after liberation from the Russians 01.jpg",
+   "w": 1920,
+   "h": 677,
+   "q": "Bucha 2022"
+  },
+  {
+   "file": "images/bucha/1.jpg",
+   "title": "File:Executed people in basement in Bucha.jpg",
+   "w": 1920,
+   "h": 1080,
+   "q": "Bucha 2022"
+  },
+  {
+   "file": "images/bucha/2.jpg",
+   "title": "File:Bucha telebim in B\u0142onie, Poland.jpg",
+   "w": 1761,
+   "h": 1509,
+   "q": "Bucha massacre street"
+  },
+  {
+   "file": "images/bucha/3.jpg",
+   "title": "File:Bucha after Russian invasion (2022-04-06) 21.jpg",
+   "w": 1200,
+   "h": 802,
+   "q": "Bucha massacre street"
+  },
+  {
+   "file": "images/bucha/4.jpg",
+   "title": "File:Dead civilian in Bucha following massacre.jpg",
+   "w": 900,
+   "h": 600,
+   "q": "Bucha April 2022"
+  },
+  {
+   "file": "images/bucha/5.jpg",
+   "title": "File:Bucha after Russian invasion (2022-04-06) 15.jpg",
+   "w": 1200,
+   "h": 802,
+   "q": "Bucha April 2022"
+  }
  ]
 }

@@ -823,5 +823,14 @@
    "length": 178.392,
    "q": "Sacred War song 1941"
   }
+ ],
+ "katyusha": [
+  {
+   "file": "music/katyusha_0.ogg",
+   "title": "File:Katyusha sample.ogg",
+   "size": 284937,
+   "length": 67.05632653061224,
+   "q": "Katyusha"
+  }
  ]
 }

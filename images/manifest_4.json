@@ -990,5 +990,28 @@
    "h": 2048,
    "q": "Taras Shevchenko portrait Kramskoi"
   }
+ ],
+ "rasputin": [
+  {
+   "file": "images/rasputin/0.jpg",
+   "title": "File:Grigori Rasputin 1916.jpg",
+   "w": 736,
+   "h": 1056,
+   "q": "Grigori Rasputin photograph"
+  },
+  {
+   "file": "images/rasputin/1.jpg",
+   "title": "File:Rasputin PA.jpg",
+   "w": 2276,
+   "h": 3000,
+   "q": "Grigori Rasputin photograph"
+  },
+  {
+   "file": "images/rasputin/2.jpg",
+   "title": "File:Aquarell Portrait von Rasputin um 1910.jpg",
+   "w": 2063,
+   "h": 2630,
+   "q": "Rasputin 1910"
+  }
  ]
 }

@@ -1549,5 +1549,35 @@
    "h": 277,
    "q": "Debaltseve 2015"
   }
+ ],
+ "bakhmut": [
+  {
+   "file": "images/bakhmut/0.jpg",
+   "title": "File:Battle of Bakhmut 1.jpg",
+   "w": 1024,
+   "h": 1280,
+   "q": "Battle of Bakhmut"
+  },
+  {
+   "file": "images/bakhmut/1.jpg",
+   "title": "File:Battle of Bakhmut 3.jpg",
+   "w": 1024,
+   "h": 1280,
+   "q": "Battle of Bakhmut"
+  },
+  {
+   "file": "images/bakhmut/2.jpg",
+   "title": "File:Bakhmut after Russian shelling, 2022-09-15 (02).jpg",
+   "w": 1280,
+   "h": 960,
+   "q": "Bakhmut destroyed"
+  },
+  {
+   "file": "images/bakhmut/3.jpg",
+   "title": "File:Bakhmut after Russian shelling, 2022-05-17 (03).jpg",
+   "w": 1024,
+   "h": 768,
+   "q": "Bakhmut destroyed"
+  }
  ]
 }

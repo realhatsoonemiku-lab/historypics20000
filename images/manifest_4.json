@@ -967,5 +967,28 @@
    "h": 8016,
    "q": "Siege of Sevastopol 1854 painting"
   }
+ ],
+ "shevchenko": [
+  {
+   "file": "images/shevchenko/0.jpg",
+   "title": "File:Taras Shevchenko selfportrait oil 1840.jpg",
+   "w": 2228,
+   "h": 2824,
+   "q": "Taras Shevchenko self-portrait"
+  },
+  {
+   "file": "images/shevchenko/1.jpg",
+   "title": "File:1850 - Taras Shevchenko - Selfportrait -.jpg",
+   "w": 3150,
+   "h": 3772,
+   "q": "Taras Shevchenko self-portrait"
+  },
+  {
+   "file": "images/shevchenko/2.jpg",
+   "title": "File:Taras Shevchenko - portrait by Ivan Kramskoi.jpg",
+   "w": 1606,
+   "h": 2048,
+   "q": "Taras Shevchenko portrait Kramskoi"
+  }
  ]
 }

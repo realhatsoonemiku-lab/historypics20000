@@ -946,5 +946,35 @@
    "h": 1919,
    "q": "Mikhail Kutuzov portrait"
   }
+ ],
+ "potemkin2": [
+  {
+   "file": "images/potemkin2/0.jpg",
+   "title": "File:Grigory Potemkin.PNG",
+   "w": 629,
+   "h": 795,
+   "q": "Grigory Potemkin portrait Lampi"
+  },
+  {
+   "file": "images/potemkin2/1.jpg",
+   "title": "File:Potemkin by Lampi.jpg",
+   "w": 781,
+   "h": 899,
+   "q": "Grigory Potemkin portrait Lampi"
+  },
+  {
+   "file": "images/potemkin2/2.jpg",
+   "title": "File:Egerv\u00e1ry Portrait of S\u00e1ndor Pet\u0151fi.jpg",
+   "w": 297,
+   "h": 433,
+   "q": "Potemkin portrait"
+  },
+  {
+   "file": "images/potemkin2/3.jpg",
+   "title": "File:Godfrey Kneller - Portrait of P.Potemkin (1682, Hermitage).jpg",
+   "w": 2362,
+   "h": 2979,
+   "q": "Potemkin portrait"
+  }
  ]
 }

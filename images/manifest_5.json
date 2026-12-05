@@ -1320,5 +1320,42 @@
    "h": 1248,
    "q": "Grozny destroyed"
   }
+ ],
+ "georgia_2008": [
+  {
+   "file": "images/georgia_2008/0.jpg",
+   "title": "File:Georgia 2008 war 01.jpg",
+   "w": 2688,
+   "h": 1543,
+   "q": "Russo-Georgian War 2008"
+  },
+  {
+   "file": "images/georgia_2008/1.jpg",
+   "title": "File:File-Georgia 2008 war 02.jpg",
+   "w": 2048,
+   "h": 1536,
+   "q": "Russo-Georgian War 2008"
+  },
+  {
+   "file": "images/georgia_2008/2.jpg",
+   "title": "File:Georgia 2008 war 03.jpg",
+   "w": 2048,
+   "h": 1536,
+   "q": "Gori 2008 war"
+  },
+  {
+   "file": "images/georgia_2008/3.jpg",
+   "title": "File:South Ossetia war russian tank.jpg",
+   "w": 778,
+   "h": 583,
+   "q": "South Ossetia 2008 war tanks"
+  },
+  {
+   "file": "images/georgia_2008/4.jpg",
+   "title": "File:1st Humanitary trip from Tatarstan to South Ossetia 39.jpg",
+   "w": 2592,
+   "h": 1944,
+   "q": "South Ossetia 2008 war tanks"
+  }
  ]
 }

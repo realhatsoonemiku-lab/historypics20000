@@ -1200,5 +1200,21 @@
    "h": 1512,
    "q": "Gulag camp photograph"
   }
+ ],
+ "reichstag_flag": [
+  {
+   "file": "images/reichstag_flag/0.jpg",
+   "title": "File:Raising a flag over the Reichstag - Restoration.jpg",
+   "w": 4349,
+   "h": 3139,
+   "q": "Raising a Flag over the Reichstag"
+  },
+  {
+   "file": "images/reichstag_flag/1.jpg",
+   "title": "File:Raising a flag over the Reichstag.jpg",
+   "w": 4349,
+   "h": 3139,
+   "q": "Raising a Flag over the Reichstag"
+  }
  ]
 }

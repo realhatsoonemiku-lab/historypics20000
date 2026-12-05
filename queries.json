@@ -1,133 +1,147 @@
 {
- "romanov_family": [
-  "Romanov family 1913",
-  "Nicholas II family photograph",
-  "Romanov family 1914"
+ "flag_lowered": [
+  "Soviet flag lowered Kremlin 25 December 1991",
+  "Kremlin flag 1991",
+  "Gorbachev resignation speech 1991"
  ],
- "ipatiev_house": [
-  "Ipatiev House Yekaterinburg",
-  "Ipatiev house basement"
+ "stalin_portrait": [
+  "Joseph Stalin 1932 portrait",
+  "Stalin portrait photograph 1930s",
+  "Joseph Stalin"
  ],
- "decembrists": [
-  "Decembrist revolt Kolman",
-  "Senate Square 14 December 1825",
-  "Decembrists Senate Square painting"
+ "trotsky": [
+  "Leon Trotsky portrait",
+  "Trotsky 1920s photograph"
  ],
- "nicholas_i": [
-  "Nicholas I of Russia portrait Botman",
-  "Nicholas I of Russia Krüger"
+ "collectivization": [
+  "Collectivization poster 1930",
+  "Soviet collective farm 1930s poster",
+  "kolkhoz poster"
  ],
- "sevastopol_siege": [
-  "Defence of Sevastopol Roubaud panorama",
-  "Siege of Sevastopol 1854 painting",
-  "Malakhov Kurgan Roubaud"
+ "holodomor": [
+  "Holodomor Kharkiv 1933 Wienerberger",
+  "Famine Ukraine 1933 photograph",
+  "Holodomor victims Kharkiv street"
  ],
- "alexander_ii": [
-  "Alexander II of Russia portrait",
-  "Alexander II Russia Lavrov"
+ "holodomor_memorial": [
+  "Holodomor memorial Kyiv",
+  "Memorial to Holodomor victims Kyiv candle"
  ],
- "emancipation": [
-  "Reading of the manifesto 1861 Myasoyedov",
-  "Emancipation reform 1861 painting",
-  "Kustodiev liberation peasants"
+ "magnitogorsk": [
+  "Magnitogorsk 1930s construction",
+  "Dneproges 1932",
+  "Soviet industrialization 1930s factory"
  ],
- "barge_haulers": [
-  "Barge Haulers on the Volga Repin",
-  "Repin Burlaki"
+ "gulag": [
+  "Gulag prisoners White Sea Canal",
+  "Belomorkanal construction prisoners",
+  "Gulag camp photograph"
  ],
- "assassination": [
-  "Assassination of Alexander II 1881",
-  "Alexander II assassination illustration"
+ "terror_1937": [
+  "Great Purge 1937 NKVD",
+  "Butovo firing range",
+  "Moscow trials 1937"
  ],
- "spilled_blood": [
-  "Church of the Savior on Spilled Blood",
-  "Church of the Saviour on Blood Saint Petersburg"
+ "molotov_ribbentrop": [
+  "Molotov Ribbentrop Pact signing 1939",
+  "Molotov signs German–Soviet pact Stalin Ribbentrop"
  ],
- "shevchenko": [
-  "Taras Shevchenko self-portrait",
-  "Taras Shevchenko portrait Kramskoi"
+ "barbarossa": [
+  "Operation Barbarossa 1941 German troops",
+  "22 June 1941 Soviet Union invasion",
+  "Barbarossa 1941 photograph"
  ],
- "trans_siberian": [
-  "Trans-Siberian Railway construction",
-  "Trans-Siberian railway 1900 photograph",
-  "Prokudin-Gorsky railway"
+ "leningrad_siege": [
+  "Siege of Leningrad 1942",
+  "Leningrad blockade Nevsky Prospect",
+  "Siege of Leningrad photograph"
  ],
- "peasants_1900": [
-  "Prokudin-Gorsky peasant",
-  "Prokudin-Gorsky peasant girls",
-  "Russian peasants 1900 photograph"
+ "stalingrad": [
+  "Battle of Stalingrad 1942",
+  "Stalingrad ruins 1942",
+  "Stalingrad Red October"
  ],
- "bloody_sunday": [
-  "Bloody Sunday 1905 Saint Petersburg",
-  "Bloody Sunday 1905 Vladimir Makovsky",
-  "9 January 1905"
+ "reichstag_flag": [
+  "Raising a Flag over the Reichstag",
+  "Khaldei Reichstag flag 1945"
  ],
- "tsushima": [
-  "Battle of Tsushima painting",
-  "Battle of Tsushima"
+ "immortal_regiment": [
+  "Immortal Regiment Moscow",
+  "Immortal Regiment march"
  ],
- "nicholas_ii": [
-  "Nicholas II of Russia portrait Serov",
-  "Nicholas II coronation portrait",
-  "Nicholas II of Russia"
+ "yalta": [
+  "Yalta Conference 1945 Churchill Roosevelt Stalin",
+  "Yalta conference"
  ],
- "rasputin": [
-  "Grigori Rasputin photograph",
-  "Rasputin 1910"
+ "gagarin": [
+  "Yuri Gagarin portrait",
+  "Yuri Gagarin 1961"
  ],
- "stolypin": [
-  "Pyotr Stolypin portrait",
-  "Pyotr Stolypin"
+ "khrushchev": [
+  "Nikita Khrushchev 1960",
+  "Nikita Khrushchev portrait"
  ],
- "wwi_russian": [
-  "Russian soldiers 1914 trench",
-  "Russian army 1915 photograph",
-  "Russian infantry World War I"
+ "cuban_missile": [
+  "Cuban missile crisis reconnaissance photo",
+  "San Cristobal missile site 1962",
+  "Cuban Missile Crisis U-2"
  ],
- "february_1917": [
-  "February Revolution 1917 Petrograd",
-  "February revolution demonstration 1917"
+ "prague_1968": [
+  "Prague 1968 Soviet tanks",
+  "Warsaw Pact invasion Czechoslovakia 1968"
  ],
- "lenin_speech": [
-  "Lenin speech 1920 Sverdlov Square",
-  "Lenin addresses crowd 1920",
-  "Lenin speaking"
+ "brezhnev": [
+  "Leonid Brezhnev portrait",
+  "Brezhnev 1970s"
  ],
- "winter_palace_storm": [
-  "Storming of the Winter Palace",
-  "Winter Palace 1917 October"
+ "soviet_queue": [
+  "Soviet queue shop 1980s",
+  "Moscow queue 1990 food store",
+  "Soviet shortage queue"
  ],
- "lenin_portrait": [
-  "Lenin 1920 photograph",
-  "Vladimir Lenin portrait 1918"
+ "afghanistan_soviet": [
+  "Soviet troops Afghanistan 1988",
+  "Soviet withdrawal Afghanistan 1988",
+  "Soviet army Afghanistan"
  ],
- "civil_war_poster": [
-  "Have you volunteered Moor poster",
-  "Russian Civil War poster 1920",
-  "Red Army poster 1919"
+ "chernobyl": [
+  "Chernobyl reactor 4 1986",
+  "Chernobyl disaster aerial",
+  "Chernobyl nuclear power plant 1986"
  ],
- "hrushevsky": [
-  "Mykhailo Hrushevsky",
-  "Central Rada 1917 Kyiv"
+ "berlin_wall": [
+  "Berlin Wall 1989 fall",
+  "Berlin Wall November 1989 crowd"
  ],
- "famine_1921": [
-  "Russian famine 1921",
-  "Povolzhye famine 1921 children"
+ "gorbachev": [
+  "Mikhail Gorbachev 1987",
+  "Gorbachev portrait 1980s",
+  "Mikhail Gorbachev"
  ],
- "lenin_funeral": [
-  "Lenin funeral 1924",
-  "Lenin Mausoleum 1924"
+ "gorbachev_reagan": [
+  "Reagan Gorbachev Geneva 1985",
+  "Reagan and Gorbachev"
  ],
- "alexander_iii": [
-  "Alexander III of Russia portrait",
-  "Alexander III Kramskoi"
+ "yeltsin_tank": [
+  "Yeltsin tank August 1991",
+  "August 1991 coup Moscow tanks",
+  "White House Moscow 1991 barricades"
  ],
- "kerensky": [
-  "Alexander Kerensky 1917",
-  "Kerensky portrait"
+ "ukraine_referendum": [
+  "Ukrainian independence referendum 1991",
+  "Act of Declaration of Independence of Ukraine",
+  "Ukraine independence 1991 Kyiv rally"
  ],
- "brest_litovsk": [
-  "Treaty of Brest-Litovsk signing",
-  "Brest-Litovsk 1918 delegation"
+ "sputnik": [
+  "Sputnik 1 replica",
+  "Sputnik 1"
+ ],
+ "tank_t34": [
+  "T-34 Kursk 1943",
+  "Battle of Kursk 1943"
+ ],
+ "katyn": [
+  "Katyn massacre memorial",
+  "Katyn 1943 exhumation"
  ]
 }

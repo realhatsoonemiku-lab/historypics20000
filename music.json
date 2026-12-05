@@ -1,60 +1,58 @@
 {
  "commons": {
-  "farewell_slavianka": [
-   "Farewell of Slavianka",
-   "Proshchanie slavyanki"
+  "soviet_anthem": [
+   "State Anthem of the Soviet Union instrumental",
+   "National anthem of the USSR band"
   ],
-  "internationale": [
-   "Internationale Russian",
-   "Internationale"
+  "holy_war": [
+   "Sacred War song 1941",
+   "Svyashchennaya voyna"
   ],
-  "pathetique": [
-   "Tchaikovsky Symphony No. 6 Pathetique",
-   "Path\u00e9tique Symphony"
+  "katyusha": [
+   "Katyusha song",
+   "Katyusha"
   ],
-  "marche_slave": [
-   "Marche slave Tchaikovsky",
-   "Slavonic March Tchaikovsky"
+  "moscow_nights": [
+   "Moscow Nights",
+   "Podmoskovnye vechera"
   ],
-  "rach_prelude": [
-   "Rachmaninoff Prelude C sharp minor",
-   "Rachmaninov Prelude Op. 3 No. 2"
+  "shostakovich7": [
+   "Shostakovich Symphony 7 Leningrad",
+   "Leningrad Symphony"
   ],
-  "isle_dead": [
-   "Isle of the Dead Rachmaninoff",
-   "Rachmaninoff Isle of the Dead"
+  "shostakovich5": [
+   "Shostakovich Symphony 5",
+   "Shostakovich 5"
   ],
-  "scheherazade": [
-   "Scheherazade Rimsky-Korsakov",
-   "Scheherazade"
+  "rach_symph2": [
+   "Rachmaninoff Symphony No. 2 Adagio",
+   "Rachmaninov Symphony 2"
   ],
-  "rach_concerto2": [
-   "Rachmaninoff Piano Concerto No. 2",
-   "Rachmaninov Concerto 2"
+  "rach_vespers": [
+   "Rachmaninoff Vespers",
+   "All-Night Vigil Rachmaninoff"
   ],
-  "varshavianka": [
-   "Varshavianka",
-   "Warszawianka 1905"
+  "tchaik_serenade": [
+   "Tchaikovsky Serenade for Strings Elegy",
+   "Tchaikovsky Serenade for Strings"
   ],
-  "boris_coronation": [
-   "Boris Godunov coronation scene",
-   "Mussorgsky Boris Godunov"
-  ],
-  "polovtsian": [
-   "Polovtsian Dances",
-   "Borodin Prince Igor"
+  "rach_concerto3": [
+   "Rachmaninoff Piano Concerto 3",
+   "Rachmaninov Concerto 3"
   ]
  },
  "incompetech": [
-  "Oppressive Gloom",
-  "Heavy Interlude",
-  "Prelude and Action",
-  "Ghost Story",
-  "Dark Walk",
-  "Echoes of Time v2",
-  "Long Note Four",
-  "Despair and Triumph",
-  "Clash Defiant",
-  "Hitman"
+  "Gathering Darkness",
+  "Stormfront",
+  "Night of Chaos",
+  "Dark Fog",
+  "Majestic Hills",
+  "Hero Down",
+  "Crossing the Chasm",
+  "Phantom from Space",
+  "Dreams Become Real",
+  "Sad Trio",
+  "Lasting Hope",
+  "Interloper"
  ]
 }

@@ -1216,5 +1216,35 @@
    "h": 3139,
    "q": "Raising a Flag over the Reichstag"
   }
+ ],
+ "prague_1968": [
+  {
+   "file": "images/prague_1968/0.jpg",
+   "title": "File:Soviet tanks - Hradcany Square Prague - via Swiss embassy 1968-08-21.png",
+   "w": 500,
+   "h": 333,
+   "q": "Prague 1968 Soviet tanks"
+  },
+  {
+   "file": "images/prague_1968/1.jpg",
+   "title": "File:Street Scene with Poster of 1968 Soviet Invasion - Prague - Czech Republic.jpg",
+   "w": 3072,
+   "h": 2304,
+   "q": "Prague 1968 Soviet tanks"
+  },
+  {
+   "file": "images/prague_1968/2.jpg",
+   "title": "File:Warsaw Pact invasion in Prague Bild-11638-3.jpg",
+   "w": 403,
+   "h": 281,
+   "q": "Warsaw Pact invasion Czechoslovakia 1968"
+  },
+  {
+   "file": "images/prague_1968/3.jpg",
+   "title": "File:Demonstration against the Warsaw Pact invasion of Czechoslovakia in Helsinki 1968 (JOKAHBL3E I07-21).tif",
+   "w": 7072,
+   "h": 4738,
+   "q": "Warsaw Pact invasion Czechoslovakia 1968"
+  }
  ]
 }

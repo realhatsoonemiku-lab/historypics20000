@@ -884,5 +884,28 @@
    "h": 2301,
    "q": "Morning of the Streltsy Execution Surikov"
   }
+ ],
+ "napoleon_retreat": [
+  {
+   "file": "images/napoleon_retreat/0.jpg",
+   "title": "File:Napoleons retreat from Moscow by Adolph Northen.jpg",
+   "w": 1000,
+   "h": 762,
+   "q": "Napoleon retreat from Moscow Northen"
+  },
+  {
+   "file": "images/napoleon_retreat/1.jpg",
+   "title": "File:History of war.png",
+   "w": 1504,
+   "h": 764,
+   "q": "Napoleon retreat from Moscow Northen"
+  },
+  {
+   "file": "images/napoleon_retreat/2.jpg",
+   "title": "File:Napoleon's Retreat from Moscow 18 October through 5 December 1812.png",
+   "w": 1157,
+   "h": 901,
+   "q": "Napoleon's retreat from Moscow"
+  }
  ]
 }

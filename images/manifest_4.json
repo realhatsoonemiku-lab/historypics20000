@@ -1253,5 +1253,35 @@
    "h": 226,
    "q": "Russian White House 1993"
   }
+ ],
+ "munich_2007": [
+  {
+   "file": "images/munich_2007/0.jpg",
+   "title": "File:Putin in Munchen.jpg",
+   "w": 1920,
+   "h": 1080,
+   "q": "Putin Munich Security Conference 2007"
+  },
+  {
+   "file": "images/munich_2007/1.jpg",
+   "title": "File:Msc 2007-Impressions Friday-Moerk009 Flughafen Putin Stoiber.jpg",
+   "w": 1256,
+   "h": 1507,
+   "q": "Putin Munich Security Conference 2007"
+  },
+  {
+   "file": "images/munich_2007/2.jpg",
+   "title": "File:43rd Munich Security Conference 2007.jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Munich Security Conference 2007"
+  },
+  {
+   "file": "images/munich_2007/3.jpg",
+   "title": "File:Munich Conference on Security Policy 2007.jpg",
+   "w": 3186,
+   "h": 2237,
+   "q": "Munich Security Conference 2007"
+  }
  ]
 }

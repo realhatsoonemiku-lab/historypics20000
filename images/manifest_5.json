@@ -907,5 +907,35 @@
    "h": 1944,
    "q": "Peter and Paul Fortress Alekseev"
   }
+ ],
+ "streltsy": [
+  {
+   "file": "images/streltsy/0.jpg",
+   "title": "File:Le matin de l' ex\u00e9cution des streltsy.jpg",
+   "w": 3767,
+   "h": 2157,
+   "q": "Morning of the Streltsy Execution Surikov"
+  },
+  {
+   "file": "images/streltsy/1.jpg",
+   "title": "File:Vasily Surikov - \u0423\u0442\u0440\u043e \u0441\u0442\u0440\u0435\u043b\u0435\u0446\u043a\u043e\u0439 \u043a\u0430\u0437\u043d\u0438 - Google Art Project.jpg",
+   "w": 4000,
+   "h": 2301,
+   "q": "Morning of the Streltsy Execution Surikov"
+  },
+  {
+   "file": "images/streltsy/2.jpg",
+   "title": "File:Execution after the Streltsy Uprising, Moscow, 1698.jpg",
+   "w": 1692,
+   "h": 1321,
+   "q": "Streltsy uprising 1698"
+  },
+  {
+   "file": "images/streltsy/3.jpg",
+   "title": "File:Johann N. Sch\u00f6nberg - Peter the Great with the Streltsy, 1698.jpg",
+   "w": 1793,
+   "h": 2328,
+   "q": "Streltsy uprising 1698"
+  }
  ]
 }

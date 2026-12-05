@@ -1006,5 +1006,35 @@
    "h": 2928,
    "q": "Ipatiev house basement"
   }
+ ],
+ "barge_haulers": [
+  {
+   "file": "images/barge_haulers/0.jpg",
+   "title": "File:Ilia Efimovich Repin (1844-1930) - Volga Boatmen (1870-1873).jpg",
+   "w": 4586,
+   "h": 2120,
+   "q": "Barge Haulers on the Volga Repin"
+  },
+  {
+   "file": "images/barge_haulers/1.jpg",
+   "title": "File:Ilya Repin - Barge Haulers on the Volga - Google Art Project.jpg",
+   "w": 5734,
+   "h": 2684,
+   "q": "Barge Haulers on the Volga Repin"
+  },
+  {
+   "file": "images/barge_haulers/2.jpg",
+   "title": "File:1870\u0420\u0435\u043f\u0438\u043d8.jpg",
+   "w": 3271,
+   "h": 2410,
+   "q": "Repin Burlaki"
+  },
+  {
+   "file": "images/barge_haulers/3.jpg",
+   "title": "File:1870\u0420\u0435\u043f\u0438\u043d3.jpg",
+   "w": 3507,
+   "h": 2064,
+   "q": "Repin Burlaki"
+  }
  ]
 }

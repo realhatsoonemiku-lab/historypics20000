@@ -1036,5 +1036,49 @@
    "h": 2064,
    "q": "Repin Burlaki"
   }
+ ],
+ "bloody_sunday": [
+  {
+   "file": "images/bloody_sunday/0.jpg",
+   "title": "File:Ivan Vladimirov bloody-sunday-shooting-workers-near-the-winter-palace-january-9-1905-1.jpg",
+   "w": 640,
+   "h": 322,
+   "q": "Bloody Sunday 1905 Saint Petersburg"
+  },
+  {
+   "file": "images/bloody_sunday/1.jpg",
+   "title": "File:Vladimirov-krocvavoe-voskr.jpg",
+   "w": 640,
+   "h": 311,
+   "q": "Bloody Sunday 1905 Saint Petersburg"
+  },
+  {
+   "file": "images/bloody_sunday/2.jpg",
+   "title": "File:Vladimir Makovsky \u2014 The 9th of January 1905 on Vasilievsky Island \u2014 Bloody Sunday (1905).jpg",
+   "w": 886,
+   "h": 769,
+   "q": "Bloody Sunday 1905 Vladimir Makovsky"
+  },
+  {
+   "file": "images/bloody_sunday/3.jpg",
+   "title": "File:Vladimir Makovsky \u2014 A sketch for The 9th of January 1905 on Vasilievsky Island \u2014 Bloody Sunday (1905).webp",
+   "w": 800,
+   "h": 644,
+   "q": "Bloody Sunday 1905 Vladimir Makovsky"
+  },
+  {
+   "file": "images/bloody_sunday/4.jpg",
+   "title": "File:Macierzynstwo 1905.jpg",
+   "w": 10272,
+   "h": 6753,
+   "q": "9 January 1905"
+  },
+  {
+   "file": "images/bloody_sunday/5.jpg",
+   "title": "File:Abilene Daily Reporter. (Abilene, Tex.), Vol. 9, No. 159, Ed. 1 Monday, January 9, 1905 - DPLA - 3202ce270fbecc1c0efd8621dc77a32f (page 2).jpg",
+   "w": 1500,
+   "h": 2101,
+   "q": "9 January 1905"
+  }
  ]
 }

@@ -831,5 +831,35 @@
    "h": 571,
    "q": "Ivan IV of Russia portrait"
   }
+ ],
+ "false_dmitry": [
+  {
+   "file": "images/false_dmitry/0.jpg",
+   "title": "File:False Dmitry I portrait.png",
+   "w": 702,
+   "h": 704,
+   "q": "False Dmitry I"
+  },
+  {
+   "file": "images/false_dmitry/1.jpg",
+   "title": "File:Dmitry Pretender of the Emperor of Russia.jpg",
+   "w": 737,
+   "h": 983,
+   "q": "False Dmitry I"
+  },
+  {
+   "file": "images/false_dmitry/2.jpg",
+   "title": "File:Last minutes of False Dmitry.jpg",
+   "w": 1280,
+   "h": 1505,
+   "q": "Last minutes of False Dmitry"
+  },
+  {
+   "file": "images/false_dmitry/3.jpg",
+   "title": "File:Tupolev Tu-144 (4322159916).jpg",
+   "w": 2048,
+   "h": 1536,
+   "q": "Last minutes of False Dmitry"
+  }
  ]
 }

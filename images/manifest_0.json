@@ -884,5 +884,28 @@
    "h": 682,
    "q": "Boyarynya Morozova"
   }
+ ],
+ "poltava": [
+  {
+   "file": "images/poltava/0.jpg",
+   "title": "File:Marten's Poltava.jpg",
+   "w": 2293,
+   "h": 1441,
+   "q": "Battle of Poltava Martin"
+  },
+  {
+   "file": "images/poltava/1.jpg",
+   "title": "File:Great Northern War Collage 2.jpg",
+   "w": 1450,
+   "h": 1600,
+   "q": "Battle of Poltava Martin"
+  },
+  {
+   "file": "images/poltava/2.jpg",
+   "title": "File:Map of the battle of Poltava.jpg",
+   "w": 6870,
+   "h": 3507,
+   "q": "Battle of Poltava 1709"
+  }
  ]
 }

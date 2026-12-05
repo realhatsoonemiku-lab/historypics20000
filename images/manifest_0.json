@@ -930,5 +930,28 @@
    "h": 592,
    "q": "Siege of Trinity Lavra 1610"
   }
+ ],
+ "winter_palace": [
+  {
+   "file": "images/winter_palace/0.jpg",
+   "title": "File:Winter Palace Panorama 4.jpg",
+   "w": 9000,
+   "h": 3230,
+   "q": "Winter Palace Saint Petersburg"
+  },
+  {
+   "file": "images/winter_palace/1.jpg",
+   "title": "File:RUS-2016-Aerial-SPB-Winter Palace (crop).jpg",
+   "w": 4420,
+   "h": 2623,
+   "q": "Winter Palace Saint Petersburg"
+  },
+  {
+   "file": "images/winter_palace/2.jpg",
+   "title": "File:00 2038 Winter Palace - Hermitage Museum (St. Petersburg).jpg",
+   "w": 3300,
+   "h": 2200,
+   "q": "Winter Palace"
+  }
  ]
 }

@@ -1341,5 +1341,35 @@
    "h": 855,
    "q": "Yeltsin 1996 campaign"
   }
+ ],
+ "kursk_sub": [
+  {
+   "file": "images/kursk_sub/0.jpg",
+   "title": "File:Kursk submarine disaster 2023 memorial ceremony 07.jpg",
+   "w": 1200,
+   "h": 800,
+   "q": "Kursk submarine"
+  },
+  {
+   "file": "images/kursk_sub/1.jpg",
+   "title": "File:Kursk submarine disaster 2023 memorial ceremony 06.jpg",
+   "w": 1200,
+   "h": 800,
+   "q": "Kursk submarine"
+  },
+  {
+   "file": "images/kursk_sub/2.jpg",
+   "title": "File:Model of K-141 - Kursk - Estonian Maritime Museum 2014.jpg",
+   "w": 1800,
+   "h": 765,
+   "q": "K-141 Kursk"
+  },
+  {
+   "file": "images/kursk_sub/3.jpg",
+   "title": "File:Model of K-141 Kursk in Estonian Maritime Museum Lennusadam Tallinn 19 February 2014.jpg",
+   "w": 2107,
+   "h": 1583,
+   "q": "K-141 Kursk"
+  }
  ]
 }

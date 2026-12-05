@@ -309,5 +309,35 @@
    "length": 73.46793650793651,
    "q": "Borodin Prince Igor"
   }
+ ],
+ "boris_coronation": [
+  {
+   "file": "music/boris_coronation_0.wav",
+   "title": "File:Coronation scene from Boris Godunov.wav",
+   "size": 5472300,
+   "length": 31.02185941043084,
+   "q": "Boris Godunov coronation scene"
+  },
+  {
+   "file": "music/boris_coronation_1.ogg",
+   "title": "File:Boris-Intro.ogg",
+   "size": 242341,
+   "length": 19.005532879818595,
+   "q": "Mussorgsky Boris Godunov"
+  },
+  {
+   "file": "music/boris_coronation_2.ogg",
+   "title": "File:Moussorgski Monologue Boris Godounov.ogg",
+   "size": 5038900,
+   "length": 307.5395918367347,
+   "q": "Mussorgsky Boris Godunov"
+  },
+  {
+   "file": "music/boris_coronation_3.ogg",
+   "title": "File:Pirogov AS - Boris Godunov - Skorbit dusha - 1949.ogg",
+   "size": 1557941,
+   "length": 175.934693877551,
+   "q": "Mussorgsky Boris Godunov"
+  }
  ]
 }

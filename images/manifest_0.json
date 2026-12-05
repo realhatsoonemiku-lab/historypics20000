@@ -1579,5 +1579,21 @@
    "h": 768,
    "q": "Bakhmut destroyed"
   }
+ ],
+ "peace_talks": [
+  {
+   "file": "images/peace_talks/0.jpg",
+   "title": "File:Kushner and Witkoff meeting with President Putin of Russia.jpg",
+   "w": 1880,
+   "h": 1160,
+   "q": "Witkoff Putin Kremlin meeting"
+  },
+  {
+   "file": "images/peace_talks/1.jpg",
+   "title": "File:Putin at a meeting with Steve Witkoff and Jared Kushner.jpg",
+   "w": 1880,
+   "h": 1160,
+   "q": "Witkoff Putin Kremlin meeting"
+  }
  ]
 }

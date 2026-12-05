@@ -907,5 +907,28 @@
    "h": 3507,
    "q": "Battle of Poltava 1709"
   }
+ ],
+ "time_troubles": [
+  {
+   "file": "images/time_troubles/0.jpg",
+   "title": "File:S. V. Ivanov. Time of Troubles. Moscow region. Impostor's army. (1908).jpg",
+   "w": 1000,
+   "h": 718,
+   "q": "Time of Troubles painting"
+  },
+  {
+   "file": "images/time_troubles/1.jpg",
+   "title": "File:Time of troubles by S.V.Ivanov (1897).jpg",
+   "w": 1200,
+   "h": 944,
+   "q": "Time of Troubles painting"
+  },
+  {
+   "file": "images/time_troubles/2.jpg",
+   "title": "File:Siege of the Trinity Monastery of St. Sergius 1608-1610.jpg",
+   "w": 800,
+   "h": 592,
+   "q": "Siege of Trinity Lavra 1610"
+  }
  ]
 }

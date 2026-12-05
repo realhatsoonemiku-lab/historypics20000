@@ -1253,5 +1253,49 @@
    "h": 1550,
    "q": "White House Moscow 1991 barricades"
   }
+ ],
+ "flag_lowered": [
+  {
+   "file": "images/flag_lowered/0.jpg",
+   "title": "File:Red Square Kremlin Senate 02 (4102644645).jpg",
+   "w": 3648,
+   "h": 2736,
+   "q": "Kremlin Senate flag Russia"
+  },
+  {
+   "file": "images/flag_lowered/1.jpg",
+   "title": "File:Moscow kremlin senate mausloleum.jpg",
+   "w": 800,
+   "h": 494,
+   "q": "Kremlin Senate flag Russia"
+  },
+  {
+   "file": "images/flag_lowered/2.jpg",
+   "title": "File:The Soviet Union 1991 CPA 6379 I stamp (Russian Historians. Sergey Solovyov (1820-1879). Book miniature of the XVI century 'Construction of the white-stone Kremlin in Moscow') small resolution.jpg",
+   "w": 536,
+   "h": 769,
+   "q": "Moscow Kremlin December 1991"
+  },
+  {
+   "file": "images/flag_lowered/3.jpg",
+   "title": "File:The Soviet Union 1991 CPA 6379 I stamp (Russian Historians. Sergey Solovyov (1820-1879). Book miniature of the XVI century 'Construction of the white-stone Kremlin in Moscow') 1200dpi.jpg",
+   "w": 1351,
+   "h": 1915,
+   "q": "Moscow Kremlin December 1991"
+  },
+  {
+   "file": "images/flag_lowered/4.jpg",
+   "title": "File:Ji8, 3-1, Sino-Soviet Friendship, 1950.jpg",
+   "w": 2751,
+   "h": 1593,
+   "q": "Soviet flag Kremlin"
+  },
+  {
+   "file": "images/flag_lowered/5.jpg",
+   "title": "File:The Soviet Union 1971 CPA 4051 sheet of 1 (Workers March with Flag, the Kremlin Palace of Congresses and the Spasskaya Tower).png",
+   "w": 2156,
+   "h": 1613,
+   "q": "Soviet flag Kremlin"
+  }
  ]
 }

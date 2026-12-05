@@ -1064,5 +1064,28 @@
    "h": 2683,
    "q": "Nicholas II of Russia"
   }
+ ],
+ "winter_palace_storm": [
+  {
+   "file": "images/winter_palace_storm/0.jpg",
+   "title": "File:After the capture of the Winter Palace 26 October 1917.jpg",
+   "w": 800,
+   "h": 591,
+   "q": "Storming of the Winter Palace"
+  },
+  {
+   "file": "images/winter_palace_storm/1.jpg",
+   "title": "File:Vladimir Lenin 48th anniversary of the October Revolution Postage Stamp.jpg",
+   "w": 688,
+   "h": 1092,
+   "q": "Storming of the Winter Palace"
+  },
+  {
+   "file": "images/winter_palace_storm/2.jpg",
+   "title": "File:After the capture of the Winter Palace. Petrograd. Morning on 26 October 1917.jpg",
+   "w": 800,
+   "h": 586,
+   "q": "Winter Palace 1917 October"
+  }
  ]
 }

@@ -1477,5 +1477,42 @@
    "h": 1550,
    "q": "Normandy format Minsk 2015 Merkel Hollande Putin Poroshenko"
   }
+ ],
+ "prigozhin": [
+  {
+   "file": "images/prigozhin/0.jpg",
+   "title": "File:Prigozhin rebellion Rostov tank with flowers in the muzzle June 24.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Wagner Group Rostov-on-Don June 2023"
+  },
+  {
+   "file": "images/prigozhin/1.jpg",
+   "title": "File:Prigozhin rebellion Rostov man in front of the police June 24.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Wagner Group Rostov-on-Don June 2023"
+  },
+  {
+   "file": "images/prigozhin/2.jpg",
+   "title": "File:Yevgeny Prigozhin (13-06-2023).jpg",
+   "w": 438,
+   "h": 598,
+   "q": "Yevgeny Prigozhin"
+  },
+  {
+   "file": "images/prigozhin/3.jpg",
+   "title": "File:YevgenyPrigozhin.jpg",
+   "w": 397,
+   "h": 522,
+   "q": "Yevgeny Prigozhin"
+  },
+  {
+   "file": "images/prigozhin/4.jpg",
+   "title": "File:Young people next to the tank PMCs Wagner.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Wagner mutiny Rostov tanks"
+  }
  ]
 }

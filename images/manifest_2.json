@@ -1230,5 +1230,28 @@
    "h": 735,
    "q": "Brezhnev 1970s"
   }
+ ],
+ "gorbachev_reagan": [
+  {
+   "file": "images/gorbachev_reagan/0.jpg",
+   "title": "File:Reagan and Gorbachev (1985).jpg",
+   "w": 554,
+   "h": 832,
+   "q": "Reagan Gorbachev Geneva 1985"
+  },
+  {
+   "file": "images/gorbachev_reagan/1.jpg",
+   "title": "File:President Ronald Reagan and Mikhail Gorbachev at The Geneva Summit Joint Statement in Geneva Switzerland - DPLA - afdc59fa6900274f57d8fa0d6f3a0be8.jpg",
+   "w": 2648,
+   "h": 4000,
+   "q": "Reagan Gorbachev Geneva 1985"
+  },
+  {
+   "file": "images/gorbachev_reagan/2.jpg",
+   "title": "File:Reagan and Gorbachev signing.jpg",
+   "w": 5100,
+   "h": 3144,
+   "q": "Reagan and Gorbachev"
+  }
  ]
 }

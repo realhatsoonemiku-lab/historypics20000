@@ -529,5 +529,42 @@
    "length": 664.9935,
    "q": "Marche slave Tchaikovsky"
   }
+ ],
+ "rach_prelude": [
+  {
+   "file": "music/rach_prelude_0.ogg",
+   "title": "File:Sergei Rachmaninoff performs Rachmaninoff's Prelude in C sharp minor, Op. 3.ogg",
+   "size": 1874409,
+   "length": 227.90820861678006,
+   "q": "Rachmaninoff Prelude C sharp minor"
+  },
+  {
+   "file": "music/rach_prelude_1.ogg",
+   "title": "File:Prelude 3 2 Rach playing.ogg",
+   "size": 5557386,
+   "length": 229.0938775510204,
+   "q": "Rachmaninoff Prelude C sharp minor"
+  },
+  {
+   "file": "music/rach_prelude_2.oga",
+   "title": "File:Johann Sebastian Bach - WTC1 Prelude in C-sharp minor.oga",
+   "size": 3486308,
+   "length": 136.62285714285716,
+   "q": "Rachmaninoff Prelude C sharp minor"
+  },
+  {
+   "file": "music/rach_prelude_3.ogg",
+   "title": "File:Pr\u00e9lude en Do di\u00e8se mineur de Rachmaninov op. 3 (Morceaux de fantaisie).ogg",
+   "size": 3797205,
+   "length": 220.18595833333333,
+   "q": "Rachmaninov Prelude Op. 3 No. 2"
+  },
+  {
+   "file": "music/rach_prelude_4.mp3",
+   "title": "File:Inleiding Marc-Andr\u00e9 Hamelin (audio) 2204.mp3",
+   "size": 34589191,
+   "length": 2161.6383125,
+   "q": "Rachmaninov Prelude Op. 3 No. 2"
+  }
  ]
 }

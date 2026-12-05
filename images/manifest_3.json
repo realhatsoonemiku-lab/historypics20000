@@ -1117,5 +1117,42 @@
    "h": 1712,
    "q": "Alexander III Kramskoi"
   }
+ ],
+ "collectivization": [
+  {
+   "file": "images/collectivization/0.jpg",
+   "title": "File:1930. \u041e\u0440\u0433\u0430\u043d\u0438\u0437\u0443\u0435\u043c \u0443\u0434\u0430\u0440\u043d\u044b\u0439 \u0441\u0435\u0432.jpg",
+   "w": 1440,
+   "h": 2086,
+   "q": "Collectivization poster 1930"
+  },
+  {
+   "file": "images/collectivization/1.jpg",
+   "title": "File:\u0412\u044b\u0448\u0438\u0431\u0435\u043c \u043a\u0443\u043b\u0430\u043a\u043e\u0432 \u0438\u0437 \u043a\u043e\u043b\u0445\u043e\u0437\u043e\u0432 1930.jpg",
+   "w": 1440,
+   "h": 1993,
+   "q": "Collectivization poster 1930"
+  },
+  {
+   "file": "images/collectivization/2.jpg",
+   "title": "File:Drive to the Collective Farm.jpg",
+   "w": 360,
+   "h": 524,
+   "q": "Soviet collective farm 1930s poster"
+  },
+  {
+   "file": "images/collectivization/3.jpg",
+   "title": "File:Propaganda poster Chi\u0219in\u0103u mai 2014.jpg",
+   "w": 1536,
+   "h": 2340,
+   "q": "kolkhoz poster"
+  },
+  {
+   "file": "images/collectivization/4.jpg",
+   "title": "File:\u041a\u043e\u043b\u0445\u043e\u0437\u043d\u0438\u043a, \u0447\u0438\u0442\u0430\u0439 \u043a\u043d\u0438\u0433\u0443! \u041a\u043d\u0438\u0433\u0430 \u043f\u043e\u043c\u043e\u0436\u0435\u0442 \u0432\u044b\u043f\u043e\u043b\u043d\u0438\u0442\u044c \u043f\u043b\u0430\u043d \u0432\u0442\u043e\u0440\u043e\u0439 \u0431\u043e\u043b\u044c\u0448\u0435\u0432\u0438\u0441\u0442\u0441\u043a\u043e\u0439 \u0432\u0435\u0441\u043d\u044b.jpg",
+   "w": 2945,
+   "h": 4000,
+   "q": "kolkhoz poster"
+  }
  ]
 }

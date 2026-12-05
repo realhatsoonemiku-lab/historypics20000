@@ -922,5 +922,14 @@
    "q": "Shostakovich 5"
   }
  ],
- "rach_vespers": []
+ "rach_vespers": [],
+ "tchaik_serenade": [
+  {
+   "file": "music/tchaik_serenade_0.ogg",
+   "title": "File:Serenade For Strings In C Major, Op. 48 - Pyotr Ilyich Tchaikovsky.ogg",
+   "size": 24559899,
+   "length": 1523.9935,
+   "q": "Tchaikovsky Serenade for Strings"
+  }
+ ]
 }

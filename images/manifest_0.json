@@ -1168,5 +1168,21 @@
    "h": 809,
    "q": "Central Rada 1917 Kyiv"
   }
+ ],
+ "flag_lowered": [
+  {
+   "file": "images/flag_lowered/0.jpg",
+   "title": "File:The Soviet Union 1991 CPA 6379 I stamp (Russian Historians. Sergey Solovyov (1820-1879). Book miniature of the XVI century 'Construction of the white-stone Kremlin in Moscow') small resolution.jpg",
+   "w": 536,
+   "h": 769,
+   "q": "Kremlin flag 1991"
+  },
+  {
+   "file": "images/flag_lowered/1.jpg",
+   "title": "File:Boris Yeltsin 22 August 1991-1.jpg",
+   "w": 1360,
+   "h": 765,
+   "q": "Kremlin flag 1991"
+  }
  ]
 }

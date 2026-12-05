@@ -1117,5 +1117,49 @@
    "h": 3096,
    "q": "Holodomor victims Kharkiv street"
   }
+ ],
+ "barbarossa": [
+  {
+   "file": "images/barbarossa/0.jpg",
+   "title": "File:Dubno. Inscription about the capture of the city by German troops on June 29, 1941.jpg",
+   "w": 800,
+   "h": 509,
+   "q": "Operation Barbarossa 1941 German troops"
+  },
+  {
+   "file": "images/barbarossa/1.jpg",
+   "title": "File:German troops in Russia, 1941 - NARA - 540155.jpg",
+   "w": 2943,
+   "h": 1878,
+   "q": "Operation Barbarossa 1941 German troops"
+  },
+  {
+   "file": "images/barbarossa/2.jpg",
+   "title": "File:THE GERMAN INVASION OF THE SOVIET UNION 1941 HU5059.jpg",
+   "w": 800,
+   "h": 536,
+   "q": "22 June 1941 Soviet Union invasion"
+  },
+  {
+   "file": "images/barbarossa/3.jpg",
+   "title": "File:Europe before Operation Barbarossa, 1941 (in German).png",
+   "w": 958,
+   "h": 998,
+   "q": "22 June 1941 Soviet Union invasion"
+  },
+  {
+   "file": "images/barbarossa/4.jpg",
+   "title": "File:Tweede Wereldoorlog - Oostfront - Operatie Barbarossa, SFA022803796.jpg",
+   "w": 2961,
+   "h": 3540,
+   "q": "Barbarossa 1941 photograph"
+  },
+  {
+   "file": "images/barbarossa/5.jpg",
+   "title": "File:Operation Barbarossa - dead Russian soldier.jpg",
+   "w": 1982,
+   "h": 1373,
+   "q": "Barbarossa 1941 photograph"
+  }
  ]
 }

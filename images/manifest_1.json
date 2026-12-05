@@ -1246,5 +1246,21 @@
    "h": 4738,
    "q": "Warsaw Pact invasion Czechoslovakia 1968"
   }
+ ],
+ "gorbachev": [
+  {
+   "file": "images/gorbachev/0.jpg",
+   "title": "File:Reagan and Gorbachev signing.jpg",
+   "w": 5100,
+   "h": 3144,
+   "q": "Mikhail Gorbachev 1987"
+  },
+  {
+   "file": "images/gorbachev/1.jpg",
+   "title": "File:1980s decade montage-01.jpg",
+   "w": 300,
+   "h": 250,
+   "q": "Gorbachev portrait 1980s"
+  }
  ]
 }

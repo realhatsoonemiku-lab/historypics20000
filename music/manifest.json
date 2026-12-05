@@ -770,5 +770,49 @@
    "title": "Interloper",
    "size": 10639852
   }
+ ],
+ "soviet_anthem": [
+  {
+   "file": "music/soviet_anthem_0.oga",
+   "title": "File:Soviet Union national anthem (instrumental), 1977.oga",
+   "size": 8575463,
+   "length": 203.59836734693877,
+   "q": "State Anthem of the Soviet Union instrumental"
+  },
+  {
+   "file": "music/soviet_anthem_1.ogg",
+   "title": "File:Soviet Anthem Instrumental.ogg",
+   "size": 2657746,
+   "length": 204.35698412698412,
+   "q": "State Anthem of the Soviet Union instrumental"
+  },
+  {
+   "file": "music/soviet_anthem_2.ogg",
+   "title": "File:Soviet Anthem Instrumental 1955.ogg",
+   "size": 1734031,
+   "length": 81.24064583333333,
+   "q": "State Anthem of the Soviet Union instrumental"
+  },
+  {
+   "file": "music/soviet_anthem_3.ogg",
+   "title": "File:Anthem of the Byelorussian Soviet Socialist Republic (Instrumental).ogg",
+   "size": 3785913,
+   "length": 190.85333333333332,
+   "q": "National anthem of the USSR band"
+  },
+  {
+   "file": "music/soviet_anthem_4.oga",
+   "title": "File:Russian anthem instrumental.oga",
+   "size": 311741,
+   "length": 64.8128798185941,
+   "q": "National anthem of the USSR band"
+  },
+  {
+   "file": "music/soviet_anthem_5.ogg",
+   "title": "File:Anthem-ssr-belorussian-instr-1968.ogg",
+   "size": 2552234,
+   "length": 190.85333333333332,
+   "q": "National anthem of the USSR band"
+  }
  ]
 }

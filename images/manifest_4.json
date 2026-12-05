@@ -1230,5 +1230,28 @@
    "h": 664,
    "q": "Soviet shortage store line"
   }
+ ],
+ "white_house_1993": [
+  {
+   "file": "images/white_house_1993/0.jpg",
+   "title": "File:\u30d9\u30fc\u30eb\u30a4\u30c9\u30fc\u30e0.jpg",
+   "w": 1228,
+   "h": 921,
+   "q": "1993 Moscow White House tanks shelling"
+  },
+  {
+   "file": "images/white_house_1993/1.jpg",
+   "title": "File:White House-3.JPG",
+   "w": 384,
+   "h": 262,
+   "q": "Russian White House 1993"
+  },
+  {
+   "file": "images/white_house_1993/2.jpg",
+   "title": "File:Lee Iacocca at the White House in 1993.jpg",
+   "w": 226,
+   "h": 226,
+   "q": "Russian White House 1993"
+  }
  ]
 }

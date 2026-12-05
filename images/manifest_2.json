@@ -960,5 +960,42 @@
    "h": 781,
    "q": "Russian peasants Venetsianov"
   }
+ ],
+ "decembrists": [
+  {
+   "file": "images/decembrists/0.jpg",
+   "title": "File:The Soviet Union 1950 CPA 1591 stamp (125th anniversary of the Decembrist Revolt. Decembrists and Senate Square, Saint Petersburg) small resolution.jpg",
+   "w": 300,
+   "h": 214,
+   "q": "Decembrist revolt Kolman"
+  },
+  {
+   "file": "images/decembrists/1.jpg",
+   "title": "File:Georg Wilhelm Timm - Dekabristen-Aufstand.jpg",
+   "w": 2560,
+   "h": 1677,
+   "q": "Senate Square 14 December 1825"
+  },
+  {
+   "file": "images/decembrists/2.jpg",
+   "title": "File:Au service des Tsars - inv. \u042d\u0420\u0416-2379 - Attaque du carr\u00e9 des d\u00e9cabristes par le r\u00e9giment des gardes \u00e0 cheval le 14 d\u00e9cembre 1825.jpg",
+   "w": 3027,
+   "h": 1983,
+   "q": "Senate Square 14 December 1825"
+  },
+  {
+   "file": "images/decembrists/3.jpg",
+   "title": "File:Peterburg, Senate Square, 1825, dec. 14.jpg",
+   "w": 1920,
+   "h": 1272,
+   "q": "Decembrists Senate Square painting"
+  },
+  {
+   "file": "images/decembrists/4.jpg",
+   "title": "File:Kolman decembrists.jpg",
+   "w": 1011,
+   "h": 674,
+   "q": "Decembrists Senate Square painting"
+  }
  ]
 }

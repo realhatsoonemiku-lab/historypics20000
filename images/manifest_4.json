@@ -1043,5 +1043,35 @@
    "h": 216,
    "q": "Vladimir Lenin portrait 1918"
   }
+ ],
+ "kerensky": [
+  {
+   "file": "images/kerensky/0.jpg",
+   "title": "File:Kerensky--russianrevolutio00leviuoft.png",
+   "w": 1810,
+   "h": 2596,
+   "q": "Alexander Kerensky 1917"
+  },
+  {
+   "file": "images/kerensky/1.jpg",
+   "title": "File:Alexander Kerensky 1917.jpg",
+   "w": 1500,
+   "h": 1548,
+   "q": "Alexander Kerensky 1917"
+  },
+  {
+   "file": "images/kerensky/2.jpg",
+   "title": "File:Alexander Kerensky by I.Repin (1917).jpg",
+   "w": 733,
+   "h": 1000,
+   "q": "Kerensky portrait"
+  },
+  {
+   "file": "images/kerensky/3.jpg",
+   "title": "File:Alexandre Kerensky (cropped).jpg",
+   "w": 1214,
+   "h": 1637,
+   "q": "Kerensky portrait"
+  }
  ]
 }

@@ -166,7 +166,22 @@
    "q": "Night on Bald Mountain"
   }
  ],
- "steppes": [],
+ "steppes": [
+  {
+   "file": "music/steppes_0.flac",
+   "title": "File:Borodin - In the Steppes of Central Asia (Musopen Symphony).flac",
+   "size": 73785694,
+   "length": 458.24,
+   "q": "In the Steppes of Central Asia"
+  },
+  {
+   "file": "music/steppes_1.ogg",
+   "title": "File:Alexander Borodin - In The Steppes Of Central Asia.ogg",
+   "size": 4731200,
+   "length": 458.24,
+   "q": "In the Steppes of Central Asia"
+  }
+ ],
  "slavsya": [],
  "easter_overture": []
 }

@@ -1449,5 +1449,35 @@
    "h": 4128,
    "q": "Daniel of Galicia monument Lviv"
   }
+ ],
+ "tatar_raid": [
+  {
+   "file": "images/tatar_raid/0.jpg",
+   "title": "File:\u0424\u043e\u0440\u0442\u0435\u0446\u044f \u0421\u0432\u044f\u0442\u043e\u0457 \u0404\u043b\u0438\u0441\u0430\u0432\u0435\u0442\u0438 9 \u0442\u0440\u0430\u0432\u043d\u044f 2025.jpg",
+   "w": 4624,
+   "h": 3423,
+   "q": "Crimean Tatar raid slaves"
+  },
+  {
+   "file": "images/tatar_raid/1.jpg",
+   "title": "File:\u0424\u043e\u0440\u0442\u0435\u0446\u044f \u0421\u0432\u044f\u0442\u043e\u0457 \u0404\u043b\u0438\u0441\u0430\u0432\u0435\u0442\u0438, 80 \u0440\u0456\u0447\u0447\u0430 \u043f\u0435\u0440\u0435\u043c\u043e\u0433\u0438.jpg",
+   "w": 3468,
+   "h": 4614,
+   "q": "Crimean Tatar raid slaves"
+  },
+  {
+   "file": "images/tatar_raid/2.jpg",
+   "title": "File:Spotkanie z Tuhaj Bejem 2.jpg",
+   "w": 800,
+   "h": 497,
+   "q": "Crimean Khanate cavalry"
+  },
+  {
+   "file": "images/tatar_raid/3.jpg",
+   "title": "File:J\u00f3zef Brandt - Potyczka Kozak\u00f3w z Tatarami.jpg",
+   "w": 1500,
+   "h": 879,
+   "q": "Crimean Khanate cavalry"
+  }
  ]
 }

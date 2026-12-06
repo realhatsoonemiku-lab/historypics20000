@@ -1366,5 +1366,28 @@
    "h": 2848,
    "q": "Kiev Pechersk Lavra panorama"
   }
+ ],
+ "union_of_lublin": [
+  {
+   "file": "images/union_of_lublin/0.jpg",
+   "title": "File:Lublin Union 1569.PNG",
+   "w": 1911,
+   "h": 1116,
+   "q": "Union of Lublin Matejko"
+  },
+  {
+   "file": "images/union_of_lublin/1.jpg",
+   "title": "File:Unia Lubelska.JPG",
+   "w": 1474,
+   "h": 846,
+   "q": "Union of Lublin Matejko"
+  },
+  {
+   "file": "images/union_of_lublin/2.jpg",
+   "title": "File:Jan Matejko p0078 - Unia lubelska 1569.png",
+   "w": 2291,
+   "h": 1311,
+   "q": "Unia lubelska Matejko"
+  }
  ]
 }

@@ -1822,5 +1822,28 @@
    "h": 1485,
    "q": "Russia Ukraine gas dispute 2009"
   }
+ ],
+ "oval_office_2025": [
+  {
+   "file": "images/oval_office_2025/0.jpg",
+   "title": "File:Ukraine President Volodymyr Zelensky U.S. President Donald Trump Clash During Meeting.png",
+   "w": 2926,
+   "h": 1630,
+   "q": "Zelensky Trump Oval Office February 2025"
+  },
+  {
+   "file": "images/oval_office_2025/1.jpg",
+   "title": "File:Trump Loses Self-Control During Meeting With Zelensky, 28.02.2025.jpg",
+   "w": 1574,
+   "h": 1044,
+   "q": "Zelensky Trump Oval Office February 2025"
+  },
+  {
+   "file": "images/oval_office_2025/2.jpg",
+   "title": "File:President Trump and Ukrainian President Zelenskyy Clash During Meeting in Oval Office, Feb. 28, 2025.jpg",
+   "w": 1920,
+   "h": 1080,
+   "q": "Trump Zelensky White House 2025"
+  }
  ]
 }

@@ -1973,5 +1973,35 @@
    "h": 909,
    "q": "Dmytro Manuilsky UN"
   }
+ ],
+ "independence_1991": [
+  {
+   "file": "images/independence_1991/0.jpg",
+   "title": "File:Verkhovna Rada votes for Independence of Ukraine (remake).png",
+   "w": 903,
+   "h": 600,
+   "q": "Ukraine independence 24 August 1991 Verkhovna Rada"
+  },
+  {
+   "file": "images/independence_1991/1.jpg",
+   "title": "File:Destroying of Lenin on the Independence square, Kiev.jpg",
+   "w": 1545,
+   "h": 1024,
+   "q": "Ukraine independence 24 August 1991 Verkhovna Rada"
+  },
+  {
+   "file": "images/independence_1991/2.jpg",
+   "title": "File:Akt nezalezhnosti.jpg",
+   "w": 600,
+   "h": 913,
+   "q": "Ukrainian independence referendum 1991"
+  },
+  {
+   "file": "images/independence_1991/3.jpg",
+   "title": "File:1991 Ukrainian independence referendum results.png",
+   "w": 2200,
+   "h": 1536,
+   "q": "Ukrainian independence referendum 1991"
+  }
  ]
 }

@@ -1,16 +1,51 @@
 {
  "commons": {
-  "chervona_kalyna": ["Oi u luzi chervona kalyna", "Червона калина", "Ой у лузі червона калина"],
-  "cossack_song": ["Ukrainian Cossack song", "Zaporozhian march", "Запорізький марш"],
-  "duma": ["Ukrainian duma kobzar", "Kobza Ukrainian folk song", "Bandura"],
-  "lysenko2": ["Lysenko Taras Bulba", "Лисенко Тарас Бульба", "Mykola Lysenko"],
-  "zaporozhets": ["Zaporozhets za Dunayem", "Запорожець за Дунаєм", "Hulak-Artemovsky"]
+  "little_russian": [
+   "Tchaikovsky Symphony No. 2 Little Russian",
+   "Tchaikovsky Symphony 2 Op. 17"
+  ],
+  "tchaik5": [
+   "Tchaikovsky Symphony No. 5",
+   "Tchaikovsky Symphony 5 E minor"
+  ],
+  "moscow_dawn": [
+   "Dawn on the Moscow River Khovanshchina",
+   "Khovanshchina prelude Mussorgsky"
+  ],
+  "firebird": [
+   "Firebird Stravinsky finale",
+   "The Firebird suite Stravinsky"
+  ],
+  "borodin2": [
+   "Borodin Symphony No. 2",
+   "Borodin Symphony 2 B minor"
+  ],
+  "kalinnikov": [
+   "Kalinnikov Symphony No. 1"
+  ],
+  "glinka_tsar": [
+   "Glinka A Life for the Tsar",
+   "Glinka Ivan Susanin overture"
+  ]
  },
  "incompetech": [
-  "Kingdom of Heaven",
-  "Prelude No. 9",
-  "Crusade - Heavy Industry",
-  "Volatile Reaction",
-  "Sovereign"
+  "Heartbreaking",
+  "Impact Lento",
+  "Impact Andante",
+  "Impact Allegretto",
+  "Impact Intermezzo",
+  "Ossuary 1 - A Beginning",
+  "Ossuary 5 - Rest",
+  "Ossuary 7 - Resolve",
+  "Decisions",
+  "Final Count",
+  "Lost Frontier",
+  "Hidden Agenda",
+  "Truth of the Legend",
+  "Firesong",
+  "Return of Lazarus",
+  "Anguish",
+  "Long Road Ahead B",
+  "Ice Flow"
  ]
 }

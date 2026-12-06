@@ -1824,5 +1824,35 @@
    "h": 1944,
    "q": "Shevchenko bust Borodianka 2022"
   }
+ ],
+ "odesa_old": [
+  {
+   "file": "images/odesa_old/0.jpg",
+   "title": "File:\u041f\u043e\u0442\u044c\u043e\u043c\u043a\u0456\u043d\u0441\u044c\u043a\u0456 \u0441\u0445\u043e\u0434\u0438 11.jpg",
+   "w": 5018,
+   "h": 3165,
+   "q": "Potemkin Stairs Odessa"
+  },
+  {
+   "file": "images/odesa_old/1.jpg",
+   "title": "File:View of Odessa Steps-Potemkin Stairs - Odessa - Ukraine (26777158482).jpg",
+   "w": 2736,
+   "h": 3648,
+   "q": "Potemkin Stairs Odessa"
+  },
+  {
+   "file": "images/odesa_old/2.jpg",
+   "title": "File:Map of Odessa military command.jpg",
+   "w": 11057,
+   "h": 6503,
+   "q": "Odessa 19th century"
+  },
+  {
+   "file": "images/odesa_old/3.jpg",
+   "title": "File:Saint Alexius Church in Odessa, 19th century.jpg",
+   "w": 600,
+   "h": 395,
+   "q": "Odessa 19th century"
+  }
  ]
 }

@@ -1761,5 +1761,28 @@
    "h": 2272,
    "q": "Ukrainian Insurgent Army soldiers"
   }
+ ],
+ "chernobyl": [
+  {
+   "file": "images/chernobyl/0.jpg",
+   "title": "File:IAEA 02790015 (5613115146).jpg",
+   "w": 1328,
+   "h": 2040,
+   "q": "Chernobyl reactor 4 1986"
+  },
+  {
+   "file": "images/chernobyl/1.jpg",
+   "title": "File:SPOT-1-1986-05-01-Tchernobyl-PAN.jpg",
+   "w": 1746,
+   "h": 1332,
+   "q": "Chernobyl reactor 4 1986"
+  },
+  {
+   "file": "images/chernobyl/2.jpg",
+   "title": "File:Chernobyl nuclear disaster aftermath abandoned town of Pripyat 02.jpg",
+   "w": 7250,
+   "h": 4037,
+   "q": "Chernobyl disaster 1986 photograph"
+  }
  ]
 }

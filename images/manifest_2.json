@@ -1844,5 +1844,35 @@
    "h": 600,
    "q": "Orange Revolution Maidan 2004"
   }
+ ],
+ "drones": [
+  {
+   "file": "images/drones/0.jpg",
+   "title": "File:Russian drone Cartographer, downed in Ukraine (2023-05-16) 1.jpg",
+   "w": 653,
+   "h": 640,
+   "q": "Ukrainian drone war 2023"
+  },
+  {
+   "file": "images/drones/1.jpg",
+   "title": "File:Russian drone Cartographer, downed in Ukraine (2023-05-16) 2.jpg",
+   "w": 1600,
+   "h": 1200,
+   "q": "Ukrainian drone war 2023"
+  },
+  {
+   "file": "images/drones/2.jpg",
+   "title": "File:Ukrainian woman drone operator Miroslava.jpg",
+   "w": 2048,
+   "h": 1365,
+   "q": "Ukrainian army drone operator"
+  },
+  {
+   "file": "images/drones/3.jpg",
+   "title": "File:Ukrainian woman drone operator Ksena.jpg",
+   "w": 1350,
+   "h": 1080,
+   "q": "Ukrainian army drone operator"
+  }
  ]
 }

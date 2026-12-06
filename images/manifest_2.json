@@ -1650,5 +1650,28 @@
    "h": 422,
    "q": "Cossack Rada painting"
   }
+ ],
+ "shevchenko_self": [
+  {
+   "file": "images/shevchenko_self/0.jpg",
+   "title": "File:Taras Shevchenko selfportrait oil 1840.jpg",
+   "w": 2228,
+   "h": 2824,
+   "q": "Taras Shevchenko self-portrait"
+  },
+  {
+   "file": "images/shevchenko_self/1.jpg",
+   "title": "File:1850 - Taras Shevchenko - Selfportrait -.jpg",
+   "w": 3150,
+   "h": 3772,
+   "q": "Taras Shevchenko self-portrait"
+  },
+  {
+   "file": "images/shevchenko_self/2.jpg",
+   "title": "File:Taras Shevchenko selfportrait oil 1840-2.jpg",
+   "w": 1517,
+   "h": 2006,
+   "q": "Shevchenko self portrait 1840"
+  }
  ]
 }

@@ -1597,5 +1597,28 @@
    "h": 473,
    "q": "Holodomor 1933 Kharkiv photograph"
   }
+ ],
+ "volhynia_memorial": [
+  {
+   "file": "images/volhynia_memorial/0.jpg",
+   "title": "File:Pomnik Rzezi Wo\u0142y\u0144skiej w Warszawie 2022 03.jpg",
+   "w": 4176,
+   "h": 2784,
+   "q": "Volhynia massacre memorial"
+  },
+  {
+   "file": "images/volhynia_memorial/1.jpg",
+   "title": "File:Pow.krzemieniec.jpg",
+   "w": 2592,
+   "h": 1944,
+   "q": "Volhynia massacre memorial"
+  },
+  {
+   "file": "images/volhynia_memorial/2.jpg",
+   "title": "File:Pomordowanym przez OUN-UPA - Przemysl3.jpg",
+   "w": 935,
+   "h": 1169,
+   "q": "Volhynia 1943 memorial Poland"
+  }
  ]
 }

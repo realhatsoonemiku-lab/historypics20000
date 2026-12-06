@@ -1828,5 +1828,35 @@
    "q": "Galician Sejm building Lviv"
   }
  ],
- "emigrants_canada": []
+ "emigrants_canada": [],
+ "crimean_tatars": [
+  {
+   "file": "images/crimean_tatars/0.jpg",
+   "title": "File:Crimean tatar musicians with traditional instruments.jpg",
+   "w": 5760,
+   "h": 3840,
+   "q": "Crimean Tatars 19th century"
+  },
+  {
+   "file": "images/crimean_tatars/1.jpg",
+   "title": "File:Tatars Resting.jpg",
+   "w": 1260,
+   "h": 941,
+   "q": "Crimean Tatars 19th century"
+  },
+  {
+   "file": "images/crimean_tatars/2.jpg",
+   "title": "File:2016 Memorial day of Deportation of the Crimean Tatars in Kyiv 05.jpg",
+   "w": 3456,
+   "h": 4608,
+   "q": "Crimean Tatar deportation memorial"
+  },
+  {
+   "file": "images/crimean_tatars/3.jpg",
+   "title": "File:2016 Memorial day of Deportation of the Crimean Tatars in Kyiv 03.jpg",
+   "w": 4608,
+   "h": 3456,
+   "q": "Crimean Tatar deportation memorial"
+  }
+ ]
 }

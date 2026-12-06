@@ -1758,5 +1758,28 @@
    "h": 2500,
    "q": "Moscow Kremlin panorama"
   }
+ ],
+ "kirill_patriarch": [
+  {
+   "file": "images/kirill_patriarch/0.jpg",
+   "title": "File:Patriarch Kirill of Moscow 2021.jpg",
+   "w": 1360,
+   "h": 764,
+   "q": "Patriarch Kirill of Moscow"
+  },
+  {
+   "file": "images/kirill_patriarch/1.jpg",
+   "title": "File:Patriarch Kirill of Moscow 2021 (cropped).jpg",
+   "w": 545,
+   "h": 764,
+   "q": "Patriarch Kirill of Moscow"
+  },
+  {
+   "file": "images/kirill_patriarch/2.jpg",
+   "title": "File:Patriarch Kirill 2014 official portrait.jpg",
+   "w": 3074,
+   "h": 4635,
+   "q": "Patriarch Kirill"
+  }
  ]
 }

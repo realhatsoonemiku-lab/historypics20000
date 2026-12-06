@@ -1778,5 +1778,35 @@
    "q": "Kyiv Mohyla Academy engraving"
   }
  ],
- "pereiaslav_rada": []
+ "pereiaslav_rada": [],
+ "sich_destroyed": [
+  {
+   "file": "images/sich_destroyed/0.jpg",
+   "title": "File:Viktor Kovalyov (mid-19th century) Last Rada on Sich.jpg",
+   "w": 960,
+   "h": 704,
+   "q": "Destruction of the Zaporozhian Sich 1775"
+  },
+  {
+   "file": "images/sich_destroyed/1.jpg",
+   "title": "File:Viktor Kovalyov (mid-19th century) Last Rada on Sich (alternative version).jpg",
+   "w": 600,
+   "h": 422,
+   "q": "Destruction of the Zaporozhian Sich 1775"
+  },
+  {
+   "file": "images/sich_destroyed/2.jpg",
+   "title": "File:Church of Peter Kalnyshevsky 04.jpg",
+   "w": 5050,
+   "h": 3456,
+   "q": "Peter Kalnyshevsky"
+  },
+  {
+   "file": "images/sich_destroyed/3.jpg",
+   "title": "File:Church of Peter Kalnyshevsky 02.jpg",
+   "w": 4824,
+   "h": 3174,
+   "q": "Peter Kalnyshevsky"
+  }
+ ]
 }

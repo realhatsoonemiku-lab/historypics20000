@@ -1255,5 +1255,21 @@
    "length": 165.58149659863946,
    "q": "Zaporozhian march"
   }
+ ],
+ "duma": [
+  {
+   "file": "music/duma_0.flac",
+   "title": "File:Hnat Honcharenko - Dudochka.flac",
+   "size": 633296,
+   "length": 19.114308390022675,
+   "q": "Bandura"
+  },
+  {
+   "file": "music/duma_1.flac",
+   "title": "File:Hnat Honcharenko - Dudochka b.flac",
+   "size": 2390564,
+   "length": 81.17696145124717,
+   "q": "Bandura"
+  }
  ]
 }

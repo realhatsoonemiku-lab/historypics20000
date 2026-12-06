@@ -1505,5 +1505,49 @@
    "h": 2910,
    "q": "Khotyn Fortress"
   }
+ ],
+ "kyiv_strike": [
+  {
+   "file": "images/kyiv_strike/0.jpg",
+   "title": "File:Kyiv after Russian missile strike, 2024-03-21 (002).jpg",
+   "w": 3456,
+   "h": 3564,
+   "q": "Kyiv missile strike damage 2024"
+  },
+  {
+   "file": "images/kyiv_strike/1.jpg",
+   "title": "File:Destructions in Kyiv after Russian attack, 2024-02-07 (01).webp",
+   "w": 1200,
+   "h": 676,
+   "q": "Kyiv missile strike damage 2024"
+  },
+  {
+   "file": "images/kyiv_strike/2.jpg",
+   "title": "File:Kyiv after Russian missile attack, 2022-12-31 (08).webp",
+   "w": 1280,
+   "h": 853,
+   "q": "Kyiv residential building missile strike"
+  },
+  {
+   "file": "images/kyiv_strike/3.jpg",
+   "title": "File:Building in Vyshgorod after Russian missile strike on November 23, 2022 (15).jpg",
+   "w": 2976,
+   "h": 1984,
+   "q": "Kyiv residential building missile strike"
+  },
+  {
+   "file": "images/kyiv_strike/4.jpg",
+   "title": "File:The State Emergency Service of Ukraine is Committed to Its Mission of Saving Lives Under Any Circumstances \u2013 President. (54004469303).jpg",
+   "w": 3000,
+   "h": 2001,
+   "q": "Okhmatdyt hospital strike"
+  },
+  {
+   "file": "images/kyiv_strike/5.jpg",
+   "title": "File:The State Emergency Service of Ukraine is Committed to Its Mission of Saving Lives Under Any Circumstances \u2013 President. (54003331042).jpg",
+   "w": 3000,
+   "h": 2001,
+   "q": "Okhmatdyt hospital strike"
+  }
  ]
 }

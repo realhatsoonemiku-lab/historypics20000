@@ -1766,5 +1766,21 @@
    "h": 793,
    "q": "Mykola Khvylovy"
   }
+ ],
+ "lviv_1941": [
+  {
+   "file": "images/lviv_1941/0.jpg",
+   "title": "File:Lviv pogrom (June - July 1941).jpg",
+   "w": 438,
+   "h": 600,
+   "q": "Lviv June 1941"
+  },
+  {
+   "file": "images/lviv_1941/1.jpg",
+   "title": "File:01941 Opfer des NKWD im Hof des Geheimpolizeigef\u00e4ngnisses von Lemberg am 06.07.1941.jpg",
+   "w": 746,
+   "h": 519,
+   "q": "Lviv June 1941"
+  }
  ]
 }

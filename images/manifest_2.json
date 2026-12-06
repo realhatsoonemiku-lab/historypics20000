@@ -1634,5 +1634,21 @@
    "h": 1050,
    "q": "Ivan Vyhovsky portrait"
   }
+ ],
+ "cossack_rada": [
+  {
+   "file": "images/cossack_rada/0.jpg",
+   "title": "File:Viktor Kovalyov (mid-19th century) Last Rada on Sich.jpg",
+   "w": 960,
+   "h": 704,
+   "q": "Cossack Rada painting"
+  },
+  {
+   "file": "images/cossack_rada/1.jpg",
+   "title": "File:Viktor Kovalyov (mid-19th century) Last Rada on Sich (alternative version).jpg",
+   "w": 600,
+   "h": 422,
+   "q": "Cossack Rada painting"
+  }
  ]
 }

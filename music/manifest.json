@@ -1187,5 +1187,49 @@
    "length": 79.54285714285714,
    "q": "Shche ne vmerla Ukrainy"
   }
+ ],
+ "lysenko": [
+  {
+   "file": "music/lysenko_0.ogg",
+   "title": "File:Mykola Lysenko-\u041d\u0456\u0447\u043e\u0433\u043e-\u043d\u0456\u0447\u043e\u0433\u043e.ogg",
+   "size": 893075,
+   "length": 60.54517006802721,
+   "q": "Mykola Lysenko piano"
+  },
+  {
+   "file": "music/lysenko_1.flac",
+   "title": "File:Mykola Lysenko - The Sailboat.flac",
+   "size": 15177203,
+   "length": 173.84,
+   "q": "Mykola Lysenko piano"
+  },
+  {
+   "file": "music/lysenko_2.ogg",
+   "title": "File:Mykola Lysenko-\u0412 \u044f\u0441\u043d\u0443 \u043d\u0456\u0447.ogg",
+   "size": 2298277,
+   "length": 157.93097505668933,
+   "q": "Mykola Lysenko piano"
+  },
+  {
+   "file": "music/lysenko_3.flac",
+   "title": "File:Lysenko-Rhapsody-No. 2.flac",
+   "size": 28126347,
+   "length": 473.94666666666666,
+   "q": "Lysenko"
+  },
+  {
+   "file": "music/lysenko_4.ogg",
+   "title": "File:Lysenko-Bozhe velykyj jedynyj.ogg",
+   "size": 3158684,
+   "length": 175.85897959183674,
+   "q": "Lysenko"
+  },
+  {
+   "file": "music/lysenko_5.ogg",
+   "title": "File:Lysenko-Song of love.ogg",
+   "size": 3342788,
+   "length": 191.7422902494331,
+   "q": "Lysenko"
+  }
  ]
 }

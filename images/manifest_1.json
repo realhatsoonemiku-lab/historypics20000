@@ -2250,5 +2250,35 @@
    "h": 720,
    "q": "Annexation ceremony Kremlin 30 September 2022"
   }
+ ],
+ "leninopad": [
+  {
+   "file": "images/leninopad/0.jpg",
+   "title": "File:Leninopad inVelyki Sorochyntsi.jpg",
+   "w": 5080,
+   "h": 3904,
+   "q": "Leninopad"
+  },
+  {
+   "file": "images/leninopad/1.jpg",
+   "title": "File:Statue of Vladimir Lenin in Chernobyl.jpg",
+   "w": 3024,
+   "h": 4032,
+   "q": "Leninopad"
+  },
+  {
+   "file": "images/leninopad/2.jpg",
+   "title": "File:Coat of Arms of Ukraine on the place of Demolished Monument of Lenin in Kyiv.jpg",
+   "w": 3864,
+   "h": 5152,
+   "q": "demolished Lenin monument Ukraine"
+  },
+  {
+   "file": "images/leninopad/3.jpg",
+   "title": "File:Statue of Lenin in Kharkiv (Freedom Square) after destruction2 29.09.2014.jpg",
+   "w": 1944,
+   "h": 2592,
+   "q": "demolished Lenin monument Ukraine"
+  }
  ]
 }

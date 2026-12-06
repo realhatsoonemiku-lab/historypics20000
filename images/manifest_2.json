@@ -1549,5 +1549,21 @@
    "h": 2001,
    "q": "Okhmatdyt hospital strike"
   }
+ ],
+ "sviatoslav_meet": [
+  {
+   "file": "images/sviatoslav_meet/0.jpg",
+   "title": "File:Lebedev Svyatoslavs meeting with Emperor John.jpg",
+   "w": 851,
+   "h": 921,
+   "q": "Sviatoslav Klavdiy Lebedev"
+  },
+  {
+   "file": "images/sviatoslav_meet/1.jpg",
+   "title": "File:Lebedev Svyatoslavs meeting with Emperor John 01.jpg",
+   "w": 276,
+   "h": 291,
+   "q": "Sviatoslav Klavdiy Lebedev"
+  }
  ]
 }

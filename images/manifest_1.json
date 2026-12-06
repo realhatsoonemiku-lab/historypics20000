@@ -2202,5 +2202,21 @@
    "h": 1500,
    "q": "Kirill Razumovsky hetman portrait"
   }
+ ],
+ "ussr_1922": [
+  {
+   "file": "images/ussr_1922/0.jpg",
+   "title": "File:Treaty on the Creation of the Union of Soviet Socialist Republics.jpg",
+   "w": 900,
+   "h": 575,
+   "q": "Treaty on the Creation of the USSR 1922"
+  },
+  {
+   "file": "images/ussr_1922/1.jpg",
+   "title": "File:Declaration and Treaty on the Creation of the USSR-1922-page3.jpg",
+   "w": 797,
+   "h": 1100,
+   "q": "Treaty on the Creation of the USSR 1922"
+  }
  ]
 }

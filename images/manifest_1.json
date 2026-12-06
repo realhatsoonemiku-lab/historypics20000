@@ -1858,5 +1858,21 @@
    "h": 3456,
    "q": "Crimean Tatar deportation memorial"
   }
+ ],
+ "ems_text": [
+  {
+   "file": "images/ems_text/0.jpg",
+   "title": "File:Ems Ukaz plaque in Bad Ems.JPG",
+   "w": 2146,
+   "h": 2304,
+   "q": "\u0415\u043c\u0441\u044c\u043a\u0438\u0439 \u0443\u043a\u0430\u0437"
+  },
+  {
+   "file": "images/ems_text/1.jpg",
+   "title": "File:\u0415\u043c\u0441\u044c\u043a\u0438\u0439 \u0443\u043a\u0430\u0437 \u0444\u043e\u0442\u043e.jpg",
+   "w": 422,
+   "h": 554,
+   "q": "\u0415\u043c\u0441\u044c\u043a\u0438\u0439 \u0443\u043a\u0430\u0437"
+  }
  ]
 }

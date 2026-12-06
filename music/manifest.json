@@ -1428,5 +1428,49 @@
    "title": "Ice Flow",
    "size": 5695952
   }
+ ],
+ "little_russian": [
+  {
+   "file": "music/little_russian_0.ogg",
+   "title": "File:Brahms, Symphony No. 2 in D Major, Op. 73 - II. Adagio non troppo.ogg",
+   "size": 12073302,
+   "length": 556.272,
+   "q": "Tchaikovsky Symphony No. 2 Little Russian"
+  },
+  {
+   "file": "music/little_russian_1.ogg",
+   "title": "File:Mahler Symphony no. 2, IV. \"Urlicht\".ogg",
+   "size": 3697912,
+   "length": 298.58497916666664,
+   "q": "Tchaikovsky Symphony No. 2 Little Russian"
+  },
+  {
+   "file": "music/little_russian_2.ogg",
+   "title": "File:Mahler Symphony no. 2, II. Andante moderato.ogg",
+   "size": 7763165,
+   "length": 622.4409791666667,
+   "q": "Tchaikovsky Symphony No. 2 Little Russian"
+  },
+  {
+   "file": "music/little_russian_3.ogg",
+   "title": "File:Mahler Symphony no. 2, I. Allegro maestoso.ogg",
+   "size": 16550354,
+   "length": 1329.8889791666666,
+   "q": "Tchaikovsky Symphony 2 Op. 17"
+  },
+  {
+   "file": "music/little_russian_4.ogg",
+   "title": "File:Mahler Symphony no. 2, III. In ruhig flie\u00dfender Bewegung.ogg",
+   "size": 8603789,
+   "length": 689.0649791666667,
+   "q": "Tchaikovsky Symphony 2 Op. 17"
+  },
+  {
+   "file": "music/little_russian_5.ogg",
+   "title": "File:Mahler Symphony no. 2, V. Im Tempo des Scherzos.ogg",
+   "size": 26695695,
+   "length": 2126.9049791666666,
+   "q": "Tchaikovsky Symphony 2 Op. 17"
+  }
  ]
 }

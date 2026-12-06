@@ -1643,5 +1643,35 @@
    "h": 3382,
    "q": "Tomos of autocephaly Orthodox Church of Ukraine 2019"
   }
+ ],
+ "roxelana": [
+  {
+   "file": "images/roxelana/0.jpg",
+   "title": "File:Roxelana, wife of Ottoman emperor Suleyman. Giovio Collection.jpg",
+   "w": 360,
+   "h": 438,
+   "q": "Roxelana portrait"
+  },
+  {
+   "file": "images/roxelana/1.jpg",
+   "title": "File:Portrait of Roxelana (aka Hurrem Sultan).jpg",
+   "w": 955,
+   "h": 1182,
+   "q": "Roxelana portrait"
+  },
+  {
+   "file": "images/roxelana/2.jpg",
+   "title": "File:Attributed to French School, 17th century - Rosa, Consort of Suleiman, Emperor of the Turks^ - RCIN 406152 - Royal Collection.jpg",
+   "w": 1212,
+   "h": 1650,
+   "q": "Hurrem Sultan painting"
+  },
+  {
+   "file": "images/roxelana/3.jpg",
+   "title": "File:Rosa, Consort of Suleiman, Emperor of the Turks.jpg",
+   "w": 750,
+   "h": 1024,
+   "q": "Hurrem Sultan painting"
+  }
  ]
 }

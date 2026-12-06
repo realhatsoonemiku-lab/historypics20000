@@ -1698,5 +1698,21 @@
    "h": 866,
    "q": "Symon Petliura"
   }
+ ],
+ "gareth_jones": [
+  {
+   "file": "images/gareth_jones/0.jpg",
+   "title": "File:Gareth-jones (cropped).jpg",
+   "w": 629,
+   "h": 943,
+   "q": "Gareth Jones journalist"
+  },
+  {
+   "file": "images/gareth_jones/1.jpg",
+   "title": "File:Gareth Jones 3.jpg",
+   "w": 567,
+   "h": 720,
+   "q": "Gareth Jones journalist"
+  }
  ]
 }

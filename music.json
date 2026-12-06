@@ -1,51 +1,32 @@
 {
  "commons": {
-  "little_russian": [
-   "Tchaikovsky Symphony No. 2 Little Russian",
-   "Tchaikovsky Symphony 2 Op. 17"
+  "glazunov": [
+   "Glazunov Symphony",
+   "Glazunov The Seasons"
   ],
-  "tchaik5": [
-   "Tchaikovsky Symphony No. 5",
-   "Tchaikovsky Symphony 5 E minor"
-  ],
-  "moscow_dawn": [
-   "Dawn on the Moscow River Khovanshchina",
-   "Khovanshchina prelude Mussorgsky"
-  ],
-  "firebird": [
-   "Firebird Stravinsky finale",
-   "The Firebird suite Stravinsky"
-  ],
-  "borodin2": [
-   "Borodin Symphony No. 2",
-   "Borodin Symphony 2 B minor"
-  ],
-  "kalinnikov": [
-   "Kalinnikov Symphony No. 1"
-  ],
-  "glinka_tsar": [
-   "Glinka A Life for the Tsar",
-   "Glinka Ivan Susanin overture"
+  "mussorgsky_gate": [
+   "Great Gate of Kiev orchestra Ravel",
+   "Pictures at an Exhibition Ravel Great Gate"
   ]
  },
  "incompetech": [
-  "Heartbreaking",
-  "Impact Lento",
-  "Impact Andante",
-  "Impact Allegretto",
-  "Impact Intermezzo",
-  "Ossuary 1 - A Beginning",
-  "Ossuary 5 - Rest",
-  "Ossuary 7 - Resolve",
-  "Decisions",
-  "Final Count",
-  "Lost Frontier",
-  "Hidden Agenda",
-  "Truth of the Legend",
-  "Firesong",
-  "Return of Lazarus",
-  "Anguish",
-  "Long Road Ahead B",
-  "Ice Flow"
+  "Unanswered Questions",
+  "Cryptic Sorrow",
+  "Reawakening",
+  "Ascending the Vale",
+  "Rite of Passage",
+  "Promises to Keep",
+  "Myst on the Moor",
+  "Peaceful Desolation",
+  "Clean Soul",
+  "Aftermath",
+  "Dark Fog",
+  "Hero Down",
+  "Healing",
+  "Floating Cities",
+  "Long Note One",
+  "Long Note Two",
+  "Long Note Three",
+  "Darkness Speaks"
  ]
 }

@@ -2022,5 +2022,28 @@
    "h": 695,
    "q": "Russia Ukraine talks Istanbul June 2025"
   }
+ ],
+ "medinsky": [
+  {
+   "file": "images/medinsky/0.jpg",
+   "title": "File:Vladimir Medinsky govru.png",
+   "w": 204,
+   "h": 240,
+   "q": "Vladimir Medinsky"
+  },
+  {
+   "file": "images/medinsky/1.jpg",
+   "title": "File:Vladimir Medinsky speaking at Shkin-Opera festival 2025.jpg",
+   "w": 843,
+   "h": 1053,
+   "q": "Vladimir Medinsky"
+  },
+  {
+   "file": "images/medinsky/2.jpg",
+   "title": "File:Vladimir Medinsky signature 2022.png",
+   "w": 948,
+   "h": 400,
+   "q": "Vladimir Medinsky 2022"
+  }
  ]
 }

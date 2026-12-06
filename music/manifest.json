@@ -1109,5 +1109,14 @@
    "length": 81.17696145124717,
    "q": "Shchedryk"
   }
+ ],
+ "prayer_ukraine": [
+  {
+   "file": "music/prayer_ukraine_0.ogg",
+   "title": "File:Lysenko-Bozhe velykyj jedynyj.ogg",
+   "size": 3158684,
+   "length": 175.85897959183674,
+   "q": "Prayer for Ukraine Lysenko"
+  }
  ]
 }

@@ -1604,5 +1604,35 @@
    "h": 3168,
    "q": "Jeremi Wi\u015bniowiecki"
   }
+ ],
+ "konotop": [
+  {
+   "file": "images/konotop/0.jpg",
+   "title": "File:Konotop-1.JPG",
+   "w": 617,
+   "h": 920,
+   "q": "Battle of Konotop 1659"
+  },
+  {
+   "file": "images/konotop/1.jpg",
+   "title": "File:Konotop-2.JPG",
+   "w": 441,
+   "h": 529,
+   "q": "Battle of Konotop 1659"
+  },
+  {
+   "file": "images/konotop/2.jpg",
+   "title": "File:Ivan Vyhovsky (Portrait, color, unknown author).jpg",
+   "w": 729,
+   "h": 907,
+   "q": "Ivan Vyhovsky portrait"
+  },
+  {
+   "file": "images/konotop/3.jpg",
+   "title": "File:Ivan Vyhovsky (Portrait, 19th century, after restoration).jpg",
+   "w": 800,
+   "h": 1050,
+   "q": "Ivan Vyhovsky portrait"
+  }
  ]
 }

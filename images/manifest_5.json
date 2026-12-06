@@ -1675,5 +1675,28 @@
    "h": 120,
    "q": "Ukrainian Central Rada 1917"
   }
+ ],
+ "petliura": [
+  {
+   "file": "images/petliura/0.jpg",
+   "title": "File:Symon Petlura \u2013 1919.jpg",
+   "w": 734,
+   "h": 900,
+   "q": "Symon Petliura portrait"
+  },
+  {
+   "file": "images/petliura/1.jpg",
+   "title": "File:Symon Petlura. Photo 1919.jpg",
+   "w": 1122,
+   "h": 1468,
+   "q": "Symon Petliura portrait"
+  },
+  {
+   "file": "images/petliura/2.jpg",
+   "title": "File:Plaque symon petliura.jpg",
+   "w": 1280,
+   "h": 866,
+   "q": "Symon Petliura"
+  }
  ]
 }

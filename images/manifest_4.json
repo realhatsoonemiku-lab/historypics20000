@@ -1472,5 +1472,21 @@
    "h": 300,
    "q": "Battle of Zhovti Vody painting"
   }
+ ],
+ "baturyn": [
+  {
+   "file": "images/baturyn/0.jpg",
+   "title": "File:Citadel (Baturyn) 29.jpg",
+   "w": 3354,
+   "h": 2528,
+   "q": "Baturyn citadel"
+  },
+  {
+   "file": "images/baturyn/1.jpg",
+   "title": "File:Citadel (Baturyn) 22.jpg",
+   "w": 2592,
+   "h": 3611,
+   "q": "Baturyn citadel"
+  }
  ]
 }

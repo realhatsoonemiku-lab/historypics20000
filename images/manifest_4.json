@@ -1797,5 +1797,28 @@
    "h": 1425,
    "q": "Monument to the Scuttled Ships Sevastopol"
   }
+ ],
+ "osce_istanbul_1999": [
+  {
+   "file": "images/osce_istanbul_1999/0.jpg",
+   "title": "File:President Bill Clinton and Marc Forn\u00e9 Moln\u00e9.jpg",
+   "w": 415,
+   "h": 276,
+   "q": "OSCE Istanbul summit 1999"
+  },
+  {
+   "file": "images/osce_istanbul_1999/1.jpg",
+   "title": "File:Clinton berger albright.jpg",
+   "w": 413,
+   "h": 260,
+   "q": "OSCE Istanbul summit 1999"
+  },
+  {
+   "file": "images/osce_istanbul_1999/2.jpg",
+   "title": "File:BorisYeltsin and BillClinton 1999-11-18.jpg",
+   "w": 600,
+   "h": 400,
+   "q": "Istanbul summit 1999 Yeltsin Clinton"
+  }
  ]
 }

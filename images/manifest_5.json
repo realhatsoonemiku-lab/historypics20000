@@ -1433,5 +1433,21 @@
    "h": 2000,
    "q": "Joint Base Elmendorf-Richardson Putin Trump"
   }
+ ],
+ "danylo_halytsky": [
+  {
+   "file": "images/danylo_halytsky/0.jpg",
+   "title": "File:Exterior Danylo Inn.jpg",
+   "w": 4256,
+   "h": 2832,
+   "q": "Daniel of Galicia monument Lviv"
+  },
+  {
+   "file": "images/danylo_halytsky/1.jpg",
+   "title": "File:\u041f\u043e\u0433\u0440\u0443\u0434\u0434\u044f \u0414\u0430\u043d\u0438\u043b\u043e\u0432\u0456 \u0413\u0430\u043b\u0438\u0446\u044c\u043a\u043e\u043c\u0443 \u0443 \u0444\u043e\u0439\u0454 \u041b\u044c\u0432\u0456\u0432\u0441\u044c\u043a\u043e\u0457 \u0420\u0430\u0442\u0443\u0448\u0456.jpg",
+   "w": 3096,
+   "h": 4128,
+   "q": "Daniel of Galicia monument Lviv"
+  }
  ]
 }

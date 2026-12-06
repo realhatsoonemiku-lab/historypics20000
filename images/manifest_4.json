@@ -1535,5 +1535,21 @@
    "q": "Alexander II emperor"
   }
  ],
- "donbas_miners": []
+ "donbas_miners": [],
+ "kyiv_1917": [
+  {
+   "file": "images/kyiv_1917/0.jpg",
+   "title": "File:Ukrainian pro-Tsentralna Rada demonstration in Sophia Square, Kyiv, 1917-03-17, 01.jpg",
+   "w": 782,
+   "h": 518,
+   "q": "Kyiv demonstration 1917 Ukrainian"
+  },
+  {
+   "file": "images/kyiv_1917/1.jpg",
+   "title": "File:Demonstration Kyiv 02.jpg",
+   "w": 583,
+   "h": 450,
+   "q": "Kyiv demonstration 1917 Ukrainian"
+  }
+ ]
 }

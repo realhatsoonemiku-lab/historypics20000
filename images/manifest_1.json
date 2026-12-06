@@ -1611,5 +1611,21 @@
    "h": 800,
    "q": "Hypatian Codex"
   }
+ ],
+ "kamianets": [
+  {
+   "file": "images/kamianets/0.jpg",
+   "title": "File:68-104-9007 Kamianets-Podilskyi Fortress RB 18 2.jpg",
+   "w": 5032,
+   "h": 3355,
+   "q": "Kamianets-Podilskyi Castle"
+  },
+  {
+   "file": "images/kamianets/1.jpg",
+   "title": "File:\u0417\u0438\u043c\u043e\u0432\u0430 \u0444\u043e\u0440\u0442\u0435\u0446\u044f.jpg",
+   "w": 3755,
+   "h": 2500,
+   "q": "Kamianets-Podilskyi Castle"
+  }
  ]
 }

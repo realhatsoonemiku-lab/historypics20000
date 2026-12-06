@@ -2039,5 +2039,35 @@
    "h": 2736,
    "q": "Revolution on Granite 1990"
   }
+ ],
+ "zelensky_2022": [
+  {
+   "file": "images/zelensky_2022/0.jpg",
+   "title": "File:Volodymyr Zelensky and Recep Tayyip Erdo\u011fan.jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "Zelensky Kyiv February 2022"
+  },
+  {
+   "file": "images/zelensky_2022/1.jpg",
+   "title": "File:Volodymyr Zelensky met Ingrida \u0160imonyt\u0117 in occasion of possible Russian invasion.jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "Zelensky Kyiv February 2022"
+  },
+  {
+   "file": "images/zelensky_2022/2.jpg",
+   "title": "File:Volodymyr Zelensky Official portrait.jpg",
+   "w": 3488,
+   "h": 4724,
+   "q": "Volodymyr Zelensky 2022 portrait"
+  },
+  {
+   "file": "images/zelensky_2022/3.jpg",
+   "title": "File:Volodymyr Zelensky Official portrait (cropped).jpg",
+   "w": 2238,
+   "h": 2985,
+   "q": "Volodymyr Zelensky 2022 portrait"
+  }
  ]
 }

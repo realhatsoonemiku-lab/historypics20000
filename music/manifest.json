@@ -1472,5 +1472,49 @@
    "length": 2126.9049791666666,
    "q": "Tchaikovsky Symphony 2 Op. 17"
   }
+ ],
+ "tchaik5": [
+  {
+   "file": "music/tchaik5_0.oga",
+   "title": "File:Tchaikovsky - Symphony No.5, E minor, Op.64 - van Kempen - Primo movimento.oga",
+   "size": 15011937,
+   "length": 820.7731519274377,
+   "q": "Tchaikovsky Symphony No. 5"
+  },
+  {
+   "file": "music/tchaik5_1.ogg",
+   "title": "File:Tchaikovsky - Symphony No.5, E minor, Op.64 - van Kempen - III Allegro IV Andante.ogg",
+   "size": 20414469,
+   "length": 1260.5660770975057,
+   "q": "Tchaikovsky Symphony No. 5"
+  },
+  {
+   "file": "music/tchaik5_2.ogg",
+   "title": "File:Tchaikovsky - Symphony No.5, E minor, Op.64 - van Kempen - I Andante II Andante.ogg",
+   "size": 21644890,
+   "length": 1336.5180498866214,
+   "q": "Tchaikovsky Symphony No. 5"
+  },
+  {
+   "file": "music/tchaik5_3.ogg",
+   "title": "File:Tchaikovsky\uff1a Symphony No. 5 in E Minor, Op. 64\uff1a III. Valse. Allegro moderato - Fricsay Berlin Philharmonic.ogg",
+   "size": 4276271,
+   "length": 364.007,
+   "q": "Tchaikovsky Symphony 5 E minor"
+  },
+  {
+   "file": "music/tchaik5_4.ogg",
+   "title": "File:Tchaikovsky\uff1a Symphony No. 5 in E Minor, Op. 64\uff1a I. Andante \u2013 Allegro con anima - Fricsay Berlin Philharmonic.ogg",
+   "size": 9894445,
+   "length": 832.007,
+   "q": "Tchaikovsky Symphony 5 E minor"
+  },
+  {
+   "file": "music/tchaik5_5.ogg",
+   "title": "File:Tchaikovsky\uff1a Symphony No. 5 in E Minor, Op. 64\uff1a II. Andante cantabile con alcuna licenza - Fricsay Berlin Philharmonic.ogg",
+   "size": 8628216,
+   "length": 726.007,
+   "q": "Tchaikovsky Symphony 5 E minor"
+  }
  ]
 }

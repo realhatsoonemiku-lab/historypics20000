@@ -1767,5 +1767,35 @@
    "h": 1790,
    "q": "Kobzar Shevchenko 1840"
   }
+ ],
+ "kostomarov": [
+  {
+   "file": "images/kostomarov/0.jpg",
+   "title": "File:Mykola Kostomarov by Petr Borel (cropped).jpg",
+   "w": 1280,
+   "h": 1340,
+   "q": "Mykola Kostomarov portrait"
+  },
+  {
+   "file": "images/kostomarov/1.jpg",
+   "title": "File:Mykola Kostomarov by Petr Borel.jpg",
+   "w": 1491,
+   "h": 2048,
+   "q": "Mykola Kostomarov portrait"
+  },
+  {
+   "file": "images/kostomarov/2.jpg",
+   "title": "File:Kostomarov 7.jpg",
+   "w": 306,
+   "h": 478,
+   "q": "Nikolay Kostomarov"
+  },
+  {
+   "file": "images/kostomarov/3.jpg",
+   "title": "File:Nikolay Ivanovich Kostomarov (by K. Makovskiy).jpg",
+   "w": 487,
+   "h": 600,
+   "q": "Nikolay Kostomarov"
+  }
  ]
 }

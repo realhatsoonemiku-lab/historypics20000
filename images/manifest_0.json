@@ -1655,5 +1655,35 @@
    "h": 629,
    "q": "Monument to the founders of Kyiv"
   }
+ ],
+ "lviv_old": [
+  {
+   "file": "images/lviv_old/0.jpg",
+   "title": "File:Lviv Old Town 2015 G01.jpg",
+   "w": 4880,
+   "h": 3200,
+   "q": "Lviv old town panorama"
+  },
+  {
+   "file": "images/lviv_old/1.jpg",
+   "title": "File:Lviv Old Town 2.jpg",
+   "w": 1200,
+   "h": 797,
+   "q": "Lviv old town panorama"
+  },
+  {
+   "file": "images/lviv_old/2.jpg",
+   "title": "File:11 Market Square, Lviv (04).jpg",
+   "w": 3240,
+   "h": 3942,
+   "q": "Lviv Rynok Square"
+  },
+  {
+   "file": "images/lviv_old/3.jpg",
+   "title": "File:33 Market Square, Lviv (05).jpg",
+   "w": 4263,
+   "h": 2705,
+   "q": "Lviv Rynok Square"
+  }
  ]
 }

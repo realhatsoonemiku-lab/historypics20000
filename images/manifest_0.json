@@ -1685,5 +1685,35 @@
    "h": 2705,
    "q": "Lviv Rynok Square"
   }
+ ],
+ "ostrogski": [
+  {
+   "file": "images/ostrogski/0.jpg",
+   "title": "File:Konstanty Ostrogski.JPG",
+   "w": 207,
+   "h": 300,
+   "q": "Konstanty Ostrogski"
+  },
+  {
+   "file": "images/ostrogski/1.jpg",
+   "title": "File:Konstanty ostrogski pomnik park jordana krakow.jpg",
+   "w": 2592,
+   "h": 3872,
+   "q": "Konstanty Ostrogski"
+  },
+  {
+   "file": "images/ostrogski/2.jpg",
+   "title": "File:Krell Battle of Orsha 01.jpg",
+   "w": 2500,
+   "h": 1568,
+   "q": "Battle of Orsha painting 1514"
+  },
+  {
+   "file": "images/ostrogski/3.jpg",
+   "title": "File:Autor nieznany (malarz z kr\u0119gu Lukasa Cranacha Starszego), Bitwa pod Orsz\u0105.jpg",
+   "w": 7131,
+   "h": 4469,
+   "q": "Battle of Orsha painting 1514"
+  }
  ]
 }

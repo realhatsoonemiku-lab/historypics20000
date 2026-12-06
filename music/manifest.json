@@ -1021,5 +1021,49 @@
    "length": 1125.0849433106575,
    "q": "Tchaikovsky Romeo and Juliet overture"
   }
+ ],
+ "km_ancient_rite": [
+  {
+   "file": "music/km_ancient_rite.mp3",
+   "title": "Ancient Rite",
+   "size": 4663306
+  }
+ ],
+ "km_lord_of_the_land": [
+  {
+   "file": "music/km_lord_of_the_land.mp3",
+   "title": "Lord of the Land",
+   "size": 5969863
+  }
+ ],
+ "km_teller_of_the_tales": [
+  {
+   "file": "music/km_teller_of_the_tales.mp3",
+   "title": "Teller of the Tales",
+   "size": 6798250
+  }
+ ],
+ "km_kingdom_of_heaven": [],
+ "km_prelude_no._9": [],
+ "km_rites": [
+  {
+   "file": "music/km_rites.mp3",
+   "title": "Rites",
+   "size": 5078605
+  }
+ ],
+ "km_folk_round": [
+  {
+   "file": "music/km_folk_round.mp3",
+   "title": "Folk Round",
+   "size": 7472358
+  }
+ ],
+ "km_celtic_impulse": [
+  {
+   "file": "music/km_celtic_impulse.mp3",
+   "title": "Celtic Impulse",
+   "size": 6446732
+  }
  ]
 }

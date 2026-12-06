@@ -1502,5 +1502,28 @@
    "h": 352,
    "q": "Peter Mogila"
   }
+ ],
+ "berestechko": [
+  {
+   "file": "images/berestechko/0.jpg",
+   "title": "File:Battle of Beresteczko 1651 1.PNG",
+   "w": 942,
+   "h": 652,
+   "q": "Battle of Berestechko painting"
+  },
+  {
+   "file": "images/berestechko/1.jpg",
+   "title": "File:Battle of Beresteczko 1651.PNG",
+   "w": 1728,
+   "h": 573,
+   "q": "Battle of Berestechko painting"
+  },
+  {
+   "file": "images/berestechko/2.jpg",
+   "title": "File:Battle of Beresteczko 1651.jpg",
+   "w": 600,
+   "h": 362,
+   "q": "Battle of Berestechko 1651"
+  }
  ]
 }

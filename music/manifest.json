@@ -1563,5 +1563,28 @@
    "length": 622.4409791666667,
    "q": "Borodin Symphony 2 B minor"
   }
+ ],
+ "kalinnikov": [
+  {
+   "file": "music/kalinnikov_0.wav",
+   "title": "File:Elgar Symphony No 1 opening.wav",
+   "size": 4685868,
+   "length": 26.563628117913833,
+   "q": "Kalinnikov Symphony No. 1"
+  },
+  {
+   "file": "music/kalinnikov_1.flac",
+   "title": "File:Brahms - Symphony No. 1 in C minor, Op. 68 - II. Andante sostenuto (Musopen Symphony).flac",
+   "size": 78251360,
+   "length": 517.2199375,
+   "q": "Kalinnikov Symphony No. 1"
+  },
+  {
+   "file": "music/kalinnikov_2.ogg",
+   "title": "File:Brahms, Symphony No. 1 in C Minor, Op. 68 - II. Andante sostenuto.ogg",
+   "size": 11582051,
+   "length": 517.248,
+   "q": "Kalinnikov Symphony No. 1"
+  }
  ]
 }

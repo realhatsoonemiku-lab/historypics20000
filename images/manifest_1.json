@@ -1705,5 +1705,28 @@
    "h": 499,
    "q": "Union of Brest 1596"
   }
+ ],
+ "reunion_1954": [
+  {
+   "file": "images/reunion_1954/0.jpg",
+   "title": "File:Stamp of USSR 1762.jpg",
+   "w": 1488,
+   "h": 2039,
+   "q": "300th anniversary reunification of Ukraine with Russia 1954"
+  },
+  {
+   "file": "images/reunion_1954/1.jpg",
+   "title": "File:Friendship of Nations Arch (35289875884).jpg",
+   "w": 3120,
+   "h": 4160,
+   "q": "Friendship of Nations arch Kyiv"
+  },
+  {
+   "file": "images/reunion_1954/2.jpg",
+   "title": "File:View to the Monument to the Friendship of Nations from Naberezhne Highway, Kiev.jpg",
+   "w": 3872,
+   "h": 2576,
+   "q": "Friendship of Nations arch Kyiv"
+  }
  ]
 }

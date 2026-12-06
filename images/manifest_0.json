@@ -2134,5 +2134,21 @@
    "h": 599,
    "q": "Petro Mohyla portrait"
   }
+ ],
+ "mariupol_drama": [
+  {
+   "file": "images/mariupol_drama/0.jpg",
+   "title": "File:Mariupol Drama Theatre Destroyed 2.jpg",
+   "w": 958,
+   "h": 1280,
+   "q": "Mariupol drama theatre 2022"
+  },
+  {
+   "file": "images/mariupol_drama/1.jpg",
+   "title": "File:Mariupol Drama Theatre Destroyed 1.jpg",
+   "w": 960,
+   "h": 719,
+   "q": "Mariupol drama theatre 2022"
+  }
  ]
 }

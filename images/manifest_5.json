@@ -1776,5 +1776,35 @@
    "h": 537,
    "q": "Maidan Nezalezhnosti February 2014"
   }
+ ],
+ "kharkiv_liberated": [
+  {
+   "file": "images/kharkiv_liberated/0.jpg",
+   "title": "File:UA flag in liberated Balakliia 01.png",
+   "w": 604,
+   "h": 1047,
+   "q": "Kharkiv counteroffensive 2022 Balakliia"
+  },
+  {
+   "file": "images/kharkiv_liberated/1.jpg",
+   "title": "File:2022 Kharkiv Counteroffensive.png",
+   "w": 5582,
+   "h": 6000,
+   "q": "Kharkiv counteroffensive 2022 Balakliia"
+  },
+  {
+   "file": "images/kharkiv_liberated/2.jpg",
+   "title": "File:Dovhenke after battles (2022-12-15) 01.jpg",
+   "w": 1024,
+   "h": 683,
+   "q": "Izium liberated 2022"
+  },
+  {
+   "file": "images/kharkiv_liberated/3.jpg",
+   "title": "File:Husarivka after Russian occupation (03).jpg",
+   "w": 1280,
+   "h": 576,
+   "q": "Izium liberated 2022"
+  }
  ]
 }

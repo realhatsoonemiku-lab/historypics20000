@@ -2045,5 +2045,21 @@
    "h": 400,
    "q": "Vladimir Medinsky 2022"
   }
+ ],
+ "crimea_tatar_exodus": [
+  {
+   "file": "images/crimea_tatar_exodus/0.jpg",
+   "title": "File:18 May Monument in Sudak (Monument of Crimean Tatars Deportation).jpg",
+   "w": 1600,
+   "h": 1200,
+   "q": "Crimean Tatar deportation 1944 memorial"
+  },
+  {
+   "file": "images/crimea_tatar_exodus/1.jpg",
+   "title": "File:Those Who Survived Were Robbed of Decades after 1944 \u2013 President of Ukraine on the Remembrance Day of the Genocide of the Crimean Tatar People. (53730015303).jpg",
+   "w": 2500,
+   "h": 1667,
+   "q": "Crimean Tatar deportation 1944 memorial"
+  }
  ]
 }

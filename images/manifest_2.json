@@ -1944,5 +1944,35 @@
    "h": 1014,
    "q": "Sigismund von Herberstein Muscovy"
   }
+ ],
+ "bezborodko": [
+  {
+   "file": "images/bezborodko/0.jpg",
+   "title": "File:Alexander Bezborodko by J.Lampi (1790s, Hermitage).png",
+   "w": 1261,
+   "h": 1262,
+   "q": "Alexander Bezborodko portrait Lampi"
+  },
+  {
+   "file": "images/bezborodko/1.jpg",
+   "title": "File:A.A. Bezborodko after Lampi (ca. 1800, Hillwood).jpg",
+   "w": 1553,
+   "h": 2000,
+   "q": "Alexander Bezborodko portrait Lampi"
+  },
+  {
+   "file": "images/bezborodko/2.jpg",
+   "title": "File:Pierre-Charles Cior - Portrait of Prince Alexander Bezborodko - 1966.383 - Cleveland Museum of Art.tif",
+   "w": 3304,
+   "h": 3577,
+   "q": "Bezborodko portrait"
+  },
+  {
+   "file": "images/bezborodko/3.jpg",
+   "title": "File:Bezborodko by Levitzky.jpg",
+   "w": 395,
+   "h": 530,
+   "q": "Bezborodko portrait"
+  }
  ]
 }

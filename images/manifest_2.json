@@ -1928,5 +1928,21 @@
    "h": 451,
    "q": "Black Sea Grain Initiative signing Istanbul"
   }
+ ],
+ "muscovy_ambassadors": [
+  {
+   "file": "images/muscovy_ambassadors/0.jpg",
+   "title": "File:Herberstein Muscovy cavalryman.jpg",
+   "w": 1000,
+   "h": 1494,
+   "q": "Sigismund von Herberstein Muscovy"
+  },
+  {
+   "file": "images/muscovy_ambassadors/1.jpg",
+   "title": "File:Herberstein Muscovy 3cavalry.jpg",
+   "w": 1000,
+   "h": 1014,
+   "q": "Sigismund von Herberstein Muscovy"
+  }
  ]
 }

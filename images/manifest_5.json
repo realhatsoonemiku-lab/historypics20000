@@ -1479,5 +1479,28 @@
    "h": 879,
    "q": "Crimean Khanate cavalry"
   }
+ ],
+ "petro_mohyla": [
+  {
+   "file": "images/petro_mohyla/0.jpg",
+   "title": "File:Petro Mohyla- big.jpg",
+   "w": 613,
+   "h": 800,
+   "q": "Petro Mohyla portrait"
+  },
+  {
+   "file": "images/petro_mohyla/1.jpg",
+   "title": "File:Petro Mohyla.jpg",
+   "w": 428,
+   "h": 599,
+   "q": "Petro Mohyla portrait"
+  },
+  {
+   "file": "images/petro_mohyla/2.jpg",
+   "title": "File:Mohyla Petro.jpg",
+   "w": 250,
+   "h": 352,
+   "q": "Peter Mogila"
+  }
  ]
 }

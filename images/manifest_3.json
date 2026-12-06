@@ -1961,5 +1961,35 @@
    "h": 631,
    "q": "Feofan Prokopovich portrait"
   }
+ ],
+ "baker_gorbachev": [
+  {
+   "file": "images/baker_gorbachev/0.jpg",
+   "title": "File:President George H. W. Bush meets with senior staff.jpg",
+   "w": 700,
+   "h": 500,
+   "q": "James Baker Gorbachev 1990"
+  },
+  {
+   "file": "images/baker_gorbachev/1.jpg",
+   "title": "File:Thinking of Ukraine but never forgetting Palestine (51926060775).jpg",
+   "w": 9504,
+   "h": 5346,
+   "q": "James Baker Gorbachev 1990"
+  },
+  {
+   "file": "images/baker_gorbachev/2.jpg",
+   "title": "File:Baker-Shevardnadze-Translator-White-House-Cabinet-Room-June-1990.jpg",
+   "w": 800,
+   "h": 1181,
+   "q": "James Baker Eduard Shevardnadze 1990"
+  },
+  {
+   "file": "images/baker_gorbachev/3.jpg",
+   "title": "File:Unterschriften 2+4.jpg",
+   "w": 1500,
+   "h": 2000,
+   "q": "James Baker Eduard Shevardnadze 1990"
+  }
  ]
 }

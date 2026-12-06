@@ -1845,5 +1845,28 @@
    "h": 1080,
    "q": "Trump Zelensky White House 2025"
   }
+ ],
+ "russian_funeral": [
+  {
+   "file": "images/russian_funeral/0.jpg",
+   "title": "File:Rzhev Memorial to the Soviet Soldier X.jpg",
+   "w": 4608,
+   "h": 3072,
+   "q": "Russian soldier funeral 2023"
+  },
+  {
+   "file": "images/russian_funeral/1.jpg",
+   "title": "File:At the Lychakiv Cemetery in Lviv, Volodymyr Zelenskyy honored the memory of the fallen defenders of Ukraine. (53409579752).jpg",
+   "w": 2500,
+   "h": 1667,
+   "q": "Russian military cemetery 2023 Ukraine war graves"
+  },
+  {
+   "file": "images/russian_funeral/2.jpg",
+   "title": "File:At the Lychakiv Cemetery in Lviv, Volodymyr Zelenskyy honored the memory of the fallen defenders of Ukraine. (53410834104).jpg",
+   "w": 2500,
+   "h": 1667,
+   "q": "Russian military cemetery 2023 Ukraine war graves"
+  }
  ]
 }

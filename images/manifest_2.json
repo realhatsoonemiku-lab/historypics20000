@@ -1674,5 +1674,21 @@
    "q": "Shevchenko self portrait 1840"
   }
  ],
- "shevchenko_exile": []
+ "shevchenko_exile": [],
+ "john_hughes": [
+  {
+   "file": "images/john_hughes/0.jpg",
+   "title": "File:Donetsk North Korea Locator.png",
+   "w": 1200,
+   "h": 670,
+   "q": "John Hughes Yuzovka"
+  },
+  {
+   "file": "images/john_hughes/1.jpg",
+   "title": "File:Trams in Donetsk X (13).JPG",
+   "w": 2048,
+   "h": 1360,
+   "q": "John Hughes Yuzovka"
+  }
+ ]
 }

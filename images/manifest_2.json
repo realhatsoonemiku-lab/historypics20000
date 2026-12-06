@@ -1736,5 +1736,35 @@
    "h": 2048,
    "q": "Fourth Universal Central Rada"
   }
+ ],
+ "skrypnyk": [
+  {
+   "file": "images/skrypnyk/0.jpg",
+   "title": "File:\u0421\u043a\u0440\u0438\u043f\u043d\u0438\u043a \u041c\u0438\u043a\u043e\u043b\u0430.jpg",
+   "w": 850,
+   "h": 800,
+   "q": "Mykola Skrypnyk"
+  },
+  {
+   "file": "images/skrypnyk/1.jpg",
+   "title": "File:Skrypnyk Mykola.jpg",
+   "w": 460,
+   "h": 699,
+   "q": "Mykola Skrypnyk"
+  },
+  {
+   "file": "images/skrypnyk/2.jpg",
+   "title": "File:Mykola Khvylovy.jpg",
+   "w": 1130,
+   "h": 1612,
+   "q": "Mykola Khvylovy"
+  },
+  {
+   "file": "images/skrypnyk/3.jpg",
+   "title": "File:MykolaHvylovyukraine.jpg",
+   "w": 510,
+   "h": 793,
+   "q": "Mykola Khvylovy"
+  }
  ]
 }

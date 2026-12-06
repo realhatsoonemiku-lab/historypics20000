@@ -1600,5 +1600,28 @@
    "q": "Andrusovo treaty map"
   }
  ],
- "jewish_1648": []
+ "jewish_1648": [],
+ "kotliarevsky": [
+  {
+   "file": "images/kotliarevsky/0.jpg",
+   "title": "File:\u041a\u043e\u0442\u043b\u044f\u0440\u0435\u0432\u0441\u044c\u043a\u0438\u0439 \u0406.jpg",
+   "w": 513,
+   "h": 600,
+   "q": "Ivan Kotliarevsky portrait"
+  },
+  {
+   "file": "images/kotliarevsky/1.jpg",
+   "title": "File:Eneida coin.jpg",
+   "w": 200,
+   "h": 200,
+   "q": "Kotliarevsky Eneida"
+  },
+  {
+   "file": "images/kotliarevsky/2.jpg",
+   "title": "File:Eneyida coin 10 hryvnia silver reverse.jpg",
+   "w": 198,
+   "h": 198,
+   "q": "Kotliarevsky Eneida"
+  }
+ ]
 }

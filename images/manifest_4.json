@@ -1581,5 +1581,21 @@
    "h": 1024,
    "q": "Hetman Skoropadsky"
   }
+ ],
+ "holodomor_photo": [
+  {
+   "file": "images/holodomor_photo/0.jpg",
+   "title": "File:HolodomorKharkiv 1933 Wienerberger.jpg",
+   "w": 1600,
+   "h": 1191,
+   "q": "Holodomor 1933 Kharkiv photograph"
+  },
+  {
+   "file": "images/holodomor_photo/1.jpg",
+   "title": "File:Famine Kharkov 1933.jpg",
+   "w": 650,
+   "h": 473,
+   "q": "Holodomor 1933 Kharkiv photograph"
+  }
  ]
 }

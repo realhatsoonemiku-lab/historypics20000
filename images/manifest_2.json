@@ -1990,5 +1990,21 @@
    "h": 603,
    "q": "Tuzla Island Kerch Strait"
   }
+ ],
+ "normandy_2019": [
+  {
+   "file": "images/normandy_2019/0.jpg",
+   "title": "File:Normandy format (2019-12-09) 03.jpg",
+   "w": 1880,
+   "h": 1160,
+   "q": "Normandy format Paris December 2019"
+  },
+  {
+   "file": "images/normandy_2019/1.jpg",
+   "title": "File:Normandy format (2019-12-09) 04.jpg",
+   "w": 1043,
+   "h": 695,
+   "q": "Normandy format Paris December 2019"
+  }
  ]
 }

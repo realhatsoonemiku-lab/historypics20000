@@ -2117,15 +2117,7 @@
    "q": "Vladimir monument Borovitskaya Square"
   }
  ],
- "istanbul_2022": [
-  {
-   "file": "images/istanbul_2022/0.jpg",
-   "title": "File:IMO welcomes maritime humanitarian corridor in Black Sea (52233881214).jpg",
-   "w": 1200,
-   "h": 900,
-   "q": "Russian-Ukrainian negotiations Istanbul 2022"
-  }
- ],
+ "istanbul_2022": [],
  "abu_dhabi_talks": [],
  "mohyla_portrait": [
   {
@@ -2248,5 +2240,6 @@
    "h": 678,
    "q": "Yanukovych Medvedev Kharkiv April 2010"
   }
- ]
+ ],
+ "upper_lars_2022": []
 }

@@ -1821,5 +1821,35 @@
    "q": "Istanbul summit 1999 Yeltsin Clinton"
   }
  ],
- "istanbul_2022": []
+ "istanbul_2022": [],
+ "witkoff_putin": [
+  {
+   "file": "images/witkoff_putin/0.jpg",
+   "title": "File:Vladimir Putin and Steve Witkoff on January 22, 2026.png",
+   "w": 1880,
+   "h": 1160,
+   "q": "Steve Witkoff Putin"
+  },
+  {
+   "file": "images/witkoff_putin/1.jpg",
+   "title": "File:Witkoff Putin 2026-09-05.jpg",
+   "w": 1880,
+   "h": 1160,
+   "q": "Steve Witkoff Putin"
+  },
+  {
+   "file": "images/witkoff_putin/2.jpg",
+   "title": "File:Kushner and Witkoff meeting with President Putin of Russia.jpg",
+   "w": 1880,
+   "h": 1160,
+   "q": "Witkoff Kremlin meeting"
+  },
+  {
+   "file": "images/witkoff_putin/3.jpg",
+   "title": "File:Meeting with Witkoff and Kushner (2026-11-12) 07.jpg",
+   "w": 773,
+   "h": 1160,
+   "q": "Witkoff Kremlin meeting"
+  }
+ ]
 }

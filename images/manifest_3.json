@@ -1807,5 +1807,21 @@
    "h": 4696,
    "q": "Viktor Yanukovych"
   }
+ ],
+ "kyiv_blackout": [
+  {
+   "file": "images/kyiv_blackout/0.jpg",
+   "title": "File:Kyiv during the blackout caused by Russian missile attacks, November 2022.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Kyiv blackout 2022"
+  },
+  {
+   "file": "images/kyiv_blackout/1.jpg",
+   "title": "File:Blackout (54244305416).jpg",
+   "w": 6240,
+   "h": 4160,
+   "q": "Kyiv blackout 2022"
+  }
  ]
 }

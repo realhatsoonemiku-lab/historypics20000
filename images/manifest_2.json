@@ -1782,5 +1782,28 @@
    "h": 519,
    "q": "Lviv June 1941"
   }
+ ],
+ "stus": [
+  {
+   "file": "images/stus/0.jpg",
+   "title": "File:Stus KGB photo 1980.jpg",
+   "w": 600,
+   "h": 405,
+   "q": "Vasyl Stus"
+  },
+  {
+   "file": "images/stus/1.jpg",
+   "title": "File:Stus KGB photo 1980 (cropped).jpg",
+   "w": 264,
+   "h": 326,
+   "q": "Vasyl Stus"
+  },
+  {
+   "file": "images/stus/2.jpg",
+   "title": "File:Vasyl Stus 1980 (cropped).jpg",
+   "w": 206,
+   "h": 308,
+   "q": "Vasyl Stus portrait"
+  }
  ]
 }

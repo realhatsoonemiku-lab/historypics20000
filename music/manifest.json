@@ -1143,5 +1143,49 @@
    "q": "Dmitry Bortniansky"
   }
  ],
- "bandura": []
+ "bandura": [],
+ "ukraine_anthem": [
+  {
+   "file": "music/ukraine_anthem_0.oga",
+   "title": "File:Anthem of the Ukrainian Soviet Socialist Republic (Instrumental).oga",
+   "size": 3402281,
+   "length": 174.56,
+   "q": "State Anthem of Ukraine instrumental"
+  },
+  {
+   "file": "music/ukraine_anthem_1.oga",
+   "title": "File:Soviet Union national anthem (instrumental), 1977.oga",
+   "size": 8575463,
+   "length": 203.59836734693877,
+   "q": "State Anthem of Ukraine instrumental"
+  },
+  {
+   "file": "music/ukraine_anthem_2.ogg",
+   "title": "File:Soviet Anthem Piano Instrumental (3 verses).ogg",
+   "size": 2739496,
+   "length": 197.49732426303854,
+   "q": "State Anthem of Ukraine instrumental"
+  },
+  {
+   "file": "music/ukraine_anthem_3.ogg",
+   "title": "File:Ukrainian anthem (1917).ogg",
+   "size": 1458159,
+   "length": 154.5404081632653,
+   "q": "Shche ne vmerla Ukrainy"
+  },
+  {
+   "file": "music/ukraine_anthem_4.mp3",
+   "title": "File:Ukrainian National Anthem played by U.S. Navy Band.mp3",
+   "size": 1270182,
+   "length": 79.386375,
+   "q": "Shche ne vmerla Ukrainy"
+  },
+  {
+   "file": "music/ukraine_anthem_5.oga",
+   "title": "File:National anthem of Ukraine, instrumental.oga",
+   "size": 3465419,
+   "length": 79.54285714285714,
+   "q": "Shche ne vmerla Ukrainy"
+  }
+ ]
 }

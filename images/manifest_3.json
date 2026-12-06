@@ -1784,5 +1784,28 @@
    "h": 4037,
    "q": "Chernobyl disaster 1986 photograph"
   }
+ ],
+ "yanukovych": [
+  {
+   "file": "images/yanukovych/0.jpg",
+   "title": "File:Viktor Yanukovych official portrait (cropped).jpg",
+   "w": 2781,
+   "h": 3707,
+   "q": "Viktor Yanukovych portrait"
+  },
+  {
+   "file": "images/yanukovych/1.jpg",
+   "title": "File:Viktor Yanukovych official portrait parody.png",
+   "w": 1421,
+   "h": 1920,
+   "q": "Viktor Yanukovych portrait"
+  },
+  {
+   "file": "images/yanukovych/2.jpg",
+   "title": "File:Viktor Yanukovych official portrait.jpg",
+   "w": 3476,
+   "h": 4696,
+   "q": "Viktor Yanukovych"
+  }
  ]
 }

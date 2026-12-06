@@ -1389,5 +1389,35 @@
    "h": 1311,
    "q": "Unia lubelska Matejko"
   }
+ ],
+ "dnipro_kyiv": [
+  {
+   "file": "images/dnipro_kyiv/0.jpg",
+   "title": "File:Dnieper River in Kiev (3).jpg",
+   "w": 3240,
+   "h": 4320,
+   "q": "Dnieper Kyiv aerial"
+  },
+  {
+   "file": "images/dnipro_kyiv/1.jpg",
+   "title": "File:Dnieper River in Kiev (2).jpg",
+   "w": 4320,
+   "h": 3240,
+   "q": "Dnieper Kyiv aerial"
+  },
+  {
+   "file": "images/dnipro_kyiv/2.jpg",
+   "title": "File:The Dnieper River near Kyiv. Ukraine.jpg",
+   "w": 16226,
+   "h": 4118,
+   "q": "Kyiv Dnipro river panorama"
+  },
+  {
+   "file": "images/dnipro_kyiv/3.jpg",
+   "title": "File:Monument to the Motherland, Dnipro River and Kyiv Sunset.jpg",
+   "w": 960,
+   "h": 1280,
+   "q": "Kyiv Dnipro river panorama"
+  }
  ]
 }

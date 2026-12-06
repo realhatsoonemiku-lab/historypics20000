@@ -2003,5 +2003,35 @@
    "h": 1536,
    "q": "Ukrainian independence referendum 1991"
   }
+ ],
+ "kuchma": [
+  {
+   "file": "images/kuchma/0.jpg",
+   "title": "File:Leonid Kuchma in 1995.jpg",
+   "w": 398,
+   "h": 532,
+   "q": "Leonid Kuchma portrait"
+  },
+  {
+   "file": "images/kuchma/1.jpg",
+   "title": "File:Kuchma 1999.jpg",
+   "w": 817,
+   "h": 1089,
+   "q": "Leonid Kuchma portrait"
+  },
+  {
+   "file": "images/kuchma/2.jpg",
+   "title": "File:Leonid Kuchma.jpg",
+   "w": 523,
+   "h": 720,
+   "q": "Leonid Kuchma"
+  },
+  {
+   "file": "images/kuchma/3.jpg",
+   "title": "File:Leonid Kuchma and Leonid Kadenyuk (1997).jpg",
+   "w": 1440,
+   "h": 810,
+   "q": "Leonid Kuchma"
+  }
  ]
 }

@@ -1336,5 +1336,35 @@
    "h": 834,
    "q": "Kherson November 2022 celebration"
   }
+ ],
+ "pechersk_lavra": [
+  {
+   "file": "images/pechersk_lavra/0.jpg",
+   "title": "File:\u041a\u0438\u0454\u0432\u043e-\u041f\u0435\u0447\u0435\u0440\u0441\u044c\u043a\u0430 \u041b\u0430\u0432\u0440\u0430 \u0432 \u0440\u0430\u043d\u043a\u043e\u0432\u043e\u043c\u0443 \u0442\u0443\u043c\u0430\u043d\u0456.jpg",
+   "w": 2603,
+   "h": 1735,
+   "q": "Kyiv Pechersk Lavra"
+  },
+  {
+   "file": "images/pechersk_lavra/1.jpg",
+   "title": "File:2018 - \u041a\u043e\u043c\u043f\u043b\u0435\u043a\u0441 \u041a\u0438\u0454\u0432\u043e-\u041f\u0435\u0447\u0435\u0440\u0441\u044c\u043a\u043e\u0457 \u043b\u0430\u0432\u0440\u0438.jpg",
+   "w": 4415,
+   "h": 3000,
+   "q": "Kyiv Pechersk Lavra"
+  },
+  {
+   "file": "images/pechersk_lavra/2.jpg",
+   "title": "File:Dormition and Refectory Churches Lavra.jpg",
+   "w": 6145,
+   "h": 3237,
+   "q": "Kiev Pechersk Lavra panorama"
+  },
+  {
+   "file": "images/pechersk_lavra/3.jpg",
+   "title": "File:Refectory Church - Pechersk Lavra (8601847096).jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Kiev Pechersk Lavra panorama"
+  }
  ]
 }

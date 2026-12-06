@@ -2156,5 +2156,21 @@
    "q": "Zaporizhzhia Nuclear Power Plant"
   }
  ],
- "kyiv_ruins_1240": []
+ "kyiv_ruins_1240": [],
+ "putin_2021": [
+  {
+   "file": "images/putin_2021/0.jpg",
+   "title": "File:Vladimir Putin (2021-02-27).jpg",
+   "w": 845,
+   "h": 1160,
+   "q": "Vladimir Putin 2021"
+  },
+  {
+   "file": "images/putin_2021/1.jpg",
+   "title": "File:Vladimir Putin 17-11-2021 (cropped).jpg",
+   "w": 1274,
+   "h": 1732,
+   "q": "Vladimir Putin 2021"
+  }
+ ]
 }

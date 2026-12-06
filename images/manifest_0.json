@@ -1931,5 +1931,49 @@
    "h": 2485,
    "q": "Kyiv 1890s photograph"
   }
+ ],
+ "hrushevsky_p": [
+  {
+   "file": "images/hrushevsky_p/0.jpg",
+   "title": "File:Mykhailo Hrushevskyi sculpture Korvach 2003.jpg",
+   "w": 1952,
+   "h": 3500,
+   "q": "Mykhailo Hrushevsky portrait"
+  },
+  {
+   "file": "images/hrushevsky_p/1.jpg",
+   "title": "File:\u041f\u043e\u0440\u0442\u0440\u0435\u0442 \u041c\u0438\u0445\u0430\u0439\u043b\u0430 \u0413\u0440\u0443\u0448\u0435\u0432\u0441\u044c\u043a\u043e\u0433\u043e (\u0422\u0440\u0443\u0448).jpg",
+   "w": 700,
+   "h": 956,
+   "q": "Mykhailo Hrushevsky portrait"
+  },
+  {
+   "file": "images/hrushevsky_p/2.jpg",
+   "title": "File:Monument to Mykhailo Hrushevsky, sheltered from Russian shelling. Kyiv, 2023.jpg",
+   "w": 5495,
+   "h": 3289,
+   "q": "Mykhailo Hrushevsky photograph"
+  },
+  {
+   "file": "images/hrushevsky_p/3.jpg",
+   "title": "File:Plaque on the monument to Mykhailo Hrushevsky - engl.jpg",
+   "w": 1098,
+   "h": 1464,
+   "q": "Mykhailo Hrushevsky photograph"
+  },
+  {
+   "file": "images/hrushevsky_p/4.jpg",
+   "title": "File:Hrushevskyi Mykhailo XX.jpg",
+   "w": 640,
+   "h": 1003,
+   "q": "Hrushevsky 1917"
+  },
+  {
+   "file": "images/hrushevsky_p/5.jpg",
+   "title": "File:Mykhailo Hrushevskyi Street, Zbarazh.jpg",
+   "w": 3726,
+   "h": 2508,
+   "q": "Hrushevsky 1917"
+  }
  ]
 }

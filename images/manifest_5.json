@@ -1949,5 +1949,35 @@
    "h": 334,
    "q": "Boris Yeltsin Leonid Kuchma"
   }
+ ],
+ "zelensky_2025": [
+  {
+   "file": "images/zelensky_2025/0.jpg",
+   "title": "File:President Trump and Ukrainian President Zelenskyy Clash During Meeting in Oval Office, Feb. 28, 2025.jpg",
+   "w": 1920,
+   "h": 1080,
+   "q": "Zelensky 2025"
+  },
+  {
+   "file": "images/zelensky_2025/1.jpg",
+   "title": "File:Zelensky 2025.jpg",
+   "w": 1042,
+   "h": 695,
+   "q": "Zelensky 2025"
+  },
+  {
+   "file": "images/zelensky_2025/2.jpg",
+   "title": "File:New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+   "w": 921,
+   "h": 1256,
+   "q": "Volodymyr Zelensky 2025 portrait"
+  },
+  {
+   "file": "images/zelensky_2025/3.jpg",
+   "title": "File:Volodymyr Zelensky, 31 March 2019.jpg",
+   "w": 792,
+   "h": 1056,
+   "q": "Volodymyr Zelensky 2025 portrait"
+  }
  ]
 }

@@ -1728,5 +1728,21 @@
    "h": 2576,
    "q": "Friendship of Nations arch Kyiv"
   }
+ ],
+ "kherson_2022": [
+  {
+   "file": "images/kherson_2022/0.jpg",
+   "title": "File:Liberation of Kherson (November 11, 2022).png",
+   "w": 910,
+   "h": 1029,
+   "q": "Liberation of Kherson November 2022"
+  },
+  {
+   "file": "images/kherson_2022/1.jpg",
+   "title": "File:Monument to Ushakov in Kherson after the liberation of the city.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Liberation of Kherson November 2022"
+  }
  ]
 }

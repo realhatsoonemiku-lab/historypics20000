@@ -2241,5 +2241,35 @@
    "q": "Yanukovych Medvedev Kharkiv April 2010"
   }
  ],
- "upper_lars_2022": []
+ "upper_lars_2022": [],
+ "kerch_bridge": [
+  {
+   "file": "images/kerch_bridge/0.jpg",
+   "title": "File:Kerch. Crimean Bridge P5020707 2350.jpg",
+   "w": 3525,
+   "h": 2350,
+   "q": "Crimean Bridge Kerch"
+  },
+  {
+   "file": "images/kerch_bridge/1.jpg",
+   "title": "File:Kerch. Crimean Bridge P5030811 2350.jpg",
+   "w": 3525,
+   "h": 2350,
+   "q": "Crimean Bridge Kerch"
+  },
+  {
+   "file": "images/kerch_bridge/2.jpg",
+   "title": "File:Opening of the Crimean bridge (2018-05-15) 16.jpg",
+   "w": 1880,
+   "h": 1160,
+   "q": "Crimean bridge 2018"
+  },
+  {
+   "file": "images/kerch_bridge/3.jpg",
+   "title": "File:Crimean Bridge 1.jpg",
+   "w": 1920,
+   "h": 1080,
+   "q": "Crimean bridge 2018"
+  }
+ ]
 }

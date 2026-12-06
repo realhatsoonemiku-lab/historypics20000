@@ -1805,5 +1805,28 @@
    "h": 308,
    "q": "Vasyl Stus portrait"
   }
+ ],
+ "kravchuk": [
+  {
+   "file": "images/kravchuk/0.jpg",
+   "title": "File:Leonid Kravchuk (1).jpg",
+   "w": 308,
+   "h": 411,
+   "q": "Leonid Kravchuk 1991"
+  },
+  {
+   "file": "images/kravchuk/1.jpg",
+   "title": "File:RIAN archive 52076 Leonid Kravchuk, Stanislav Shushkevich and Boris Yeltsin.jpg",
+   "w": 1566,
+   "h": 1000,
+   "q": "Leonid Kravchuk 1991"
+  },
+  {
+   "file": "images/kravchuk/2.jpg",
+   "title": "File:Leonid Kravchuk (1) (cropped).jpg",
+   "w": 143,
+   "h": 191,
+   "q": "Leonid Kravchuk portrait"
+  }
  ]
 }

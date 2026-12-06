@@ -1745,5 +1745,21 @@
    "h": 751,
    "q": "Derzhprom 1930s"
   }
+ ],
+ "upa": [
+  {
+   "file": "images/upa/0.jpg",
+   "title": "File:\u0412\u043e\u0457\u043d \u0423\u041f\u0410 - Soldier of the Ukrainian Insurgent Army (UPA).jpg",
+   "w": 3354,
+   "h": 5585,
+   "q": "Ukrainian Insurgent Army soldiers"
+  },
+  {
+   "file": "images/upa/1.jpg",
+   "title": "File:The Monument to the soldiers of Ukrainian Insurgent Army (UPA) Kharkiv, Ukraine.jpg",
+   "w": 1704,
+   "h": 2272,
+   "q": "Ukrainian Insurgent Army soldiers"
+  }
  ]
 }

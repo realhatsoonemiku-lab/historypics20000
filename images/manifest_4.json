@@ -1851,5 +1851,28 @@
    "h": 1160,
    "q": "Witkoff Kremlin meeting"
   }
+ ],
+ "z_symbol": [
+  {
+   "file": "images/z_symbol/0.jpg",
+   "title": "File:Z symbol on a billboard.jpg",
+   "w": 1920,
+   "h": 2560,
+   "q": "Z symbol Russia 2022 propaganda"
+  },
+  {
+   "file": "images/z_symbol/1.jpg",
+   "title": "File:Z symbol on Victory sq, Ryazan.jpg",
+   "w": 4160,
+   "h": 3120,
+   "q": "Z symbol Russia 2022 propaganda"
+  },
+  {
+   "file": "images/z_symbol/2.jpg",
+   "title": "File:\u0417\u0430\u043a\u0440\u0430\u0448\u0435\u043d\u043d\u0430\u044f \u0431\u0443\u043a\u0432\u0430 Z.png",
+   "w": 3750,
+   "h": 2500,
+   "q": "Z letter Russia invasion support 2022"
+  }
  ]
 }

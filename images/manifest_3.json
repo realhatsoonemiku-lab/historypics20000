@@ -1685,5 +1685,35 @@
    "h": 877,
    "q": "Lemberg 1914 Russian occupation"
   }
+ ],
+ "kruty": [
+  {
+   "file": "images/kruty/0.jpg",
+   "title": "File:Fighting around Kruty.jpg",
+   "w": 996,
+   "h": 810,
+   "q": "Battle of Kruty"
+  },
+  {
+   "file": "images/kruty/1.jpg",
+   "title": "File:Funeral of student soldiers died at Battle of Kruty, Kyiv, 19 March 1918, 03.jpg",
+   "w": 1024,
+   "h": 774,
+   "q": "Battle of Kruty"
+  },
+  {
+   "file": "images/kruty/2.jpg",
+   "title": "File:Kruty-29-01-2011.jpg",
+   "w": 2061,
+   "h": 1403,
+   "q": "Kruty memorial"
+  },
+  {
+   "file": "images/kruty/3.jpg",
+   "title": "File:Kruty Heroes Memorial in 2010.JPG",
+   "w": 1600,
+   "h": 1200,
+   "q": "Kruty memorial"
+  }
  ]
 }

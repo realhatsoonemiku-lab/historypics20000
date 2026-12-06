@@ -1595,5 +1595,21 @@
    "h": 802,
    "q": "Bucha April 2022"
   }
+ ],
+ "hypatian_codex": [
+  {
+   "file": "images/hypatian_codex/0.jpg",
+   "title": "File:Hypatian Codex 03.jpg",
+   "w": 1351,
+   "h": 2030,
+   "q": "Hypatian Codex"
+  },
+  {
+   "file": "images/hypatian_codex/1.jpg",
+   "title": "File:Hypatian Codex edition 1871.jpg",
+   "w": 571,
+   "h": 800,
+   "q": "Hypatian Codex"
+  }
  ]
 }

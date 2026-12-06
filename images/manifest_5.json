@@ -1868,5 +1868,28 @@
    "h": 1667,
    "q": "Russian military cemetery 2023 Ukraine war graves"
   }
+ ],
+ "donetsk_2014": [
+  {
+   "file": "images/donetsk_2014/0.jpg",
+   "title": "File:2014-03-08. \u041c\u0438\u0442\u0438\u043d\u0433 \u0432 \u0414\u043e\u043d\u0435\u0446\u043a\u0435 006.jpg",
+   "w": 4928,
+   "h": 3264,
+   "q": "Donetsk 2014 rally"
+  },
+  {
+   "file": "images/donetsk_2014/1.jpg",
+   "title": "File:A rally in support of Novorossiya in Moscow on June 11, 2014 (15).jpg",
+   "w": 1280,
+   "h": 960,
+   "q": "Donetsk 2014 rally"
+  },
+  {
+   "file": "images/donetsk_2014/2.jpg",
+   "title": "File:A rally in support of Novorossiya in Moscow on June 11, 2014 (19).jpg",
+   "w": 1280,
+   "h": 720,
+   "q": "Donetsk People's Republic 2014 rally"
+  }
  ]
 }

@@ -1689,5 +1689,21 @@
    "h": 4000,
    "q": "Khortytsia island"
   }
+ ],
+ "union_of_brest": [
+  {
+   "file": "images/union_of_brest/0.jpg",
+   "title": "File:Ukrainian Greek Catholic Church in XVI st.png",
+   "w": 1035,
+   "h": 775,
+   "q": "Union of Brest 1596"
+  },
+  {
+   "file": "images/union_of_brest/1.jpg",
+   "title": "File:Kirill (Terleckyy).jpg",
+   "w": 378,
+   "h": 499,
+   "q": "Union of Brest 1596"
+  }
  ]
 }

@@ -1488,5 +1488,21 @@
    "h": 3611,
    "q": "Baturyn citadel"
   }
+ ],
+ "odesa_catherine": [
+  {
+   "file": "images/odesa_catherine/0.jpg",
+   "title": "File:Opening of the monument to Catherine the Great in Odessa.jpg",
+   "w": 3070,
+   "h": 2366,
+   "q": "Monument to the Founders of Odesa Catherine"
+  },
+  {
+   "file": "images/odesa_catherine/1.jpg",
+   "title": "File:Founders of Odessa monument in 1917.JPG",
+   "w": 1110,
+   "h": 1600,
+   "q": "Monument to the Founders of Odesa Catherine"
+  }
  ]
 }

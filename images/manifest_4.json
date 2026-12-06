@@ -1419,5 +1419,35 @@
    "h": 1280,
    "q": "Kyiv Dnipro river panorama"
   }
+ ],
+ "sahaidachny": [
+  {
+   "file": "images/sahaidachny/0.jpg",
+   "title": "File:Monument to Petro Konashevych Sahaidachny (Khotyn) 01.jpg",
+   "w": 5184,
+   "h": 3456,
+   "q": "Petro Konashevych-Sahaidachny"
+  },
+  {
+   "file": "images/sahaidachny/1.jpg",
+   "title": "File:Monument to Petro Konashevych Sahaidachny (Khotyn) 02.jpg",
+   "w": 3004,
+   "h": 1948,
+   "q": "Petro Konashevych-Sahaidachny"
+  },
+  {
+   "file": "images/sahaidachny/2.jpg",
+   "title": "File:Petro Konashevych-Sahaidachny (Portrait, mid 19th century, Havrylo Vasko)-with frame.jpg",
+   "w": 960,
+   "h": 1310,
+   "q": "Sahaidachny portrait"
+  },
+  {
+   "file": "images/sahaidachny/3.jpg",
+   "title": "File:Petro Konashevych-Sahaidachny (Portrait, mid 19th century, Havrylo Vasko).jpg",
+   "w": 2500,
+   "h": 3626,
+   "q": "Sahaidachny portrait"
+  }
  ]
 }

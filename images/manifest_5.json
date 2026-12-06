@@ -1746,5 +1746,35 @@
    "h": 2000,
    "q": "Human chain Lviv Kyiv 1990"
   }
+ ],
+ "maidan_2014_fire": [
+  {
+   "file": "images/maidan_2014_fire/0.jpg",
+   "title": "File:Winter is on fire. Euromaidan 02.jpg",
+   "w": 3888,
+   "h": 2592,
+   "q": "Euromaidan February 2014 fire barricades"
+  },
+  {
+   "file": "images/maidan_2014_fire/1.jpg",
+   "title": "File:Barricades on fire during clashes in Kyiv, Ukraine. Events of February 18, 2014.jpg",
+   "w": 1200,
+   "h": 801,
+   "q": "Euromaidan February 2014 fire barricades"
+  },
+  {
+   "file": "images/maidan_2014_fire/2.jpg",
+   "title": "File:Maidan 2.jpg",
+   "w": 3920,
+   "h": 2204,
+   "q": "Maidan Nezalezhnosti February 2014"
+  },
+  {
+   "file": "images/maidan_2014_fire/3.jpg",
+   "title": "File:\u041b\u044c\u0432\u0456\u0432\u0441\u044c\u043a\u0430 \u0431\u0440\u0430\u043c\u0430.jpg",
+   "w": 720,
+   "h": 537,
+   "q": "Maidan Nezalezhnosti February 2014"
+  }
  ]
 }

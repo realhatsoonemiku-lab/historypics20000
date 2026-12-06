@@ -1489,5 +1489,21 @@
    "h": 2734,
    "q": "Golden Gate of Kyiv"
   }
+ ],
+ "khotyn": [
+  {
+   "file": "images/khotyn/0.jpg",
+   "title": "File:Khotyn Fortress RB.jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Khotyn Fortress"
+  },
+  {
+   "file": "images/khotyn/1.jpg",
+   "title": "File:73-250-0001 Khotyn Fortress RB 24.jpg",
+   "w": 4048,
+   "h": 2910,
+   "q": "Khotyn Fortress"
+  }
  ]
 }

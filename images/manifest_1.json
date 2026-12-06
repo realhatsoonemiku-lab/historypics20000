@@ -2033,5 +2033,35 @@
    "h": 810,
    "q": "Leonid Kuchma"
   }
+ ],
+ "zelensky_2019": [
+  {
+   "file": "images/zelensky_2019/0.jpg",
+   "title": "File:Volodymyr Zelensky 2019 presidential inauguration 23.jpg",
+   "w": 1059,
+   "h": 794,
+   "q": "Volodymyr Zelensky 2019 inauguration"
+  },
+  {
+   "file": "images/zelensky_2019/1.jpg",
+   "title": "File:Volodymyr Zelensky 2019 presidential inauguration 01.jpg",
+   "w": 1334,
+   "h": 890,
+   "q": "Volodymyr Zelensky 2019 inauguration"
+  },
+  {
+   "file": "images/zelensky_2019/2.jpg",
+   "title": "File:Volodymyr Zelensky 2019 presidential inauguration 15.jpg",
+   "w": 3693,
+   "h": 2812,
+   "q": "Zelensky inauguration 2019"
+  },
+  {
+   "file": "images/zelensky_2019/3.jpg",
+   "title": "File:Volodymyr Zelensky 2019 presidential inauguration 20.jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "Zelensky inauguration 2019"
+  }
  ]
 }

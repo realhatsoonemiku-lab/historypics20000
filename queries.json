@@ -1,4 +1,19 @@
 {
-"navalny": ["Alexei Navalny 2017", "Alexei Navalny portrait", "Navalny"],
-"bucha": ["Bucha 2022 Yablunska street", "Bucha destroyed tanks Vokzalna street", "Bucha April 2022"]
+"kyi_monument": ["Monument to the founders of Kyiv", "Kyi Shchek Khoryv Lybid monument"],
+"hypatian_codex": ["Hypatian Codex", "Hypatian Chronicle manuscript"],
+"golden_gate_kyiv": ["Golden Gate Kyiv", "Golden Gate of Kyiv"],
+"anna_yaroslavna": ["Anne of Kiev", "Anna Yaroslavna Queen of France", "Anne of Kiev Senlis statue"],
+"pechersk_lavra": ["Kyiv Pechersk Lavra", "Kiev Pechersk Lavra panorama"],
+"danylo_halytsky": ["Danylo of Halych coronation", "Daniel of Galicia monument Lviv", "Coronation of Danylo Halytskyi"],
+"lviv_old": ["Lviv old town panorama", "Lviv Rynok Square"],
+"kamianets": ["Kamianets-Podilskyi Castle", "Kamianets-Podilskyi fortress"],
+"khotyn": ["Khotyn Fortress", "Khotyn castle"],
+"blue_waters": ["Battle of Blue Waters 1362", "Algirdas"],
+"union_of_lublin": ["Union of Lublin Matejko", "Unia lubelska Matejko"],
+"tatar_raid": ["Crimean Tatar raid slaves", "Crimean Khanate cavalry", "Tatar raid Ukraine engraving"],
+"ostrogski": ["Konstanty Ostrogski", "Battle of Orsha painting 1514"],
+"tomos_2019": ["Tomos of autocephaly Orthodox Church of Ukraine 2019", "Epiphanius Tomos Kyiv St Sophia 2019"],
+"kyiv_strike": ["Kyiv missile strike damage 2024", "Kyiv residential building missile strike", "Okhmatdyt hospital strike"],
+"desyatynna": ["Church of the Tithes", "Church of the Tithes foundation Kyiv"],
+"dnipro_kyiv": ["Dnieper Kyiv aerial", "Kyiv Dnipro river panorama"]
 }

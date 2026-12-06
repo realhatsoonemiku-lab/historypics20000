@@ -1,24 +1,44 @@
 {
  "commons": {
-  "rach_vespers": [
-   "Rachmaninoff Vespers",
-   "All-Night Vigil Rachmaninoff Nunc dimittis"
+  "shchedryk": [
+   "Shchedryk Leontovych",
+   "Shchedryk"
   ],
-  "tchaik_serenade": [
-   "Tchaikovsky Serenade for Strings",
-   "Tchaikovsky Serenade Elegy"
+  "prayer_ukraine": [
+   "Prayer for Ukraine Lysenko",
+   "Molytva za Ukrainu"
   ],
-  "rach_symph2": [
-   "Rachmaninoff Symphony No. 2",
-   "Rachmaninov symphony 2 adagio"
+  "taras_bulba": [
+   "Lysenko Taras Bulba overture",
+   "Taras Bulba opera Lysenko"
   ],
-  "tchaik_symph4": [
-   "Tchaikovsky Symphony No. 4",
-   "Tchaikovsky symphony 4 finale"
+  "bortniansky": [
+   "Bortniansky choral concerto",
+   "Dmitry Bortniansky"
   ],
-  "romeo_juliet": [
-   "Tchaikovsky Romeo and Juliet overture"
+  "bandura": [
+   "Bandura music",
+   "Kobzar bandura duma"
+  ],
+  "ukraine_anthem": [
+   "State Anthem of Ukraine instrumental",
+   "Shche ne vmerla Ukrainy"
+  ],
+  "lysenko": [
+   "Mykola Lysenko piano",
+   "Lysenko"
   ]
  },
- "incompetech": []
+ "incompetech": [
+  "Ancient Rite",
+  "Lord of the Land",
+  "Teller of the Tales",
+  "Kingdom of Heaven",
+  "Prelude No. 9",
+  "Dark Times",
+  "Rites",
+  "Folk Round",
+  "Celtic Impulse",
+  "Heroic Age"
+ ]
 }

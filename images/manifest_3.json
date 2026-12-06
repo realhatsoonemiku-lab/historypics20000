@@ -1653,5 +1653,21 @@
    "h": 5760,
    "q": "Valuev Circular"
   }
+ ],
+ "yuzovka": [
+  {
+   "file": "images/yuzovka/0.jpg",
+   "title": "File:1888. Blast furnace plant, Hughesovka.jpg",
+   "w": 800,
+   "h": 551,
+   "q": "Hughesovka steel works"
+  },
+  {
+   "file": "images/yuzovka/1.jpg",
+   "title": "File:1911. No. 4 blast furnace, Hughesovka.jpg",
+   "w": 599,
+   "h": 800,
+   "q": "Hughesovka steel works"
+  }
  ]
 }

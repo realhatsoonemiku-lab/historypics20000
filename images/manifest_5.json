@@ -1714,5 +1714,28 @@
    "h": 720,
    "q": "Gareth Jones journalist"
   }
+ ],
+ "ostarbeiter": [
+  {
+   "file": "images/ostarbeiter/0.jpg",
+   "title": "File:1943 Posowen Tonija in Berlin, Ostarbeiter-Lager.png",
+   "w": 342,
+   "h": 478,
+   "q": "Ostarbeiter Ukraine"
+  },
+  {
+   "file": "images/ostarbeiter/1.jpg",
+   "title": "File:National Ostarbeiter signs.jpg",
+   "w": 658,
+   "h": 286,
+   "q": "Ostarbeiter Ukraine"
+  },
+  {
+   "file": "images/ostarbeiter/2.jpg",
+   "title": "File:Aufn\u00e4her.jpg",
+   "w": 3004,
+   "h": 1892,
+   "q": "Ostarbeiter badge OST"
+  }
  ]
 }

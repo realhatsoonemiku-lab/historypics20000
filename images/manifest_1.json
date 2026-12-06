@@ -1920,5 +1920,35 @@
    "h": 1655,
    "q": "Kiev 1919"
   }
+ ],
+ "bandera": [
+  {
+   "file": "images/bandera/0.jpg",
+   "title": "File:Stepan Bandera 2-color.jpg",
+   "w": 588,
+   "h": 800,
+   "q": "Stepan Bandera portrait"
+  },
+  {
+   "file": "images/bandera/1.jpg",
+   "title": "File:Stepan Bandera 2-colour (cropped).jpg",
+   "w": 581,
+   "h": 581,
+   "q": "Stepan Bandera portrait"
+  },
+  {
+   "file": "images/bandera/2.jpg",
+   "title": "File:Stepan Bandera 1.jpg",
+   "w": 870,
+   "h": 1280,
+   "q": "Stepan Bandera photograph"
+  },
+  {
+   "file": "images/bandera/3.jpg",
+   "title": "File:Stepan Bandera 2.jpg",
+   "w": 275,
+   "h": 373,
+   "q": "Stepan Bandera photograph"
+  }
  ]
 }

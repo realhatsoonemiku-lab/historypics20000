@@ -1862,5 +1862,35 @@
    "h": 2001,
    "q": "Ukraine Russia prisoner exchange"
   }
+ ],
+ "victory_parade": [
+  {
+   "file": "images/victory_parade/0.jpg",
+   "title": "File:Victory Day parade on Red Square (2490-25).jpg",
+   "w": 1100,
+   "h": 678,
+   "q": "Victory Day parade Moscow Red Square 2015"
+  },
+  {
+   "file": "images/victory_parade/1.jpg",
+   "title": "File:Victory Day parade on Red Square (2490-11).jpg",
+   "w": 1100,
+   "h": 678,
+   "q": "Victory Day parade Moscow Red Square 2015"
+  },
+  {
+   "file": "images/victory_parade/2.jpg",
+   "title": "File:Victory Day Parade 2008-14.jpg",
+   "w": 500,
+   "h": 334,
+   "q": "Moscow Victory Day Parade tanks Red Square"
+  },
+  {
+   "file": "images/victory_parade/3.jpg",
+   "title": "File:Military parade on Red Square 2017-05-09 040.jpg",
+   "w": 1880,
+   "h": 1160,
+   "q": "Moscow Victory Day Parade tanks Red Square"
+  }
  ]
 }

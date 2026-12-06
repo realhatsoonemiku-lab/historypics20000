@@ -1517,5 +1517,28 @@
    "q": "Tchaikovsky Symphony 5 E minor"
   }
  ],
- "moscow_dawn": []
+ "moscow_dawn": [],
+ "firebird": [
+  {
+   "file": "music/firebird_0.ogg",
+   "title": "File:Infernal Dance from The Firebird by Stravinsky.ogg",
+   "size": 3511203,
+   "length": 255.84,
+   "q": "The Firebird suite Stravinsky"
+  },
+  {
+   "file": "music/firebird_1.opus",
+   "title": "File:Pontiac Firebird - engine and exhaust sound (YouTube nj7bWj-io88).opus",
+   "size": 527955,
+   "length": 51.501,
+   "q": "The Firebird suite Stravinsky"
+  },
+  {
+   "file": "music/firebird_2.ogg",
+   "title": "File:Oiseau de feu-stravinski.ogg",
+   "size": 1523064,
+   "length": 29.79097505668934,
+   "q": "The Firebird suite Stravinsky"
+  }
+ ]
 }

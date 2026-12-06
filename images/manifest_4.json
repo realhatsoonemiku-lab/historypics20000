@@ -1728,5 +1728,35 @@
   }
  ],
  "treaty_1997": [],
- "leninopad": []
+ "leninopad": [],
+ "moscow_kremlin_today": [
+  {
+   "file": "images/moscow_kremlin_today/0.jpg",
+   "title": "File:Russia-2007-Moscow-Kremlin Senate at night.jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Moscow Kremlin Red Square night"
+  },
+  {
+   "file": "images/moscow_kremlin_today/1.jpg",
+   "title": "File:Red Square at night in 2015.JPG",
+   "w": 5472,
+   "h": 3648,
+   "q": "Moscow Kremlin Red Square night"
+  },
+  {
+   "file": "images/moscow_kremlin_today/2.jpg",
+   "title": "File:Northern door of the Assumption Cathedral in Moscow Kremlin, Moscow July 2011-3d.jpg",
+   "w": 6514,
+   "h": 6148,
+   "q": "Moscow Kremlin panorama"
+  },
+  {
+   "file": "images/moscow_kremlin_today/3.jpg",
+   "title": "File:View to Moscow river from Bolshoy Moskvoretsky Bridge.jpg",
+   "w": 7400,
+   "h": 2500,
+   "q": "Moscow Kremlin panorama"
+  }
+ ]
 }

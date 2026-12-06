@@ -1449,5 +1449,28 @@
    "h": 3626,
    "q": "Sahaidachny portrait"
   }
+ ],
+ "korsun": [
+  {
+   "file": "images/korsun/0.jpg",
+   "title": "File:Jency polscy po Korsuniu.jpg",
+   "w": 309,
+   "h": 348,
+   "q": "Battle of Korsun 1648 painting"
+  },
+  {
+   "file": "images/korsun/1.jpg",
+   "title": "File:Death of Stefan Potocki at the Battle of Zhovti Vody 1648.PNG",
+   "w": 595,
+   "h": 366,
+   "q": "Battle of Zhovti Vody painting"
+  },
+  {
+   "file": "images/korsun/2.jpg",
+   "title": "File:Zhovty vody.jpg",
+   "w": 477,
+   "h": 300,
+   "q": "Battle of Zhovti Vody painting"
+  }
  ]
 }

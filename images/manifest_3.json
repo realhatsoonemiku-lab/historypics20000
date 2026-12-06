@@ -1669,5 +1669,21 @@
    "h": 800,
    "q": "Hughesovka steel works"
   }
+ ],
+ "lviv_1914": [
+  {
+   "file": "images/lviv_1914/0.jpg",
+   "title": "File:The Russian occupation of Lemberg -03.jpg",
+   "w": 940,
+   "h": 616,
+   "q": "Lemberg 1914 Russian occupation"
+  },
+  {
+   "file": "images/lviv_1914/1.jpg",
+   "title": "File:The Russian occupation of Lemberg -04.jpg",
+   "w": 1300,
+   "h": 877,
+   "q": "Lemberg 1914 Russian occupation"
+  }
  ]
 }

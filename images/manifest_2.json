@@ -1874,5 +1874,28 @@
    "h": 1080,
    "q": "Ukrainian army drone operator"
   }
+ ],
+ "gogol": [
+  {
+   "file": "images/gogol/0.jpg",
+   "title": "File:N.Gogol by F.Moller (1840, Tretyakov gallery).jpg",
+   "w": 1624,
+   "h": 2048,
+   "q": "Nikolai Gogol portrait Moller"
+  },
+  {
+   "file": "images/gogol/1.jpg",
+   "title": "File:Statue of Nikolai Gogol in Yoshkar-Ola.jpg",
+   "w": 2740,
+   "h": 3968,
+   "q": "Nikolai Gogol portrait Moller"
+  },
+  {
+   "file": "images/gogol/2.jpg",
+   "title": "File:Nikolai Gogol LOC original.jpg",
+   "w": 3049,
+   "h": 5120,
+   "q": "Nikolai Gogol portrait"
+  }
  ]
 }

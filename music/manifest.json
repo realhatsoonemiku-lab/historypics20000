@@ -1231,5 +1231,19 @@
    "length": 191.7422902494331,
    "q": "Lysenko"
   }
+ ],
+ "km_crusade__heavy_industry": [
+  {
+   "file": "music/km_crusade__heavy_industry.mp3",
+   "title": "Crusade - Heavy Industry",
+   "size": 22302219
+  }
+ ],
+ "km_sovereign": [
+  {
+   "file": "music/km_sovereign.mp3",
+   "title": "Sovereign",
+   "size": 15020455
+  }
  ]
 }

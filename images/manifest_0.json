@@ -2006,5 +2006,21 @@
    "q": "Babyn Yar memorial Kyiv"
   }
  ],
- "act_zluky": []
+ "act_zluky": [],
+ "holodomor_candle": [
+  {
+   "file": "images/holodomor_candle/0.jpg",
+   "title": "File:Gloria Victis Memorial \u2013 Holodomor Memorial Stone.jpg",
+   "w": 1436,
+   "h": 1077,
+   "q": "Holodomor memorial candle"
+  },
+  {
+   "file": "images/holodomor_candle/1.jpg",
+   "title": "File:Holodomor victims Memorial.jpg",
+   "w": 6016,
+   "h": 4000,
+   "q": "Holodomor memorial candle"
+  }
+ ]
 }

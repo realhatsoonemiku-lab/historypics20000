@@ -1781,5 +1781,21 @@
    "h": 4635,
    "q": "Patriarch Kirill"
   }
+ ],
+ "scuttled_ships": [
+  {
+   "file": "images/scuttled_ships/0.jpg",
+   "title": "File:\u041f\u0430\u043c\u044f\u0442\u043d\u0438\u043a \u0437\u0430\u0442\u043e\u043f\u043b\u0435\u043d\u043d\u044b\u043c \u043a\u043e\u0440\u0430\u0431\u043b\u044f\u043c-Monument to the Scuttled Ships - panoramio.jpg",
+   "w": 2448,
+   "h": 3264,
+   "q": "Monument to the Scuttled Ships Sevastopol"
+  },
+  {
+   "file": "images/scuttled_ships/1.jpg",
+   "title": "File:Scuttled ships.jpg",
+   "w": 841,
+   "h": 1425,
+   "q": "Monument to the Scuttled Ships Sevastopol"
+  }
  ]
 }

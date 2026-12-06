@@ -2218,5 +2218,35 @@
    "h": 598,
    "q": "Denikin 1919"
   }
+ ],
+ "kharkiv_accords": [
+  {
+   "file": "images/kharkiv_accords/0.jpg",
+   "title": "File:Medvedev and Yanukovych in Gorki-9 April 2010 04.jpg",
+   "w": 492,
+   "h": 735,
+   "q": "Medvedev Yanukovych 2010"
+  },
+  {
+   "file": "images/kharkiv_accords/1.jpg",
+   "title": "File:Medvedev and Yanukovych in Gorki-9 April 2010 01.jpg",
+   "w": 1100,
+   "h": 678,
+   "q": "Medvedev Yanukovych 2010"
+  },
+  {
+   "file": "images/kharkiv_accords/2.jpg",
+   "title": "File:Dmitry Medvedev in Kharkov - 21 April 2010-2.jpeg",
+   "w": 1100,
+   "h": 678,
+   "q": "Yanukovych Medvedev Kharkiv April 2010"
+  },
+  {
+   "file": "images/kharkiv_accords/3.jpg",
+   "title": "File:Dmitry Medvedev in Kharkov - 21 April 2010-9.jpeg",
+   "w": 1100,
+   "h": 678,
+   "q": "Yanukovych Medvedev Kharkiv April 2010"
+  }
  ]
 }

@@ -1065,5 +1065,49 @@
    "title": "Celtic Impulse",
    "size": 6446732
   }
+ ],
+ "shchedryk": [
+  {
+   "file": "music/shchedryk_0.oga",
+   "title": "File:Shchedryk's \"Carol of the Bells\" (1922).oga",
+   "size": 548709,
+   "length": 76.99761904761905,
+   "q": "Shchedryk Leontovych"
+  },
+  {
+   "file": "music/shchedryk_1.ogg",
+   "title": "File:Shchedryk (Carol of the Bells) - Instrumental.ogg",
+   "size": 4374282,
+   "length": 94.35467120181406,
+   "q": "Shchedryk Leontovych"
+  },
+  {
+   "file": "music/shchedryk_2.mp3",
+   "title": "File:Carol of the Bells, Ukrainian - Concert Band - United States Air Force Heritage of America Band.mp3",
+   "size": 2345541,
+   "length": 144.078625,
+   "q": "Shchedryk Leontovych"
+  },
+  {
+   "file": "music/shchedryk_3.ogg",
+   "title": "File:\u0429\u0435\u0434\u0440\u0438\u043a (\u041a\u0440\u0435\u0447\u043a\u043e, 1969).ogg",
+   "size": 3396890,
+   "length": 83.04,
+   "q": "Shchedryk"
+  },
+  {
+   "file": "music/shchedryk_4.ogg",
+   "title": "File:1930 - Shchedryk.ogg",
+   "size": 825674,
+   "length": 72.95927437641723,
+   "q": "Shchedryk"
+  },
+  {
+   "file": "music/shchedryk_5.flac",
+   "title": "File:\u0429e\u0434\u0440\u0438\u043a (\u0425\u043e\u0440 \u041b\u0435\u043d\u0438\u043d\u0433\u0440\u0430\u0434\u0441\u043a\u043e\u0433\u043e \u0440\u0430\u0434\u0438\u043e \u0438 \u0442\u0435\u043b\u0435\u0432\u0438\u0434\u0435\u043d\u0438\u044f, \u0413\u0440\u0438\u0433\u043e\u0440\u0438\u0439 \u0421\u0430\u043d\u0434\u043b\u0435\u0440).flac",
+   "size": 4792843,
+   "length": 81.17696145124717,
+   "q": "Shchedryk"
+  }
  ]
 }

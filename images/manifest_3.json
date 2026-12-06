@@ -1846,5 +1846,21 @@
    "h": 2160,
    "q": "Russian Black Sea Fleet Sevastopol"
   }
+ ],
+ "prisoner_exchange": [
+  {
+   "file": "images/prisoner_exchange/0.jpg",
+   "title": "File:Ukraine brings 103 soldiers home in latest prisoner exchange with russia. (53995023083).jpg",
+   "w": 3000,
+   "h": 2001,
+   "q": "Ukraine Russia prisoner exchange"
+  },
+  {
+   "file": "images/prisoner_exchange/1.jpg",
+   "title": "File:Ukraine brings 103 soldiers home in latest prisoner exchange with russia. (53993898247).jpg",
+   "w": 3000,
+   "h": 2001,
+   "q": "Ukraine Russia prisoner exchange"
+  }
  ]
 }

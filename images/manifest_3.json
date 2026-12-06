@@ -1823,5 +1823,28 @@
    "h": 4160,
    "q": "Kyiv blackout 2022"
   }
+ ],
+ "sevastopol_fleet": [
+  {
+   "file": "images/sevastopol_fleet/0.jpg",
+   "title": "File:Project 1164 Moskva 2012 G2.jpg",
+   "w": 5100,
+   "h": 3200,
+   "q": "Black Sea Fleet Sevastopol bay warships"
+  },
+  {
+   "file": "images/sevastopol_fleet/1.jpg",
+   "title": "File:Project 1164 Moskva 2012 G6.jpg",
+   "w": 5180,
+   "h": 2700,
+   "q": "Black Sea Fleet Sevastopol bay warships"
+  },
+  {
+   "file": "images/sevastopol_fleet/2.jpg",
+   "title": "File:Navy in Sevastopol bay 2012 G02.jpg",
+   "w": 5000,
+   "h": 2160,
+   "q": "Russian Black Sea Fleet Sevastopol"
+  }
  ]
 }

@@ -1540,5 +1540,28 @@
    "length": 29.79097505668934,
    "q": "The Firebird suite Stravinsky"
   }
+ ],
+ "borodin2": [
+  {
+   "file": "music/borodin2_0.ogg",
+   "title": "File:Brahms, Symphony No. 2 in D Major, Op. 73 - II. Adagio non troppo.ogg",
+   "size": 12073302,
+   "length": 556.272,
+   "q": "Borodin Symphony 2 B minor"
+  },
+  {
+   "file": "music/borodin2_1.ogg",
+   "title": "File:Mahler Symphony no. 2, IV. \"Urlicht\".ogg",
+   "size": 3697912,
+   "length": 298.58497916666664,
+   "q": "Borodin Symphony 2 B minor"
+  },
+  {
+   "file": "music/borodin2_2.ogg",
+   "title": "File:Mahler Symphony no. 2, II. Andante moderato.ogg",
+   "size": 7763165,
+   "length": 622.4409791666667,
+   "q": "Borodin Symphony 2 B minor"
+  }
  ]
 }

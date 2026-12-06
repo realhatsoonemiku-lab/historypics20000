@@ -1585,5 +1585,35 @@
    "h": 400,
    "q": "Potemkin Lampi"
   }
+ ],
+ "franko": [
+  {
+   "file": "images/franko/0.jpg",
+   "title": "File:Ivan Franko 2.jpg",
+   "w": 1355,
+   "h": 1949,
+   "q": "Ivan Franko portrait"
+  },
+  {
+   "file": "images/franko/1.jpg",
+   "title": "File:Ivan franko by trush.jpg",
+   "w": 250,
+   "h": 335,
+   "q": "Ivan Franko portrait"
+  },
+  {
+   "file": "images/franko/2.jpg",
+   "title": "File:Ivan Franko monument, Vienna, October 2025 (4).jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Ivan Franko photograph"
+  },
+  {
+   "file": "images/franko/3.jpg",
+   "title": "File:Ivan Franko monument, Vienna, October 2025 (3).jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Ivan Franko photograph"
+  }
  ]
 }

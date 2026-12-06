@@ -2150,5 +2150,35 @@
    "h": 719,
    "q": "Mariupol drama theatre 2022"
   }
+ ],
+ "hryvnia_mazepa": [
+  {
+   "file": "images/hryvnia_mazepa/0.jpg",
+   "title": "File:10-Hryvnia-2000-front.jpg",
+   "w": 787,
+   "h": 386,
+   "q": "10 hryvnia banknote Mazepa"
+  },
+  {
+   "file": "images/hryvnia_mazepa/1.jpg",
+   "title": "File:10-Hryvnia-2004-front.jpg",
+   "w": 850,
+   "h": 456,
+   "q": "10 hryvnia banknote Mazepa"
+  },
+  {
+   "file": "images/hryvnia_mazepa/2.jpg",
+   "title": "File:10 Ukrainian hryvnia in 2015 Obverse.jpg",
+   "w": 600,
+   "h": 317,
+   "q": "Ukrainian hryvnia banknote 10"
+  },
+  {
+   "file": "images/hryvnia_mazepa/3.jpg",
+   "title": "File:10 Ukrainian hryvnia in 2015 Reverse.jpg",
+   "w": 600,
+   "h": 314,
+   "q": "Ukrainian hryvnia banknote 10"
+  }
  ]
 }

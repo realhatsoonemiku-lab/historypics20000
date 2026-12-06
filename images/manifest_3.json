@@ -2001,5 +2001,28 @@
    "q": "refugees from Donbas 2014"
   }
  ],
- "abu_dhabi_talks": []
+ "abu_dhabi_talks": [],
+ "umerov": [
+  {
+   "file": "images/umerov/0.jpg",
+   "title": "File:Rustem Umerov 2025.jpg",
+   "w": 1042,
+   "h": 695,
+   "q": "Rustem Umerov"
+  },
+  {
+   "file": "images/umerov/1.jpg",
+   "title": "File:Rustem Umerov ANT 3834.jpg",
+   "w": 1867,
+   "h": 2800,
+   "q": "Rustem Umerov"
+  },
+  {
+   "file": "images/umerov/2.jpg",
+   "title": "File:Rustem Umerov 2025 (cropped).jpg",
+   "w": 1009,
+   "h": 1343,
+   "q": "Rustem Umerov 2025"
+  }
+ ]
 }

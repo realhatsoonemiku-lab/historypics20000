@@ -1645,5 +1645,35 @@
    "h": 2393,
    "q": "Ukraine sugar factory 19th century"
   }
+ ],
+ "central_rada": [
+  {
+   "file": "images/central_rada/0.jpg",
+   "title": "File:Destroyed building in Kyiv former UNR Gov Building.jpg",
+   "w": 1165,
+   "h": 809,
+   "q": "Central Rada building Kyiv"
+  },
+  {
+   "file": "images/central_rada/1.jpg",
+   "title": "File:Central Rada.jpg",
+   "w": 265,
+   "h": 267,
+   "q": "Central Rada building Kyiv"
+  },
+  {
+   "file": "images/central_rada/2.jpg",
+   "title": "File:Slavaukr - bigger.jpg",
+   "w": 450,
+   "h": 693,
+   "q": "Ukrainian Central Rada 1917"
+  },
+  {
+   "file": "images/central_rada/3.jpg",
+   "title": "File:Slavaukr.jpg",
+   "w": 443,
+   "h": 120,
+   "q": "Ukrainian Central Rada 1917"
+  }
  ]
 }

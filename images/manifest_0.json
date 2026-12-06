@@ -2180,5 +2180,35 @@
    "h": 314,
    "q": "Ukrainian hryvnia banknote 10"
   }
+ ],
+ "denikin": [
+  {
+   "file": "images/denikin/0.jpg",
+   "title": "File:Anton Denikin portrait (colorized).png",
+   "w": 640,
+   "h": 879,
+   "q": "Anton Denikin portrait"
+  },
+  {
+   "file": "images/denikin/1.jpg",
+   "title": "File:Denikin on eleemosynary dinner, 1919.jpg",
+   "w": 640,
+   "h": 444,
+   "q": "Anton Denikin portrait"
+  },
+  {
+   "file": "images/denikin/2.jpg",
+   "title": "File:Anton Denikin 1919, Taganrog.png",
+   "w": 1000,
+   "h": 652,
+   "q": "Denikin 1919"
+  },
+  {
+   "file": "images/denikin/3.jpg",
+   "title": "File:Denikin and Wrangel in Tsaritsyn, 1919.png",
+   "w": 988,
+   "h": 598,
+   "q": "Denikin 1919"
+  }
  ]
 }

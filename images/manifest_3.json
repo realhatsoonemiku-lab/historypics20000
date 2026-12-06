@@ -2024,5 +2024,35 @@
    "h": 1343,
    "q": "Rustem Umerov 2025"
   }
+ ],
+ "kyiv_defenders_2022": [
+  {
+   "file": "images/kyiv_defenders_2022/0.jpg",
+   "title": "File:Reporter\u2019s Notebook - Thriving Kyiv Becomes Battle Zone, Almost Overnight 02.jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "Territorial Defense Forces Kyiv February 2022"
+  },
+  {
+   "file": "images/kyiv_defenders_2022/1.jpg",
+   "title": "File:Reporter\u2019s Notebook - Thriving Kyiv Becomes Battle Zone, Almost Overnight 04.jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "Territorial Defense Forces Kyiv February 2022"
+  },
+  {
+   "file": "images/kyiv_defenders_2022/2.jpg",
+   "title": "File:Today, volunteers are all those who feel a free call to defend Ukraine - address by President Volodymyr Zelenskyy. (51938847141) (cropped).jpg",
+   "w": 1203,
+   "h": 1696,
+   "q": "Kyiv territorial defense 2022 volunteers"
+  },
+  {
+   "file": "images/kyiv_defenders_2022/3.jpg",
+   "title": "File:Today, volunteers are all those who feel a free call to defend Ukraine - address by President Volodymyr Zelenskyy. (51938847141).jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "Kyiv territorial defense 2022 volunteers"
+  }
  ]
 }

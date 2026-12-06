@@ -1666,5 +1666,35 @@
    "h": 3712,
    "q": "Heavenly Hundred Alley"
   }
+ ],
+ "children_deported": [
+  {
+   "file": "images/children_deported/0.jpg",
+   "title": "File:Russia is attempting to sever any connection children have with Ukraine \u2013 President at the inaugural meeting of the International Coalition for the return of Ukrainian children. (53384650234).jpg",
+   "w": 3000,
+   "h": 2001,
+   "q": "Ukrainian children returned from Russia"
+  },
+  {
+   "file": "images/children_deported/1.jpg",
+   "title": "File:Russia is attempting to sever any connection children have with Ukraine \u2013 President at the inaugural meeting of the International Coalition for the return of Ukrainian children. (53384650319).jpg",
+   "w": 3000,
+   "h": 2001,
+   "q": "Ukrainian children returned from Russia"
+  },
+  {
+   "file": "images/children_deported/2.jpg",
+   "title": "File:Ukraine has always been a leader in peacemaking efforts; if Russia wants to end this war, let it prove it with actions - speech by the President of Ukraine at the G20 Summit. (52501968305).jpg",
+   "w": 3000,
+   "h": 2001,
+   "q": "Save Ukraine children return"
+  },
+  {
+   "file": "images/children_deported/3.jpg",
+   "title": "File:Speech by President of Ukraine Volodymyr Zelenskyy in the Australian Parliament. (51972996846).jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "Save Ukraine children return"
+  }
  ]
 }

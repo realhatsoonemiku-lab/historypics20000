@@ -1504,5 +1504,35 @@
    "h": 1600,
    "q": "Monument to the Founders of Odesa Catherine"
   }
+ ],
+ "alexander_ii_ems": [
+  {
+   "file": "images/alexander_ii_ems/0.jpg",
+   "title": "File:Alexander II of Russia (Nikolay Lavrov 01).jpg",
+   "w": 968,
+   "h": 1134,
+   "q": "Alexander II of Russia portrait"
+  },
+  {
+   "file": "images/alexander_ii_ems/1.jpg",
+   "title": "File:Alexander II of Russia by K.Makovskiy (1881, GTG).jpg",
+   "w": 1400,
+   "h": 2098,
+   "q": "Alexander II of Russia portrait"
+  },
+  {
+   "file": "images/alexander_ii_ems/2.jpg",
+   "title": "File:Shipka pass (\u0428\u0438\u043f\u043a\u0430) - Monument of the Russian emperor Alexander II (by Pudelek) 2.JPG",
+   "w": 2726,
+   "h": 1979,
+   "q": "Alexander II emperor"
+  },
+  {
+   "file": "images/alexander_ii_ems/3.jpg",
+   "title": "File:Shipka pass (\u0428\u0438\u043f\u043a\u0430) - Monument of the Russian emperor Alexander II (by Pudelek) - detail.JPG",
+   "w": 2184,
+   "h": 3456,
+   "q": "Alexander II emperor"
+  }
  ]
 }

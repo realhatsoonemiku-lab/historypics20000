@@ -1871,5 +1871,21 @@
    "q": "Andrey Sheptytsky"
   }
  ],
- "pogrom_1905": []
+ "pogrom_1905": [],
+ "novorossiya_2014": [
+  {
+   "file": "images/novorossiya_2014/0.jpg",
+   "title": "File:A rally in support of Novorossiya in Moscow on June 11, 2014 (5).jpg",
+   "w": 1280,
+   "h": 960,
+   "q": "Novorossiya flag 2014"
+  },
+  {
+   "file": "images/novorossiya_2014/1.jpg",
+   "title": "File:A rally in support of Novorossiya in Moscow on June 11, 2014 (19).jpg",
+   "w": 1280,
+   "h": 720,
+   "q": "Novorossiya flag 2014"
+  }
+ ]
 }

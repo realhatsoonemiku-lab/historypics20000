@@ -1302,5 +1302,131 @@
    "q": "Mykola Lysenko"
   }
  ],
- "zaporozhets": []
+ "zaporozhets": [],
+ "km_heartbreaking": [
+  {
+   "file": "music/km_heartbreaking.mp3",
+   "title": "Heartbreaking",
+   "size": 3947252
+  }
+ ],
+ "km_impact_lento": [
+  {
+   "file": "music/km_impact_lento.mp3",
+   "title": "Impact Lento",
+   "size": 8427019
+  }
+ ],
+ "km_impact_andante": [
+  {
+   "file": "music/km_impact_andante.mp3",
+   "title": "Impact Andante",
+   "size": 6758317
+  }
+ ],
+ "km_impact_allegretto": [
+  {
+   "file": "music/km_impact_allegretto.mp3",
+   "title": "Impact Allegretto",
+   "size": 7287035
+  }
+ ],
+ "km_impact_intermezzo": [
+  {
+   "file": "music/km_impact_intermezzo.mp3",
+   "title": "Impact Intermezzo",
+   "size": 2598578
+  }
+ ],
+ "km_ossuary_1__a_beginning": [
+  {
+   "file": "music/km_ossuary_1__a_beginning.mp3",
+   "title": "Ossuary 1 - A Beginning",
+   "size": 6020064
+  }
+ ],
+ "km_ossuary_5__rest": [
+  {
+   "file": "music/km_ossuary_5__rest.mp3",
+   "title": "Ossuary 5 - Rest",
+   "size": 7547280
+  }
+ ],
+ "km_ossuary_7__resolve": [
+  {
+   "file": "music/km_ossuary_7__resolve.mp3",
+   "title": "Ossuary 7 - Resolve",
+   "size": 8260321
+  }
+ ],
+ "km_decisions": [
+  {
+   "file": "music/km_decisions.mp3",
+   "title": "Decisions",
+   "size": 3544412
+  }
+ ],
+ "km_final_count": [
+  {
+   "file": "music/km_final_count.mp3",
+   "title": "Final Count",
+   "size": 8130268
+  }
+ ],
+ "km_lost_frontier": [
+  {
+   "file": "music/km_lost_frontier.mp3",
+   "title": "Lost Frontier",
+   "size": 10599561
+  }
+ ],
+ "km_hidden_agenda": [
+  {
+   "file": "music/km_hidden_agenda.mp3",
+   "title": "Hidden Agenda",
+   "size": 5404137
+  }
+ ],
+ "km_truth_of_the_legend": [
+  {
+   "file": "music/km_truth_of_the_legend.mp3",
+   "title": "Truth of the Legend",
+   "size": 3821315
+  }
+ ],
+ "km_firesong": [
+  {
+   "file": "music/km_firesong.mp3",
+   "title": "Firesong",
+   "size": 8621826
+  }
+ ],
+ "km_return_of_lazarus": [
+  {
+   "file": "music/km_return_of_lazarus.mp3",
+   "title": "Return of Lazarus",
+   "size": 10823334
+  }
+ ],
+ "km_anguish": [
+  {
+   "file": "music/km_anguish.mp3",
+   "title": "Anguish",
+   "size": 7653395
+  }
+ ],
+ "km_long_road_ahead_b": [
+  {
+   "file": "music/km_long_road_ahead_b.mp3",
+   "title": "Long Road Ahead B",
+   "size": 4253929
+  }
+ ],
+ "km_ice_flow": [
+  {
+   "file": "music/km_ice_flow.mp3",
+   "title": "Ice Flow",
+   "size": 5695952
+  }
+ ]
 }

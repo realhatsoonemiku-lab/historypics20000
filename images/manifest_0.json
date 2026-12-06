@@ -2086,5 +2086,35 @@
    "q": "Petro Poroshenko portrait"
   }
  ],
- "kherson_square": []
+ "kherson_square": [],
+ "vladimir_moscow": [
+  {
+   "file": "images/vladimir_moscow/0.jpg",
+   "title": "File:Moscow. Monument to Vladimir the Great P4121753 2600.jpg",
+   "w": 3900,
+   "h": 2600,
+   "q": "Monument to Vladimir the Great Moscow"
+  },
+  {
+   "file": "images/vladimir_moscow/1.jpg",
+   "title": "File:Vladimir the Great Monument in Moscow (2016-11-04).jpg",
+   "w": 3648,
+   "h": 2048,
+   "q": "Monument to Vladimir the Great Moscow"
+  },
+  {
+   "file": "images/vladimir_moscow/2.jpg",
+   "title": "File:Moscow, Borovitskaya Square, construction of St.Vladimir monument (30924008574).jpg",
+   "w": 4888,
+   "h": 3260,
+   "q": "Vladimir monument Borovitskaya Square"
+  },
+  {
+   "file": "images/vladimir_moscow/3.jpg",
+   "title": "File:Moscow, Borovitskaya Square, construction of St.Vladimir monument (30924008724).jpg",
+   "w": 4888,
+   "h": 3260,
+   "q": "Vladimir monument Borovitskaya Square"
+  }
+ ]
 }

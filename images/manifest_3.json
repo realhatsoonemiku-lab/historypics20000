@@ -1551,5 +1551,21 @@
    "h": 702,
    "q": "Church of the Tithes foundation Kyiv"
   }
+ ],
+ "cossack_chaika": [
+  {
+   "file": "images/cossack_chaika/0.jpg",
+   "title": "File:Repin-Cossacks on the Black Sea (1908).jpg",
+   "w": 717,
+   "h": 1000,
+   "q": "Cossack chaika boat"
+  },
+  {
+   "file": "images/cossack_chaika/1.jpg",
+   "title": "File:Ukrainian cossack ships.jpg",
+   "w": 1941,
+   "h": 1463,
+   "q": "Cossack chaika boat"
+  }
  ]
 }

@@ -1246,5 +1246,14 @@
    "size": 15020455
   }
  ],
- "chervona_kalyna": []
+ "chervona_kalyna": [],
+ "cossack_song": [
+  {
+   "file": "music/cossack_song_0.ogg",
+   "title": "File:March of the Molv Cossacks.ogg",
+   "size": 2351809,
+   "length": 165.58149659863946,
+   "q": "Zaporozhian march"
+  }
+ ]
 }

@@ -2139,5 +2139,21 @@
    "h": 719,
    "q": "Russian mobilization September 2022"
   }
+ ],
+ "zaporizhzhia_npp": [
+  {
+   "file": "images/zaporizhzhia_npp/0.jpg",
+   "title": "File:Kernkraftwerk Saporischschja.JPG",
+   "w": 3790,
+   "h": 2737,
+   "q": "Zaporizhzhia Nuclear Power Plant"
+  },
+  {
+   "file": "images/zaporizhzhia_npp/1.jpg",
+   "title": "File:IAEA Mission to Zaporizhzhya (2022) F.jpg",
+   "w": 2048,
+   "h": 1536,
+   "q": "Zaporizhzhia Nuclear Power Plant"
+  }
  ]
 }

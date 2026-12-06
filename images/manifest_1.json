@@ -2172,5 +2172,35 @@
    "h": 1732,
    "q": "Vladimir Putin 2021"
   }
+ ],
+ "rozumovsky": [
+  {
+   "file": "images/rozumovsky/0.jpg",
+   "title": "File:Kyrylo Rozumovsky (Portrait, 1766, Pompeo Batoni).jpg",
+   "w": 790,
+   "h": 1200,
+   "q": "Kyrylo Rozumovsky portrait"
+  },
+  {
+   "file": "images/rozumovsky/1.jpg",
+   "title": "File:Kyrylo Rozumovsky (Portrait, Sumy Art Museum).jpg",
+   "w": 600,
+   "h": 717,
+   "q": "Kyrylo Rozumovsky portrait"
+  },
+  {
+   "file": "images/rozumovsky/2.jpg",
+   "title": "File:Kyrylo Rozumovsky (Portrait, 2half 18th century, unknown author).jpg",
+   "w": 692,
+   "h": 800,
+   "q": "Kirill Razumovsky hetman portrait"
+  },
+  {
+   "file": "images/rozumovsky/3.jpg",
+   "title": "File:Kyrylo Rozumovsky (Engraved portrait, 1762, Georg Friedrich Schmidt) 2.jpg",
+   "w": 1097,
+   "h": 1500,
+   "q": "Kirill Razumovsky hetman portrait"
+  }
  ]
 }

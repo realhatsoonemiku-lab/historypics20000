@@ -1991,5 +1991,14 @@
    "h": 2000,
    "q": "James Baker Eduard Shevardnadze 1990"
   }
+ ],
+ "donbas_refugees": [
+  {
+   "file": "images/donbas_refugees/0.jpg",
+   "title": "File:Speech by President of Ukraine Volodymyr Zelenskyy in the Australian Parliament. (51972996846).jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "refugees from Donbas 2014"
+  }
  ]
 }

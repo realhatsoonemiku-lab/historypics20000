@@ -1690,5 +1690,35 @@
    "h": 1360,
    "q": "John Hughes Yuzovka"
   }
+ ],
+ "sich_riflemen": [
+  {
+   "file": "images/sich_riflemen/0.jpg",
+   "title": "File:Ukrainian Sich Riflemen Monument on Lychakiv Cemetery 03.jpg",
+   "w": 2592,
+   "h": 3648,
+   "q": "Ukrainian Sich Riflemen"
+  },
+  {
+   "file": "images/sich_riflemen/1.jpg",
+   "title": "File:Ukrainian Sich Riflemen Monument on Lychakiv Cemetery 04.jpg",
+   "w": 1744,
+   "h": 3455,
+   "q": "Ukrainian Sich Riflemen"
+  },
+  {
+   "file": "images/sich_riflemen/2.jpg",
+   "title": "File:\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u0441\u0456\u0447\u043e\u0432\u0456 \u0441\u0442\u0440\u0456\u043b\u044c\u0446\u0456 (Ukrainian Sich Riflemen) flag.jpg",
+   "w": 739,
+   "h": 319,
+   "q": "Ukrainian Sich Riflemen 1914"
+  },
+  {
+   "file": "images/sich_riflemen/3.jpg",
+   "title": "File:\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u0441\u0456\u0447\u043e\u0432\u0456 \u0441\u0442\u0440\u0456\u043b\u044c\u0446\u0456 (Ukrainian Sich Riflemen) flag (cropped).jpg",
+   "w": 293,
+   "h": 257,
+   "q": "Ukrainian Sich Riflemen 1914"
+  }
  ]
 }

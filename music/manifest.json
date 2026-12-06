@@ -1271,5 +1271,35 @@
    "length": 81.17696145124717,
    "q": "Bandura"
   }
+ ],
+ "lysenko2": [
+  {
+   "file": "music/lysenko2_0.ogg",
+   "title": "File:\u041b\u0438\u0441\u0435\u043d\u043a\u043e. \u0410\u0440\u0456\u044f \u041e\u0441\u0442\u0430\u043f\u0430 \u0437 \u043e\u043f\u0435\u0440\u0438 \u00ab\u0422\u0430\u0440\u0430\u0441 \u0411\u0443\u043b\u044c\u0431\u0430\u00bb.ogg",
+   "size": 10455663,
+   "length": 237.95809523809524,
+   "q": "\u041b\u0438\u0441\u0435\u043d\u043a\u043e \u0422\u0430\u0440\u0430\u0441 \u0411\u0443\u043b\u044c\u0431\u0430"
+  },
+  {
+   "file": "music/lysenko2_1.ogg",
+   "title": "File:Mykola Lysenko-\u041d\u0456\u0447\u043e\u0433\u043e-\u043d\u0456\u0447\u043e\u0433\u043e.ogg",
+   "size": 893075,
+   "length": 60.54517006802721,
+   "q": "Mykola Lysenko"
+  },
+  {
+   "file": "music/lysenko2_2.flac",
+   "title": "File:Mykola Lysenko - The Sailboat.flac",
+   "size": 15177203,
+   "length": 173.84,
+   "q": "Mykola Lysenko"
+  },
+  {
+   "file": "music/lysenko2_3.ogg",
+   "title": "File:Mykola Lysenko-\u0412 \u044f\u0441\u043d\u0443 \u043d\u0456\u0447.ogg",
+   "size": 2298277,
+   "length": 157.93097505668933,
+   "q": "Mykola Lysenko"
+  }
  ]
 }

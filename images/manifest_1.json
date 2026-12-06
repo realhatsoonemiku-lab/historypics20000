@@ -1744,5 +1744,28 @@
    "h": 3000,
    "q": "Liberation of Kherson November 2022"
   }
+ ],
+ "kobzar_1840": [
+  {
+   "file": "images/kobzar_1840/0.jpg",
+   "title": "File:Kobzar1840.png",
+   "w": 1238,
+   "h": 1053,
+   "q": "Kobzar 1840 Shevchenko first edition"
+  },
+  {
+   "file": "images/kobzar_1840/1.jpg",
+   "title": "File:Shevchenko - Frontispiece of Kobzar (1840).jpg",
+   "w": 447,
+   "h": 776,
+   "q": "Kobzar Shevchenko 1840"
+  },
+  {
+   "file": "images/kobzar_1840/2.jpg",
+   "title": "File:1840 - Kobzar - page 3 - page 1 (Title) -.jpg",
+   "w": 2090,
+   "h": 1790,
+   "q": "Kobzar Shevchenko 1840"
+  }
  ]
 }

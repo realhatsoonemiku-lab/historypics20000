@@ -1915,5 +1915,35 @@
    "h": 720,
    "q": "Kyiv Khreshchatyk crowd"
   }
+ ],
+ "orthodox_kyiv_lavra": [
+  {
+   "file": "images/orthodox_kyiv_lavra/0.jpg",
+   "title": "File:Venerable Hilarion of the Pechersk schemnik.jpg",
+   "w": 500,
+   "h": 734,
+   "q": "Kyiv Pechersk Lavra monks"
+  },
+  {
+   "file": "images/orthodox_kyiv_lavra/1.jpg",
+   "title": "File:Saint monks (fresco Kiev Pechersk Lavra).jpg",
+   "w": 1398,
+   "h": 1769,
+   "q": "Kyiv Pechersk Lavra monks"
+  },
+  {
+   "file": "images/orthodox_kyiv_lavra/2.jpg",
+   "title": "File:Dolyna (Kramatorsk Raion) after Russian invasion (2022-12-05) 15.jpg",
+   "w": 1200,
+   "h": 800,
+   "q": "Ukrainian Orthodox Church Moscow Patriarchate Lavra"
+  },
+  {
+   "file": "images/orthodox_kyiv_lavra/3.jpg",
+   "title": "File:\u041b\u0456\u0442\u0443\u0440\u0433\u0456\u044f-\u0412\u043e\u043b\u043e\u0434\u0438\u043c\u0438\u0440\u0430-\u0412\u0435\u043b\u0438\u043a\u043e\u0433\u043e-64 (42787451675).jpg",
+   "w": 1300,
+   "h": 868,
+   "q": "Ukrainian Orthodox Church Moscow Patriarchate Lavra"
+  }
  ]
 }

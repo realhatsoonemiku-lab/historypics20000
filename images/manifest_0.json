@@ -2069,5 +2069,21 @@
    "h": 2985,
    "q": "Volodymyr Zelensky 2022 portrait"
   }
+ ],
+ "poroshenko": [
+  {
+   "file": "images/poroshenko/0.jpg",
+   "title": "File:Official portrait of Petro Poroshenko.jpg",
+   "w": 2027,
+   "h": 2826,
+   "q": "Petro Poroshenko portrait"
+  },
+  {
+   "file": "images/poroshenko/1.jpg",
+   "title": "File:Petro Porochenko par Claude Truong-Ngoc juin 2014 cropped.jpg",
+   "w": 2175,
+   "h": 2980,
+   "q": "Petro Poroshenko portrait"
+  }
  ]
 }

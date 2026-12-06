@@ -1636,5 +1636,35 @@
    "h": 2001,
    "q": "Chornobyl 2022 occupation"
   }
+ ],
+ "heavenly_hundred": [
+  {
+   "file": "images/heavenly_hundred/0.jpg",
+   "title": "File:Detail of Street Memorial to 'Heavenly Hundred' Euromaidan Victims - Kiev - Ukraine - 03 (29892810948).jpg",
+   "w": 3648,
+   "h": 2736,
+   "q": "Heavenly Hundred memorial Kyiv"
+  },
+  {
+   "file": "images/heavenly_hundred/1.jpg",
+   "title": "File:Joe Biden visits the memorial for Euromaidan in Kiev.jpg",
+   "w": 1080,
+   "h": 719,
+   "q": "Heavenly Hundred memorial Kyiv"
+  },
+  {
+   "file": "images/heavenly_hundred/2.jpg",
+   "title": "File:\u0406\u043d\u0441\u0442\u0438\u0442\u0443\u0442\u0441\u044c\u043a\u0430 \u0432\u0443\u043b\u0438\u0446\u044f (\u041a\u0438\u0457\u0432).jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Heavenly Hundred Alley"
+  },
+  {
+   "file": "images/heavenly_hundred/3.jpg",
+   "title": "File:WLE-2024 award ceremony in Ukraine-25.jpg",
+   "w": 2475,
+   "h": 3712,
+   "q": "Heavenly Hundred Alley"
+  }
  ]
 }

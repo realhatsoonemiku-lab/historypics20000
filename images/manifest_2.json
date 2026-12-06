@@ -1898,5 +1898,35 @@
    "q": "Nikolai Gogol portrait"
   }
  ],
- "luzhniki_2022": []
+ "luzhniki_2022": [],
+ "grain_deal": [
+  {
+   "file": "images/grain_deal/0.jpg",
+   "title": "File:IMO welcomes maritime humanitarian corridor in Black Sea 08.jpg",
+   "w": 2448,
+   "h": 3264,
+   "q": "Black Sea Grain Initiative ship"
+  },
+  {
+   "file": "images/grain_deal/1.jpg",
+   "title": "File:IMO welcomes maritime humanitarian corridor in Black Sea 10.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Black Sea Grain Initiative ship"
+  },
+  {
+   "file": "images/grain_deal/2.jpg",
+   "title": "File:Signing Ceremony of the Black Sea Grain Initiative in Istanbul.png",
+   "w": 1223,
+   "h": 643,
+   "q": "Black Sea Grain Initiative signing Istanbul"
+  },
+  {
+   "file": "images/grain_deal/3.jpg",
+   "title": "File:Signing Ceremony of the Black Sea Grain Initiative in Istanbul (2022).png",
+   "w": 504,
+   "h": 451,
+   "q": "Black Sea Grain Initiative signing Istanbul"
+  }
+ ]
 }

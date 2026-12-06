@@ -1720,5 +1720,21 @@
    "h": 257,
    "q": "Ukrainian Sich Riflemen 1914"
   }
+ ],
+ "fourth_universal": [
+  {
+   "file": "images/fourth_universal/0.jpg",
+   "title": "File:IV Universal of Central Council of Ukraine.jpg",
+   "w": 697,
+   "h": 960,
+   "q": "Fourth Universal Central Rada"
+  },
+  {
+   "file": "images/fourth_universal/1.jpg",
+   "title": "File:IV \u0423\u043d\u0456\u0432\u0435\u0440\u0441\u0430\u043b \u0423\u0426\u0420.jpg",
+   "w": 1438,
+   "h": 2048,
+   "q": "Fourth Universal Central Rada"
+  }
  ]
 }

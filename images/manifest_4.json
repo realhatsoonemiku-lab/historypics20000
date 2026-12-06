@@ -1551,5 +1551,35 @@
    "h": 450,
    "q": "Kyiv demonstration 1917 Ukrainian"
   }
+ ],
+ "skoropadsky": [
+  {
+   "file": "images/skoropadsky/0.jpg",
+   "title": "File:Oleksandra Durnovo and Pavlo Skoropadsky (Portrait photography, october 1897).jpg",
+   "w": 500,
+   "h": 520,
+   "q": "Pavlo Skoropadsky portrait"
+  },
+  {
+   "file": "images/skoropadsky/1.jpg",
+   "title": "File:Pavlo Skoropadsky portrait, colorized by Ruslan Habanets.jpg",
+   "w": 439,
+   "h": 600,
+   "q": "Pavlo Skoropadsky portrait"
+  },
+  {
+   "file": "images/skoropadsky/2.jpg",
+   "title": "File:Pavlo Skoropadsky.jpg",
+   "w": 882,
+   "h": 1197,
+   "q": "Hetman Skoropadsky"
+  },
+  {
+   "file": "images/skoropadsky/3.jpg",
+   "title": "File:Hetman Skoropadsky and Kaiser Wilhelm.jpg",
+   "w": 749,
+   "h": 1024,
+   "q": "Hetman Skoropadsky"
+  }
  ]
 }

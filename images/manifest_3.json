@@ -1567,5 +1567,14 @@
    "h": 1463,
    "q": "Cossack chaika boat"
   }
+ ],
+ "khmelnytsky_kyiv": [
+  {
+   "file": "images/khmelnytsky_kyiv/0.jpg",
+   "title": "File:Pic I V Ivasiuk Mykola Bohdan Khmelnytskys Entry to Kyiv.jpg",
+   "w": 2048,
+   "h": 1298,
+   "q": "Entry of Bohdan Khmelnytsky into Kyiv Ivasiuk"
+  }
  ]
 }

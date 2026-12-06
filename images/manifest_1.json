@@ -1950,5 +1950,28 @@
    "h": 373,
    "q": "Stepan Bandera photograph"
   }
+ ],
+ "un_1945": [
+  {
+   "file": "images/un_1945/0.jpg",
+   "title": "File:Raising a flag over the Reichstag - Restoration.jpg",
+   "w": 4349,
+   "h": 3139,
+   "q": "Ukrainian SSR United Nations 1945"
+  },
+  {
+   "file": "images/un_1945/1.jpg",
+   "title": "File:\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u0434\u0435\u043b\u0435\u0433\u0430\u0446\u0456\u044f \u043d\u0430 \u043f\u0456\u0434\u043f\u0438\u0441\u0430\u043d\u043d\u0456 \u0441\u0442\u0430\u0442\u0443\u0442\u0443 \u0449\u043e\u0434\u043e \u0441\u0442\u0432\u043e\u0440\u0435\u043d\u043d\u044f \u041e\u041e\u041d.jpg",
+   "w": 1875,
+   "h": 1337,
+   "q": "Ukrainian SSR United Nations 1945"
+  },
+  {
+   "file": "images/un_1945/2.jpg",
+   "title": "File:A modest march for Ukraine.jpg",
+   "w": 1417,
+   "h": 909,
+   "q": "Dmytro Manuilsky UN"
+  }
  ]
 }

@@ -1854,5 +1854,21 @@
    "h": 395,
    "q": "Odessa 19th century"
   }
+ ],
+ "sheptytsky": [
+  {
+   "file": "images/sheptytsky/0.jpg",
+   "title": "File:Andrzej Szeptycki (a).jpg",
+   "w": 600,
+   "h": 746,
+   "q": "Andrey Sheptytsky"
+  },
+  {
+   "file": "images/sheptytsky/1.jpg",
+   "title": "File:Andrey-sheptytsky.jpg",
+   "w": 689,
+   "h": 960,
+   "q": "Andrey Sheptytsky"
+  }
  ]
 }

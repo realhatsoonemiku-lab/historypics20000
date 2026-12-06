@@ -1454,5 +1454,42 @@
    "h": 1125,
    "q": "Shahed drone Kyiv"
   }
+ ],
+ "anna_yaroslavna": [
+  {
+   "file": "images/anna_yaroslavna/0.jpg",
+   "title": "File:Anne de Kiev autograph 2.jpg",
+   "w": 1266,
+   "h": 273,
+   "q": "Anne of Kiev"
+  },
+  {
+   "file": "images/anna_yaroslavna/1.jpg",
+   "title": "File:Anna Yaroslavna of Kiev.jpg",
+   "w": 537,
+   "h": 803,
+   "q": "Anne of Kiev"
+  },
+  {
+   "file": "images/anna_yaroslavna/2.jpg",
+   "title": "File:\u0406\u0441\u0442\u043e\u0440\u0456\u044f \u0423\u043a\u0440\u0430\u0457\u043d\u0438-\u0420\u0443\u0441\u0456. 1912. \u0410\u043d\u043d\u0430 \u042f\u0440\u043e\u0441\u043b\u0430\u0432\u043d\u0430, \u043a\u043e\u0440\u043e\u043b\u0435\u0432\u0430 \u0444\u0440\u0430\u043d\u0446\u0443\u0437\u044c\u043a\u0430.jpg",
+   "w": 599,
+   "h": 820,
+   "q": "Anna Yaroslavna Queen of France"
+  },
+  {
+   "file": "images/anna_yaroslavna/3.jpg",
+   "title": "File:Statue-Senlis Anne de Kiev.JPG",
+   "w": 1872,
+   "h": 3328,
+   "q": "Anne of Kiev Senlis statue"
+  },
+  {
+   "file": "images/anna_yaroslavna/4.jpg",
+   "title": "File:Senlis (Oise), statue d'Anne de Kiev.jpg",
+   "w": 2748,
+   "h": 3664,
+   "q": "Anne of Kiev Senlis statue"
+  }
  ]
 }

@@ -1576,5 +1576,28 @@
    "h": 1298,
    "q": "Entry of Bohdan Khmelnytsky into Kyiv Ivasiuk"
   }
+ ],
+ "andrusovo": [
+  {
+   "file": "images/andrusovo/0.jpg",
+   "title": "File:Truce of Andrusovo 1667.PNG",
+   "w": 2000,
+   "h": 1568,
+   "q": "Truce of Andrusovo 1667"
+  },
+  {
+   "file": "images/andrusovo/1.jpg",
+   "title": "File:Partition of Ukraine after the Truce of Andrusovo (1667).jpg",
+   "w": 1040,
+   "h": 753,
+   "q": "Truce of Andrusovo 1667"
+  },
+  {
+   "file": "images/andrusovo/2.jpg",
+   "title": "File:General\u02b9nai\ufe20a\ufe21 Karta Chernigovsko\u012d Gubernii S\u02ba pokazaniem\u02ba pochtovykh\u02ba i bol\u02b9shikh\u02ba proi\ufe20e\ufe21zzhikh\u02ba dorog\u02ba, stant\ufe20s\ufe21i\u012d i razstoi\ufe20a\ufe21nii\ufe20a\ufe21 mezhdu onymi verst\u02ba. LOC 2018688656.tif",
+   "w": 5808,
+   "h": 4860,
+   "q": "Andrusovo treaty map"
+  }
  ]
 }

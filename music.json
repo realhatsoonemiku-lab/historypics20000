@@ -1,44 +1,16 @@
 {
  "commons": {
-  "shchedryk": [
-   "Shchedryk Leontovych",
-   "Shchedryk"
-  ],
-  "prayer_ukraine": [
-   "Prayer for Ukraine Lysenko",
-   "Molytva za Ukrainu"
-  ],
-  "taras_bulba": [
-   "Lysenko Taras Bulba overture",
-   "Taras Bulba opera Lysenko"
-  ],
-  "bortniansky": [
-   "Bortniansky choral concerto",
-   "Dmitry Bortniansky"
-  ],
-  "bandura": [
-   "Bandura music",
-   "Kobzar bandura duma"
-  ],
-  "ukraine_anthem": [
-   "State Anthem of Ukraine instrumental",
-   "Shche ne vmerla Ukrainy"
-  ],
-  "lysenko": [
-   "Mykola Lysenko piano",
-   "Lysenko"
-  ]
+  "chervona_kalyna": ["Oi u luzi chervona kalyna", "Червона калина", "Ой у лузі червона калина"],
+  "cossack_song": ["Ukrainian Cossack song", "Zaporozhian march", "Запорізький марш"],
+  "duma": ["Ukrainian duma kobzar", "Kobza Ukrainian folk song", "Bandura"],
+  "lysenko2": ["Lysenko Taras Bulba", "Лисенко Тарас Бульба", "Mykola Lysenko"],
+  "zaporozhets": ["Zaporozhets za Dunayem", "Запорожець за Дунаєм", "Hulak-Artemovsky"]
  },
  "incompetech": [
-  "Ancient Rite",
-  "Lord of the Land",
-  "Teller of the Tales",
   "Kingdom of Heaven",
   "Prelude No. 9",
-  "Dark Times",
-  "Rites",
-  "Folk Round",
-  "Celtic Impulse",
-  "Heroic Age"
+  "Crusade - Heavy Industry",
+  "Volatile Reaction",
+  "Sovereign"
  ]
 }

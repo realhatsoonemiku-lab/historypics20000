@@ -1916,5 +1916,21 @@
    "h": 1594,
    "q": "Pyotr Valuev portrait"
   }
+ ],
+ "gazprom": [
+  {
+   "file": "images/gazprom/0.jpg",
+   "title": "File:Gazprom Headquarters.jpg",
+   "w": 768,
+   "h": 1000,
+   "q": "Gazprom headquarters Moscow"
+  },
+  {
+   "file": "images/gazprom/1.jpg",
+   "title": "File:Gazprom hq.jpg",
+   "w": 453,
+   "h": 604,
+   "q": "Gazprom headquarters Moscow"
+  }
  ]
 }

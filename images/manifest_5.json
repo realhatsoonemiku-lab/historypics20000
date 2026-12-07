@@ -2553,5 +2553,35 @@
    "h": 344,
    "q": "Tadeusz Mazowiecki 1989"
   }
+ ],
+ "pl_k2_tank": [
+  {
+   "file": "images/pl_k2_tank/0.jpg",
+   "title": "File:Polish army K2 Black Panther MBT 2.webp",
+   "w": 1000,
+   "h": 667,
+   "q": "K2 Black Panther Poland"
+  },
+  {
+   "file": "images/pl_k2_tank/1.jpg",
+   "title": "File:Polish army K2 Black Panther.webp",
+   "w": 1000,
+   "h": 667,
+   "q": "K2 Black Panther Poland"
+  },
+  {
+   "file": "images/pl_k2_tank/2.jpg",
+   "title": "File:K2PL main battle tank - MSPO 2026, Poland, Kielce.jpg",
+   "w": 7008,
+   "h": 4672,
+   "q": "K2PL tank"
+  },
+  {
+   "file": "images/pl_k2_tank/3.jpg",
+   "title": "File:K2PL MBT.jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "K2PL tank"
+  }
  ]
 }

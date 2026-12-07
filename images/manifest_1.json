@@ -3312,5 +3312,35 @@
    "h": 4552,
    "q": "Bundesrat Germany session"
   }
+ ],
+ "de_imperial_crown": [
+  {
+   "file": "images/de_imperial_crown/0.jpg",
+   "title": "File:Detail sarcophage Charles VI Vienne.jpg",
+   "w": 3002,
+   "h": 2086,
+   "q": "Imperial Crown of the Holy Roman Empire"
+  },
+  {
+   "file": "images/de_imperial_crown/1.jpg",
+   "title": "File:CoA Charles VI Austria.jpg",
+   "w": 3005,
+   "h": 2498,
+   "q": "Imperial Crown of the Holy Roman Empire"
+  },
+  {
+   "file": "images/de_imperial_crown/2.jpg",
+   "title": "File:Reichskrone 1.JPG",
+   "w": 2137,
+   "h": 2136,
+   "q": "Reichskrone Wien"
+  },
+  {
+   "file": "images/de_imperial_crown/3.jpg",
+   "title": "File:Reichskrone Schatzkammer.jpg",
+   "w": 3500,
+   "h": 4340,
+   "q": "Reichskrone Wien"
+  }
  ]
 }

@@ -2985,5 +2985,49 @@
    "h": 1280,
    "q": "Irony of Fate 1975 film"
   }
+ ],
+ "de_karlsruhe_court": [
+  {
+   "file": "images/de_karlsruhe_court/0.jpg",
+   "title": "File:Karlsruhe - Bundesverfassungsgericht, Dienstsitz Schlossbezirk - 20190929144816.jpg",
+   "w": 7360,
+   "h": 4912,
+   "q": "Bundesverfassungsgericht Karlsruhe building"
+  },
+  {
+   "file": "images/de_karlsruhe_court/1.jpg",
+   "title": "File:MKa 0565 Bundesverfassungsgericht (Karlsruhe).jpg",
+   "w": 3983,
+   "h": 2983,
+   "q": "Bundesverfassungsgericht Karlsruhe building"
+  },
+  {
+   "file": "images/de_karlsruhe_court/2.jpg",
+   "title": "File:2016-10-03 Andreas Vo\u00dfkuhle (Tag der Deutschen Einheit 2016 in Dresden) by Sandro Halank.jpg",
+   "w": 1526,
+   "h": 2127,
+   "q": "Federal Constitutional Court Germany judges"
+  },
+  {
+   "file": "images/de_karlsruhe_court/3.jpg",
+   "title": "File:2016-10-03 Stanislaw Tillich, Angela Merkel, Joachim Gauck, Norbert Lammert, Andreas Vo\u00dfkuhle (Tag der Deutschen Einheit 2016 in Dresden) by Sandro Halank\u20132.jpg",
+   "w": 4097,
+   "h": 3127,
+   "q": "Federal Constitutional Court Germany judges"
+  },
+  {
+   "file": "images/de_karlsruhe_court/4.jpg",
+   "title": "File:Karlsruhe bundesverfassungsgericht.jpg",
+   "w": 2133,
+   "h": 1506,
+   "q": "Bundesverfassungsgericht"
+  },
+  {
+   "file": "images/de_karlsruhe_court/5.jpg",
+   "title": "File:Bundesverfassungsgericht Karlsruhe.jpg",
+   "w": 4160,
+   "h": 3120,
+   "q": "Bundesverfassungsgericht"
+  }
  ]
 }

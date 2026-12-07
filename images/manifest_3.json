@@ -2854,5 +2854,35 @@
    "h": 600,
    "q": "Soviet army Legnica"
   }
+ ],
+ "pr_iskander": [
+  {
+   "file": "images/pr_iskander/0.jpg",
+   "title": "File:Vostok2014-Day2-Iskander-M-06.jpg",
+   "w": 900,
+   "h": 600,
+   "q": "Iskander missile system"
+  },
+  {
+   "file": "images/pr_iskander/1.jpg",
+   "title": "File:Vostok2014-Day2-Iskander-M-05.jpg",
+   "w": 900,
+   "h": 600,
+   "q": "Iskander missile system"
+  },
+  {
+   "file": "images/pr_iskander/2.jpg",
+   "title": "File:9K720 Iskander (SS-26 Stone) (41253217174).jpg",
+   "w": 3002,
+   "h": 1998,
+   "q": "9K720 Iskander"
+  },
+  {
+   "file": "images/pr_iskander/3.jpg",
+   "title": "File:9K720 Iskander (SS-26 Stone) (27102990117).jpg",
+   "w": 3002,
+   "h": 1998,
+   "q": "9K720 Iskander"
+  }
  ]
 }

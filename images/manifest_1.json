@@ -2992,5 +2992,35 @@
    "h": 1071,
    "q": "Warszawa panorama"
   }
+ ],
+ "pl_eagle": [
+  {
+   "file": "images/pl_eagle/0.jpg",
+   "title": "File:POL-A1a-Bilet Skarbowy-5 Zlotych (1794 First Issue).jpg",
+   "w": 3228,
+   "h": 5982,
+   "q": "Coat of arms of Poland"
+  },
+  {
+   "file": "images/pl_eagle/1.jpg",
+   "title": "File:Coat of arms of Poland-official.png",
+   "w": 1938,
+   "h": 2292,
+   "q": "Coat of arms of Poland"
+  },
+  {
+   "file": "images/pl_eagle/2.jpg",
+   "title": "File:Matchbox label - Eagle Emblem - Poland (circa 1940s) - MBP1520471468.jpg",
+   "w": 396,
+   "h": 500,
+   "q": "Polish white eagle emblem"
+  },
+  {
+   "file": "images/pl_eagle/3.jpg",
+   "title": "File:Land on the Moon 7 21 1969-repair.jpg",
+   "w": 2356,
+   "h": 2795,
+   "q": "Polish white eagle emblem"
+  }
  ]
 }

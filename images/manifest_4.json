@@ -3001,5 +3001,35 @@
    "h": 1216,
    "q": "M\u00e4rzrevolution Berlin 1848"
   }
+ ],
+ "de_krupp_alfred": [
+  {
+   "file": "images/de_krupp_alfred/0.jpg",
+   "title": "File:Julius Gr\u00fcn - Alfred Krupp portrait (black-white).jpg",
+   "w": 1357,
+   "h": 1752,
+   "q": "Alfred Krupp portrait"
+  },
+  {
+   "file": "images/de_krupp_alfred/1.jpg",
+   "title": "File:Friedrich Alfred Krupp, portrait by Ludwig Noster, 1896.jpg",
+   "w": 528,
+   "h": 772,
+   "q": "Alfred Krupp portrait"
+  },
+  {
+   "file": "images/de_krupp_alfred/2.jpg",
+   "title": "File:Alfred Krupp.jpg",
+   "w": 1499,
+   "h": 2108,
+   "q": "Alfred Krupp"
+  },
+  {
+   "file": "images/de_krupp_alfred/3.jpg",
+   "title": "File:Alfred Krupp Gem\u00e4lde.PNG",
+   "w": 1243,
+   "h": 810,
+   "q": "Alfred Krupp"
+  }
  ]
 }

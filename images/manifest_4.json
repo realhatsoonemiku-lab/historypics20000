@@ -2372,5 +2372,35 @@
    "h": 1693,
    "q": "Dywizjon 303"
   }
+ ],
+ "pl_yalta": [
+  {
+   "file": "images/pl_yalta/0.jpg",
+   "title": "File:Yalta Conference (Churchill, Roosevelt, Stalin) (B&W).jpg",
+   "w": 2720,
+   "h": 2239,
+   "q": "Yalta Conference"
+  },
+  {
+   "file": "images/pl_yalta/1.jpg",
+   "title": "File:Yalta summit 1945 with Churchill, Roosevelt, Stalin.jpg",
+   "w": 5010,
+   "h": 4044,
+   "q": "Yalta Conference"
+  },
+  {
+   "file": "images/pl_yalta/2.jpg",
+   "title": "File:Vincenzo Laviosa - Franklin D. Roosevelt - Google Art Project.jpg",
+   "w": 3351,
+   "h": 4187,
+   "q": "Big Three Yalta"
+  },
+  {
+   "file": "images/pl_yalta/3.jpg",
+   "title": "File:Big Three at Yalta cph.3b18697.jpg",
+   "w": 1425,
+   "h": 1173,
+   "q": "Big Three Yalta"
+  }
  ]
 }

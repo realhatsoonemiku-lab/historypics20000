@@ -2304,5 +2304,35 @@
    "h": 381,
    "q": "Mieszko I portrait"
   }
+ ],
+ "pl_szczerbiec": [
+  {
+   "file": "images/pl_szczerbiec/0.jpg",
+   "title": "File:Szczerbiec.PNG",
+   "w": 714,
+   "h": 1020,
+   "q": "Szczerbiec"
+  },
+  {
+   "file": "images/pl_szczerbiec/1.jpg",
+   "title": "File:Szczerbiec Polish coronation sword.jpg",
+   "w": 1416,
+   "h": 1946,
+   "q": "Szczerbiec"
+  },
+  {
+   "file": "images/pl_szczerbiec/2.jpg",
+   "title": "File:Szczerbiec Wawel crop.jpg",
+   "w": 1193,
+   "h": 729,
+   "q": "Szczerbiec coronation sword Wawel"
+  },
+  {
+   "file": "images/pl_szczerbiec/3.jpg",
+   "title": "File:Szczerbiec Wawel.jpg",
+   "w": 1200,
+   "h": 900,
+   "q": "Szczerbiec coronation sword Wawel"
+  }
  ]
 }

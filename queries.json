@@ -835,5 +835,37 @@
  "pr_herzen": [
   "Alexander Herzen portrait",
   "Kolokol Herzen newspaper"
+ ],
+ "pr_soviet_monument": [
+  "Soviet monument demolition Poland",
+  "Red Army monument removed Poland 2017"
+ ],
+ "pr_andreev": [
+  "Sergey Andreev red paint Warsaw 2022",
+  "Russian ambassador Andreev Warsaw cemetery paint"
+ ],
+ "pr_rail_sabotage": [
+  "Mika railway sabotage 2025",
+  "Warsaw Lublin railway line"
+ ],
+ "pr_berling": [
+  "1st Polish Army Berling 1944",
+  "Polish People's Army 1945 Berlin"
+ ],
+ "pr_katyn_1943": [
+  "Katyn 1943 exhumation commission",
+  "Katyn massacre 1943 graves"
+ ],
+ "pr_nuremberg": [
+  "Nuremberg trials courtroom",
+  "Nuremberg trial 1946"
+ ],
+ "pr_katyn_cross": [
+  "Krzyż Katyński Powązki",
+  "Katyn memorial Powazki cemetery"
+ ],
+ "pr_irony_of_fate": [
+  "Barbara Brylska",
+  "Irony of Fate 1975 film"
  ]
 }

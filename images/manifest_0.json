@@ -2686,5 +2686,28 @@
    "h": 576,
    "q": "Polonia 1863 Matejko"
   }
+ ],
+ "pl_flying_university": [
+  {
+   "file": "images/pl_flying_university/0.jpg",
+   "title": "File:Children of school in Wrze\u015bnia (1901-05-20).jpg",
+   "w": 865,
+   "h": 666,
+   "q": "Wrzesnia children strike"
+  },
+  {
+   "file": "images/pl_flying_university/1.jpg",
+   "title": "File:Wrzesnia, laweczka dzieci plus.jpg",
+   "w": 832,
+   "h": 744,
+   "q": "Wrzesnia children strike"
+  },
+  {
+   "file": "images/pl_flying_university/2.jpg",
+   "title": "File:Strajk dzieci wrzesi\u0144skich - p\u0142askorze\u017aba w Zamku Cesarskim w Poznaniu.JPG",
+   "w": 4642,
+   "h": 3317,
+   "q": "Strajk dzieci wrzesi\u0144skich"
+  }
  ]
 }

@@ -2597,5 +2597,42 @@
    "h": 506,
    "q": "Battle of Rac\u0142awice"
   }
+ ],
+ "pl_dabrowski_legions": [
+  {
+   "file": "images/pl_dabrowski_legions/0.jpg",
+   "title": "File:Officer of the Cavalry of Polish Legions in Italy (1799).PNG",
+   "w": 552,
+   "h": 686,
+   "q": "Polish Legions in Italy"
+  },
+  {
+   "file": "images/pl_dabrowski_legions/1.jpg",
+   "title": "File:Soldier of Polish Legion in Italy 1796.JPG",
+   "w": 191,
+   "h": 541,
+   "q": "Polish Legions in Italy"
+  },
+  {
+   "file": "images/pl_dabrowski_legions/2.jpg",
+   "title": "File:Be\u0142za - KwzdP - Legiony D\u0105browskiego.jpg",
+   "w": 1079,
+   "h": 1783,
+   "q": "Legiony D\u0105browskiego"
+  },
+  {
+   "file": "images/pl_dabrowski_legions/3.jpg",
+   "title": "File:Jan Henryk D\u0105browski 1.PNG",
+   "w": 2921,
+   "h": 3667,
+   "q": "Jan Henryk D\u0105browski"
+  },
+  {
+   "file": "images/pl_dabrowski_legions/4.jpg",
+   "title": "File:Jan Henryk Dabrowski 2.jpg",
+   "w": 570,
+   "h": 707,
+   "q": "Jan Henryk D\u0105browski"
+  }
  ]
 }

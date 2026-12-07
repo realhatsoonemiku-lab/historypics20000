@@ -2895,5 +2895,21 @@
    "h": 3840,
    "q": "Martin Luther Lucas Cranach portrait"
   }
+ ],
+ "de_magdeburg_1631": [
+  {
+   "file": "images/de_magdeburg_1631/0.jpg",
+   "title": "File:Sack of Magdeburg 1631.jpg",
+   "w": 2604,
+   "h": 1527,
+   "q": "Sack of Magdeburg 1631"
+  },
+  {
+   "file": "images/de_magdeburg_1631/1.jpg",
+   "title": "File:Magdeburg 1631.jpg",
+   "w": 790,
+   "h": 628,
+   "q": "Sack of Magdeburg 1631"
+  }
  ]
 }

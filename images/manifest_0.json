@@ -2446,5 +2446,35 @@
    "h": 7772,
    "q": "Konfederacja warszawska akt"
   }
+ ],
+ "pl_zolkiewski": [
+  {
+   "file": "images/pl_zolkiewski/0.jpg",
+   "title": "File:Stanis\u0142aw \u017b\u00f3\u0142kiewski 11.PNG",
+   "w": 1721,
+   "h": 2227,
+   "q": "Stanis\u0142aw \u017b\u00f3\u0142kiewski"
+  },
+  {
+   "file": "images/pl_zolkiewski/1.jpg",
+   "title": "File:Kapinos Stanis\u0142aw \u017b\u00f3\u0142kiewski 01.jpg",
+   "w": 1216,
+   "h": 2028,
+   "q": "Stanis\u0142aw \u017b\u00f3\u0142kiewski"
+  },
+  {
+   "file": "images/pl_zolkiewski/2.jpg",
+   "title": "File:Unknown - Portrait of Stanis\u0142aw \u017b\u00f3\u0142kiewski (1547\u20131620), Grand Hetman of the Crown and Grand Chancellor of the Crown - MNK I-219 - National Museum Krak\u00f3w.jpg",
+   "w": 2989,
+   "h": 4000,
+   "q": "Hetman \u017b\u00f3\u0142kiewski portrait"
+  },
+  {
+   "file": "images/pl_zolkiewski/3.jpg",
+   "title": "File:Lesseur-Hetman \u017b\u00f3\u0142kiewski.jpg",
+   "w": 632,
+   "h": 800,
+   "q": "Hetman \u017b\u00f3\u0142kiewski portrait"
+  }
  ]
 }

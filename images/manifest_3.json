@@ -2695,5 +2695,35 @@
    "h": 2880,
    "q": "Donald Tusk"
   }
+ ],
+ "pl_vistula": [
+  {
+   "file": "images/pl_vistula/0.jpg",
+   "title": "File:Warsaw, Poland - 51224218838.jpg",
+   "w": 4724,
+   "h": 3149,
+   "q": "Vistula river Warsaw aerial"
+  },
+  {
+   "file": "images/pl_vistula/1.jpg",
+   "title": "File:Warsaw, Poland ESA23334962.tiff",
+   "w": 4724,
+   "h": 3149,
+   "q": "Vistula river Warsaw aerial"
+  },
+  {
+   "file": "images/pl_vistula/2.jpg",
+   "title": "File:Dolina-dolnej-wisly-2.jpg",
+   "w": 3860,
+   "h": 2572,
+   "q": "Vistula river"
+  },
+  {
+   "file": "images/pl_vistula/3.jpg",
+   "title": "File:Wis\u0142a wczesnym ranem poni\u017cej zapory w \u0141\u0105czanach pod Krakowem, 20250105 0832 6930.jpg",
+   "w": 6016,
+   "h": 4017,
+   "q": "Vistula river"
+  }
  ]
 }

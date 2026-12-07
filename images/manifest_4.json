@@ -3086,5 +3086,35 @@
    "h": 1273,
    "q": "Reichstag fire 1933"
   }
+ ],
+ "de_airlift": [
+  {
+   "file": "images/de_airlift/0.jpg",
+   "title": "File:Berlin, Flughafen Tempelhof, Smart EQ Forfour -- 2019 -- 4342.jpg",
+   "w": 6720,
+   "h": 4480,
+   "q": "Berlin Airlift Tempelhof"
+  },
+  {
+   "file": "images/de_airlift/1.jpg",
+   "title": "File:Berlin - Tempelhof airport - Airlift Monument.jpg",
+   "w": 714,
+   "h": 752,
+   "q": "Berlin Airlift Tempelhof"
+  },
+  {
+   "file": "images/de_airlift/2.jpg",
+   "title": "File:Berlin Children Playing Luftbrucke Game.jpg",
+   "w": 800,
+   "h": 600,
+   "q": "Berlin Airlift 1948 children"
+  },
+  {
+   "file": "images/de_airlift/3.jpg",
+   "title": "File:Berlin Airlift 70th Anniversary (5475093).jpg",
+   "w": 4000,
+   "h": 6000,
+   "q": "Berlin Airlift 1948 children"
+  }
  ]
 }

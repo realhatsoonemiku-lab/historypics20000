@@ -3550,5 +3550,35 @@
    "h": 423,
    "q": "Friedrich Merz 2025"
   }
+ ],
+ "de_autobahn": [
+  {
+   "file": "images/de_autobahn/0.jpg",
+   "title": "File:A5 with Frankfurt airport on the horizon - Autobahn A5 mit Flughafen Frankfurt am Horizont - 02.jpg",
+   "w": 4500,
+   "h": 3276,
+   "q": "Autobahn Germany traffic"
+  },
+  {
+   "file": "images/de_autobahn/1.jpg",
+   "title": "File:Autobahn-elbtunnel hg.jpg",
+   "w": 2534,
+   "h": 1863,
+   "q": "Autobahn Germany traffic"
+  },
+  {
+   "file": "images/de_autobahn/2.jpg",
+   "title": "File:Garching Bundesautobahn 9.jpg",
+   "w": 800,
+   "h": 533,
+   "q": "Autobahn"
+  },
+  {
+   "file": "images/de_autobahn/3.jpg",
+   "title": "File:20240511 Bundesautobahn 1.jpg",
+   "w": 6016,
+   "h": 4016,
+   "q": "Autobahn"
+  }
  ]
 }

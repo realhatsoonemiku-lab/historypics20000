@@ -2115,5 +2115,49 @@
    "h": 2848,
    "q": "Wawel renaissance courtyard"
   }
+ ],
+ "pl_shuyski_tsars": [
+  {
+   "file": "images/pl_shuyski_tsars/0.jpg",
+   "title": "File:Carowie Szujscy by Jan Matejko 18th century painting.jpeg",
+   "w": 1024,
+   "h": 713,
+   "q": "Shuyski tsars Warsaw Sejm"
+  },
+  {
+   "file": "images/pl_shuyski_tsars/1.jpg",
+   "title": "File:Bracia Szujscy na Sejmie Warszawskim.jpg",
+   "w": 6242,
+   "h": 4076,
+   "q": "Shuyski tsars Warsaw Sejm"
+  },
+  {
+   "file": "images/pl_shuyski_tsars/2.jpg",
+   "title": "File:Jan Matejko - Carowie Szujscy na sejmie warszawskim MNK IX-1 (14811).jpg",
+   "w": 4000,
+   "h": 2626,
+   "q": "Carowie Szujscy na sejmie warszawskim"
+  },
+  {
+   "file": "images/pl_shuyski_tsars/3.jpg",
+   "title": "File:Jan Matejko p0308 - Carowie Szujscy przed Zygmuntem III.png",
+   "w": 1361,
+   "h": 891,
+   "q": "Carowie Szujscy na sejmie warszawskim"
+  },
+  {
+   "file": "images/pl_shuyski_tsars/4.jpg",
+   "title": "File:Brothers Shuisky before Sigismund III - fragment of The Shuysky Czars before King Sigismund III in 1611 (Shuysky Tribute).png",
+   "w": 648,
+   "h": 731,
+   "q": "Ho\u0142d Szujskich"
+  },
+  {
+   "file": "images/pl_shuyski_tsars/5.jpg",
+   "title": "File:Ho\u0142d car\u00f3w Szujskich.jpg",
+   "w": 600,
+   "h": 598,
+   "q": "Ho\u0142d Szujskich"
+  }
  ]
 }

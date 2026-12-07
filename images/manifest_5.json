@@ -2507,5 +2507,35 @@
    "h": 505,
    "q": "Trial of the Sixteen"
   }
+ ],
+ "pl_gdansk_strike": [
+  {
+   "file": "images/pl_gdansk_strike/0.jpg",
+   "title": "File:Monument 21 x tak \u2013 Solidarno\u015b\u0107 in Gda\u0144sk.jpg",
+   "w": 2568,
+   "h": 4047,
+   "q": "Gda\u0144sk Shipyard strike 1980"
+  },
+  {
+   "file": "images/pl_gdansk_strike/1.jpg",
+   "title": "File:Solidarity August 1980 gate of Gda\u0144sk Shipyard.jpg",
+   "w": 711,
+   "h": 1155,
+   "q": "Gda\u0144sk Shipyard strike 1980"
+  },
+  {
+   "file": "images/pl_gdansk_strike/2.jpg",
+   "title": "File:Esplanade Solidarno\u015b\u0107 1980 plaque European Parliament in Brussels.jpg",
+   "w": 7360,
+   "h": 4912,
+   "q": "Solidarno\u015b\u0107 1980"
+  },
+  {
+   "file": "images/pl_gdansk_strike/3.jpg",
+   "title": "File:Esplanade Solidarno\u015b\u0107 in Brussels.jpg",
+   "w": 3872,
+   "h": 2592,
+   "q": "Solidarno\u015b\u0107 1980"
+  }
  ]
 }

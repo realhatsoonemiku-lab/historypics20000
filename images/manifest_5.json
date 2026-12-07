@@ -2249,5 +2249,21 @@
    "h": 5650,
    "q": "Matejko Rejtan"
   }
+ ],
+ "pl_kosciuszko": [
+  {
+   "file": "images/pl_kosciuszko/0.jpg",
+   "title": "File:Tadeusz Ko\u015bciuszko Portrait.jpg",
+   "w": 3462,
+   "h": 4452,
+   "q": "Tadeusz Ko\u015bciuszko portrait"
+  },
+  {
+   "file": "images/pl_kosciuszko/1.jpg",
+   "title": "File:Karl G Schweikart - Tadeusz Ko\u015bciuszko (\u00d6aL).jpg",
+   "w": 980,
+   "h": 1297,
+   "q": "Tadeusz Ko\u015bciuszko portrait"
+  }
  ]
 }

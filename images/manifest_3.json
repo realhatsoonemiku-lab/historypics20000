@@ -3059,5 +3059,35 @@
    "h": 1088,
    "q": "Kurf\u00fcrsten Codex Balduini Trevirensis"
   }
+ ],
+ "de_gutenberg_bible": [
+  {
+   "file": "images/de_gutenberg_bible/0.jpg",
+   "title": "File:Gutenberg Bible, New York Public Library, USA. Pic 01.jpg",
+   "w": 3504,
+   "h": 2336,
+   "q": "Gutenberg Bible"
+  },
+  {
+   "file": "images/de_gutenberg_bible/1.jpg",
+   "title": "File:Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg",
+   "w": 1920,
+   "h": 1200,
+   "q": "Gutenberg Bible"
+  },
+  {
+   "file": "images/de_gutenberg_bible/2.jpg",
+   "title": "File:Gutenberg Bible B42 Genesis.JPG",
+   "w": 6843,
+   "h": 9616,
+   "q": "Gutenberg Bible page"
+  },
+  {
+   "file": "images/de_gutenberg_bible/3.jpg",
+   "title": "File:Gutenberg Bible scan.jpg",
+   "w": 297,
+   "h": 376,
+   "q": "Gutenberg Bible page"
+  }
  ]
 }

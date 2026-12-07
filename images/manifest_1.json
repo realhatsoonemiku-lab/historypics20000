@@ -3473,5 +3473,28 @@
    "h": 396,
    "q": "Battle of Sadowa 1866"
   }
+ ],
+ "de_benz": [
+  {
+   "file": "images/de_benz/0.jpg",
+   "title": "File:Patent-Motorwagen Nr.1 Benz 2.jpg",
+   "w": 1491,
+   "h": 1005,
+   "q": "Benz Patent-Motorwagen"
+  },
+  {
+   "file": "images/de_benz/1.jpg",
+   "title": "File:1885Benz.jpg",
+   "w": 976,
+   "h": 768,
+   "q": "Benz Patent-Motorwagen"
+  },
+  {
+   "file": "images/de_benz/2.jpg",
+   "title": "File:Benz-Patent-Motorwagen 1886, 2.jpg",
+   "w": 1920,
+   "h": 1920,
+   "q": "Benz Patent Motorwagen 1886"
+  }
  ]
 }

@@ -3476,5 +3476,49 @@
    "h": 663,
    "q": "Angela Merkel portrait"
   }
+ ],
+ "de_wind": [
+  {
+   "file": "images/de_wind/0.jpg",
+   "title": "File:Wind Turbine Enercon E-82 at Wind Park Mausdorf 01.jpg",
+   "w": 2672,
+   "h": 5192,
+   "q": "wind turbines Germany"
+  },
+  {
+   "file": "images/de_wind/1.jpg",
+   "title": "File:Wind Turbine Enercon E-82 at Wind Park Mausdorf 02.jpg",
+   "w": 2717,
+   "h": 5049,
+   "q": "wind turbines Germany"
+  },
+  {
+   "file": "images/de_wind/2.jpg",
+   "title": "File:20120527 xl wiki 3735 Windpark Gro\u00df Luckow-Blumenhagen.jpg",
+   "w": 3240,
+   "h": 4320,
+   "q": "Windpark Deutschland"
+  },
+  {
+   "file": "images/de_wind/3.jpg",
+   "title": "File:Windpark Hesselbach-3.JPG",
+   "w": 640,
+   "h": 480,
+   "q": "Windpark Deutschland"
+  },
+  {
+   "file": "images/de_wind/4.jpg",
+   "title": "File:Middelgrunden wind farm 2009-07-01 edit filtered.jpg",
+   "w": 2920,
+   "h": 2126,
+   "q": "wind farm Germany"
+  },
+  {
+   "file": "images/de_wind/5.jpg",
+   "title": "File:Wind farm in Lindenberg Germany - April 2019 (2).jpg",
+   "w": 4070,
+   "h": 3052,
+   "q": "wind farm Germany"
+  }
  ]
 }

@@ -3554,5 +3554,35 @@
    "h": 1902,
    "q": "Ruhrbesetzung 1923"
   }
+ ],
+ "de_dresden_1945": [
+  {
+   "file": "images/de_dresden_1945/0.jpg",
+   "title": "File:Dresden - Zwingerteich Park - Semperoper 1871-1878 by Gottfried & Manfred Semper - Rebuilt after full destruction (13-14 Februari 1945) 1977-1985 01.jpg",
+   "w": 4025,
+   "h": 2003,
+   "q": "Dresden 1945 destruction"
+  },
+  {
+   "file": "images/de_dresden_1945/1.jpg",
+   "title": "File:Dresden - Zwingerteich Park - Semperoper 1871-1878 by Gottfried & Manfred Semper - Rebuilt after full destruction (13-14 Februari 1945) 1977-1985 03.jpg",
+   "w": 6040,
+   "h": 4026,
+   "q": "Dresden 1945 destruction"
+  },
+  {
+   "file": "images/de_dresden_1945/2.jpg",
+   "title": "File:Dresden, Germany. Frauenkirche (Church of our lady).jpg",
+   "w": 2520,
+   "h": 1680,
+   "q": "Dresden ruins 1945"
+  },
+  {
+   "file": "images/de_dresden_1945/3.jpg",
+   "title": "File:Woman reading in the ruins of Dresden, from- Fotothek df ps 0000263 001 Lesende Frau, auf dem Mauervorsprung einer Ruine sitz (cropped).jpg",
+   "w": 582,
+   "h": 729,
+   "q": "Dresden ruins 1945"
+  }
  ]
 }

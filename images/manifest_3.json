@@ -3119,5 +3119,35 @@
    "h": 1112,
    "q": "Prager Fenstersturz 1618"
   }
+ ],
+ "de_munster_rathaus": [
+  {
+   "file": "images/de_munster_rathaus/0.jpg",
+   "title": "File:M\u00fcnster, Historisches Rathaus, Preussische halbe Ruthe -- 2017 -- 9783.jpg",
+   "w": 5418,
+   "h": 3612,
+   "q": "M\u00fcnster Rathaus Friedenssaal"
+  },
+  {
+   "file": "images/de_munster_rathaus/1.jpg",
+   "title": "File:M\u00fcnster rathaus - friedenssaal 2014-04-19-13.jpg",
+   "w": 3840,
+   "h": 5760,
+   "q": "M\u00fcnster Rathaus Friedenssaal"
+  },
+  {
+   "file": "images/de_munster_rathaus/2.jpg",
+   "title": "File:M\u00fcnster, Prinzipalmarkt, Arkaden -- 2021 -- 8931-3.jpg",
+   "w": 4466,
+   "h": 5955,
+   "q": "Historic City Hall M\u00fcnster"
+  },
+  {
+   "file": "images/de_munster_rathaus/3.jpg",
+   "title": "File:M\u00fcnster, St.-Paulus-Dom, n\u00f6rdliches Seitenschiff -- 2019 -- 3934-8.jpg",
+   "w": 6642,
+   "h": 4429,
+   "q": "Historic City Hall M\u00fcnster"
+  }
  ]
 }

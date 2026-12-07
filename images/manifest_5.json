@@ -2009,5 +2009,28 @@
    "h": 800,
    "q": "Boleslaw I the Brave portrait"
   }
+ ],
+ "pl_mariacki": [
+  {
+   "file": "images/pl_mariacki/0.jpg",
+   "title": "File:Krakow - Kosciol Mariacki.jpg",
+   "w": 2911,
+   "h": 4314,
+   "q": "St. Mary's Basilica Krak\u00f3w"
+  },
+  {
+   "file": "images/pl_mariacki/1.jpg",
+   "title": "File:Doors at the St. Mary's Basilica in Krak\u00f3w 07.jpg",
+   "w": 3648,
+   "h": 5472,
+   "q": "St. Mary's Basilica Krak\u00f3w"
+  },
+  {
+   "file": "images/pl_mariacki/2.jpg",
+   "title": "File:20200512 Ko\u015bci\u00f3\u0142 Mariacki w Krakowie 1735 9920.jpg",
+   "w": 2478,
+   "h": 3727,
+   "q": "Ko\u015bci\u00f3\u0142 Mariacki Krak\u00f3w"
+  }
  ]
 }

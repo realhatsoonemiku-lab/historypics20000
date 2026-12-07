@@ -3775,5 +3775,28 @@
    "h": 1949,
    "q": "refugees Germany 2015"
   }
+ ],
+ "de_vw_wolfsburg": [
+  {
+   "file": "images/de_vw_wolfsburg/0.jpg",
+   "title": "File:Wolfsburg, Volkswagenwerk -- 2009 -- 0822.jpg",
+   "w": 3504,
+   "h": 2494,
+   "q": "Volkswagen factory Wolfsburg"
+  },
+  {
+   "file": "images/de_vw_wolfsburg/1.jpg",
+   "title": "File:Volkswagen factory (Wolfsburg).jpg",
+   "w": 450,
+   "h": 213,
+   "q": "Volkswagen factory Wolfsburg"
+  },
+  {
+   "file": "images/de_vw_wolfsburg/2.jpg",
+   "title": "File:VW Werk Altes Heizkraftwerk.jpg",
+   "w": 6499,
+   "h": 3148,
+   "q": "Volkswagen Werk Wolfsburg"
+  }
  ]
 }

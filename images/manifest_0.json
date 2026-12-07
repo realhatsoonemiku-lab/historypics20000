@@ -3039,5 +3039,21 @@
    "h": 1568,
    "q": "Battle of Orsha 1514"
   }
+ ],
+ "pr_soltyk": [
+  {
+   "file": "images/pr_soltyk/0.jpg",
+   "title": "File:Bacciarelli Portrait of Bishop Kajetan So\u0142tyk.jpg",
+   "w": 496,
+   "h": 762,
+   "q": "Kajetan So\u0142tyk bishop portrait"
+  },
+  {
+   "file": "images/pr_soltyk/1.jpg",
+   "title": "File:Bacciarelli Portrait of Bishop Kajetan So\u0142tyk (cropped).jpg",
+   "w": 208,
+   "h": 278,
+   "q": "Kajetan So\u0142tyk bishop portrait"
+  }
  ]
 }

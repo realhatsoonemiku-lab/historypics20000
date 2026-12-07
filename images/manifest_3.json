@@ -2725,5 +2725,21 @@
    "h": 4017,
    "q": "Vistula river"
   }
+ ],
+ "pl_kremlin_poles": [
+  {
+   "file": "images/pl_kremlin_poles/0.jpg",
+   "title": "File:Lissner.jpg",
+   "w": 1937,
+   "h": 1423,
+   "q": "Poles in the Kremlin 1612"
+  },
+  {
+   "file": "images/pl_kremlin_poles/1.jpg",
+   "title": "File:Stamp of Russia 2012 No 1647.jpg",
+   "w": 2141,
+   "h": 2168,
+   "q": "Kremlin 1612 painting"
+  }
  ]
 }

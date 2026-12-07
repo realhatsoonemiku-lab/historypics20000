@@ -3579,5 +3579,28 @@
    "h": 800,
    "q": "rubble women Berlin 1945"
   }
+ ],
+ "de_adenauer": [
+  {
+   "file": "images/de_adenauer/0.jpg",
+   "title": "File:Antonio Segni and Konrad Adenauer by Giuseppe Moro, August 1959.jpg",
+   "w": 6172,
+   "h": 6172,
+   "q": "Konrad Adenauer"
+  },
+  {
+   "file": "images/de_adenauer/1.jpg",
+   "title": "File:CDU Wahlkampfplakat - kaspl018.JPG",
+   "w": 7009,
+   "h": 9799,
+   "q": "Konrad Adenauer"
+  },
+  {
+   "file": "images/de_adenauer/2.jpg",
+   "title": "File:Bundesarchiv B 145 Bild-F000656-0038, Rh\u00f6ndorf, Konrad Adenauer, lesend.jpg",
+   "w": 561,
+   "h": 784,
+   "q": "Konrad Adenauer portrait 1950s"
+  }
  ]
 }

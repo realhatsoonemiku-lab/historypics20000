@@ -1990,5 +1990,28 @@
    "length": 167.10241666666667,
    "q": "Gott erhalte Franz den Kaiser"
   }
+ ],
+ "brahms1": [
+  {
+   "file": "music/brahms1_0.ogg",
+   "title": "File:Brahms, Symphony No. 1 in C Minor, Op. 68 - II. Andante sostenuto.ogg",
+   "size": 11582051,
+   "length": 517.248,
+   "q": "Brahms Symphony No. 1"
+  },
+  {
+   "file": "music/brahms1_1.ogg",
+   "title": "File:Brahms, Symphony No. 1 in C Minor, Op. 68 - I. Un poco sostenuto - Allegro.ogg",
+   "size": 20432979,
+   "length": 909.216,
+   "q": "Brahms Symphony No. 1"
+  },
+  {
+   "file": "music/brahms1_2.wav",
+   "title": "File:Brahms Symphony No. 2, finale, bars 126-142.wav",
+   "size": 4472876,
+   "length": 25.356190476190477,
+   "q": "Brahms Symphony 1 finale"
+  }
  ]
 }

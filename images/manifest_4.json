@@ -2024,5 +2024,21 @@
    "h": 4000,
    "q": "Dzwon Zygmunt"
   }
+ ],
+ "pl_klushino": [
+  {
+   "file": "images/pl_klushino/0.jpg",
+   "title": "File:Battle of Klushino 1610.PNG",
+   "w": 2144,
+   "h": 1424,
+   "q": "Battle of Klushino"
+  },
+  {
+   "file": "images/pl_klushino/1.jpg",
+   "title": "File:Muscovian banner of tsar Vasili IV Shuisky, captured by the Polish and Lithuanian troops during the Battle of Klushino in 1610.jpg",
+   "w": 1000,
+   "h": 770,
+   "q": "Battle of Klushino"
+  }
  ]
 }

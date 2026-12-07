@@ -2577,5 +2577,35 @@
    "h": 702,
    "q": "W\u0142adys\u0142aw Gomu\u0142ka"
   }
+ ],
+ "pl_martial_law": [
+  {
+   "file": "images/pl_martial_law/0.jpg",
+   "title": "File:T-55A Martial law Poland.jpg",
+   "w": 800,
+   "h": 598,
+   "q": "Martial law Poland 1981"
+  },
+  {
+   "file": "images/pl_martial_law/1.jpg",
+   "title": "File:Polish Militia (ZOMO) in action during the martial law in Poland colorized by colorbykevin.jpg",
+   "w": 6200,
+   "h": 4034,
+   "q": "Martial law Poland 1981"
+  },
+  {
+   "file": "images/pl_martial_law/2.jpg",
+   "title": "File:Wojciech jaruzelski 2006.jpg",
+   "w": 480,
+   "h": 640,
+   "q": "Wojciech Jaruzelski"
+  },
+  {
+   "file": "images/pl_martial_law/3.jpg",
+   "title": "File:Wojciech Jaruzelski 1980s.jpg",
+   "w": 253,
+   "h": 446,
+   "q": "Wojciech Jaruzelski"
+  }
  ]
 }

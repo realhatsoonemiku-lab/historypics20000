@@ -2537,5 +2537,21 @@
    "h": 2592,
    "q": "Solidarno\u015b\u0107 1980"
   }
+ ],
+ "pl_mazowiecki": [
+  {
+   "file": "images/pl_mazowiecki/0.jpg",
+   "title": "File:Tadeusz Mazowiecki - Europeana 1989 - TV Interview.jpg",
+   "w": 527,
+   "h": 792,
+   "q": "Tadeusz Mazowiecki 1989"
+  },
+  {
+   "file": "images/pl_mazowiecki/1.jpg",
+   "title": "File:Tadeusz Mazowiecki cropped.jpg",
+   "w": 276,
+   "h": 344,
+   "q": "Tadeusz Mazowiecki 1989"
+  }
  ]
 }

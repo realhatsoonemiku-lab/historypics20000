@@ -3291,5 +3291,35 @@
    "h": 438,
    "q": "Otto der Gro\u00dfe"
   }
+ ],
+ "de_nuremberg_old": [
+  {
+   "file": "images/de_nuremberg_old/0.jpg",
+   "title": "File:Nuremberg panorama.jpg",
+   "w": 3257,
+   "h": 1856,
+   "q": "Nuremberg Kaiserburg old town"
+  },
+  {
+   "file": "images/de_nuremberg_old/1.jpg",
+   "title": "File:2012-12-09 Bundesrepublik Deutschland Bayern Franken N\u00fcrnberg b.jpg",
+   "w": 3456,
+   "h": 2592,
+   "q": "Nuremberg Kaiserburg old town"
+  },
+  {
+   "file": "images/de_nuremberg_old/2.jpg",
+   "title": "File:Altstadt, Altdorf bei Nuernberg (P1180270).jpg",
+   "w": 4608,
+   "h": 3456,
+   "q": "N\u00fcrnberg Altstadt"
+  },
+  {
+   "file": "images/de_nuremberg_old/3.jpg",
+   "title": "File:Altstadt, Altdorf bei Nuernberg (P1180261).jpg",
+   "w": 4008,
+   "h": 2672,
+   "q": "N\u00fcrnberg Altstadt"
+  }
  ]
 }

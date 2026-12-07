@@ -2515,5 +2515,35 @@
    "h": 674,
    "q": "Karol Nawrocki 2025"
   }
+ ],
+ "pl_tatra": [
+  {
+   "file": "images/pl_tatra/0.jpg",
+   "title": "File:Morskie Oko o poranku.jpg",
+   "w": 4500,
+   "h": 3000,
+   "q": "Tatra mountains Morskie Oko"
+  },
+  {
+   "file": "images/pl_tatra/1.jpg",
+   "title": "File:Morskie Oko 2019.jpg",
+   "w": 4500,
+   "h": 3000,
+   "q": "Tatra mountains Morskie Oko"
+  },
+  {
+   "file": "images/pl_tatra/2.jpg",
+   "title": "File:Tatra mountains western side 2.jpg",
+   "w": 2048,
+   "h": 1536,
+   "q": "Tatra Mountains"
+  },
+  {
+   "file": "images/pl_tatra/3.jpg",
+   "title": "File:Nosal i widok na Tatry.jpg",
+   "w": 6016,
+   "h": 4016,
+   "q": "Tatra Mountains"
+  }
  ]
 }

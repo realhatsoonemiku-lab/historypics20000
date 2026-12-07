@@ -3186,5 +3186,35 @@
    "h": 1022,
    "q": "Kolokol Herzen newspaper"
   }
+ ],
+ "pr_nuremberg": [
+  {
+   "file": "images/pr_nuremberg/0.jpg",
+   "title": "File:Courtroom sketch of 2 German Admirals created during the Trial of German Major War Criminals at Nuremberg - Ed Vebell.jpg",
+   "w": 800,
+   "h": 596,
+   "q": "Nuremberg trials courtroom"
+  },
+  {
+   "file": "images/pr_nuremberg/1.jpg",
+   "title": "File:Evidence in Nuremberg trials.jpg",
+   "w": 1579,
+   "h": 1200,
+   "q": "Nuremberg trials courtroom"
+  },
+  {
+   "file": "images/pr_nuremberg/2.jpg",
+   "title": "File:Nuremberg Trials. Looking down on defendants dock, circa 1945-1946. - NARA - 540127.jpg",
+   "w": 2951,
+   "h": 2404,
+   "q": "Nuremberg trial 1946"
+  },
+  {
+   "file": "images/pr_nuremberg/3.jpg",
+   "title": "File:Prosecution teams in Doctors' Trial.jpg",
+   "w": 2918,
+   "h": 2402,
+   "q": "Nuremberg trial 1946"
+  }
  ]
 }

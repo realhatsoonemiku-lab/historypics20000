@@ -3254,5 +3254,42 @@
    "h": 285,
    "q": "Isaac Babel"
   }
+ ],
+ "de_otto_great": [
+  {
+   "file": "images/de_otto_great/0.jpg",
+   "title": "File:Otto I Manuscriptum Mediolanense c 1200.jpg",
+   "w": 450,
+   "h": 326,
+   "q": "Otto the Great emperor"
+  },
+  {
+   "file": "images/de_otto_great/1.jpg",
+   "title": "File:Friedrich Hottenroth - Emperor Otto at the Council of Rome, 963.jpg",
+   "w": 1576,
+   "h": 1010,
+   "q": "Otto the Great emperor"
+  },
+  {
+   "file": "images/de_otto_great/2.jpg",
+   "title": "File:Grave of Otto I, Holy Roman Emperor.jpg",
+   "w": 1024,
+   "h": 890,
+   "q": "Otto I Holy Roman Emperor"
+  },
+  {
+   "file": "images/de_otto_great/3.jpg",
+   "title": "File:Otto der Gro\u00dfe in der Kaiserchronik.jpg",
+   "w": 672,
+   "h": 1152,
+   "q": "Otto der Gro\u00dfe"
+  },
+  {
+   "file": "images/de_otto_great/4.jpg",
+   "title": "File:Die deutschen Kaiser Otto der Gro\u00dfe.jpg",
+   "w": 257,
+   "h": 438,
+   "q": "Otto der Gro\u00dfe"
+  }
  ]
 }

@@ -2317,5 +2317,35 @@
    "h": 6000,
    "q": "Pa\u0142ac w Wilanowie"
   }
+ ],
+ "pl_constitution_3may": [
+  {
+   "file": "images/pl_constitution_3may/0.jpg",
+   "title": "File:Poland 2025 008 Krakow 3 May - Jan Matejko Plaque.jpg",
+   "w": 2904,
+   "h": 3759,
+   "q": "Constitution of 3 May 1791 Matejko"
+  },
+  {
+   "file": "images/pl_constitution_3may/1.jpg",
+   "title": "File:Constitution of May 3, 1791 by Jan Matejko.PNG",
+   "w": 7459,
+   "h": 4135,
+   "q": "Constitution of 3 May 1791 Matejko"
+  },
+  {
+   "file": "images/pl_constitution_3may/2.jpg",
+   "title": "File:Jan Matejko - Konstytucja 3 maja 1791.jpg",
+   "w": 9776,
+   "h": 5467,
+   "q": "Konstytucja 3 Maja Matejko"
+  },
+  {
+   "file": "images/pl_constitution_3may/3.jpg",
+   "title": "File:Konstytucja 3 Maja.jpg",
+   "w": 7459,
+   "h": 4135,
+   "q": "Konstytucja 3 Maja Matejko"
+  }
  ]
 }

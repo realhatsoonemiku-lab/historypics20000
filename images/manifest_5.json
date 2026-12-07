@@ -3384,5 +3384,35 @@
    "h": 922,
    "q": "VW K\u00e4fer Produktion"
   }
+ ],
+ "de_elysee": [
+  {
+   "file": "images/de_elysee/0.jpg",
+   "title": "File:Denkmal Adenauer De Gaulle 2.jpg",
+   "w": 2212,
+   "h": 1683,
+   "q": "Elys\u00e9e Treaty 1963 Adenauer de Gaulle"
+  },
+  {
+   "file": "images/de_elysee/1.jpg",
+   "title": "File:Bundesarchiv B 145 Bild-P106816, Paris, Unterzeichnung Elys\u00e9e-Vertrag.jpg",
+   "w": 3937,
+   "h": 2752,
+   "q": "Elys\u00e9e Treaty 1963 Adenauer de Gaulle"
+  },
+  {
+   "file": "images/de_elysee/2.jpg",
+   "title": "File:Charles de Gaulle and Konrad Adenauer (1958).jpg",
+   "w": 350,
+   "h": 350,
+   "q": "Adenauer de Gaulle 1963"
+  },
+  {
+   "file": "images/de_elysee/3.jpg",
+   "title": "File:Charles de Gaulle-1963.jpg",
+   "w": 842,
+   "h": 1091,
+   "q": "Adenauer de Gaulle 1963"
+  }
  ]
 }

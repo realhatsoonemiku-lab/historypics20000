@@ -2654,5 +2654,35 @@
    "h": 1365,
    "q": "Ku\u017anica border 2021"
   }
+ ],
+ "pr_suwalki": [
+  {
+   "file": "images/pr_suwalki/0.jpg",
+   "title": "File:Suwalki Gap-de-cropped.png",
+   "w": 640,
+   "h": 480,
+   "q": "Suwa\u0142ki gap border"
+  },
+  {
+   "file": "images/pr_suwalki/1.jpg",
+   "title": "File:Suwalki Gap-et.png",
+   "w": 1711,
+   "h": 1700,
+   "q": "Suwa\u0142ki gap border"
+  },
+  {
+   "file": "images/pr_suwalki/2.jpg",
+   "title": "File:2009 Poland-Lithuania border region Podlaskie.jpg",
+   "w": 2048,
+   "h": 1365,
+   "q": "Suwa\u0142ki Lithuania Poland border"
+  },
+  {
+   "file": "images/pr_suwalki/3.jpg",
+   "title": "File:Border crossing, Poland - Lithuania.jpg",
+   "w": 9248,
+   "h": 6944,
+   "q": "Suwa\u0142ki Lithuania Poland border"
+  }
  ]
 }

@@ -2160,5 +2160,35 @@
    "h": 3377,
    "q": "\u015awi\u0119ta Jadwiga Kr\u00f3lowa"
   }
+ ],
+ "pl_sigismund_old": [
+  {
+   "file": "images/pl_sigismund_old/0.jpg",
+   "title": "File:Kulmbach Sigismund I the Old.jpg",
+   "w": 649,
+   "h": 888,
+   "q": "Zygmunt I Stary"
+  },
+  {
+   "file": "images/pl_sigismund_old/1.jpg",
+   "title": "File:Sigismund I of Poland.PNG",
+   "w": 348,
+   "h": 467,
+   "q": "Zygmunt I Stary"
+  },
+  {
+   "file": "images/pl_sigismund_old/2.jpg",
+   "title": "File:Cranach the Younger Sigismund I the Old.jpg",
+   "w": 899,
+   "h": 1063,
+   "q": "Sigismund I the Old portrait"
+  },
+  {
+   "file": "images/pl_sigismund_old/3.jpg",
+   "title": "File:Anonymous Sigismund I the Old.jpg",
+   "w": 673,
+   "h": 825,
+   "q": "Sigismund I the Old portrait"
+  }
  ]
 }

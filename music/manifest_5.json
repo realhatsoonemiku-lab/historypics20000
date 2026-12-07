@@ -1896,5 +1896,14 @@
    "length": 203.36385487528344,
    "q": "Chopin Nocturne Op. 9 No. 2"
   }
+ ],
+ "gaude_mater": [
+  {
+   "file": "music/gaude_mater_0.opus",
+   "title": "File:Gaude Mater Polonia - Educatus.opus",
+   "size": 1745015,
+   "length": 106.461,
+   "q": "Gaude Mater Polonia"
+  }
  ]
 }

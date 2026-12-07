@@ -2848,5 +2848,35 @@
    "q": "Jaruzelski martial law speech"
   }
  ],
- "pr_katyn_2010": []
+ "pr_katyn_2010": [],
+ "pr_sikorski": [
+  {
+   "file": "images/pr_sikorski/0.jpg",
+   "title": "File:Pawe\u0142 Zalewski, Rados\u0142aw Sikorski, Gen Nakatani.jpg",
+   "w": 4000,
+   "h": 2668,
+   "q": "Rados\u0142aw Sikorski 2025"
+  },
+  {
+   "file": "images/pr_sikorski/1.jpg",
+   "title": "File:Rados\u0142aw Sikorski, Marcin Czapli\u0144ski.jpg",
+   "w": 1460,
+   "h": 616,
+   "q": "Rados\u0142aw Sikorski 2025"
+  },
+  {
+   "file": "images/pr_sikorski/2.jpg",
+   "title": "File:Min. Rados\u0142aw Sikorski 2024 (cropped).jpg",
+   "w": 1014,
+   "h": 1396,
+   "q": "Radoslaw Sikorski minister"
+  },
+  {
+   "file": "images/pr_sikorski/3.jpg",
+   "title": "File:Rados\u0142aw Sikorski in Kyiv.jpg",
+   "w": 4000,
+   "h": 2668,
+   "q": "Radoslaw Sikorski minister"
+  }
+ ]
 }

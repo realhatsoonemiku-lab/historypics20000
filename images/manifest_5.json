@@ -2461,5 +2461,35 @@
    "h": 476,
    "q": "Red Army enters Poland 1939"
   }
+ ],
+ "pl_monte_cassino": [
+  {
+   "file": "images/pl_monte_cassino/0.jpg",
+   "title": "File:Polish Flag Monte Cassino2.jpg",
+   "w": 746,
+   "h": 956,
+   "q": "Monte Cassino Polish flag 1944"
+  },
+  {
+   "file": "images/pl_monte_cassino/1.jpg",
+   "title": "File:Zako\u0144czenie walk o Monte Cassino - polscy i brytyjscy \u017co\u0142nierze w ruinach opactwa NAC 24-442-1.jpg",
+   "w": 3500,
+   "h": 2272,
+   "q": "Monte Cassino Polish flag 1944"
+  },
+  {
+   "file": "images/pl_monte_cassino/2.jpg",
+   "title": "File:Monte Cassino - the Polish War Cemetery - closer.JPG",
+   "w": 3072,
+   "h": 2304,
+   "q": "Monte Cassino Polish cemetery"
+  },
+  {
+   "file": "images/pl_monte_cassino/3.jpg",
+   "title": "File:Monte Cassino Abbey (view from Polish cemetery).jpg",
+   "w": 3072,
+   "h": 2304,
+   "q": "Monte Cassino Polish cemetery"
+  }
  ]
 }

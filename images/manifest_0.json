@@ -3418,5 +3418,35 @@
    "h": 6088,
    "q": "Potsdam Grenadiers"
   }
+ ],
+ "de_leipzig_1813": [
+  {
+   "file": "images/de_leipzig_1813/0.jpg",
+   "title": "File:Declaration of victory after the Battle of Leipzig, 1813 (by Johann Peter Krafft).jpg",
+   "w": 8021,
+   "h": 5694,
+   "q": "Battle of Leipzig 1813"
+  },
+  {
+   "file": "images/de_leipzig_1813/1.jpg",
+   "title": "File:Karte Voelkerschlacht bei Leipzig 18 Oktober 1813.png",
+   "w": 741,
+   "h": 739,
+   "q": "Battle of Leipzig 1813"
+  },
+  {
+   "file": "images/de_leipzig_1813/2.jpg",
+   "title": "File:V\u00f6lkerschlacht bei Leipzig 02.jpg",
+   "w": 2654,
+   "h": 3496,
+   "q": "V\u00f6lkerschlacht bei Leipzig"
+  },
+  {
+   "file": "images/de_leipzig_1813/3.jpg",
+   "title": "File:V\u00f6lkerschlacht bei Leipzig 03.jpg",
+   "w": 2709,
+   "h": 3494,
+   "q": "V\u00f6lkerschlacht bei Leipzig"
+  }
  ]
 }

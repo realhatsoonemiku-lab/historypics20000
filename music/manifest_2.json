@@ -1919,5 +1919,28 @@
    "length": 2.112,
    "q": "Moniuszko"
   }
+ ],
+ "wieniawski": [
+  {
+   "file": "music/wieniawski_0.mp3",
+   "title": "File:Violin Concerto No. 2 in D minor - III. Allegro con fuoco - United States Marine Band.mp3",
+   "size": 10433317,
+   "length": 447.35248674561564,
+   "q": "Wieniawski Violin Concerto"
+  },
+  {
+   "file": "music/wieniawski_1.ogg",
+   "title": "File:Bach Emaj Violin Concerto - 2. Adagio sempre Piano.ogg",
+   "size": 11813531,
+   "length": 449.04473922902497,
+   "q": "Wieniawski Violin Concerto"
+  },
+  {
+   "file": "music/wieniawski_2.flac",
+   "title": "File:Wieniawski - Scherzo-Tarantelle, Op. 16 (Menuhin, Gimpel).flac",
+   "size": 9677497,
+   "length": 241.33333333333334,
+   "q": "Wieniawski"
+  }
  ]
 }

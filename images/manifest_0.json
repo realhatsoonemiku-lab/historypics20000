@@ -2580,5 +2580,35 @@
    "h": 1100,
    "q": "Le G\u00e2teau des Rois"
   }
+ ],
+ "pl_kosciuszko_oath": [
+  {
+   "file": "images/pl_kosciuszko_oath/0.jpg",
+   "title": "File:Ko\u015bciuszko taking an oath at Krak\u00f3w's Market Square.jpg",
+   "w": 600,
+   "h": 527,
+   "q": "Ko\u015bciuszko oath Krak\u00f3w market"
+  },
+  {
+   "file": "images/pl_kosciuszko_oath/1.jpg",
+   "title": "File:Micha\u0142 Stachowicz - Tadeusz Ko\u015bciuszko\u2019s Oath on the Krak\u00f3w Main Square.jpg",
+   "w": 4000,
+   "h": 2663,
+   "q": "Ko\u015bciuszko oath Krak\u00f3w market"
+  },
+  {
+   "file": "images/pl_kosciuszko_oath/2.jpg",
+   "title": "File:Micha\u0142 Stachowicz - Ko\u015bciuszko's Oath - MNK II-a-47 - National Museum Krak\u00f3w.jpg",
+   "w": 4000,
+   "h": 2798,
+   "q": "Przysi\u0119ga Ko\u015bciuszki"
+  },
+  {
+   "file": "images/pl_kosciuszko_oath/3.jpg",
+   "title": "File:Micha\u0142 Stachowicz - Ko\u015bciuszko's Oath - MNK II-a-580 - National Museum Krak\u00f3w.jpg",
+   "w": 4000,
+   "h": 2172,
+   "q": "Przysi\u0119ga Ko\u015bciuszki"
+  }
  ]
 }

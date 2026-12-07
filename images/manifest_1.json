@@ -2470,5 +2470,35 @@
    "h": 900,
    "q": "Polish hussar painting"
   }
+ ],
+ "pl_commonwealth_map": [
+  {
+   "file": "images/pl_commonwealth_map/0.jpg",
+   "title": "File:Polish\u2013Lithuanian Commonwealth 1619.png",
+   "w": 3133,
+   "h": 2997,
+   "q": "Polish-Lithuanian Commonwealth map 1619"
+  },
+  {
+   "file": "images/pl_commonwealth_map/1.jpg",
+   "title": "File:Polish-Lithuanian Commonwealth in 1619.PNG",
+   "w": 1996,
+   "h": 1558,
+   "q": "Polish-Lithuanian Commonwealth map 1619"
+  },
+  {
+   "file": "images/pl_commonwealth_map/2.jpg",
+   "title": "File:Rzeczpospolita voivodships.png",
+   "w": 2000,
+   "h": 1568,
+   "q": "Rzeczpospolita map 17th century"
+  },
+  {
+   "file": "images/pl_commonwealth_map/3.jpg",
+   "title": "File:Rzeczpospolita wojewodztwa.png",
+   "w": 2000,
+   "h": 1568,
+   "q": "Rzeczpospolita map 17th century"
+  }
  ]
 }

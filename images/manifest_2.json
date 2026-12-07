@@ -2397,5 +2397,49 @@
    "h": 1615,
    "q": "Traugutt photograph"
   }
+ ],
+ "pl_legions_1914": [
+  {
+   "file": "images/pl_legions_1914/0.jpg",
+   "title": "File:Poland 2025 967 Rzesz\u00f3w - Polish Legions Plaque.jpg",
+   "w": 3000,
+   "h": 4496,
+   "q": "Polish Legions 1914"
+  },
+  {
+   "file": "images/pl_legions_1914/1.jpg",
+   "title": "File:Uniform of 2nd Uhlan Regiment of Polish Legions (1914-1918).PNG",
+   "w": 954,
+   "h": 2010,
+   "q": "Polish Legions 1914"
+  },
+  {
+   "file": "images/pl_legions_1914/2.jpg",
+   "title": "File:Legiony Polskie. W ziemiance oficerskiej w Karasinie.jpg",
+   "w": 791,
+   "h": 485,
+   "q": "Legiony Polskie 1914"
+  },
+  {
+   "file": "images/pl_legions_1914/3.jpg",
+   "title": "File:Legiony Polskie - alarm gazowy.jpg",
+   "w": 656,
+   "h": 400,
+   "q": "Legiony Polskie 1914"
+  },
+  {
+   "file": "images/pl_legions_1914/4.jpg",
+   "title": "File:Pierwsza Kompania Kadrowa przed wymarszem z Oleandr\u00f3w (1914).jpg",
+   "w": 684,
+   "h": 377,
+   "q": "Pierwsza Kompania Kadrowa"
+  },
+  {
+   "file": "images/pl_legions_1914/5.jpg",
+   "title": "File:Pierwsza Kompania Kadrowa w Oleandrach (1914).jpg",
+   "w": 1024,
+   "h": 675,
+   "q": "Pierwsza Kompania Kadrowa"
+  }
  ]
 }

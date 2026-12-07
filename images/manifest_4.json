@@ -2614,5 +2614,28 @@
    "h": 753,
    "q": "Mikhail Muravyov-Vilensky portrait"
   }
+ ],
+ "pr_deportation_1940": [
+  {
+   "file": "images/pr_deportation_1940/0.jpg",
+   "title": "File:Sybiracy (deportacje 1940-1941).jpg",
+   "w": 805,
+   "h": 581,
+   "q": "Deportation of Poles to Siberia 1940"
+  },
+  {
+   "file": "images/pr_deportation_1940/1.jpg",
+   "title": "File:Muzeum Pamieci Sybiru fasada pd wsch.jpg",
+   "w": 1366,
+   "h": 683,
+   "q": "Soviet deportations Poles Kazakhstan"
+  },
+  {
+   "file": "images/pr_deportation_1940/2.jpg",
+   "title": "File:Zachodnia fasada Muzeum Pami\u0119ci Sybiru.jpg",
+   "w": 2695,
+   "h": 1582,
+   "q": "Soviet deportations Poles Kazakhstan"
+  }
  ]
 }

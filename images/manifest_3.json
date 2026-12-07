@@ -2741,5 +2741,49 @@
    "h": 2168,
    "q": "Kremlin 1612 painting"
   }
+ ],
+ "pr_susanin": [
+  {
+   "file": "images/pr_susanin/0.jpg",
+   "title": "File:Ivan Susanin, by Konstantin Egorovich Makovsky.jpg",
+   "w": 2000,
+   "h": 1382,
+   "q": "Ivan Susanin painting"
+  },
+  {
+   "file": "images/pr_susanin/1.jpg",
+   "title": "File:KONSTANTIN EGOROVICH MAKOVSKY, IVAN SUSANIN, 1914. SOTHEBY'S.jpg",
+   "w": 2000,
+   "h": 1394,
+   "q": "Ivan Susanin painting"
+  },
+  {
+   "file": "images/pr_susanin/2.jpg",
+   "title": "File:Kostroma-Monument Ivan Susanin (1).jpg",
+   "w": 3648,
+   "h": 5472,
+   "q": "Ivan Susanin monument Kostroma"
+  },
+  {
+   "file": "images/pr_susanin/3.jpg",
+   "title": "File:Kostroma-Monument Ivan Susanin (2).jpg",
+   "w": 3648,
+   "h": 5472,
+   "q": "Ivan Susanin monument Kostroma"
+  },
+  {
+   "file": "images/pr_susanin/4.jpg",
+   "title": "File:The Soviet Union 1957 CPA 1980 stamp (Scene from Opera A Life for the Tsar).jpg",
+   "w": 374,
+   "h": 503,
+   "q": "A Life for the Tsar Glinka"
+  },
+  {
+   "file": "images/pr_susanin/5.jpg",
+   "title": "File:\u0416\u0438\u0437\u043d\u044c \u0437\u0430 \u0446\u0430\u0440\u044f.jpg",
+   "w": 726,
+   "h": 1000,
+   "q": "A Life for the Tsar Glinka"
+  }
  ]
 }

@@ -2144,5 +2144,21 @@
    "h": 1530,
    "q": "Henryk II Pobo\u017cny"
   }
+ ],
+ "pl_collegium_maius": [
+  {
+   "file": "images/pl_collegium_maius/0.jpg",
+   "title": "File:Krak\u00f3w - Collegium Maius - P\u0142askorze\u017aba 01.jpg",
+   "w": 2430,
+   "h": 1620,
+   "q": "Collegium Maius Krak\u00f3w"
+  },
+  {
+   "file": "images/pl_collegium_maius/1.jpg",
+   "title": "File:Krakau, Collegium maius, Wappenrelief.JPG",
+   "w": 1200,
+   "h": 1600,
+   "q": "Collegium Maius Krak\u00f3w"
+  }
  ]
 }

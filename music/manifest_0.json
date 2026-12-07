@@ -1952,5 +1952,28 @@
    "length": 219.14625850340136,
    "q": "Elgar Nimrod"
   }
+ ],
+ "beethoven_moonlight": [
+  {
+   "file": "music/beethoven_moonlight_0.ogg",
+   "title": "File:Beethoven Moonlight 2nd movement.ogg",
+   "size": 2317258,
+   "length": 124.9677097505669,
+   "q": "Beethoven Moonlight Sonata"
+  },
+  {
+   "file": "music/beethoven_moonlight_1.ogg",
+   "title": "File:Beethoven Moonlight 3rd movement.ogg",
+   "size": 7848899,
+   "length": 415.4234693877551,
+   "q": "Beethoven Moonlight Sonata"
+  },
+  {
+   "file": "music/beethoven_moonlight_2.ogg",
+   "title": "File:Moonlight Sonata (Sharp c minor Sonata) 2nd Movement good but rought.ogg",
+   "size": 1806268,
+   "length": 153.28072562358275,
+   "q": "Moonlight Sonata first movement"
+  }
  ]
 }

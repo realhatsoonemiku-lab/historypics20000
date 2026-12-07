@@ -3116,5 +3116,42 @@
    "h": 6000,
    "q": "Berlin Airlift 1948 children"
   }
+ ],
+ "de_dmark_1948": [
+  {
+   "file": "images/de_dmark_1948/0.jpg",
+   "title": "File:Bundesarchiv Bild 147-0739, W\u00e4hrungsreform, Umtauschstelle.jpg",
+   "w": 591,
+   "h": 800,
+   "q": "Currency reform 1948 Germany"
+  },
+  {
+   "file": "images/de_dmark_1948/1.jpg",
+   "title": "File:DX 1 680 0007.jpg",
+   "w": 2716,
+   "h": 3743,
+   "q": "Currency reform 1948 Germany"
+  },
+  {
+   "file": "images/de_dmark_1948/2.jpg",
+   "title": "File:Bundesarchiv Bild 183-1988-0818-501, W\u00e4hrungsreform, Hamburg, Geldanlieferung.jpg",
+   "w": 800,
+   "h": 534,
+   "q": "W\u00e4hrungsreform 1948"
+  },
+  {
+   "file": "images/de_dmark_1948/3.jpg",
+   "title": "File:GDR-1-Soviet Germany-1 Deutsche Mark (1948).jpg",
+   "w": 4060,
+   "h": 4400,
+   "q": "Deutsche Mark 1948"
+  },
+  {
+   "file": "images/de_dmark_1948/4.jpg",
+   "title": "File:FRG-2a-Allied West Germany-1 Deutsche Mark (1948).jpg",
+   "w": 3706,
+   "h": 4385,
+   "q": "Deutsche Mark 1948"
+  }
  ]
 }

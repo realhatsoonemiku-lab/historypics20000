@@ -3872,5 +3872,49 @@
    "h": 3295,
    "q": "Duisburg steel works"
   }
+ ],
+ "de_marshall_plan": [
+  {
+   "file": "images/de_marshall_plan/0.jpg",
+   "title": "File:Marshall Plan poster.JPG",
+   "w": 714,
+   "h": 976,
+   "q": "Marshall Plan poster Germany"
+  },
+  {
+   "file": "images/de_marshall_plan/1.jpg",
+   "title": "File:Marshall Plan poster (cropped).JPG",
+   "w": 714,
+   "h": 952,
+   "q": "Marshall Plan poster Germany"
+  },
+  {
+   "file": "images/de_marshall_plan/2.jpg",
+   "title": "File:West Berlin, Germany. Marshall Plan aid to Germany totaled $1,390,600 and enabled that country to rise from the ashes... - NARA - 541691.tif",
+   "w": 1893,
+   "h": 2000,
+   "q": "Marshall Plan Berlin 1948"
+  },
+  {
+   "file": "images/de_marshall_plan/3.jpg",
+   "title": "File:Germany. (Berlin) - NARA - 541693.jpg",
+   "w": 2000,
+   "h": 1726,
+   "q": "Marshall Plan Berlin 1948"
+  },
+  {
+   "file": "images/de_marshall_plan/4.jpg",
+   "title": "File:Erp Flu\u00dfstra\u00dfe Waschhaus 1853.jpg",
+   "w": 4947,
+   "h": 3414,
+   "q": "Marshallplan"
+  },
+  {
+   "file": "images/de_marshall_plan/5.jpg",
+   "title": "File:Van erp wapen.JPG",
+   "w": 259,
+   "h": 317,
+   "q": "Marshallplan"
+  }
  ]
 }

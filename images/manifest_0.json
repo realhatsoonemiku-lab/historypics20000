@@ -2896,5 +2896,35 @@
    "h": 2835,
    "q": "Lech Wa\u0142\u0119sa"
   }
+ ],
+ "pl_nato_1999": [
+  {
+   "file": "images/pl_nato_1999/0.jpg",
+   "title": "File:Stamp of Albania - 1999 - Colnect 186267 - 50th anniversary of NATO.jpeg",
+   "w": 549,
+   "h": 675,
+   "q": "Poland NATO 1999"
+  },
+  {
+   "file": "images/pl_nato_1999/1.jpg",
+   "title": "File:Fighting First Soldiers celebrate 20 years of NATO with Polish (5150177).jpg",
+   "w": 4942,
+   "h": 2933,
+   "q": "Poland NATO 1999"
+  },
+  {
+   "file": "images/pl_nato_1999/2.jpg",
+   "title": "File:NATO FLF Battle Group\u2011Poland joins 15th Gi\u017cycko Mechanized Brigade for 32nd Anniversary Ceremony (9805643).jpg",
+   "w": 6720,
+   "h": 3921,
+   "q": "Poland joins NATO"
+  },
+  {
+   "file": "images/pl_nato_1999/3.jpg",
+   "title": "File:NATO FLF Battle Group\u2011Poland joins 15th Gi\u017cycko Mechanized Brigade for 32nd Anniversary Ceremony (9805642).jpg",
+   "w": 6720,
+   "h": 3699,
+   "q": "Poland joins NATO"
+  }
  ]
 }

@@ -3493,5 +3493,21 @@
    "h": 5632,
    "q": "Mauerfall 1989"
   }
+ ],
+ "de_two_plus_four": [
+  {
+   "file": "images/de_two_plus_four/0.jpg",
+   "title": "File:Signature5 Zwei plus Vier Vertrag.JPG",
+   "w": 340,
+   "h": 77,
+   "q": "Two Plus Four Agreement signing"
+  },
+  {
+   "file": "images/de_two_plus_four/1.jpg",
+   "title": "File:Signature2 Zwei plus Vier Vertrag.JPG",
+   "w": 339,
+   "h": 98,
+   "q": "Two Plus Four Agreement signing"
+  }
  ]
 }

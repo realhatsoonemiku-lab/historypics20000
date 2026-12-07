@@ -2671,5 +2671,49 @@
    "h": 3190,
    "q": "Fryderyk Chopin portrait"
   }
+ ],
+ "pl_january_uprising": [
+  {
+   "file": "images/pl_january_uprising/0.jpg",
+   "title": "File:Scene from the Januarz Uprising 1863.PNG",
+   "w": 700,
+   "h": 357,
+   "q": "January Uprising 1863"
+  },
+  {
+   "file": "images/pl_january_uprising/1.jpg",
+   "title": "File:Fight between Russian troops and Polish insurgents in the Radomsk Forest, 29 January 1863.jpg",
+   "w": 2775,
+   "h": 2172,
+   "q": "January Uprising 1863"
+  },
+  {
+   "file": "images/pl_january_uprising/2.jpg",
+   "title": "File:Powstanie styczniowe 1913 (99629259).jpg",
+   "w": 2836,
+   "h": 4451,
+   "q": "Powstanie styczniowe"
+  },
+  {
+   "file": "images/pl_january_uprising/3.jpg",
+   "title": "File:Powstanie styczniowe 1913 (99628547).jpg",
+   "w": 2891,
+   "h": 4483,
+   "q": "Powstanie styczniowe"
+  },
+  {
+   "file": "images/pl_january_uprising/4.jpg",
+   "title": "File:Krak\u00f3w - Artur Grottger II.jpg",
+   "w": 4000,
+   "h": 6016,
+   "q": "Grottger"
+  },
+  {
+   "file": "images/pl_january_uprising/5.jpg",
+   "title": "File:Poland 2025 067 Krakow 3 May - Artur Grottger Monument.jpg",
+   "w": 2732,
+   "h": 4095,
+   "q": "Grottger"
+  }
  ]
 }

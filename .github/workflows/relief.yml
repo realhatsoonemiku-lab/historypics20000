@@ -30,4 +30,4 @@ jobs:
           c=im.crop(box).convert('RGB'); c.save('relief_europe.jpg',quality=92); print(c.size)
           PY
           mkdir -p maps && mv relief_europe.jpg maps/
-          git add maps && git commit -qm relief && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 3; done
+          git add --sparse maps && git commit -qm relief && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 3; done

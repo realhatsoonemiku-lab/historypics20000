@@ -2531,5 +2531,49 @@
    "h": 1289,
    "q": "Stroop Report photo"
   }
+ ],
+ "pl_warsaw_ruins": [
+  {
+   "file": "images/pl_warsaw_ruins/0.jpg",
+   "title": "File:Warsaw Ghetto destroyed by Germans, 1945.jpg",
+   "w": 3300,
+   "h": 670,
+   "q": "Warsaw destroyed 1945"
+  },
+  {
+   "file": "images/pl_warsaw_ruins/1.jpg",
+   "title": "File:Castle Warsaw January 1945.jpg",
+   "w": 1168,
+   "h": 851,
+   "q": "Warsaw destroyed 1945"
+  },
+  {
+   "file": "images/pl_warsaw_ruins/2.jpg",
+   "title": "File:Warsaw ghetto ruins \u2013 place of mass executions at 27 Dzielna Street.jpg",
+   "w": 1350,
+   "h": 1380,
+   "q": "Warsaw ruins 1945"
+  },
+  {
+   "file": "images/pl_warsaw_ruins/3.jpg",
+   "title": "File:Ruins of Warsaw (1945) 5.jpg",
+   "w": 1271,
+   "h": 1837,
+   "q": "Warsaw ruins 1945"
+  },
+  {
+   "file": "images/pl_warsaw_ruins/4.jpg",
+   "title": "File:Zniszczona linia kolejowa ko\u0142o Warszawy.JPG",
+   "w": 526,
+   "h": 696,
+   "q": "Zniszczona Warszawa 1945"
+  },
+  {
+   "file": "images/pl_warsaw_ruins/5.jpg",
+   "title": "File:Lublin. Zniszczona katedra. (2-233).jpg",
+   "w": 2350,
+   "h": 3520,
+   "q": "Zniszczona Warszawa 1945"
+  }
  ]
 }

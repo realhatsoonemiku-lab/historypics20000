@@ -2319,5 +2319,28 @@
    "h": 576,
    "q": "Traktat ryski"
   }
+ ],
+ "pl_brest_parade": [
+  {
+   "file": "images/pl_brest_parade/0.jpg",
+   "title": "File:Heinz Guderian presides the German\u2013Soviet military parade in Brest-Litovsk, 1939 (50692303581).png",
+   "w": 539,
+   "h": 791,
+   "q": "German Soviet parade Brest 1939"
+  },
+  {
+   "file": "images/pl_brest_parade/1.jpg",
+   "title": "File:Desfile conjunto nazi-sovi\u00e9tico en Brest-Livosk, Polonia, 22 de septiembre de 1939 - 36553545480 Nazi-Soviet parade Brest-Livosk Poland 1939-09-22.jpg",
+   "w": 1600,
+   "h": 1132,
+   "q": "German Soviet parade Brest 1939"
+  },
+  {
+   "file": "images/pl_brest_parade/2.jpg",
+   "title": "File:Bundesarchiv Bild 101I-121-0011A-23, Polen, Siegesparade, Guderian, Kriwoschein.jpg",
+   "w": 799,
+   "h": 517,
+   "q": "Guderian Krivoshein Brest"
+  }
  ]
 }

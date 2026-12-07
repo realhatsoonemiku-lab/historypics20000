@@ -2812,5 +2812,35 @@
    "h": 4252,
    "q": "Dzerzhinsky 1918"
   }
+ ],
+ "de_charlemagne": [
+  {
+   "file": "images/de_charlemagne/0.jpg",
+   "title": "File:D\u00fcrer, Albrecht - Kaiser Karl der Gro\u00dfe, Gm167, 2.tif",
+   "w": 3690,
+   "h": 6987,
+   "q": "Charlemagne D\u00fcrer"
+  },
+  {
+   "file": "images/de_charlemagne/1.jpg",
+   "title": "File:Charlemagne-by-Durer.jpg",
+   "w": 432,
+   "h": 889,
+   "q": "Charlemagne D\u00fcrer"
+  },
+  {
+   "file": "images/de_charlemagne/2.jpg",
+   "title": "File:Albrecht D\u00fcrer - Emperor Charlemagne - WGA06998.jpg",
+   "w": 580,
+   "h": 1286,
+   "q": "Emperor Charlemagne Albrecht D\u00fcrer painting"
+  },
+  {
+   "file": "images/de_charlemagne/3.jpg",
+   "title": "File:Albrecht D\u00fcrer - Emperor Charlemagne (cropped).jpg",
+   "w": 304,
+   "h": 440,
+   "q": "Emperor Charlemagne Albrecht D\u00fcrer painting"
+  }
  ]
 }

@@ -1944,5 +1944,28 @@
    "length": 12.26013605442177,
    "q": "Beethoven Symphony 9 finale"
   }
+ ],
+ "bach_air": [
+  {
+   "file": "music/bach_air_0.ogg",
+   "title": "File:Johann Sebastian Bach - Aria de la Suite n\u00b03 (Air On The G-String) - Arr for alto saxophone and piano - David Hernando Vitores.ogg",
+   "size": 10528461,
+   "length": 274.8121541950113,
+   "q": "Bach Air on the G String"
+  },
+  {
+   "file": "music/bach_air_1.ogg",
+   "title": "File:Air (Bach).ogg",
+   "size": 2758350,
+   "length": 259.9,
+   "q": "Bach Air on the G String"
+  },
+  {
+   "file": "music/bach_air_2.flac",
+   "title": "File:Bach - Orchestral Suite No. 3 in D major, BWV 1068 - Air (Menuhin).flac",
+   "size": 10723076,
+   "length": 275.625,
+   "q": "Bach Orchestral Suite No. 3 Air"
+  }
  ]
 }

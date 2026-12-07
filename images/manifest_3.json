@@ -3165,5 +3165,35 @@
    "h": 2119,
    "q": "Napoleon entering Berlin 1806"
   }
+ ],
+ "de_paulskirche": [
+  {
+   "file": "images/de_paulskirche/0.jpg",
+   "title": "File:Paulskirche Frankfurt am Main 1848-1849.jpg",
+   "w": 586,
+   "h": 515,
+   "q": "Frankfurt Parliament Paulskirche 1848"
+  },
+  {
+   "file": "images/de_paulskirche/1.jpg",
+   "title": "File:Frankfurt Paulskirche 1848.jpg",
+   "w": 1243,
+   "h": 1400,
+   "q": "Frankfurt Parliament Paulskirche 1848"
+  },
+  {
+   "file": "images/de_paulskirche/2.jpg",
+   "title": "File:Frankfurt Nationalversammlung 1848 Damengalerie.jpg",
+   "w": 1285,
+   "h": 848,
+   "q": "Frankfurter Nationalversammlung 1848"
+  },
+  {
+   "file": "images/de_paulskirche/3.jpg",
+   "title": "File:Frankfurt Nationalversammlung 1848.jpg",
+   "w": 2122,
+   "h": 1515,
+   "q": "Frankfurter Nationalversammlung 1848"
+  }
  ]
 }

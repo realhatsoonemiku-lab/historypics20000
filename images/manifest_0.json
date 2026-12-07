@@ -2739,5 +2739,42 @@
    "h": 1920,
    "q": "Signing of Peace Versailles Orpen"
   }
+ ],
+ "pl_warsaw_1930s": [
+  {
+   "file": "images/pl_warsaw_1930s/0.jpg",
+   "title": "File:Zelig & Hela Warsaw 1934.tif",
+   "w": 455,
+   "h": 644,
+   "q": "Warsaw 1930s"
+  },
+  {
+   "file": "images/pl_warsaw_1930s/1.jpg",
+   "title": "File:Warsaw Nullo 1939 military.jpg",
+   "w": 1030,
+   "h": 687,
+   "q": "Warsaw 1930s"
+  },
+  {
+   "file": "images/pl_warsaw_1930s/2.jpg",
+   "title": "File:Bundesarchiv Bild 183-2008-0415-508, Warschau, Luftaufnahme, Zerst\u00f6rungen.jpg",
+   "w": 562,
+   "h": 796,
+   "q": "Marsza\u0142kowska Warszawa 1930"
+  },
+  {
+   "file": "images/pl_warsaw_1930s/3.jpg",
+   "title": "File:Warszawa pa\u0144ska 100.jpg",
+   "w": 2896,
+   "h": 3220,
+   "q": "Warszawa przedwojenna"
+  },
+  {
+   "file": "images/pl_warsaw_1930s/4.jpg",
+   "title": "File:2019 Warszawa Modli\u0144ska 42.jpg",
+   "w": 4686,
+   "h": 3565,
+   "q": "Warszawa przedwojenna"
+  }
  ]
 }

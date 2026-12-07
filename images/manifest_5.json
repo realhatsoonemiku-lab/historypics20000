@@ -2062,5 +2062,28 @@
    "h": 3368,
    "q": "W\u0142adys\u0142aw I \u0141okietek"
   }
+ ],
+ "pl_grunwald": [
+  {
+   "file": "images/pl_grunwald/0.jpg",
+   "title": "File:Jan Matejko, Bitwa pod Grunwaldem.jpg",
+   "w": 11788,
+   "h": 5235,
+   "q": "Matejko Battle of Grunwald"
+  },
+  {
+   "file": "images/pl_grunwald/1.jpg",
+   "title": "File:Matejko Battle of Grunwald (detail).jpg",
+   "w": 1536,
+   "h": 2048,
+   "q": "Matejko Battle of Grunwald"
+  },
+  {
+   "file": "images/pl_grunwald/2.jpg",
+   "title": "File:Jan Matejko Bitwa pod Grunwaldem reprodukcja Or\u0142y Podkarpackie.jpg",
+   "w": 1429,
+   "h": 746,
+   "q": "Bitwa pod Grunwaldem Matejko"
+  }
  ]
 }

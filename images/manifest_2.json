@@ -2305,5 +2305,35 @@
    "h": 2451,
    "q": "Catherine II Poniatowski"
   }
+ ],
+ "pl_praga_massacre": [
+  {
+   "file": "images/pl_praga_massacre/0.jpg",
+   "title": "File:Russian assault on Praga (Warsaw) 1794.PNG",
+   "w": 752,
+   "h": 462,
+   "q": "Massacre of Praga 1794"
+  },
+  {
+   "file": "images/pl_praga_massacre/1.jpg",
+   "title": "File:Obrona Pragi 1794.JPG",
+   "w": 800,
+   "h": 552,
+   "q": "Massacre of Praga 1794"
+  },
+  {
+   "file": "images/pl_praga_massacre/2.jpg",
+   "title": "File:Rzez Pragi.jpg",
+   "w": 800,
+   "h": 566,
+   "q": "Rze\u017a Pragi"
+  },
+  {
+   "file": "images/pl_praga_massacre/3.jpg",
+   "title": "File:Kamie\u0144 upami\u0119tniaj\u0105cy rze\u017a Pragi pod Bazylik\u0105 katedraln\u0105 \u015bw. Micha\u0142a i \u015bw. Floriana w Warszawie.JPG",
+   "w": 4288,
+   "h": 2848,
+   "q": "Rze\u017a Pragi"
+  }
  ]
 }

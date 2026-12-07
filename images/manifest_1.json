@@ -3828,5 +3828,49 @@
    "h": 2304,
    "q": "Leopard 2A7"
   }
+ ],
+ "de_ruhr": [
+  {
+   "file": "images/de_ruhr/0.jpg",
+   "title": "File:Ruhr River.jpg",
+   "w": 2048,
+   "h": 1415,
+   "q": "Ruhr area industry"
+  },
+  {
+   "file": "images/de_ruhr/1.jpg",
+   "title": "File:M\u00fclheim an der Ruhr 005.jpg",
+   "w": 2048,
+   "h": 1328,
+   "q": "Ruhr area industry"
+  },
+  {
+   "file": "images/de_ruhr/2.jpg",
+   "title": "File:D\u00fclmen, Blick auf das Ruhrgebiet -- 2014 -- 4400.jpg",
+   "w": 5184,
+   "h": 3456,
+   "q": "Ruhrgebiet"
+  },
+  {
+   "file": "images/de_ruhr/3.jpg",
+   "title": "File:D\u00fclmen, Blick auf das Ruhrgebiet -- 2014 -- 4399.jpg",
+   "w": 5131,
+   "h": 3421,
+   "q": "Ruhrgebiet"
+  },
+  {
+   "file": "images/de_ruhr/4.jpg",
+   "title": "File:Duisburg, Landschaftspark Duisburg-Nord -- 2020 -- 7824-6.jpg",
+   "w": 6665,
+   "h": 4443,
+   "q": "Duisburg steel works"
+  },
+  {
+   "file": "images/de_ruhr/5.jpg",
+   "title": "File:Duisburg, Landschaftspark Duisburg-Nord -- 2016 -- 1238-44.jpg",
+   "w": 4943,
+   "h": 3295,
+   "q": "Duisburg steel works"
+  }
  ]
 }

@@ -2070,5 +2070,35 @@
    "h": 3600,
    "q": "Gniezno Doors"
   }
+ ],
+ "pl_wawel_cathedral": [
+  {
+   "file": "images/pl_wawel_cathedral/0.jpg",
+   "title": "File:Aleksander Gryglewski - Interior of the Wawel Cathedral - MP 2077 MNW - National Museum in Warsaw.jpg",
+   "w": 2310,
+   "h": 3000,
+   "q": "Wawel Cathedral interior"
+  },
+  {
+   "file": "images/pl_wawel_cathedral/1.jpg",
+   "title": "File:Wawel Cathedral 2024-07-06 (4).jpg",
+   "w": 3000,
+   "h": 4000,
+   "q": "Wawel Cathedral interior"
+  },
+  {
+   "file": "images/pl_wawel_cathedral/2.jpg",
+   "title": "File:Wawel Cathedral Front.jpg",
+   "w": 3735,
+   "h": 4379,
+   "q": "Wawel Cathedral"
+  },
+  {
+   "file": "images/pl_wawel_cathedral/3.jpg",
+   "title": "File:Krakow - Wawel Cathedral from balloon - 2.jpg",
+   "w": 5715,
+   "h": 3821,
+   "q": "Wawel Cathedral"
+  }
  ]
 }

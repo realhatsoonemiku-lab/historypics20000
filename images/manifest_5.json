@@ -3084,5 +3084,35 @@
    "h": 4608,
    "q": "Wittenberg Thesent\u00fcr"
   }
+ ],
+ "de_callot": [
+  {
+   "file": "images/de_callot/0.jpg",
+   "title": "File:Jacques Callot - The Large Miseries of War- The Hanging - 1923.277.10 - Cleveland Museum of Art.tif",
+   "w": 5134,
+   "h": 2258,
+   "q": "Jacques Callot Hanging miseries of war"
+  },
+  {
+   "file": "images/de_callot/1.jpg",
+   "title": "File:Hanging from The Miseries and Misfortunes of War by Jacques Callot.jpg",
+   "w": 5446,
+   "h": 2379,
+   "q": "Jacques Callot Hanging miseries of war"
+  },
+  {
+   "file": "images/de_callot/2.jpg",
+   "title": "File:Les mis\u00e8res et les malheurs de la guerre - 01 - Frontispice.png",
+   "w": 3467,
+   "h": 1764,
+   "q": "Callot Les Grandes Mis\u00e8res de la guerre"
+  },
+  {
+   "file": "images/de_callot/3.jpg",
+   "title": "File:Les mis\u00e8res et les malheurs de la guerre - 15 - L'h\u00f4pital.png",
+   "w": 3464,
+   "h": 1620,
+   "q": "Callot Les Grandes Mis\u00e8res de la guerre"
+  }
  ]
 }

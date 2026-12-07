@@ -2801,7 +2801,36 @@
    "q": "Boris Yeltsin portrait"
   }
  ],
- "pr_marywilska": [],
+ "pr_marywilska": [
+  {
+   "file": "images/pr_marywilska/0.jpg",
+   "title": "File:2023 Warszawa CH Marywilska 44, 1.jpg",
+   "w": 6192,
+   "h": 3033,
+   "q": "Marywilska 44"
+  },
+  {
+   "file": "images/pr_marywilska/1.jpg",
+   "title": "File:2024 Warszawa Marywilska 44 po po\u017carze, 3.jpg",
+   "w": 5574,
+   "h": 2805,
+   "q": "Marywilska 44"
+  },
+  {
+   "file": "images/pr_marywilska/2.jpg",
+   "title": "File:2023 Warszawa Marywilska, obej\u015bcie wiaduktu, 3.jpg",
+   "w": 6189,
+   "h": 4126,
+   "q": "Marywilska Warszawa"
+  },
+  {
+   "file": "images/pr_marywilska/3.jpg",
+   "title": "File:2021 Warszawa Marywilska, 1.jpg",
+   "w": 4712,
+   "h": 3533,
+   "q": "Marywilska Warszawa"
+  }
+ ],
  "pr_moscow_street": [
   {
    "file": "images/pr_moscow_street/0.jpg",

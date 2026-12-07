@@ -2862,5 +2862,35 @@
    "h": 3560,
    "q": "Bismarck young portrait"
   }
+ ],
+ "pr_katyn_1943": [
+  {
+   "file": "images/pr_katyn_1943/0.jpg",
+   "title": "File:Katyn massacre 4.jpg",
+   "w": 323,
+   "h": 223,
+   "q": "Katyn 1943 exhumation commission"
+  },
+  {
+   "file": "images/pr_katyn_1943/1.jpg",
+   "title": "File:The Katyn Massacre, 1940 HU106212.jpg",
+   "w": 800,
+   "h": 556,
+   "q": "Katyn 1943 exhumation commission"
+  },
+  {
+   "file": "images/pr_katyn_1943/2.jpg",
+   "title": "File:Katyn Massacre - Mass Graves 2.jpg",
+   "w": 439,
+   "h": 600,
+   "q": "Katyn massacre 1943 graves"
+  },
+  {
+   "file": "images/pr_katyn_1943/3.jpg",
+   "title": "File:Katyn massacre 5.jpg",
+   "w": 600,
+   "h": 480,
+   "q": "Katyn massacre 1943 graves"
+  }
  ]
 }

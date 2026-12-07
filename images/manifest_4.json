@@ -3031,5 +3031,28 @@
    "h": 810,
    "q": "Alfred Krupp"
   }
+ ],
+ "de_iron_rolling": [
+  {
+   "file": "images/de_iron_rolling/0.jpg",
+   "title": "File:Adolph-Menzel-German-Eisenwalzwerk-Moderne-Cyklopen-The-Iron-Rolling-Mill-Modern-Cyclopes-.jpg",
+   "w": 1800,
+   "h": 1117,
+   "q": "Adolph Menzel Iron Rolling Mill"
+  },
+  {
+   "file": "images/de_iron_rolling/1.jpg",
+   "title": "File:Adolph Menzel - Das Eisenwalzwerk - The Iron-Rolling Mill - 1872-1875.JPG",
+   "w": 6016,
+   "h": 4000,
+   "q": "Adolph Menzel Iron Rolling Mill"
+  },
+  {
+   "file": "images/de_iron_rolling/2.jpg",
+   "title": "File:Alte Nationalgalerie-Menzel-Das Eisenwalzwerk DSC8013.jpg",
+   "w": 4889,
+   "h": 3329,
+   "q": "Das Eisenwalzwerk Menzel"
+  }
  ]
 }

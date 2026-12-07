@@ -2061,5 +2061,35 @@
    "h": 1667,
    "q": "Crimean Tatar deportation 1944 memorial"
   }
+ ],
+ "pl_gniezno_cathedral": [
+  {
+   "file": "images/pl_gniezno_cathedral/0.jpg",
+   "title": "File:Catedral de Gniezno, Gniezno, Polonia, 2014-09-17, DD 25-27 HDR.jpg",
+   "w": 3061,
+   "h": 5403,
+   "q": "Gniezno Cathedral"
+  },
+  {
+   "file": "images/pl_gniezno_cathedral/1.jpg",
+   "title": "File:Cathedral of Gniezno (20-cropped).jpg",
+   "w": 3537,
+   "h": 4055,
+   "q": "Gniezno Cathedral"
+  },
+  {
+   "file": "images/pl_gniezno_cathedral/2.jpg",
+   "title": "File:Katedra gnie\u017anie\u0144ska noc\u0105.jpg",
+   "w": 2848,
+   "h": 4272,
+   "q": "Katedra Gnie\u017anie\u0144ska"
+  },
+  {
+   "file": "images/pl_gniezno_cathedral/3.jpg",
+   "title": "File:Katedra gnie\u017anie\u0144ska; stary kapitularz.jpg",
+   "w": 2048,
+   "h": 1536,
+   "q": "Katedra Gnie\u017anie\u0144ska"
+  }
  ]
 }

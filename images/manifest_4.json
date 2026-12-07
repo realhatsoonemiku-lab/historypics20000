@@ -3054,5 +3054,21 @@
    "h": 3329,
    "q": "Das Eisenwalzwerk Menzel"
   }
+ ],
+ "de_hyperinflation": [
+  {
+   "file": "images/de_hyperinflation/0.jpg",
+   "title": "File:Notgeld fritz quant 10 millionen mark.jpg",
+   "w": 4665,
+   "h": 4561,
+   "q": "hyperinflation 1923 Germany money"
+  },
+  {
+   "file": "images/de_hyperinflation/1.jpg",
+   "title": "File:Bundesarchiv Bild 183-R1215-506, Berlin, Reichsbank, Geldauflieferungsstelle.jpg",
+   "w": 778,
+   "h": 492,
+   "q": "hyperinflation 1923 Germany money"
+  }
  ]
 }

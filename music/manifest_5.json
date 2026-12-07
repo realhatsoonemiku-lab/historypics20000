@@ -1951,5 +1951,28 @@
    "length": 221.493,
    "q": "Eroica Marcia funebre"
   }
+ ],
+ "beethoven_egmont": [
+  {
+   "file": "music/beethoven_egmont_0.ogg",
+   "title": "File:Beethoven EgmontOvertureOp.84 LudwigVanBeethoven-EgmontOvertureOp.84.ogg",
+   "size": 13738201,
+   "length": 540.8966875,
+   "q": "Beethoven Egmont Overture"
+  },
+  {
+   "file": "music/beethoven_egmont_1.mp3",
+   "title": "File:Egmont Overture (ISRC USUAN1200069).mp3",
+   "size": 21851776,
+   "length": 546.192,
+   "q": "Beethoven Egmont Overture"
+  },
+  {
+   "file": "music/beethoven_egmont_2.mp3",
+   "title": "File:Egmont Overture Finale (ISRC USUAN1200070).mp3",
+   "size": 4155199,
+   "length": 103.824,
+   "q": "Egmont Overture"
+  }
  ]
 }

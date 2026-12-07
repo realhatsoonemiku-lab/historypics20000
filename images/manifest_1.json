@@ -2281,5 +2281,28 @@
    "q": "demolished Lenin monument Ukraine"
   }
  ],
- "istanbul_2022b": []
+ "istanbul_2022b": [],
+ "pl_mieszko": [
+  {
+   "file": "images/pl_mieszko/0.jpg",
+   "title": "File:Mieszko I of Poland by Jan Matejko.jpg",
+   "w": 902,
+   "h": 1200,
+   "q": "Mieszko I Matejko"
+  },
+  {
+   "file": "images/pl_mieszko/1.jpg",
+   "title": "File:Mieszko I of Poland.jpeg",
+   "w": 200,
+   "h": 251,
+   "q": "Mieszko I Matejko"
+  },
+  {
+   "file": "images/pl_mieszko/2.jpg",
+   "title": "File:Mieszko I.jpg",
+   "w": 289,
+   "h": 381,
+   "q": "Mieszko I portrait"
+  }
+ ]
 }

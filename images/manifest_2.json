@@ -2817,5 +2817,35 @@
    "h": 1311,
    "q": "Treaty of Riga 1921"
   }
+ ],
+ "pr_jaruzelski": [
+  {
+   "file": "images/pr_jaruzelski/0.jpg",
+   "title": "File:Wojciech jaruzelski 2006.jpg",
+   "w": 480,
+   "h": 640,
+   "q": "Wojciech Jaruzelski"
+  },
+  {
+   "file": "images/pr_jaruzelski/1.jpg",
+   "title": "File:Wojciech Jaruzelski 1980s.jpg",
+   "w": 253,
+   "h": 446,
+   "q": "Wojciech Jaruzelski"
+  },
+  {
+   "file": "images/pr_jaruzelski/2.jpg",
+   "title": "File:Gen. Wojciech Jaruzelski 13 grudnia 1981.JPG",
+   "w": 560,
+   "h": 744,
+   "q": "Jaruzelski martial law speech"
+  },
+  {
+   "file": "images/pr_jaruzelski/3.jpg",
+   "title": "File:Wojciech Jaruzelski 1981 upscaled.jpg",
+   "w": 1368,
+   "h": 1824,
+   "q": "Jaruzelski martial law speech"
+  }
  ]
 }

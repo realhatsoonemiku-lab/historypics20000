@@ -2832,5 +2832,35 @@
    "h": 1082,
    "q": "Frederick II of Prussia portrait"
   }
+ ],
+ "pr_bismarck_convention": [
+  {
+   "file": "images/pr_bismarck_convention/0.jpg",
+   "title": "File:Otto von Bismarck portrait by Lwoff-Parlaghy.jpg",
+   "w": 454,
+   "h": 586,
+   "q": "Otto von Bismarck 1863 portrait"
+  },
+  {
+   "file": "images/pr_bismarck_convention/1.jpg",
+   "title": "File:Bismarck 1883.jpg",
+   "w": 653,
+   "h": 900,
+   "q": "Otto von Bismarck 1863 portrait"
+  },
+  {
+   "file": "images/pr_bismarck_convention/2.jpg",
+   "title": "File:B-K\u00f6sen Jung-Bismarck-Denkmal-1896-T 20220722 161105.jpg",
+   "w": 2655,
+   "h": 3667,
+   "q": "Bismarck young portrait"
+  },
+  {
+   "file": "images/pr_bismarck_convention/3.jpg",
+   "title": "File:Kaiser Wilhelm II 1888, by Henry Bryan Hall, Jr.jpg",
+   "w": 1992,
+   "h": 3560,
+   "q": "Bismarck young portrait"
+  }
  ]
 }

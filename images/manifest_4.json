@@ -1994,5 +1994,35 @@
    "h": 417,
    "q": "Jogaila portrait"
   }
+ ],
+ "pl_sigismund_bell": [
+  {
+   "file": "images/pl_sigismund_bell/0.jpg",
+   "title": "File:Krak\u00f3w, Wawel wie\u017ca Zygmuntowska - Cracow, Wawel Tower of \"Zygmunt's Bell\" - panoramio.jpg",
+   "w": 3840,
+   "h": 2880,
+   "q": "Zygmunt Bell Wawel"
+  },
+  {
+   "file": "images/pl_sigismund_bell/1.jpg",
+   "title": "File:Tower of Silver Bells, Wawel Hill, Krakow, Poland.jpg",
+   "w": 3056,
+   "h": 4592,
+   "q": "Zygmunt Bell Wawel"
+  },
+  {
+   "file": "images/pl_sigismund_bell/2.jpg",
+   "title": "File:ZygmuntDzwon.JPG",
+   "w": 1200,
+   "h": 1600,
+   "q": "Dzwon Zygmunt"
+  },
+  {
+   "file": "images/pl_sigismund_bell/3.jpg",
+   "title": "File:Dzwon Zygmunt (7822309674).jpg",
+   "w": 3000,
+   "h": 4000,
+   "q": "Dzwon Zygmunt"
+  }
  ]
 }

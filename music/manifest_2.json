@@ -1988,5 +1988,21 @@
    "length": 23.613333333333333,
    "q": "Bach Brandenburg Concerto"
   }
+ ],
+ "wagner_siegfried": [
+  {
+   "file": "music/wagner_siegfried_0.ogg",
+   "title": "File:Siegfrieds funeral march and finale.ogg",
+   "size": 11969470,
+   "length": 629.6032653061225,
+   "q": "Siegfried Funeral March"
+  },
+  {
+   "file": "music/wagner_siegfried_1.flac",
+   "title": "File:Siegfrieds funeral march, excerpt.flac",
+   "size": 1028227,
+   "length": 14.614331065759638,
+   "q": "Siegfried Funeral March"
+  }
  ]
 }

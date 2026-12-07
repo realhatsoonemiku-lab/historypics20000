@@ -2941,5 +2941,35 @@
    "h": 3360,
    "q": "Friedrich Wilhelm Gro\u00dfer Kurf\u00fcrst"
   }
+ ],
+ "de_humboldt": [
+  {
+   "file": "images/de_humboldt/0.jpg",
+   "title": "File:Gabriele von B\u00fclow, daughter of Wilhelm von Humboldt- a memoir compiled from the family papers of Wilhelm von Humboldt and his children, 1791-1887; (1897) (14804540703).jpg",
+   "w": 1618,
+   "h": 2250,
+   "q": "Wilhelm von Humboldt portrait"
+  },
+  {
+   "file": "images/de_humboldt/1.jpg",
+   "title": "File:Wilhelm von Humboldt, PA04001.jpg",
+   "w": 1488,
+   "h": 2106,
+   "q": "Wilhelm von Humboldt portrait"
+  },
+  {
+   "file": "images/de_humboldt/2.jpg",
+   "title": "File:Wilhelm von Humboldt statue - Berlin.jpg",
+   "w": 2100,
+   "h": 2490,
+   "q": "Wilhelm von Humboldt"
+  },
+  {
+   "file": "images/de_humboldt/3.jpg",
+   "title": "File:Wilhelm von Humboldt Denkmal - Humboldt Universit\u00e4t zu Berlin.jpg",
+   "w": 1815,
+   "h": 2778,
+   "q": "Wilhelm von Humboldt"
+  }
  ]
 }

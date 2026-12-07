@@ -2515,5 +2515,35 @@
    "h": 1000,
    "q": "Bombardowanie Warszawy 1939"
   }
+ ],
+ "pl_auschwitz": [
+  {
+   "file": "images/pl_auschwitz/0.jpg",
+   "title": "File:Auschwitz-Work Set Free-new.JPG",
+   "w": 4592,
+   "h": 3056,
+   "q": "Auschwitz gate"
+  },
+  {
+   "file": "images/pl_auschwitz/1.jpg",
+   "title": "File:Arbeit Mach Frei gate Auschwitz 2012.jpg",
+   "w": 3696,
+   "h": 2448,
+   "q": "Auschwitz gate"
+  },
+  {
+   "file": "images/pl_auschwitz/2.jpg",
+   "title": "File:Selection ramp, Auschwitz II (Birkenau), Poland1.jpg",
+   "w": 3744,
+   "h": 2193,
+   "q": "Auschwitz Birkenau railway"
+  },
+  {
+   "file": "images/pl_auschwitz/3.jpg",
+   "title": "File:KZ Auschwitz-Birkenau, Bahngleise der Entladerampe, Blumen zum Gedenken.jpg",
+   "w": 2538,
+   "h": 1874,
+   "q": "Auschwitz Birkenau railway"
+  }
  ]
 }

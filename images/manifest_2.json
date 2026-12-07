@@ -2091,5 +2091,42 @@
    "h": 1536,
    "q": "Katedra Gnie\u017anie\u0144ska"
   }
+ ],
+ "pl_wawel": [
+  {
+   "file": "images/pl_wawel/0.jpg",
+   "title": "File:Wawel Royal Castle, view from Stradomska Street, Old Town, Krak\u00f3w, Poland.jpg",
+   "w": 3200,
+   "h": 2398,
+   "q": "Wawel Castle aerial"
+  },
+  {
+   "file": "images/pl_wawel/1.jpg",
+   "title": "File:Wawel, Krak\u00f3w, 19.08.2023, Lesiex.jpg",
+   "w": 5074,
+   "h": 3380,
+   "q": "Wawel Castle aerial"
+  },
+  {
+   "file": "images/pl_wawel/2.jpg",
+   "title": "File:Krakow 2024 394 Wawel Castle Museum - Opportunity Allegory.jpg",
+   "w": 2685,
+   "h": 2250,
+   "q": "Wawel Royal Castle Krakow"
+  },
+  {
+   "file": "images/pl_wawel/3.jpg",
+   "title": "File:Wawel - Castle from Sandomierz Tower.jpg",
+   "w": 6000,
+   "h": 3560,
+   "q": "Wawel Hill"
+  },
+  {
+   "file": "images/pl_wawel/4.jpg",
+   "title": "File:Krakow - Wawel from Vistula - 4.jpg",
+   "w": 10175,
+   "h": 3058,
+   "q": "Wawel Hill"
+  }
  ]
 }

@@ -1874,5 +1874,35 @@
    "h": 2500,
    "q": "Z letter Russia invasion support 2022"
   }
+ ],
+ "pl_congress_gniezno": [
+  {
+   "file": "images/pl_congress_gniezno/0.jpg",
+   "title": "File:Kolobrzeg 2000 Gniezno 1000.jpg",
+   "w": 821,
+   "h": 1024,
+   "q": "Congress of Gniezno"
+  },
+  {
+   "file": "images/pl_congress_gniezno/1.jpg",
+   "title": "File:Otton III koronuj\u0105cy Boles\u0142awa Chrobrego, drzeworyt z dzie\u0142a Macieja z Miechowa Chronica Polonorum, 1521, \u015al\u0105ska Biblioteka Cyfrowa.png",
+   "w": 690,
+   "h": 459,
+   "q": "Congress of Gniezno"
+  },
+  {
+   "file": "images/pl_congress_gniezno/2.jpg",
+   "title": "File:Kaczynski VII zjazd gnieznienski 05.jpg",
+   "w": 361,
+   "h": 299,
+   "q": "Zjazd gnie\u017anie\u0144ski"
+  },
+  {
+   "file": "images/pl_congress_gniezno/3.jpg",
+   "title": "File:Kaczynski VII zjazd gnieznienski 02.jpg",
+   "w": 522,
+   "h": 550,
+   "q": "Zjazd gnie\u017anie\u0144ski"
+  }
  ]
 }

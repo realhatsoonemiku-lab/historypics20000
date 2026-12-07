@@ -1,151 +1,799 @@
 {
-"pl_baptism_matejko": ["Matejko Chrzest Polski", "Baptism of Poland Matejko", "Chrzest Mieszka I"],
-"pl_mieszko": ["Mieszko I Matejko", "Mieszko I portrait"],
-"pl_gniezno_cathedral": ["Gniezno Cathedral", "Katedra Gnieźnieńska"],
-"pl_gniezno_doors": ["Gniezno Doors", "Drzwi Gnieźnieńskie"],
-"pl_congress_gniezno": ["Congress of Gniezno", "Zjazd gnieźnieński", "Otto III Boleslaw Gniezno"],
-"pl_chrobry": ["Bolesław Chrobry Matejko", "Boleslaw I the Brave portrait"],
-"pl_chrobry_kyiv": ["Bolesław Chrobry Złota Brama Kijów", "Boleslaw the Brave Golden Gate Kiev", "Szczerbiec Kijów"],
-"pl_szczerbiec": ["Szczerbiec", "Szczerbiec coronation sword Wawel"],
-"pl_wawel": ["Wawel Castle aerial", "Wawel Royal Castle Krakow", "Wawel Hill"],
-"pl_wawel_cathedral": ["Wawel Cathedral interior", "Wawel Cathedral"],
-"pl_krakow_market": ["Kraków Main Market Square", "Rynek Główny Kraków"],
-"pl_mariacki": ["St. Mary's Basilica Kraków", "Kościół Mariacki Kraków"],
-"pl_hejnal": ["Hejnał mariacki trębacz", "Kraków trumpeter St Mary's tower"],
-"pl_legnica": ["Battle of Legnica 1241", "Bitwa pod Legnicą", "Legnica Hedwig Codex"],
-"pl_henry_pious": ["Henryk II Pobożny", "Henry II the Pious head Mongols"],
-"pl_malbork": ["Malbork Castle", "Marienburg castle Teutonic"],
-"pl_teutonic": ["Teutonic Knights", "Teutonic Order knights painting"],
-"pl_lokietek": ["Władysław Łokietek Matejko", "Władysław I Łokietek"],
-"pl_casimir_great": ["Kazimierz Wielki Matejko", "Casimir III the Great"],
-"pl_casimir_jews": ["Casimir the Great Jews Gottlieb", "Kazimierz Wielki Żydzi"],
-"pl_collegium_maius": ["Collegium Maius Kraków", "Jagiellonian University Collegium Maius"],
-"pl_jadwiga": ["Jadwiga of Poland Matejko", "Queen Jadwiga portrait", "Święta Jadwiga Królowa"],
-"pl_jagiello": ["Władysław II Jagiełło Matejko", "Jogaila portrait"],
-"pl_grunwald": ["Matejko Battle of Grunwald", "Bitwa pod Grunwaldem Matejko"],
-"pl_grunwald_monument": ["Grunwald Monument Kraków", "Pomnik Grunwaldzki"],
-"pl_copernicus": ["Matejko Astronomer Copernicus", "Astronom Kopernik rozmowa z Bogiem"],
-"pl_prussian_homage": ["Prussian Homage Matejko", "Hołd pruski"],
-"pl_sigismund_old": ["Zygmunt I Stary", "Sigismund I the Old portrait"],
-"pl_sigismund_bell": ["Zygmunt Bell Wawel", "Dzwon Zygmunt"],
-"pl_wawel_courtyard": ["Wawel arcaded courtyard", "Wawel renaissance courtyard"],
-"pl_warsaw_confederation": ["Warsaw Confederation 1573", "Konfederacja warszawska akt"],
-"pl_henry_valois": ["Henry of Valois Poland", "Henryk Walezy"],
-"pl_batory": ["Batory at Pskov Matejko", "Stefan Batory pod Pskowem"],
-"pl_batory_portrait": ["Stefan Batory portrait", "Stephen Bathory king of Poland"],
-"pl_klushino": ["Battle of Klushino", "Bitwa pod Kłuszynem"],
-"pl_shuyski_tsars": ["Shuyski tsars Warsaw Sejm", "Carowie Szujscy na sejmie warszawskim", "Hołd Szujskich"],
-"pl_zolkiewski": ["Stanisław Żółkiewski", "Hetman Żółkiewski portrait"],
-"pl_hussars": ["Polish winged hussars", "husaria", "Polish hussar painting"],
-"pl_szlachta": ["Polish nobility szlachta painting", "szlachta sejmik", "Sejmik Jacek Malczewski"],
-"pl_election": ["Royal election Poland Wola", "Election of Augustus II Canaletto", "elekcja Wola"],
-"pl_sigismund_column": ["Sigismund's Column Warsaw", "Kolumna Zygmunta"],
-"pl_gdansk": ["Gdańsk Long Market", "Gdańsk old town Motława", "Danzig crane"],
-"pl_vasa_sigismund": ["Sigismund III Vasa portrait", "Zygmunt III Waza"],
-"pl_commonwealth_map": ["Polish-Lithuanian Commonwealth map 1619", "Rzeczpospolita map 17th century"],
-"pl_jasna_gora": ["Siege of Jasna Góra", "Obrona Jasnej Góry Kordecki", "Jasna Góra monastery"],
-"pl_black_madonna": ["Black Madonna of Częstochowa", "Our Lady of Częstochowa icon"],
-"pl_deluge": ["Potop szwedzki", "Swedish Deluge Poland painting", "Swedes Warsaw 1655"],
-"pl_czarniecki": ["Stefan Czarniecki", "Czarniecki pod Koldyngą"],
-"pl_sobieski": ["Jan III Sobieski portrait", "John III Sobieski"],
-"pl_vienna_1683": ["Sobieski at Vienna Matejko", "Sobieski pod Wiedniem", "Battle of Vienna 1683 painting"],
-"pl_vienna_letter": ["Sobieski sending message of victory to the Pope", "Sobieski posłaniec Wiedeń"],
-"pl_wilanow": ["Wilanów Palace", "Pałac w Wilanowie"],
-"pl_augustus_strong": ["Augustus II the Strong portrait", "August II Mocny"],
-"pl_rejtan": ["Matejko Rejtan", "Rejtan Upadek Polski"],
-"pl_partition_cartoon": ["The Troelfth Cake", "Partition of Poland 1772 allegory", "Le Gâteau des Rois"],
-"pl_stanislaw_august": ["Stanisław August Poniatowski Bacciarelli", "Stanisław August portrait"],
-"pl_catherine_poniatowski": ["Catherine II Poniatowski", "Repnin ambassador Warsaw"],
-"pl_constitution_3may": ["Constitution of 3 May 1791 Matejko", "Konstytucja 3 Maja Matejko"],
-"pl_constitution_doc": ["Ustawa Rządowa 1791", "Constitution 3 May 1791 document"],
-"pl_kosciuszko": ["Tadeusz Kościuszko portrait", "Kościuszko"],
-"pl_kosciuszko_oath": ["Kościuszko oath Kraków market", "Przysięga Kościuszki"],
-"pl_raclawice": ["Racławice Panorama", "Panorama Racławicka", "Battle of Racławice"],
-"pl_praga_massacre": ["Massacre of Praga 1794", "Rzeź Pragi", "Praga 1794 Orłowski"],
-"pl_suvorov": ["Alexander Suvorov portrait"],
-"pl_warsaw_canaletto": ["Canaletto Warsaw view", "Bellotto Warsaw Krakowskie Przedmieście", "Bellotto Widok Warszawy"],
-"pl_targowica": ["Targowica Confederation", "Konfederacja targowicka"],
-"pl_partitions_map": ["Partitions of Poland map", "Rozbiory Polski mapa"],
-"pl_dabrowski_legions": ["Polish Legions in Italy", "Legiony Dąbrowskiego", "Jan Henryk Dąbrowski"],
-"pl_poniatowski_jozef": ["Józef Poniatowski portrait", "Prince Józef Poniatowski Elster"],
-"pl_napoleon_warsaw": ["Napoleon Duchy of Warsaw", "Napoleon granting constitution Duchy of Warsaw", "Napoleon in Warsaw"],
-"pl_somosierra": ["Somosierra charge", "Szarża pod Somosierrą"],
-"pl_november_night": ["November Uprising 1830", "Noc listopadowa", "Belweder 1830"],
-"pl_olszynka": ["Battle of Olszynka Grochowska", "Bitwa o Olszynkę Grochowską"],
-"pl_chopin": ["Frédéric Chopin photograph 1849", "Chopin Delacroix", "Fryderyk Chopin portrait"],
-"pl_chopin_house": ["Żelazowa Wola Chopin birthplace", "Chopin manor Żelazowa Wola"],
-"pl_mickiewicz": ["Adam Mickiewicz portrait", "Mickiewicz Ruszczyc"],
-"pl_great_emigration": ["Great Emigration Poland 1831", "Polish emigrants 1831 Paris", "Wielka Emigracja"],
-"pl_siberia_exile": ["Malczewski Na etapie", "Malczewski Siberia", "Polish exiles Siberia"],
-"pl_polonia_1863": ["Polonia 1863 Matejko", "Polonia - rok 1863"],
-"pl_january_uprising": ["January Uprising 1863", "Powstanie styczniowe", "Grottger"],
-"pl_traugutt": ["Romuald Traugutt", "Traugutt photograph"],
-"pl_warsaw_citadel": ["Warsaw Citadel", "Cytadela Warszawska Brama Straceń"],
-"pl_nevsky_warsaw": ["Alexander Nevsky Cathedral Warsaw", "Sobór Aleksandra Newskiego w Warszawie"],
-"pl_curie": ["Marie Curie photograph", "Maria Skłodowska-Curie"],
-"pl_flying_university": ["Wrzesnia children strike", "Strajk dzieci wrzesińskich"],
-"pl_pilsudski": ["Józef Piłsudski photograph", "Józef Piłsudski portrait"],
-"pl_legions_1914": ["Polish Legions 1914", "Legiony Polskie 1914", "Pierwsza Kompania Kadrowa"],
-"pl_independence_1918": ["11 November 1918 Warsaw", "Polish independence 1918 Warsaw disarming Germans", "Odzyskanie niepodległości 1918"],
-"pl_paderewski": ["Ignacy Jan Paderewski", "Paderewski photograph"],
-"pl_dmowski": ["Roman Dmowski"],
-"pl_versailles": ["Treaty of Versailles signing", "Signing of Peace Versailles Orpen"],
-"pl_miracle_vistula": ["Cud nad Wisłą Kossak", "Battle of Warsaw 1920", "Bitwa Warszawska 1920"],
-"pl_1920_poster": ["Polish-Soviet War poster 1920", "plakat 1920 wojna polsko-bolszewicka", "Soviet poster Polish pan"],
-"pl_tukhachevsky": ["Mikhail Tukhachevsky"],
-"pl_riga_1921": ["Peace of Riga 1921", "Traktat ryski"],
-"pl_gdynia": ["Gdynia port 1930s", "Gdynia 1930s"],
-"pl_warsaw_1930s": ["Warsaw 1930s", "Marszałkowska Warszawa 1930", "Warszawa przedwojenna"],
-"pl_westerplatte": ["Westerplatte 1939", "Schleswig-Holstein Westerplatte"],
-"pl_september_1939": ["Warsaw September 1939", "Siege of Warsaw 1939", "Bombardowanie Warszawy 1939"],
-"pl_border_1939": ["Germans remove Polish border barrier 1939", "Polish border 1 September 1939 Germans"],
-"pl_brest_parade": ["German Soviet parade Brest 1939", "Guderian Krivoshein Brest"],
-"pl_soviet_invasion_1939": ["Soviet invasion of Poland 1939", "Red Army enters Poland 1939"],
-"pl_katyn": ["Katyn massacre", "Katyń 1943 exhumation", "Katyn memorial"],
-"pl_enigma": ["Enigma machine", "Rejewski Różycki Zygalski"],
-"pl_auschwitz": ["Auschwitz gate", "Auschwitz Birkenau railway"],
-"pl_ghetto_uprising": ["Warsaw Ghetto Uprising", "Stroop Report photo"],
-"pl_303": ["303 Squadron", "Dywizjon 303"],
-"pl_monte_cassino": ["Monte Cassino Polish flag 1944", "Monte Cassino Polish cemetery"],
-"pl_anders": ["Władysław Anders", "Anders Army"],
-"pl_warsaw_uprising": ["Warsaw Uprising 1944", "Powstanie warszawskie", "Warsaw Uprising insurgents"],
-"pl_soviets_vistula": ["Red Army Praga 1944", "Soviet army Vistula 1944"],
-"pl_warsaw_ruins": ["Warsaw destroyed 1945", "Warsaw ruins 1945", "Zniszczona Warszawa 1945"],
-"pl_yalta": ["Yalta Conference", "Big Three Yalta"],
-"pl_trial_sixteen": ["Trial of the Sixteen", "Proces szesnastu"],
-"pl_palace_culture": ["Palace of Culture and Science Warsaw", "Pałac Kultury i Nauki"],
-"pl_poznan_1956": ["Poznań 1956", "Poznański Czerwiec"],
-"pl_gomulka": ["Władysław Gomułka"],
-"pl_jp2_1979": ["John Paul II Warsaw 1979", "Jan Paweł II Plac Zwycięstwa 1979", "John Paul II Poland 1979"],
-"pl_jp2": ["Pope John Paul II portrait", "Jan Paweł II"],
-"pl_gdansk_strike": ["Gdańsk Shipyard strike 1980", "Stocznia Gdańska 1980 strajk", "Solidarność 1980"],
-"pl_walesa": ["Lech Wałęsa 1980", "Lech Wałęsa"],
-"pl_solidarnosc": ["Solidarność logo", "Solidarity banner Poland"],
-"pl_martial_law": ["Martial law Poland 1981", "Stan wojenny 1981 czołg", "Wojciech Jaruzelski"],
-"pl_popieluszko": ["Jerzy Popiełuszko"],
-"pl_round_table": ["Polish Round Table 1989", "Okrągły Stół 1989"],
-"pl_mazowiecki": ["Tadeusz Mazowiecki 1989", "Tadeusz Mazowiecki"],
-"pl_nato_1999": ["Poland NATO 1999", "Poland joins NATO"],
-"pl_eu_2004": ["Poland EU accession 2004", "Poland European Union 2004"],
-"pl_smolensk": ["Smolensk air disaster 2010", "Katastrofa smoleńska", "Smolensk Tu-154 crash"],
-"pl_refugees_2022": ["Przemyśl refugees 2022", "Ukrainian refugees Poland 2022", "Medyka border crossing 2022"],
-"pl_army_parade": ["Polish Army parade 2023", "Defilada Wojska Polskiego 2023", "Polish Army Day parade"],
-"pl_k2_tank": ["K2 Black Panther Poland", "K2PL tank"],
-"pl_abrams_poland": ["M1A2 Abrams Poland", "Polish Abrams tanks"],
-"pl_warsaw_skyline": ["Warsaw skyline", "Warsaw skyline night", "Warszawa panorama"],
-"pl_old_town_rebuilt": ["Warsaw Old Town Market Square", "Warsaw Old Town rebuilt"],
-"pl_tusk": ["Donald Tusk 2024", "Donald Tusk"],
-"pl_nawrocki": ["Karol Nawrocki", "Karol Nawrocki 2025"],
-"pl_belarus_border": ["Poland Belarus border fence", "Polish Belarusian border barrier"],
-"pl_east_shield": ["East Shield Poland", "Tarcza Wschód"],
-"pl_eagle": ["Coat of arms of Poland", "Polish white eagle emblem"],
-"pl_flag": ["Flag of Poland waving", "Polish flag"],
-"pl_vistula": ["Vistula river Warsaw aerial", "Vistula river"],
-"pl_tatra": ["Tatra mountains Morskie Oko", "Tatra Mountains"],
-"pl_masuria": ["Masuria lake", "Polish plain fields aerial", "Mazovia landscape"],
-"pl_biskupin": ["Biskupin", "Biskupin reconstruction"],
-"pl_slavic_gods": ["Światowid Zbruch idol", "Zbruch Idol"],
-"pl_lithuania_vilnius": ["Vilnius Gediminas tower", "Vilnius old town"],
-"pl_kremlin_poles": ["Poles in the Kremlin 1612", "Surrender of Polish garrison Kremlin 1612", "Kremlin 1612 painting"],
-"pl_moscow_1612_holiday": ["Unity Day Russia November 4", "Den narodnogo edinstva", "Minin Pozharsky monument Red Square"]
+ "pl_baptism_matejko": [
+  "Matejko Chrzest Polski",
+  "Baptism of Poland Matejko",
+  "Chrzest Mieszka I"
+ ],
+ "pl_mieszko": [
+  "Mieszko I Matejko",
+  "Mieszko I portrait"
+ ],
+ "pl_gniezno_cathedral": [
+  "Gniezno Cathedral",
+  "Katedra Gnieźnieńska"
+ ],
+ "pl_gniezno_doors": [
+  "Gniezno Doors",
+  "Drzwi Gnieźnieńskie"
+ ],
+ "pl_congress_gniezno": [
+  "Congress of Gniezno",
+  "Zjazd gnieźnieński",
+  "Otto III Boleslaw Gniezno"
+ ],
+ "pl_chrobry": [
+  "Bolesław Chrobry Matejko",
+  "Boleslaw I the Brave portrait"
+ ],
+ "pl_chrobry_kyiv": [
+  "Bolesław Chrobry Złota Brama Kijów",
+  "Boleslaw the Brave Golden Gate Kiev",
+  "Szczerbiec Kijów"
+ ],
+ "pl_szczerbiec": [
+  "Szczerbiec",
+  "Szczerbiec coronation sword Wawel"
+ ],
+ "pl_wawel": [
+  "Wawel Castle aerial",
+  "Wawel Royal Castle Krakow",
+  "Wawel Hill"
+ ],
+ "pl_wawel_cathedral": [
+  "Wawel Cathedral interior",
+  "Wawel Cathedral"
+ ],
+ "pl_krakow_market": [
+  "Kraków Main Market Square",
+  "Rynek Główny Kraków"
+ ],
+ "pl_mariacki": [
+  "St. Mary's Basilica Kraków",
+  "Kościół Mariacki Kraków"
+ ],
+ "pl_hejnal": [
+  "Hejnał mariacki trębacz",
+  "Kraków trumpeter St Mary's tower"
+ ],
+ "pl_legnica": [
+  "Battle of Legnica 1241",
+  "Bitwa pod Legnicą",
+  "Legnica Hedwig Codex"
+ ],
+ "pl_henry_pious": [
+  "Henryk II Pobożny",
+  "Henry II the Pious head Mongols"
+ ],
+ "pl_malbork": [
+  "Malbork Castle",
+  "Marienburg castle Teutonic"
+ ],
+ "pl_teutonic": [
+  "Teutonic Knights",
+  "Teutonic Order knights painting"
+ ],
+ "pl_lokietek": [
+  "Władysław Łokietek Matejko",
+  "Władysław I Łokietek"
+ ],
+ "pl_casimir_great": [
+  "Kazimierz Wielki Matejko",
+  "Casimir III the Great"
+ ],
+ "pl_casimir_jews": [
+  "Casimir the Great Jews Gottlieb",
+  "Kazimierz Wielki Żydzi"
+ ],
+ "pl_collegium_maius": [
+  "Collegium Maius Kraków",
+  "Jagiellonian University Collegium Maius"
+ ],
+ "pl_jadwiga": [
+  "Jadwiga of Poland Matejko",
+  "Queen Jadwiga portrait",
+  "Święta Jadwiga Królowa"
+ ],
+ "pl_jagiello": [
+  "Władysław II Jagiełło Matejko",
+  "Jogaila portrait"
+ ],
+ "pl_grunwald": [
+  "Matejko Battle of Grunwald",
+  "Bitwa pod Grunwaldem Matejko"
+ ],
+ "pl_grunwald_monument": [
+  "Grunwald Monument Kraków",
+  "Pomnik Grunwaldzki"
+ ],
+ "pl_copernicus": [
+  "Matejko Astronomer Copernicus",
+  "Astronom Kopernik rozmowa z Bogiem"
+ ],
+ "pl_prussian_homage": [
+  "Prussian Homage Matejko",
+  "Hołd pruski"
+ ],
+ "pl_sigismund_old": [
+  "Zygmunt I Stary",
+  "Sigismund I the Old portrait"
+ ],
+ "pl_sigismund_bell": [
+  "Zygmunt Bell Wawel",
+  "Dzwon Zygmunt"
+ ],
+ "pl_wawel_courtyard": [
+  "Wawel arcaded courtyard",
+  "Wawel renaissance courtyard"
+ ],
+ "pl_warsaw_confederation": [
+  "Warsaw Confederation 1573",
+  "Konfederacja warszawska akt"
+ ],
+ "pl_henry_valois": [
+  "Henry of Valois Poland",
+  "Henryk Walezy"
+ ],
+ "pl_batory": [
+  "Batory at Pskov Matejko",
+  "Stefan Batory pod Pskowem"
+ ],
+ "pl_batory_portrait": [
+  "Stefan Batory portrait",
+  "Stephen Bathory king of Poland"
+ ],
+ "pl_klushino": [
+  "Battle of Klushino",
+  "Bitwa pod Kłuszynem"
+ ],
+ "pl_shuyski_tsars": [
+  "Shuyski tsars Warsaw Sejm",
+  "Carowie Szujscy na sejmie warszawskim",
+  "Hołd Szujskich"
+ ],
+ "pl_zolkiewski": [
+  "Stanisław Żółkiewski",
+  "Hetman Żółkiewski portrait"
+ ],
+ "pl_hussars": [
+  "Polish winged hussars",
+  "husaria",
+  "Polish hussar painting"
+ ],
+ "pl_szlachta": [
+  "Polish nobility szlachta painting",
+  "szlachta sejmik",
+  "Sejmik Jacek Malczewski"
+ ],
+ "pl_election": [
+  "Royal election Poland Wola",
+  "Election of Augustus II Canaletto",
+  "elekcja Wola"
+ ],
+ "pl_sigismund_column": [
+  "Sigismund's Column Warsaw",
+  "Kolumna Zygmunta"
+ ],
+ "pl_gdansk": [
+  "Gdańsk Long Market",
+  "Gdańsk old town Motława",
+  "Danzig crane"
+ ],
+ "pl_vasa_sigismund": [
+  "Sigismund III Vasa portrait",
+  "Zygmunt III Waza"
+ ],
+ "pl_commonwealth_map": [
+  "Polish-Lithuanian Commonwealth map 1619",
+  "Rzeczpospolita map 17th century"
+ ],
+ "pl_jasna_gora": [
+  "Siege of Jasna Góra",
+  "Obrona Jasnej Góry Kordecki",
+  "Jasna Góra monastery"
+ ],
+ "pl_black_madonna": [
+  "Black Madonna of Częstochowa",
+  "Our Lady of Częstochowa icon"
+ ],
+ "pl_deluge": [
+  "Potop szwedzki",
+  "Swedish Deluge Poland painting",
+  "Swedes Warsaw 1655"
+ ],
+ "pl_czarniecki": [
+  "Stefan Czarniecki",
+  "Czarniecki pod Koldyngą"
+ ],
+ "pl_sobieski": [
+  "Jan III Sobieski portrait",
+  "John III Sobieski"
+ ],
+ "pl_vienna_1683": [
+  "Sobieski at Vienna Matejko",
+  "Sobieski pod Wiedniem",
+  "Battle of Vienna 1683 painting"
+ ],
+ "pl_vienna_letter": [
+  "Sobieski sending message of victory to the Pope",
+  "Sobieski posłaniec Wiedeń"
+ ],
+ "pl_wilanow": [
+  "Wilanów Palace",
+  "Pałac w Wilanowie"
+ ],
+ "pl_augustus_strong": [
+  "Augustus II the Strong portrait",
+  "August II Mocny"
+ ],
+ "pl_rejtan": [
+  "Matejko Rejtan",
+  "Rejtan Upadek Polski"
+ ],
+ "pl_partition_cartoon": [
+  "The Troelfth Cake",
+  "Partition of Poland 1772 allegory",
+  "Le Gâteau des Rois"
+ ],
+ "pl_stanislaw_august": [
+  "Stanisław August Poniatowski Bacciarelli",
+  "Stanisław August portrait"
+ ],
+ "pl_catherine_poniatowski": [
+  "Catherine II Poniatowski",
+  "Repnin ambassador Warsaw"
+ ],
+ "pl_constitution_3may": [
+  "Constitution of 3 May 1791 Matejko",
+  "Konstytucja 3 Maja Matejko"
+ ],
+ "pl_constitution_doc": [
+  "Ustawa Rządowa 1791",
+  "Constitution 3 May 1791 document"
+ ],
+ "pl_kosciuszko": [
+  "Tadeusz Kościuszko portrait",
+  "Kościuszko"
+ ],
+ "pl_kosciuszko_oath": [
+  "Kościuszko oath Kraków market",
+  "Przysięga Kościuszki"
+ ],
+ "pl_raclawice": [
+  "Racławice Panorama",
+  "Panorama Racławicka",
+  "Battle of Racławice"
+ ],
+ "pl_praga_massacre": [
+  "Massacre of Praga 1794",
+  "Rzeź Pragi",
+  "Praga 1794 Orłowski"
+ ],
+ "pl_suvorov": [
+  "Alexander Suvorov portrait"
+ ],
+ "pl_warsaw_canaletto": [
+  "Canaletto Warsaw view",
+  "Bellotto Warsaw Krakowskie Przedmieście",
+  "Bellotto Widok Warszawy"
+ ],
+ "pl_targowica": [
+  "Targowica Confederation",
+  "Konfederacja targowicka"
+ ],
+ "pl_partitions_map": [
+  "Partitions of Poland map",
+  "Rozbiory Polski mapa"
+ ],
+ "pl_dabrowski_legions": [
+  "Polish Legions in Italy",
+  "Legiony Dąbrowskiego",
+  "Jan Henryk Dąbrowski"
+ ],
+ "pl_poniatowski_jozef": [
+  "Józef Poniatowski portrait",
+  "Prince Józef Poniatowski Elster"
+ ],
+ "pl_napoleon_warsaw": [
+  "Napoleon Duchy of Warsaw",
+  "Napoleon granting constitution Duchy of Warsaw",
+  "Napoleon in Warsaw"
+ ],
+ "pl_somosierra": [
+  "Somosierra charge",
+  "Szarża pod Somosierrą"
+ ],
+ "pl_november_night": [
+  "November Uprising 1830",
+  "Noc listopadowa",
+  "Belweder 1830"
+ ],
+ "pl_olszynka": [
+  "Battle of Olszynka Grochowska",
+  "Bitwa o Olszynkę Grochowską"
+ ],
+ "pl_chopin": [
+  "Frédéric Chopin photograph 1849",
+  "Chopin Delacroix",
+  "Fryderyk Chopin portrait"
+ ],
+ "pl_chopin_house": [
+  "Żelazowa Wola Chopin birthplace",
+  "Chopin manor Żelazowa Wola"
+ ],
+ "pl_mickiewicz": [
+  "Adam Mickiewicz portrait",
+  "Mickiewicz Ruszczyc"
+ ],
+ "pl_great_emigration": [
+  "Great Emigration Poland 1831",
+  "Polish emigrants 1831 Paris",
+  "Wielka Emigracja"
+ ],
+ "pl_siberia_exile": [
+  "Malczewski Na etapie",
+  "Malczewski Siberia",
+  "Polish exiles Siberia"
+ ],
+ "pl_polonia_1863": [
+  "Polonia 1863 Matejko",
+  "Polonia - rok 1863"
+ ],
+ "pl_january_uprising": [
+  "January Uprising 1863",
+  "Powstanie styczniowe",
+  "Grottger"
+ ],
+ "pl_traugutt": [
+  "Romuald Traugutt",
+  "Traugutt photograph"
+ ],
+ "pl_warsaw_citadel": [
+  "Warsaw Citadel",
+  "Cytadela Warszawska Brama Straceń"
+ ],
+ "pl_nevsky_warsaw": [
+  "Alexander Nevsky Cathedral Warsaw",
+  "Sobór Aleksandra Newskiego w Warszawie"
+ ],
+ "pl_curie": [
+  "Marie Curie photograph",
+  "Maria Skłodowska-Curie"
+ ],
+ "pl_flying_university": [
+  "Wrzesnia children strike",
+  "Strajk dzieci wrzesińskich"
+ ],
+ "pl_pilsudski": [
+  "Józef Piłsudski photograph",
+  "Józef Piłsudski portrait"
+ ],
+ "pl_legions_1914": [
+  "Polish Legions 1914",
+  "Legiony Polskie 1914",
+  "Pierwsza Kompania Kadrowa"
+ ],
+ "pl_independence_1918": [
+  "11 November 1918 Warsaw",
+  "Polish independence 1918 Warsaw disarming Germans",
+  "Odzyskanie niepodległości 1918"
+ ],
+ "pl_paderewski": [
+  "Ignacy Jan Paderewski",
+  "Paderewski photograph"
+ ],
+ "pl_dmowski": [
+  "Roman Dmowski"
+ ],
+ "pl_versailles": [
+  "Treaty of Versailles signing",
+  "Signing of Peace Versailles Orpen"
+ ],
+ "pl_miracle_vistula": [
+  "Cud nad Wisłą Kossak",
+  "Battle of Warsaw 1920",
+  "Bitwa Warszawska 1920"
+ ],
+ "pl_1920_poster": [
+  "Polish-Soviet War poster 1920",
+  "plakat 1920 wojna polsko-bolszewicka",
+  "Soviet poster Polish pan"
+ ],
+ "pl_tukhachevsky": [
+  "Mikhail Tukhachevsky"
+ ],
+ "pl_riga_1921": [
+  "Peace of Riga 1921",
+  "Traktat ryski"
+ ],
+ "pl_gdynia": [
+  "Gdynia port 1930s",
+  "Gdynia 1930s"
+ ],
+ "pl_warsaw_1930s": [
+  "Warsaw 1930s",
+  "Marszałkowska Warszawa 1930",
+  "Warszawa przedwojenna"
+ ],
+ "pl_westerplatte": [
+  "Westerplatte 1939",
+  "Schleswig-Holstein Westerplatte"
+ ],
+ "pl_september_1939": [
+  "Warsaw September 1939",
+  "Siege of Warsaw 1939",
+  "Bombardowanie Warszawy 1939"
+ ],
+ "pl_border_1939": [
+  "Germans remove Polish border barrier 1939",
+  "Polish border 1 September 1939 Germans"
+ ],
+ "pl_brest_parade": [
+  "German Soviet parade Brest 1939",
+  "Guderian Krivoshein Brest"
+ ],
+ "pl_soviet_invasion_1939": [
+  "Soviet invasion of Poland 1939",
+  "Red Army enters Poland 1939"
+ ],
+ "pl_katyn": [
+  "Katyn massacre",
+  "Katyń 1943 exhumation",
+  "Katyn memorial"
+ ],
+ "pl_enigma": [
+  "Enigma machine",
+  "Rejewski Różycki Zygalski"
+ ],
+ "pl_auschwitz": [
+  "Auschwitz gate",
+  "Auschwitz Birkenau railway"
+ ],
+ "pl_ghetto_uprising": [
+  "Warsaw Ghetto Uprising",
+  "Stroop Report photo"
+ ],
+ "pl_303": [
+  "303 Squadron",
+  "Dywizjon 303"
+ ],
+ "pl_monte_cassino": [
+  "Monte Cassino Polish flag 1944",
+  "Monte Cassino Polish cemetery"
+ ],
+ "pl_anders": [
+  "Władysław Anders",
+  "Anders Army"
+ ],
+ "pl_warsaw_uprising": [
+  "Warsaw Uprising 1944",
+  "Powstanie warszawskie",
+  "Warsaw Uprising insurgents"
+ ],
+ "pl_soviets_vistula": [
+  "Red Army Praga 1944",
+  "Soviet army Vistula 1944"
+ ],
+ "pl_warsaw_ruins": [
+  "Warsaw destroyed 1945",
+  "Warsaw ruins 1945",
+  "Zniszczona Warszawa 1945"
+ ],
+ "pl_yalta": [
+  "Yalta Conference",
+  "Big Three Yalta"
+ ],
+ "pl_trial_sixteen": [
+  "Trial of the Sixteen",
+  "Proces szesnastu"
+ ],
+ "pl_palace_culture": [
+  "Palace of Culture and Science Warsaw",
+  "Pałac Kultury i Nauki"
+ ],
+ "pl_poznan_1956": [
+  "Poznań 1956",
+  "Poznański Czerwiec"
+ ],
+ "pl_gomulka": [
+  "Władysław Gomułka"
+ ],
+ "pl_jp2_1979": [
+  "John Paul II Warsaw 1979",
+  "Jan Paweł II Plac Zwycięstwa 1979",
+  "John Paul II Poland 1979"
+ ],
+ "pl_jp2": [
+  "Pope John Paul II portrait",
+  "Jan Paweł II"
+ ],
+ "pl_gdansk_strike": [
+  "Gdańsk Shipyard strike 1980",
+  "Stocznia Gdańska 1980 strajk",
+  "Solidarność 1980"
+ ],
+ "pl_walesa": [
+  "Lech Wałęsa 1980",
+  "Lech Wałęsa"
+ ],
+ "pl_solidarnosc": [
+  "Solidarność logo",
+  "Solidarity banner Poland"
+ ],
+ "pl_martial_law": [
+  "Martial law Poland 1981",
+  "Stan wojenny 1981 czołg",
+  "Wojciech Jaruzelski"
+ ],
+ "pl_popieluszko": [
+  "Jerzy Popiełuszko"
+ ],
+ "pl_round_table": [
+  "Polish Round Table 1989",
+  "Okrągły Stół 1989"
+ ],
+ "pl_mazowiecki": [
+  "Tadeusz Mazowiecki 1989",
+  "Tadeusz Mazowiecki"
+ ],
+ "pl_nato_1999": [
+  "Poland NATO 1999",
+  "Poland joins NATO"
+ ],
+ "pl_eu_2004": [
+  "Poland EU accession 2004",
+  "Poland European Union 2004"
+ ],
+ "pl_smolensk": [
+  "Smolensk air disaster 2010",
+  "Katastrofa smoleńska",
+  "Smolensk Tu-154 crash"
+ ],
+ "pl_refugees_2022": [
+  "Przemyśl refugees 2022",
+  "Ukrainian refugees Poland 2022",
+  "Medyka border crossing 2022"
+ ],
+ "pl_army_parade": [
+  "Polish Army parade 2023",
+  "Defilada Wojska Polskiego 2023",
+  "Polish Army Day parade"
+ ],
+ "pl_k2_tank": [
+  "K2 Black Panther Poland",
+  "K2PL tank"
+ ],
+ "pl_abrams_poland": [
+  "M1A2 Abrams Poland",
+  "Polish Abrams tanks"
+ ],
+ "pl_warsaw_skyline": [
+  "Warsaw skyline",
+  "Warsaw skyline night",
+  "Warszawa panorama"
+ ],
+ "pl_old_town_rebuilt": [
+  "Warsaw Old Town Market Square",
+  "Warsaw Old Town rebuilt"
+ ],
+ "pl_tusk": [
+  "Donald Tusk 2024",
+  "Donald Tusk"
+ ],
+ "pl_nawrocki": [
+  "Karol Nawrocki",
+  "Karol Nawrocki 2025"
+ ],
+ "pl_belarus_border": [
+  "Poland Belarus border fence",
+  "Polish Belarusian border barrier"
+ ],
+ "pl_east_shield": [
+  "East Shield Poland",
+  "Tarcza Wschód"
+ ],
+ "pl_eagle": [
+  "Coat of arms of Poland",
+  "Polish white eagle emblem"
+ ],
+ "pl_flag": [
+  "Flag of Poland waving",
+  "Polish flag"
+ ],
+ "pl_vistula": [
+  "Vistula river Warsaw aerial",
+  "Vistula river"
+ ],
+ "pl_tatra": [
+  "Tatra mountains Morskie Oko",
+  "Tatra Mountains"
+ ],
+ "pl_masuria": [
+  "Masuria lake",
+  "Polish plain fields aerial",
+  "Mazovia landscape"
+ ],
+ "pl_biskupin": [
+  "Biskupin",
+  "Biskupin reconstruction"
+ ],
+ "pl_slavic_gods": [
+  "Światowid Zbruch idol",
+  "Zbruch Idol"
+ ],
+ "pl_lithuania_vilnius": [
+  "Vilnius Gediminas tower",
+  "Vilnius old town"
+ ],
+ "pl_kremlin_poles": [
+  "Poles in the Kremlin 1612",
+  "Surrender of Polish garrison Kremlin 1612",
+  "Kremlin 1612 painting"
+ ],
+ "pl_moscow_1612_holiday": [
+  "Unity Day Russia November 4",
+  "Den narodnogo edinstva",
+  "Minin Pozharsky monument Red Square"
+ ],
+ "pr_unity_day": [
+  "National Unity Day Moscow 4 November",
+  "Day of National Unity Russia march",
+  "Minin Pozharsky monument flowers"
+ ],
+ "pr_orsha": [
+  "Battle of Orsha painting",
+  "Battle of Orsha 1514"
+ ],
+ "pr_smolensk_1611": [
+  "Siege of Smolensk 1609 1611",
+  "Smolensk fortress wall"
+ ],
+ "pr_wladyslaw_vasa": [
+  "Władysław IV Vasa portrait",
+  "Wladyslaw IV Vasa Rubens"
+ ],
+ "pr_susanin": [
+  "Ivan Susanin painting",
+  "Ivan Susanin monument Kostroma",
+  "A Life for the Tsar Glinka"
+ ],
+ "pr_kremlin_1612": [
+  "Expulsion of the Poles from the Kremlin Lissner",
+  "Poles leave Kremlin 1612 painting"
+ ],
+ "pr_repnin": [
+  "Nicholas Repnin portrait 1734",
+  "Nikolai Vasilyevich Repnin"
+ ],
+ "pr_soltyk": [
+  "Kajetan Sołtyk bishop portrait",
+  "Kajetan Soltyk"
+ ],
+ "pr_pulaski": [
+  "Kazimierz Pułaski portrait",
+  "Casimir Pulaski Bar Confederation"
+ ],
+ "pr_union_state": [
+  "Lukashenko Putin meeting",
+  "Union State Russia Belarus Lukashenko Putin"
+ ],
+ "pr_pushkin": [
+  "Alexander Pushkin portrait Kiprensky",
+  "Pushkin portrait Tropinin"
+ ],
+ "pr_muravyov": [
+  "Mikhail Muravyov-Vilensky portrait",
+  "Muravyov the Hangman Vilna"
+ ],
+ "pr_dzerzhinsky": [
+  "Felix Dzerzhinsky portrait",
+  "Feliks Dzierżyński"
+ ],
+ "pr_dzerzhinsky_fall": [
+  "Dzerzhinsky statue removed Warsaw 1989",
+  "Dzerzhinsky monument Lubyanka 1991 removal"
+ ],
+ "pr_tuchola": [
+  "Tuchola internment camp",
+  "Strzałkowo prisoner camp 1920"
+ ],
+ "pr_riga_1921": [
+  "Peace of Riga 1921 signing",
+  "Treaty of Riga 1921"
+ ],
+ "pr_soviet_invasion_1939": [
+  "Soviet invasion of Poland 1939",
+  "Red Army enters Poland September 1939"
+ ],
+ "pr_deportation_1940": [
+  "Deportation of Poles to Siberia 1940",
+  "Soviet deportations Poles Kazakhstan"
+ ],
+ "pr_anders": [
+  "Władysław Anders",
+  "Anders Army Persia 1942"
+ ],
+ "pr_rokossovsky": [
+  "Konstanty Rokossowski Marshal of Poland",
+  "Konstantin Rokossovsky portrait"
+ ],
+ "pr_gomulka": [
+  "Władysław Gomułka 1956 speech",
+  "Gomułka October 1956"
+ ],
+ "pr_jaruzelski": [
+  "Wojciech Jaruzelski",
+  "Jaruzelski martial law speech"
+ ],
+ "pr_soviet_legnica": [
+  "Northern Group of Forces Legnica",
+  "Soviet army Legnica"
+ ],
+ "pr_katyn_1990": [
+  "Gorbachev Jaruzelski Katyn documents 1990",
+  "Katyn 1990 Soviet admission"
+ ],
+ "pr_yeltsin_walesa": [
+  "Yeltsin Wałęsa Warsaw 1993",
+  "Boris Yeltsin Lech Walesa"
+ ],
+ "pr_troops_leave_1993": [
+  "Soviet troops withdrawal Poland 1993",
+  "Russian army leaves Poland 1993"
+ ],
+ "pr_jarmark_europa": [
+  "Jarmark Europa Stadion Dziesięciolecia",
+  "Stadion Dziesieciolecia market 1990s"
+ ],
+ "pr_katyn_2010": [
+  "Tusk Putin Katyn April 2010",
+  "Putin Tusk Katyn 7 April 2010"
+ ],
+ "pr_iskander": [
+  "Iskander missile system",
+  "9K720 Iskander"
+ ],
+ "pr_belarus_border_2021": [
+  "Belarus Poland border crisis 2021 migrants",
+  "Kuźnica border 2021"
+ ],
+ "pr_marywilska": [
+  "Marywilska 44 fire",
+  "Marywilska shopping centre fire 2024"
+ ],
+ "pr_przewodow": [
+  "Przewodów missile 2022",
+  "Przewodow explosion memorial"
+ ],
+ "pr_zapad": [
+  "Zapad exercise Belarus Russia",
+  "Zapad 2021 exercise"
+ ],
+ "pr_sikorski": [
+  "Radosław Sikorski 2025",
+  "Radoslaw Sikorski minister"
+ ],
+ "pr_kaliningrad": [
+  "Kaliningrad city",
+  "Kaliningrad cathedral Kant island"
+ ],
+ "pr_suwalki": [
+  "Suwałki gap border",
+  "Suwałki Lithuania Poland border"
+ ],
+ "pr_moscow_street": [
+  "Moscow Tverskaya street",
+  "Moscow street people winter"
+ ],
+ "pr_warsaw_street": [
+  "Warsaw Nowy Świat street people",
+  "Warsaw street crowd"
+ ],
+ "pr_mieszko_vladimir": [
+  "Baptism of Mieszko I painting",
+  "Mieszko baptism"
+ ],
+ "pr_putin_katyn": [
+  "Putin Katyn memorial",
+  "Putin Smolensk 2010"
+ ]
 }

@@ -2160,5 +2160,42 @@
    "h": 536,
    "q": "Constitution 3 May 1791 document"
   }
+ ],
+ "pl_warsaw_canaletto": [
+  {
+   "file": "images/pl_warsaw_canaletto/0.jpg",
+   "title": "File:Bernardo Bellotto - View of Warsaw from the Royal Castle - Google Art Project.jpg",
+   "w": 19382,
+   "h": 11838,
+   "q": "Canaletto Warsaw view"
+  },
+  {
+   "file": "images/pl_warsaw_canaletto/1.jpg",
+   "title": "File:Bernardo Bellotto, il Canaletto - View of Warsaw from the Royal Palace - WGA01842.jpg",
+   "w": 993,
+   "h": 608,
+   "q": "Canaletto Warsaw view"
+  },
+  {
+   "file": "images/pl_warsaw_canaletto/2.jpg",
+   "title": "File:Krakowskie Przedmie\u015bcie 11.jpg",
+   "w": 3938,
+   "h": 2841,
+   "q": "Bellotto Warsaw Krakowskie Przedmie\u015bcie"
+  },
+  {
+   "file": "images/pl_warsaw_canaletto/3.jpg",
+   "title": "File:17 Krakowskie Przedmie\u015bcie Warszaw (01).jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Bellotto Warsaw Krakowskie Przedmie\u015bcie"
+  },
+  {
+   "file": "images/pl_warsaw_canaletto/4.jpg",
+   "title": "File:Bernardo Bellotto - Widok Warszawy z pa\u0142acem Ordynackim.jpg",
+   "w": 2664,
+   "h": 1763,
+   "q": "Bellotto Widok Warszawy"
+  }
  ]
 }

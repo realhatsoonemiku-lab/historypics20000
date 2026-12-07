@@ -1,0 +1,1877 @@
+{
+ "km_lightless_dawn": [
+  {
+   "file": "music/km_lightless_dawn.mp3",
+   "title": "Lightless Dawn",
+   "size": 15197957
+  }
+ ],
+ "km_heroic_age": [
+  {
+   "file": "music/km_heroic_age.mp3",
+   "title": "Heroic Age",
+   "size": 3902611
+  }
+ ],
+ "km_darkest_child": [
+  {
+   "file": "music/km_darkest_child.mp3",
+   "title": "Darkest Child",
+   "size": 9551329
+  }
+ ],
+ "km_five_armies": [
+  {
+   "file": "music/km_five_armies.mp3",
+   "title": "Five Armies",
+   "size": 6235982
+  }
+ ],
+ "km_impact_prelude": [
+  {
+   "file": "music/km_impact_prelude.mp3",
+   "title": "Impact Prelude",
+   "size": 8122953
+  }
+ ],
+ "km_crypto": [
+  {
+   "file": "music/km_crypto.mp3",
+   "title": "Crypto",
+   "size": 6532455
+  }
+ ],
+ "km_volatile_reaction": [
+  {
+   "file": "music/km_volatile_reaction.mp3",
+   "title": "Volatile Reaction",
+   "size": 5293585
+  }
+ ],
+ "km_ossuary_6__air": [
+  {
+   "file": "music/km_ossuary_6__air.mp3",
+   "title": "Ossuary 6 - Air",
+   "size": 8004526
+  }
+ ],
+ "km_dark_times": [
+  {
+   "file": "music/km_dark_times.mp3",
+   "title": "Dark Times",
+   "size": 7349969
+  }
+ ],
+ "km_the_descent": [
+  {
+   "file": "music/km_the_descent.mp3",
+   "title": "The Descent",
+   "size": 7672813
+  }
+ ],
+ "km_unseen_horrors": [
+  {
+   "file": "music/km_unseen_horrors.mp3",
+   "title": "Unseen Horrors",
+   "size": 8036245
+  }
+ ],
+ "km_rynos_theme": [
+  {
+   "file": "music/km_rynos_theme.mp3",
+   "title": "Rynos Theme",
+   "size": 5943945
+  }
+ ],
+ "overture_1812": [
+  {
+   "file": "music/overture_1812_0.ogg",
+   "title": "File:1812 Overture, Op. 48 - Pyotr Ilyich Tchaikovsky.ogg",
+   "size": 14012737,
+   "length": 872.9935,
+   "q": "1812 Overture Tchaikovsky"
+  },
+  {
+   "file": "music/overture_1812_1.ogg",
+   "title": "File:Pyotr Ilyich Tchaikovsky - 1812 overture.ogg",
+   "size": 17204095,
+   "length": 999.144,
+   "q": "1812 Overture Tchaikovsky"
+  },
+  {
+   "file": "music/overture_1812_2.opus",
+   "title": "File:1812 Overture - United States Marine Band.opus",
+   "size": 12999461,
+   "length": 754.641,
+   "q": "1812 Overture Tchaikovsky"
+  },
+  {
+   "file": "music/overture_1812_3.ogg",
+   "title": "File:Tchaikovsky - Op.49 Ouverture solennelle 1812.ogg",
+   "size": 9546349,
+   "length": 881.0,
+   "q": "Tchaikovsky 1812"
+  },
+  {
+   "file": "music/overture_1812_4.ogg",
+   "title": "File:1812 Overture.ogg",
+   "size": 10797056,
+   "length": 988.8914285714286,
+   "q": "Tchaikovsky 1812"
+  },
+  {
+   "file": "music/overture_1812_5.ogg",
+   "title": "File:1812.ogg",
+   "size": 706231,
+   "length": 43.46775510204082,
+   "q": "Tchaikovsky 1812"
+  }
+ ],
+ "god_save_tsar": [
+  {
+   "file": "music/god_save_tsar_0.ogg",
+   "title": "File:God Save the Tsar! and Hail, Pennsylvania! music box.ogg",
+   "size": 1103280,
+   "length": 79.87201814058957,
+   "q": "God Save the Tsar"
+  },
+  {
+   "file": "music/god_save_tsar_1.opus",
+   "title": "File:God Save the Tsar 1903.opus",
+   "size": 3228630,
+   "length": 179.341,
+   "q": "God Save the Tsar"
+  },
+  {
+   "file": "music/god_save_tsar_2.ogg",
+   "title": "File:\u0411\u043e\u0436\u0435, \u0426\u0430\u0440\u044f \u0445\u0440\u0430\u043d\u0438!.ogg",
+   "size": 1423686,
+   "length": 166.11555555555555,
+   "q": "God Save the Tsar"
+  }
+ ],
+ "bald_mountain": [
+  {
+   "file": "music/bald_mountain_0.ogg",
+   "title": "File:MM Night on Bald Mountain attribution.ogg",
+   "size": 241786,
+   "length": 22.453125,
+   "q": "Night on Bald Mountain"
+  },
+  {
+   "file": "music/bald_mountain_1.ogg",
+   "title": "File:Modest Mussorgsky - night on bald mountain.ogg",
+   "size": 12865200,
+   "length": 733.2,
+   "q": "Night on Bald Mountain"
+  }
+ ],
+ "steppes": [
+  {
+   "file": "music/steppes_0.flac",
+   "title": "File:Borodin - In the Steppes of Central Asia (Musopen Symphony).flac",
+   "size": 73785694,
+   "length": 458.24,
+   "q": "In the Steppes of Central Asia"
+  },
+  {
+   "file": "music/steppes_1.ogg",
+   "title": "File:Alexander Borodin - In The Steppes Of Central Asia.ogg",
+   "size": 4731200,
+   "length": 458.24,
+   "q": "In the Steppes of Central Asia"
+  }
+ ],
+ "easter_overture": [
+  {
+   "file": "music/easter_overture_0.ogg",
+   "title": "File:Rimsky-Korsakov, Russian Easter Festival Overture, Op. 36.ogg",
+   "size": 24384947,
+   "length": 934.6448333333333,
+   "q": "Russian Easter Festival Overture"
+  }
+ ],
+ "swan_lake": [
+  {
+   "file": "music/swan_lake_0.flac",
+   "title": "File:Pyotr Ilyich Tchaikovsky- Swan Lake- Extract from Act 4.flac",
+   "size": 5259375,
+   "length": 259.2366875,
+   "q": "Swan Lake Tchaikovsky"
+  },
+  {
+   "file": "music/swan_lake_1.ogg",
+   "title": "File:Peter Ilyich Tchaikovsky-Swan Lake- Extract from Act 3.ogg",
+   "size": 998375,
+   "length": 82.52371875,
+   "q": "Swan Lake Tchaikovsky"
+  },
+  {
+   "file": "music/swan_lake_2.ogg",
+   "title": "File:Peter Ilyich Tchaikovsky- Swan Lake- Extract from Act 2.ogg",
+   "size": 4572944,
+   "length": 392.21986458333333,
+   "q": "Swan Lake Tchaikovsky"
+  },
+  {
+   "file": "music/swan_lake_3.ogg",
+   "title": "File:Peter Ilyich Tchaikovsky- Swan Lake- Extract from Act 4.ogg",
+   "size": 1770608,
+   "length": 150.37242708333332,
+   "q": "Swan Lake"
+  },
+  {
+   "file": "music/swan_lake_4.ogg",
+   "title": "File:Peter Ilyich Tchaikovsky- Swan Lake- Extract from Act 1.ogg",
+   "size": 1941212,
+   "length": 160.00870833333335,
+   "q": "Swan Lake"
+  },
+  {
+   "file": "music/swan_lake_5.ogg",
+   "title": "File:Growth of Swan in eyes of the little girl - Wenxi, Zhang.ogg",
+   "size": 2889732,
+   "length": 209.00571428571428,
+   "q": "Swan Lake"
+  }
+ ],
+ "great_gate": [
+  {
+   "file": "music/great_gate_0.ogg",
+   "title": "File:Modest Mussorgsky - pictures at an exhibition - x. la grande porte de kiev - allegro alla breve. maestoso. con grandezza.ogg",
+   "size": 6986122,
+   "length": 328.2,
+   "q": "Great Gate of Kiev"
+  },
+  {
+   "file": "music/great_gate_1.ogg",
+   "title": "File:Mussorgsky Pictures at an Exhibition Part8.ogg",
+   "size": 8228923,
+   "length": 441.53333333333336,
+   "q": "Great Gate of Kiev"
+  },
+  {
+   "file": "music/great_gate_2.ogg",
+   "title": "File:Mussorgsky Pictures at an Exhibition Part3.ogg",
+   "size": 1653803,
+   "length": 87.49807256235827,
+   "q": "Pictures at an Exhibition"
+  },
+  {
+   "file": "music/great_gate_3.ogg",
+   "title": "File:Mussorgsky Pictures at an Exhibition Part2.ogg",
+   "size": 5180649,
+   "length": 277.9526530612245,
+   "q": "Pictures at an Exhibition"
+  },
+  {
+   "file": "music/great_gate_4.ogg",
+   "title": "File:Mussorgsky Pictures at an Exhibition Part4.ogg",
+   "size": 3138055,
+   "length": 170.97489795918366,
+   "q": "Pictures at an Exhibition"
+  }
+ ],
+ "polovtsian": [
+  {
+   "file": "music/polovtsian_0.ogg",
+   "title": "File:Daniel Bautista - Weirdos And Classics - Some Polovtsian Dances (Borodin).ogg",
+   "size": 4780219,
+   "length": 95.83297052154195,
+   "q": "Polovtsian Dances"
+  },
+  {
+   "file": "music/polovtsian_1.ogg",
+   "title": "File:Ru-Konstantin Rodzaevsky (intro).ogg",
+   "size": 4423635,
+   "length": 85.80319727891157,
+   "q": "Polovtsian Dances"
+  },
+  {
+   "file": "music/polovtsian_2.ogg",
+   "title": "File:Aria of Galitsky from Prince Igor.ogg",
+   "size": 1847274,
+   "length": 158.49247165532879,
+   "q": "Borodin Prince Igor"
+  },
+  {
+   "file": "music/polovtsian_3.ogg",
+   "title": "File:Pirogov AS - Ariya Galitzkogo - 1937.ogg",
+   "size": 2245178,
+   "length": 202.61732426303854,
+   "q": "Borodin Prince Igor"
+  },
+  {
+   "file": "music/polovtsian_4.ogg",
+   "title": "File:\u0424.163 \u043e\u043f.1\u0433 \u21161 (1).ogg",
+   "size": 2973600,
+   "length": 73.46793650793651,
+   "q": "Borodin Prince Igor"
+  }
+ ],
+ "boris_coronation": [
+  {
+   "file": "music/boris_coronation_0.wav",
+   "title": "File:Coronation scene from Boris Godunov.wav",
+   "size": 5472300,
+   "length": 31.02185941043084,
+   "q": "Boris Godunov coronation scene"
+  },
+  {
+   "file": "music/boris_coronation_1.ogg",
+   "title": "File:Boris-Intro.ogg",
+   "size": 242341,
+   "length": 19.005532879818595,
+   "q": "Mussorgsky Boris Godunov"
+  },
+  {
+   "file": "music/boris_coronation_2.ogg",
+   "title": "File:Moussorgski Monologue Boris Godounov.ogg",
+   "size": 5038900,
+   "length": 307.5395918367347,
+   "q": "Mussorgsky Boris Godunov"
+  },
+  {
+   "file": "music/boris_coronation_3.ogg",
+   "title": "File:Pirogov AS - Boris Godunov - Skorbit dusha - 1949.ogg",
+   "size": 1557941,
+   "length": 175.934693877551,
+   "q": "Mussorgsky Boris Godunov"
+  }
+ ],
+ "km_oppressive_gloom": [
+  {
+   "file": "music/km_oppressive_gloom.mp3",
+   "title": "Oppressive Gloom",
+   "size": 7977933
+  }
+ ],
+ "km_heavy_interlude": [
+  {
+   "file": "music/km_heavy_interlude.mp3",
+   "title": "Heavy Interlude",
+   "size": 2205324
+  }
+ ],
+ "km_prelude_and_action": [
+  {
+   "file": "music/km_prelude_and_action.mp3",
+   "title": "Prelude and Action",
+   "size": 3956095
+  }
+ ],
+ "km_ghost_story": [
+  {
+   "file": "music/km_ghost_story.mp3",
+   "title": "Ghost Story",
+   "size": 12785490
+  }
+ ],
+ "km_dark_walk": [
+  {
+   "file": "music/km_dark_walk.mp3",
+   "title": "Dark Walk",
+   "size": 3538605
+  }
+ ],
+ "km_echoes_of_time_v2": [
+  {
+   "file": "music/km_echoes_of_time_v2.mp3",
+   "title": "Echoes of Time v2",
+   "size": 11408320
+  }
+ ],
+ "km_long_note_four": [
+  {
+   "file": "music/km_long_note_four.mp3",
+   "title": "Long Note Four",
+   "size": 24210492
+  }
+ ],
+ "km_despair_and_triumph": [
+  {
+   "file": "music/km_despair_and_triumph.mp3",
+   "title": "Despair and Triumph",
+   "size": 11431326
+  }
+ ],
+ "km_clash_defiant": [
+  {
+   "file": "music/km_clash_defiant.mp3",
+   "title": "Clash Defiant",
+   "size": 12021086
+  }
+ ],
+ "km_hitman": [
+  {
+   "file": "music/km_hitman.mp3",
+   "title": "Hitman",
+   "size": 8035387
+  }
+ ],
+ "farewell_slavianka": [
+  {
+   "file": "music/farewell_slavianka_0.mp3",
+   "title": "File:USCG Band performing \"Farewell of Slavianka\" in 2006.mp3",
+   "size": 4072290,
+   "length": 173.24412150676253,
+   "q": "Farewell of Slavianka"
+  },
+  {
+   "file": "music/farewell_slavianka_1.ogg",
+   "title": "File:Farewell of Slavianka clear.ogg",
+   "size": 1919134,
+   "length": 171.65931972789116,
+   "q": "Farewell of Slavianka"
+  },
+  {
+   "file": "music/farewell_slavianka_2.ogg",
+   "title": "File:Farewell of Slavianka (USCGB).ogg",
+   "size": 1722819,
+   "length": 174.0546485260771,
+   "q": "Farewell of Slavianka"
+  }
+ ],
+ "internationale": [
+  {
+   "file": "music/internationale_0.flac",
+   "title": "File:Toscanini - The Internationale (Russian version, 1944).flac",
+   "size": 6425158,
+   "length": 74.26522916666667,
+   "q": "Internationale Russian"
+  },
+  {
+   "file": "music/internationale_1.ogg",
+   "title": "File:Internationale orchestral arrangement.ogg",
+   "size": 4138977,
+   "length": 86.99687074829932,
+   "q": "Internationale Russian"
+  },
+  {
+   "file": "music/internationale_2.ogg",
+   "title": "File:Internationale-ka.ogg",
+   "size": 8824492,
+   "length": 236.7428344671202,
+   "q": "Internationale Russian"
+  },
+  {
+   "file": "music/internationale_3.ogg",
+   "title": "File:Internationale-Vi.ogg",
+   "size": 1911619,
+   "length": 155.66657596371883,
+   "q": "Internationale"
+  },
+  {
+   "file": "music/internationale_4.ogg",
+   "title": "File:Internationale.ogg",
+   "size": 1356274,
+   "length": 72.91065759637188,
+   "q": "Internationale"
+  },
+  {
+   "file": "music/internationale_5.mp3",
+   "title": "File:\uc778\ud130\ub0b4\uc154\ub110\uac00 (1988\ub144 \ub178\ucc3e\uc0ac \ucc45 \ubc84\uc804) - \uac00\uc218 \ubc31\uc790 -\ubbfc\uc911\uac00\uc694.mp3",
+   "size": 1192494,
+   "length": 85.86453258803188,
+   "q": "Internationale"
+  }
+ ],
+ "pathetique": [
+  {
+   "file": "music/pathetique_0.flac",
+   "title": "File:Tchaikovsky - Symphony No. 6 in B minor, Op. 74 'Path\u00e9tique' - II. Allegro con grazia (Musopen Symphony).flac",
+   "size": 72084637,
+   "length": 496.0795625,
+   "q": "Tchaikovsky Symphony No. 6 Pathetique"
+  },
+  {
+   "file": "music/pathetique_1.flac",
+   "title": "File:Tchaikovsky - Symphony No. 6 in B minor, Op. 74 'Path\u00e9tique' - IV. Finale \u2013 Adagio lamentoso (Musopen Symphony).flac",
+   "size": 84418166,
+   "length": 618.972,
+   "q": "Tchaikovsky Symphony No. 6 Pathetique"
+  },
+  {
+   "file": "music/pathetique_2.ogg",
+   "title": "File:Tchaikovsky, Symphony No. 6 in B minor, Op. 74, 'Pathetique' - III. Allegro molto vivace.ogg",
+   "size": 13743421,
+   "length": 592.9795918367347,
+   "q": "Tchaikovsky Symphony No. 6 Pathetique"
+  },
+  {
+   "file": "music/pathetique_3.ogg",
+   "title": "File:Tchaikovsky, Symphony No. 6 in B minor, Op. 74, 'Pathetique' - II. Allegro con gracia.ogg",
+   "size": 12095530,
+   "length": 496.0391836734694,
+   "q": "Path\u00e9tique Symphony"
+  },
+  {
+   "file": "music/pathetique_4.ogg",
+   "title": "File:Tchaikovsky, Symphony No. 6 in B minor, Op. 74, 'Pathetique' - IV. Finale Adagio lamentoso.ogg",
+   "size": 14351349,
+   "length": 618.9191836734694,
+   "q": "Path\u00e9tique Symphony"
+  },
+  {
+   "file": "music/pathetique_5.ogg",
+   "title": "File:Tchaikovsky, Theme from Symphony No. 6 In B Minor, Op. 74, 'Pathetique' - I. Adagio, Allegro Non Troppo.ogg",
+   "size": 2389462,
+   "length": 100.62036281179138,
+   "q": "Path\u00e9tique Symphony"
+  }
+ ],
+ "marche_slave": [
+  {
+   "file": "music/marche_slave_0.ogg",
+   "title": "File:Marche Slave, Op. 31 - Pyotr Ilyich Tchaikovsky.ogg",
+   "size": 10758549,
+   "length": 664.9935,
+   "q": "Marche slave Tchaikovsky"
+  }
+ ],
+ "rach_prelude": [
+  {
+   "file": "music/rach_prelude_0.ogg",
+   "title": "File:Sergei Rachmaninoff performs Rachmaninoff's Prelude in C sharp minor, Op. 3.ogg",
+   "size": 1874409,
+   "length": 227.90820861678006,
+   "q": "Rachmaninoff Prelude C sharp minor"
+  },
+  {
+   "file": "music/rach_prelude_1.ogg",
+   "title": "File:Prelude 3 2 Rach playing.ogg",
+   "size": 5557386,
+   "length": 229.0938775510204,
+   "q": "Rachmaninoff Prelude C sharp minor"
+  },
+  {
+   "file": "music/rach_prelude_2.oga",
+   "title": "File:Johann Sebastian Bach - WTC1 Prelude in C-sharp minor.oga",
+   "size": 3486308,
+   "length": 136.62285714285716,
+   "q": "Rachmaninoff Prelude C sharp minor"
+  },
+  {
+   "file": "music/rach_prelude_3.ogg",
+   "title": "File:Pr\u00e9lude en Do di\u00e8se mineur de Rachmaninov op. 3 (Morceaux de fantaisie).ogg",
+   "size": 3797205,
+   "length": 220.18595833333333,
+   "q": "Rachmaninov Prelude Op. 3 No. 2"
+  },
+  {
+   "file": "music/rach_prelude_4.mp3",
+   "title": "File:Inleiding Marc-Andr\u00e9 Hamelin (audio) 2204.mp3",
+   "size": 34589191,
+   "length": 2161.6383125,
+   "q": "Rachmaninov Prelude Op. 3 No. 2"
+  }
+ ],
+ "isle_dead": [
+  {
+   "file": "music/isle_dead_0.mp3",
+   "title": "File:Inleiding deFilharmonie (audio) 1333.mp3",
+   "size": 20126510,
+   "length": 1676.991,
+   "q": "Isle of the Dead Rachmaninoff"
+  }
+ ],
+ "scheherazade": [
+  {
+   "file": "music/scheherazade_0.ogg",
+   "title": "File:Rimsky-Korsakov - Scheherazade - 1. Largo e maestoso for Piano solo.ogg",
+   "size": 14282691,
+   "length": 537.0514285714286,
+   "q": "Scheherazade Rimsky-Korsakov"
+  },
+  {
+   "file": "music/scheherazade_1.ogg",
+   "title": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 03 The Young Prince And Princess.ogg",
+   "size": 4418901,
+   "length": 495.90421768707483,
+   "q": "Scheherazade Rimsky-Korsakov"
+  },
+  {
+   "file": "music/scheherazade_2.ogg",
+   "title": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 04 Festival At Baghdad The Sea.ogg",
+   "size": 6346031,
+   "length": 700.7477551020409,
+   "q": "Scheherazade Rimsky-Korsakov"
+  },
+  {
+   "file": "music/scheherazade_3.ogg",
+   "title": "File:Shortstory039 thousandandsecondtaleofscheherazade gam.ogg",
+   "size": 31695306,
+   "length": 3277.7186394557825,
+   "q": "Scheherazade"
+  },
+  {
+   "file": "music/scheherazade_4.ogg",
+   "title": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 01 The Sea And Sinbads Ship.ogg",
+   "size": 4458872,
+   "length": 498.8009070294785,
+   "q": "Scheherazade"
+  },
+  {
+   "file": "music/scheherazade_5.ogg",
+   "title": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 02 The Story Of The Kalandar Prince.ogg",
+   "size": 5641424,
+   "length": 625.680544217687,
+   "q": "Scheherazade"
+  }
+ ],
+ "rach_concerto2": [
+  {
+   "file": "music/rach_concerto2_0.ogg",
+   "title": "File:Sergei Rachmaninoff - piano concerto no. 2 in c minor, op. 18 - i. moderato.ogg",
+   "size": 11066516,
+   "length": 654.408,
+   "q": "Rachmaninoff Piano Concerto No. 2"
+  },
+  {
+   "file": "music/rach_concerto2_1.ogg",
+   "title": "File:Sergei Rachmaninoff - piano concerto no. 2 in c minor, op. 18 - iii. allegro scherzando.ogg",
+   "size": 19819419,
+   "length": 1152.096,
+   "q": "Rachmaninoff Piano Concerto No. 2"
+  },
+  {
+   "file": "music/rach_concerto2_2.ogg",
+   "title": "File:Sergei Rachmaninoff - piano concerto no. 2 in c minor, op. 18 - ii. adagio sostenuto.ogg",
+   "size": 11540066,
+   "length": 664.104,
+   "q": "Rachmaninoff Piano Concerto No. 2"
+  },
+  {
+   "file": "music/rach_concerto2_3.opus",
+   "title": "File:Saint-Saens - Piano Concerto No. 2 - III. Presto - UI.opus",
+   "size": 7212247,
+   "length": 412.0135,
+   "q": "Rachmaninov Concerto 2"
+  },
+  {
+   "file": "music/rach_concerto2_4.opus",
+   "title": "File:Saint-Saens - Piano Concerto No. 2 - I. Andante sostenuto - UI.opus",
+   "size": 11936954,
+   "length": 669.0135,
+   "q": "Rachmaninov Concerto 2"
+  },
+  {
+   "file": "music/rach_concerto2_5.opus",
+   "title": "File:Saint-Saens - Piano Concerto No. 2 - II. Allegro scherzando - UI.opus",
+   "size": 6224257,
+   "length": 355.0135,
+   "q": "Rachmaninov Concerto 2"
+  }
+ ],
+ "varshavianka": [
+  {
+   "file": "music/varshavianka_0.ogg",
+   "title": "File:Jan Stern - Warszawianka 1905.ogg",
+   "size": 1956940,
+   "length": 146.15866213151926,
+   "q": "Varshavianka"
+  },
+  {
+   "file": "music/varshavianka_1.opus",
+   "title": "File:Whirlwinds of Danger - Warszawianka 1905 (piano-vocals).opus",
+   "size": 2243420,
+   "length": 134.301,
+   "q": "Varshavianka"
+  },
+  {
+   "file": "music/varshavianka_2.ogg",
+   "title": "File:Whirlwinds of Danger from Lansbury's Labour Weekly.ogg",
+   "size": 1570759,
+   "length": 132.41,
+   "q": "Varshavianka"
+  }
+ ],
+ "km_gathering_darkness": [
+  {
+   "file": "music/km_gathering_darkness.mp3",
+   "title": "Gathering Darkness",
+   "size": 10600574
+  }
+ ],
+ "km_stormfront": [
+  {
+   "file": "music/km_stormfront.mp3",
+   "title": "Stormfront",
+   "size": 13364350
+  }
+ ],
+ "km_night_of_chaos": [
+  {
+   "file": "music/km_night_of_chaos.mp3",
+   "title": "Night of Chaos",
+   "size": 8405279
+  }
+ ],
+ "km_dark_fog": [
+  {
+   "file": "music/km_dark_fog.mp3",
+   "title": "Dark Fog",
+   "size": 9564075
+  }
+ ],
+ "km_majestic_hills": [
+  {
+   "file": "music/km_majestic_hills.mp3",
+   "title": "Majestic Hills",
+   "size": 8087743
+  }
+ ],
+ "km_hero_down": [
+  {
+   "file": "music/km_hero_down.mp3",
+   "title": "Hero Down",
+   "size": 8565154
+  }
+ ],
+ "km_crossing_the_chasm": [
+  {
+   "file": "music/km_crossing_the_chasm.mp3",
+   "title": "Crossing the Chasm",
+   "size": 6301717
+  }
+ ],
+ "km_phantom_from_space": [
+  {
+   "file": "music/km_phantom_from_space.mp3",
+   "title": "Phantom from Space",
+   "size": 5006916
+  }
+ ],
+ "km_dreams_become_real": [
+  {
+   "file": "music/km_dreams_become_real.mp3",
+   "title": "Dreams Become Real",
+   "size": 13124519
+  }
+ ],
+ "km_sad_trio": [
+  {
+   "file": "music/km_sad_trio.mp3",
+   "title": "Sad Trio",
+   "size": 10198774
+  }
+ ],
+ "km_lasting_hope": [
+  {
+   "file": "music/km_lasting_hope.mp3",
+   "title": "Lasting Hope",
+   "size": 5866781
+  }
+ ],
+ "km_interloper": [
+  {
+   "file": "music/km_interloper.mp3",
+   "title": "Interloper",
+   "size": 10639852
+  }
+ ],
+ "soviet_anthem": [
+  {
+   "file": "music/soviet_anthem_0.oga",
+   "title": "File:Soviet Union national anthem (instrumental), 1977.oga",
+   "size": 8575463,
+   "length": 203.59836734693877,
+   "q": "State Anthem of the Soviet Union instrumental"
+  },
+  {
+   "file": "music/soviet_anthem_1.ogg",
+   "title": "File:Soviet Anthem Instrumental.ogg",
+   "size": 2657746,
+   "length": 204.35698412698412,
+   "q": "State Anthem of the Soviet Union instrumental"
+  },
+  {
+   "file": "music/soviet_anthem_2.ogg",
+   "title": "File:Soviet Anthem Instrumental 1955.ogg",
+   "size": 1734031,
+   "length": 81.24064583333333,
+   "q": "State Anthem of the Soviet Union instrumental"
+  },
+  {
+   "file": "music/soviet_anthem_3.ogg",
+   "title": "File:Anthem of the Byelorussian Soviet Socialist Republic (Instrumental).ogg",
+   "size": 3785913,
+   "length": 190.85333333333332,
+   "q": "National anthem of the USSR band"
+  },
+  {
+   "file": "music/soviet_anthem_4.oga",
+   "title": "File:Russian anthem instrumental.oga",
+   "size": 311741,
+   "length": 64.8128798185941,
+   "q": "National anthem of the USSR band"
+  },
+  {
+   "file": "music/soviet_anthem_5.ogg",
+   "title": "File:Anthem-ssr-belorussian-instr-1968.ogg",
+   "size": 2552234,
+   "length": 190.85333333333332,
+   "q": "National anthem of the USSR band"
+  }
+ ],
+ "holy_war": [
+  {
+   "file": "music/holy_war_0.ogg",
+   "title": "File:The Sacred War.ogg",
+   "size": 1085417,
+   "length": 178.392,
+   "q": "Sacred War song 1941"
+  }
+ ],
+ "katyusha": [
+  {
+   "file": "music/katyusha_0.ogg",
+   "title": "File:Katyusha sample.ogg",
+   "size": 284937,
+   "length": 67.05632653061224,
+   "q": "Katyusha"
+  }
+ ],
+ "shostakovich7": [
+  {
+   "file": "music/shostakovich7_0.ogg",
+   "title": "File:Gustav Mahler- Symphony No. 7- 2 Nachtmusik.ogg",
+   "size": 11750163,
+   "length": 938.2676145833333,
+   "q": "Shostakovich Symphony 7 Leningrad"
+  },
+  {
+   "file": "music/shostakovich7_1.wav",
+   "title": "File:Mahler Symphony No. 7 concluding bars 01.wav",
+   "size": 1998892,
+   "length": 11.331337868480725,
+   "q": "Shostakovich Symphony 7 Leningrad"
+  },
+  {
+   "file": "music/shostakovich7_2.ogg",
+   "title": "File:Gustav Mahler- Symphony No. 7- 5 Rondo Finale.ogg",
+   "size": 12771732,
+   "length": 1027.0650416666667,
+   "q": "Shostakovich Symphony 7 Leningrad"
+  },
+  {
+   "file": "music/shostakovich7_3.ogg",
+   "title": "File:Gustav Mahler- Symphony No. 7- 1 Langsam Allegro.ogg",
+   "size": 15902808,
+   "length": 1279.89509375,
+   "q": "Leningrad Symphony"
+  },
+  {
+   "file": "music/shostakovich7_4.ogg",
+   "title": "File:Gustav Mahler- Symphony Number 7- 4 Nachtmusik II.ogg",
+   "size": 10100007,
+   "length": 820.1732916666666,
+   "q": "Leningrad Symphony"
+  },
+  {
+   "file": "music/shostakovich7_5.ogg",
+   "title": "File:Paul De Bra - Haydn's Symphony No. 7 in C major, Hob.I-7 - V. Finale allegro (accordion orchestra).ogg",
+   "size": 3733693,
+   "length": 251.63755102040815,
+   "q": "Leningrad Symphony"
+  }
+ ],
+ "shostakovich5": [
+  {
+   "file": "music/shostakovich5_0.ogg",
+   "title": "File:Mahler Symphony No. 5, IV. Adagietto.ogg",
+   "size": 7716298,
+   "length": 621.2712698412698,
+   "q": "Shostakovich Symphony 5"
+  },
+  {
+   "file": "music/shostakovich5_1.ogg",
+   "title": "File:Mahler Symphony No. 5, I. Trauermarsch.ogg",
+   "size": 9898175,
+   "length": 764.4484126984127,
+   "q": "Shostakovich Symphony 5"
+  },
+  {
+   "file": "music/shostakovich5_2.ogg",
+   "title": "File:Mahler Symphony No. 5, V. Rondo Finale.ogg",
+   "size": 13716838,
+   "length": 1028.9643310657596,
+   "q": "Shostakovich Symphony 5"
+  },
+  {
+   "file": "music/shostakovich5_3.ogg",
+   "title": "File:Mahler Symphony No. 5, III. Scherzo.ogg",
+   "size": 12729400,
+   "length": 1001.7186167800453,
+   "q": "Shostakovich 5"
+  },
+  {
+   "file": "music/shostakovich5_4.oga",
+   "title": "File:Tchaikovsky - Symphony No.5, E minor, Op.64 - van Kempen - Primo movimento.oga",
+   "size": 15011937,
+   "length": 820.7731519274377,
+   "q": "Shostakovich 5"
+  },
+  {
+   "file": "music/shostakovich5_5.ogg",
+   "title": "File:Mahler Symphony No. 5, II. St\u00fcrmisch bewegt, mit gr\u00f6\u00dfter Vehemenz.ogg",
+   "size": 11147620,
+   "length": 837.8002494331066,
+   "q": "Shostakovich 5"
+  }
+ ],
+ "tchaik_serenade": [
+  {
+   "file": "music/tchaik_serenade_0.ogg",
+   "title": "File:Serenade For Strings In C Major, Op. 48 - Pyotr Ilyich Tchaikovsky.ogg",
+   "size": 24559899,
+   "length": 1523.9935,
+   "q": "Tchaikovsky Serenade for Strings"
+  }
+ ],
+ "rach_symph2": [
+  {
+   "file": "music/rach_symph2_0.ogg",
+   "title": "File:Sergei Rachmaninoff - Concerto 1 in F sharp minor, 1st movement.ogg",
+   "size": 14499489,
+   "length": 772.52,
+   "q": "Rachmaninoff Symphony No. 2"
+  },
+  {
+   "file": "music/rach_symph2_1.ogg",
+   "title": "File:Sergei Rachmaninoff - Concerto 1 in F sharp minor, 2nd movement.ogg",
+   "size": 6793059,
+   "length": 368.18666666666667,
+   "q": "Rachmaninoff Symphony No. 2"
+  },
+  {
+   "file": "music/rach_symph2_2.ogg",
+   "title": "File:Sergei Rachmaninoff - Concerto 1 in F sharp minor, 3rd movement.ogg",
+   "size": 9012323,
+   "length": 479.6533333333333,
+   "q": "Rachmaninoff Symphony No. 2"
+  }
+ ],
+ "tchaik_symph4": [
+  {
+   "file": "music/tchaik_symph4_0.ogg",
+   "title": "File:Finale Tchaikovsky Symphony No 4.ogg",
+   "size": 27336709,
+   "length": 572.7085714285714,
+   "q": "Tchaikovsky Symphony No. 4"
+  },
+  {
+   "file": "music/tchaik_symph4_1.ogg",
+   "title": "File:Tchaikovsky - Symphony No 4 - Thomas Beecham (1957).ogg",
+   "size": 32352993,
+   "length": 2547.905306122449,
+   "q": "Tchaikovsky Symphony No. 4"
+  },
+  {
+   "file": "music/tchaik_symph4_2.ogg",
+   "title": "File:P.I. Tchaikovsky Symphony No.4 in F minor Op.36 III. Scherzo (Tchaikovsky) European Archive.ogg",
+   "size": 8984891,
+   "length": 343.93396825396826,
+   "q": "Tchaikovsky Symphony No. 4"
+  },
+  {
+   "file": "music/tchaik_symph4_3.flac",
+   "title": "File:Tchaikovsky - Symphony No. 6 in B minor, Op. 74 'Path\u00e9tique' - IV. Finale \u2013 Adagio lamentoso (Musopen Symphony).flac",
+   "size": 84418166,
+   "length": 618.972,
+   "q": "Tchaikovsky symphony 4 finale"
+  },
+  {
+   "file": "music/tchaik_symph4_4.ogg",
+   "title": "File:P.I. Tchalkovsky Symphony No.4 in F Minor Op.36 IV. Finale Allegro con fuocco (Tchaikovsky) European Archive.ogg",
+   "size": 14880128,
+   "length": 527.4209977324263,
+   "q": "Tchaikovsky symphony 4 finale"
+  },
+  {
+   "file": "music/tchaik_symph4_5.ogg",
+   "title": "File:Tchaikovsky Symphony No.3 in D major V. Finale Allegro con fuoco (Tchaikovsky) European Archive.ogg",
+   "size": 13439966,
+   "length": 487.1546485260771,
+   "q": "Tchaikovsky symphony 4 finale"
+  }
+ ],
+ "romeo_juliet": [
+  {
+   "file": "music/romeo_juliet_0.ogg",
+   "title": "File:Pyotr Ilyich Tchaikovsky - romeo and juliet- overture-fantasy.ogg",
+   "size": 18076488,
+   "length": 1112.328,
+   "q": "Tchaikovsky Romeo and Juliet overture"
+  },
+  {
+   "file": "music/romeo_juliet_1.ogg",
+   "title": "File:Romeo and Juliet Fantasy Overture, 3rd version.ogg",
+   "size": 16129311,
+   "length": 996.9935,
+   "q": "Tchaikovsky Romeo and Juliet overture"
+  },
+  {
+   "file": "music/romeo_juliet_2.ogg",
+   "title": "File:Tchaikovsky - Romeo and Juliet Ouverture - Antal Dorati (1959).ogg",
+   "size": 18240352,
+   "length": 1125.0849433106575,
+   "q": "Tchaikovsky Romeo and Juliet overture"
+  }
+ ],
+ "km_ancient_rite": [
+  {
+   "file": "music/km_ancient_rite.mp3",
+   "title": "Ancient Rite",
+   "size": 4663306
+  }
+ ],
+ "km_lord_of_the_land": [
+  {
+   "file": "music/km_lord_of_the_land.mp3",
+   "title": "Lord of the Land",
+   "size": 5969863
+  }
+ ],
+ "km_teller_of_the_tales": [
+  {
+   "file": "music/km_teller_of_the_tales.mp3",
+   "title": "Teller of the Tales",
+   "size": 6798250
+  }
+ ],
+ "km_rites": [
+  {
+   "file": "music/km_rites.mp3",
+   "title": "Rites",
+   "size": 5078605
+  }
+ ],
+ "km_folk_round": [
+  {
+   "file": "music/km_folk_round.mp3",
+   "title": "Folk Round",
+   "size": 7472358
+  }
+ ],
+ "km_celtic_impulse": [
+  {
+   "file": "music/km_celtic_impulse.mp3",
+   "title": "Celtic Impulse",
+   "size": 6446732
+  }
+ ],
+ "shchedryk": [
+  {
+   "file": "music/shchedryk_0.oga",
+   "title": "File:Shchedryk's \"Carol of the Bells\" (1922).oga",
+   "size": 548709,
+   "length": 76.99761904761905,
+   "q": "Shchedryk Leontovych"
+  },
+  {
+   "file": "music/shchedryk_1.ogg",
+   "title": "File:Shchedryk (Carol of the Bells) - Instrumental.ogg",
+   "size": 4374282,
+   "length": 94.35467120181406,
+   "q": "Shchedryk Leontovych"
+  },
+  {
+   "file": "music/shchedryk_2.mp3",
+   "title": "File:Carol of the Bells, Ukrainian - Concert Band - United States Air Force Heritage of America Band.mp3",
+   "size": 2345541,
+   "length": 144.078625,
+   "q": "Shchedryk Leontovych"
+  },
+  {
+   "file": "music/shchedryk_3.ogg",
+   "title": "File:\u0429\u0435\u0434\u0440\u0438\u043a (\u041a\u0440\u0435\u0447\u043a\u043e, 1969).ogg",
+   "size": 3396890,
+   "length": 83.04,
+   "q": "Shchedryk"
+  },
+  {
+   "file": "music/shchedryk_4.ogg",
+   "title": "File:1930 - Shchedryk.ogg",
+   "size": 825674,
+   "length": 72.95927437641723,
+   "q": "Shchedryk"
+  },
+  {
+   "file": "music/shchedryk_5.flac",
+   "title": "File:\u0429e\u0434\u0440\u0438\u043a (\u0425\u043e\u0440 \u041b\u0435\u043d\u0438\u043d\u0433\u0440\u0430\u0434\u0441\u043a\u043e\u0433\u043e \u0440\u0430\u0434\u0438\u043e \u0438 \u0442\u0435\u043b\u0435\u0432\u0438\u0434\u0435\u043d\u0438\u044f, \u0413\u0440\u0438\u0433\u043e\u0440\u0438\u0439 \u0421\u0430\u043d\u0434\u043b\u0435\u0440).flac",
+   "size": 4792843,
+   "length": 81.17696145124717,
+   "q": "Shchedryk"
+  }
+ ],
+ "prayer_ukraine": [
+  {
+   "file": "music/prayer_ukraine_0.ogg",
+   "title": "File:Lysenko-Bozhe velykyj jedynyj.ogg",
+   "size": 3158684,
+   "length": 175.85897959183674,
+   "q": "Prayer for Ukraine Lysenko"
+  }
+ ],
+ "bortniansky": [
+  {
+   "file": "music/bortniansky_0.ogg",
+   "title": "File:\u0418\u0436\u0435 \u0425\u0435\u0440\u0443\u0432\u0438\u043c\u044b, \u21167. \u0411\u043e\u0440\u0442\u043d\u044f\u043d\u0441\u043a\u0430\u0433\u043e.ogg",
+   "size": 2422002,
+   "length": 157.70122448979592,
+   "q": "Dmitry Bortniansky"
+  },
+  {
+   "file": "music/bortniansky_1.ogg",
+   "title": "File:\u0411\u043e\u0440\u0442\u043d\u044f\u043d\u0441\u044c\u043a\u0438\u0439. \u0410\u0440\u0456\u044f \u0416\u0430\u043d\u0435\u0442\u0442\u0438 (\u0421\u043e\u043a\u0456\u043b, \u0430\u0443\u0434\u0456\u043e).ogg",
+   "size": 2320895,
+   "length": 185.52666666666667,
+   "q": "Dmitry Bortniansky"
+  },
+  {
+   "file": "music/bortniansky_2.oga",
+   "title": "File:Bortnianski Elvira's aria from Le faucon (Petrykova).oga",
+   "size": 2448624,
+   "length": 203.236,
+   "q": "Dmitry Bortniansky"
+  }
+ ],
+ "ukraine_anthem": [
+  {
+   "file": "music/ukraine_anthem_0.oga",
+   "title": "File:Anthem of the Ukrainian Soviet Socialist Republic (Instrumental).oga",
+   "size": 3402281,
+   "length": 174.56,
+   "q": "State Anthem of Ukraine instrumental"
+  },
+  {
+   "file": "music/ukraine_anthem_1.oga",
+   "title": "File:Soviet Union national anthem (instrumental), 1977.oga",
+   "size": 8575463,
+   "length": 203.59836734693877,
+   "q": "State Anthem of Ukraine instrumental"
+  },
+  {
+   "file": "music/ukraine_anthem_2.ogg",
+   "title": "File:Soviet Anthem Piano Instrumental (3 verses).ogg",
+   "size": 2739496,
+   "length": 197.49732426303854,
+   "q": "State Anthem of Ukraine instrumental"
+  },
+  {
+   "file": "music/ukraine_anthem_3.ogg",
+   "title": "File:Ukrainian anthem (1917).ogg",
+   "size": 1458159,
+   "length": 154.5404081632653,
+   "q": "Shche ne vmerla Ukrainy"
+  },
+  {
+   "file": "music/ukraine_anthem_4.mp3",
+   "title": "File:Ukrainian National Anthem played by U.S. Navy Band.mp3",
+   "size": 1270182,
+   "length": 79.386375,
+   "q": "Shche ne vmerla Ukrainy"
+  },
+  {
+   "file": "music/ukraine_anthem_5.oga",
+   "title": "File:National anthem of Ukraine, instrumental.oga",
+   "size": 3465419,
+   "length": 79.54285714285714,
+   "q": "Shche ne vmerla Ukrainy"
+  }
+ ],
+ "lysenko": [
+  {
+   "file": "music/lysenko_0.ogg",
+   "title": "File:Mykola Lysenko-\u041d\u0456\u0447\u043e\u0433\u043e-\u043d\u0456\u0447\u043e\u0433\u043e.ogg",
+   "size": 893075,
+   "length": 60.54517006802721,
+   "q": "Mykola Lysenko piano"
+  },
+  {
+   "file": "music/lysenko_1.flac",
+   "title": "File:Mykola Lysenko - The Sailboat.flac",
+   "size": 15177203,
+   "length": 173.84,
+   "q": "Mykola Lysenko piano"
+  },
+  {
+   "file": "music/lysenko_2.ogg",
+   "title": "File:Mykola Lysenko-\u0412 \u044f\u0441\u043d\u0443 \u043d\u0456\u0447.ogg",
+   "size": 2298277,
+   "length": 157.93097505668933,
+   "q": "Mykola Lysenko piano"
+  },
+  {
+   "file": "music/lysenko_3.flac",
+   "title": "File:Lysenko-Rhapsody-No. 2.flac",
+   "size": 28126347,
+   "length": 473.94666666666666,
+   "q": "Lysenko"
+  },
+  {
+   "file": "music/lysenko_4.ogg",
+   "title": "File:Lysenko-Bozhe velykyj jedynyj.ogg",
+   "size": 3158684,
+   "length": 175.85897959183674,
+   "q": "Lysenko"
+  },
+  {
+   "file": "music/lysenko_5.ogg",
+   "title": "File:Lysenko-Song of love.ogg",
+   "size": 3342788,
+   "length": 191.7422902494331,
+   "q": "Lysenko"
+  }
+ ],
+ "km_crusade__heavy_industry": [
+  {
+   "file": "music/km_crusade__heavy_industry.mp3",
+   "title": "Crusade - Heavy Industry",
+   "size": 22302219
+  }
+ ],
+ "km_sovereign": [
+  {
+   "file": "music/km_sovereign.mp3",
+   "title": "Sovereign",
+   "size": 15020455
+  }
+ ],
+ "cossack_song": [
+  {
+   "file": "music/cossack_song_0.ogg",
+   "title": "File:March of the Molv Cossacks.ogg",
+   "size": 2351809,
+   "length": 165.58149659863946,
+   "q": "Zaporozhian march"
+  }
+ ],
+ "duma": [
+  {
+   "file": "music/duma_0.flac",
+   "title": "File:Hnat Honcharenko - Dudochka.flac",
+   "size": 633296,
+   "length": 19.114308390022675,
+   "q": "Bandura"
+  },
+  {
+   "file": "music/duma_1.flac",
+   "title": "File:Hnat Honcharenko - Dudochka b.flac",
+   "size": 2390564,
+   "length": 81.17696145124717,
+   "q": "Bandura"
+  }
+ ],
+ "lysenko2": [
+  {
+   "file": "music/lysenko2_0.ogg",
+   "title": "File:\u041b\u0438\u0441\u0435\u043d\u043a\u043e. \u0410\u0440\u0456\u044f \u041e\u0441\u0442\u0430\u043f\u0430 \u0437 \u043e\u043f\u0435\u0440\u0438 \u00ab\u0422\u0430\u0440\u0430\u0441 \u0411\u0443\u043b\u044c\u0431\u0430\u00bb.ogg",
+   "size": 10455663,
+   "length": 237.95809523809524,
+   "q": "\u041b\u0438\u0441\u0435\u043d\u043a\u043e \u0422\u0430\u0440\u0430\u0441 \u0411\u0443\u043b\u044c\u0431\u0430"
+  },
+  {
+   "file": "music/lysenko2_1.ogg",
+   "title": "File:Mykola Lysenko-\u041d\u0456\u0447\u043e\u0433\u043e-\u043d\u0456\u0447\u043e\u0433\u043e.ogg",
+   "size": 893075,
+   "length": 60.54517006802721,
+   "q": "Mykola Lysenko"
+  },
+  {
+   "file": "music/lysenko2_2.flac",
+   "title": "File:Mykola Lysenko - The Sailboat.flac",
+   "size": 15177203,
+   "length": 173.84,
+   "q": "Mykola Lysenko"
+  },
+  {
+   "file": "music/lysenko2_3.ogg",
+   "title": "File:Mykola Lysenko-\u0412 \u044f\u0441\u043d\u0443 \u043d\u0456\u0447.ogg",
+   "size": 2298277,
+   "length": 157.93097505668933,
+   "q": "Mykola Lysenko"
+  }
+ ],
+ "km_heartbreaking": [
+  {
+   "file": "music/km_heartbreaking.mp3",
+   "title": "Heartbreaking",
+   "size": 3947252
+  }
+ ],
+ "km_impact_lento": [
+  {
+   "file": "music/km_impact_lento.mp3",
+   "title": "Impact Lento",
+   "size": 8427019
+  }
+ ],
+ "km_impact_andante": [
+  {
+   "file": "music/km_impact_andante.mp3",
+   "title": "Impact Andante",
+   "size": 6758317
+  }
+ ],
+ "km_impact_allegretto": [
+  {
+   "file": "music/km_impact_allegretto.mp3",
+   "title": "Impact Allegretto",
+   "size": 7287035
+  }
+ ],
+ "km_impact_intermezzo": [
+  {
+   "file": "music/km_impact_intermezzo.mp3",
+   "title": "Impact Intermezzo",
+   "size": 2598578
+  }
+ ],
+ "km_ossuary_1__a_beginning": [
+  {
+   "file": "music/km_ossuary_1__a_beginning.mp3",
+   "title": "Ossuary 1 - A Beginning",
+   "size": 6020064
+  }
+ ],
+ "km_ossuary_5__rest": [
+  {
+   "file": "music/km_ossuary_5__rest.mp3",
+   "title": "Ossuary 5 - Rest",
+   "size": 7547280
+  }
+ ],
+ "km_ossuary_7__resolve": [
+  {
+   "file": "music/km_ossuary_7__resolve.mp3",
+   "title": "Ossuary 7 - Resolve",
+   "size": 8260321
+  }
+ ],
+ "km_decisions": [
+  {
+   "file": "music/km_decisions.mp3",
+   "title": "Decisions",
+   "size": 3544412
+  }
+ ],
+ "km_final_count": [
+  {
+   "file": "music/km_final_count.mp3",
+   "title": "Final Count",
+   "size": 8130268
+  }
+ ],
+ "km_lost_frontier": [
+  {
+   "file": "music/km_lost_frontier.mp3",
+   "title": "Lost Frontier",
+   "size": 10599561
+  }
+ ],
+ "km_hidden_agenda": [
+  {
+   "file": "music/km_hidden_agenda.mp3",
+   "title": "Hidden Agenda",
+   "size": 5404137
+  }
+ ],
+ "km_truth_of_the_legend": [
+  {
+   "file": "music/km_truth_of_the_legend.mp3",
+   "title": "Truth of the Legend",
+   "size": 3821315
+  }
+ ],
+ "km_firesong": [
+  {
+   "file": "music/km_firesong.mp3",
+   "title": "Firesong",
+   "size": 8621826
+  }
+ ],
+ "km_return_of_lazarus": [
+  {
+   "file": "music/km_return_of_lazarus.mp3",
+   "title": "Return of Lazarus",
+   "size": 10823334
+  }
+ ],
+ "km_anguish": [
+  {
+   "file": "music/km_anguish.mp3",
+   "title": "Anguish",
+   "size": 7653395
+  }
+ ],
+ "km_long_road_ahead_b": [
+  {
+   "file": "music/km_long_road_ahead_b.mp3",
+   "title": "Long Road Ahead B",
+   "size": 4253929
+  }
+ ],
+ "km_ice_flow": [
+  {
+   "file": "music/km_ice_flow.mp3",
+   "title": "Ice Flow",
+   "size": 5695952
+  }
+ ],
+ "little_russian": [
+  {
+   "file": "music/little_russian_0.ogg",
+   "title": "File:Brahms, Symphony No. 2 in D Major, Op. 73 - II. Adagio non troppo.ogg",
+   "size": 12073302,
+   "length": 556.272,
+   "q": "Tchaikovsky Symphony No. 2 Little Russian"
+  },
+  {
+   "file": "music/little_russian_1.ogg",
+   "title": "File:Mahler Symphony no. 2, IV. \"Urlicht\".ogg",
+   "size": 3697912,
+   "length": 298.58497916666664,
+   "q": "Tchaikovsky Symphony No. 2 Little Russian"
+  },
+  {
+   "file": "music/little_russian_2.ogg",
+   "title": "File:Mahler Symphony no. 2, II. Andante moderato.ogg",
+   "size": 7763165,
+   "length": 622.4409791666667,
+   "q": "Tchaikovsky Symphony No. 2 Little Russian"
+  },
+  {
+   "file": "music/little_russian_3.ogg",
+   "title": "File:Mahler Symphony no. 2, I. Allegro maestoso.ogg",
+   "size": 16550354,
+   "length": 1329.8889791666666,
+   "q": "Tchaikovsky Symphony 2 Op. 17"
+  },
+  {
+   "file": "music/little_russian_4.ogg",
+   "title": "File:Mahler Symphony no. 2, III. In ruhig flie\u00dfender Bewegung.ogg",
+   "size": 8603789,
+   "length": 689.0649791666667,
+   "q": "Tchaikovsky Symphony 2 Op. 17"
+  },
+  {
+   "file": "music/little_russian_5.ogg",
+   "title": "File:Mahler Symphony no. 2, V. Im Tempo des Scherzos.ogg",
+   "size": 26695695,
+   "length": 2126.9049791666666,
+   "q": "Tchaikovsky Symphony 2 Op. 17"
+  }
+ ],
+ "tchaik5": [
+  {
+   "file": "music/tchaik5_0.oga",
+   "title": "File:Tchaikovsky - Symphony No.5, E minor, Op.64 - van Kempen - Primo movimento.oga",
+   "size": 15011937,
+   "length": 820.7731519274377,
+   "q": "Tchaikovsky Symphony No. 5"
+  },
+  {
+   "file": "music/tchaik5_1.ogg",
+   "title": "File:Tchaikovsky - Symphony No.5, E minor, Op.64 - van Kempen - III Allegro IV Andante.ogg",
+   "size": 20414469,
+   "length": 1260.5660770975057,
+   "q": "Tchaikovsky Symphony No. 5"
+  },
+  {
+   "file": "music/tchaik5_2.ogg",
+   "title": "File:Tchaikovsky - Symphony No.5, E minor, Op.64 - van Kempen - I Andante II Andante.ogg",
+   "size": 21644890,
+   "length": 1336.5180498866214,
+   "q": "Tchaikovsky Symphony No. 5"
+  },
+  {
+   "file": "music/tchaik5_3.ogg",
+   "title": "File:Tchaikovsky\uff1a Symphony No. 5 in E Minor, Op. 64\uff1a III. Valse. Allegro moderato - Fricsay Berlin Philharmonic.ogg",
+   "size": 4276271,
+   "length": 364.007,
+   "q": "Tchaikovsky Symphony 5 E minor"
+  },
+  {
+   "file": "music/tchaik5_4.ogg",
+   "title": "File:Tchaikovsky\uff1a Symphony No. 5 in E Minor, Op. 64\uff1a I. Andante \u2013 Allegro con anima - Fricsay Berlin Philharmonic.ogg",
+   "size": 9894445,
+   "length": 832.007,
+   "q": "Tchaikovsky Symphony 5 E minor"
+  },
+  {
+   "file": "music/tchaik5_5.ogg",
+   "title": "File:Tchaikovsky\uff1a Symphony No. 5 in E Minor, Op. 64\uff1a II. Andante cantabile con alcuna licenza - Fricsay Berlin Philharmonic.ogg",
+   "size": 8628216,
+   "length": 726.007,
+   "q": "Tchaikovsky Symphony 5 E minor"
+  }
+ ],
+ "firebird": [
+  {
+   "file": "music/firebird_0.ogg",
+   "title": "File:Infernal Dance from The Firebird by Stravinsky.ogg",
+   "size": 3511203,
+   "length": 255.84,
+   "q": "The Firebird suite Stravinsky"
+  },
+  {
+   "file": "music/firebird_1.opus",
+   "title": "File:Pontiac Firebird - engine and exhaust sound (YouTube nj7bWj-io88).opus",
+   "size": 527955,
+   "length": 51.501,
+   "q": "The Firebird suite Stravinsky"
+  },
+  {
+   "file": "music/firebird_2.ogg",
+   "title": "File:Oiseau de feu-stravinski.ogg",
+   "size": 1523064,
+   "length": 29.79097505668934,
+   "q": "The Firebird suite Stravinsky"
+  }
+ ],
+ "borodin2": [
+  {
+   "file": "music/borodin2_0.ogg",
+   "title": "File:Brahms, Symphony No. 2 in D Major, Op. 73 - II. Adagio non troppo.ogg",
+   "size": 12073302,
+   "length": 556.272,
+   "q": "Borodin Symphony 2 B minor"
+  },
+  {
+   "file": "music/borodin2_1.ogg",
+   "title": "File:Mahler Symphony no. 2, IV. \"Urlicht\".ogg",
+   "size": 3697912,
+   "length": 298.58497916666664,
+   "q": "Borodin Symphony 2 B minor"
+  },
+  {
+   "file": "music/borodin2_2.ogg",
+   "title": "File:Mahler Symphony no. 2, II. Andante moderato.ogg",
+   "size": 7763165,
+   "length": 622.4409791666667,
+   "q": "Borodin Symphony 2 B minor"
+  }
+ ],
+ "kalinnikov": [
+  {
+   "file": "music/kalinnikov_0.wav",
+   "title": "File:Elgar Symphony No 1 opening.wav",
+   "size": 4685868,
+   "length": 26.563628117913833,
+   "q": "Kalinnikov Symphony No. 1"
+  },
+  {
+   "file": "music/kalinnikov_1.flac",
+   "title": "File:Brahms - Symphony No. 1 in C minor, Op. 68 - II. Andante sostenuto (Musopen Symphony).flac",
+   "size": 78251360,
+   "length": 517.2199375,
+   "q": "Kalinnikov Symphony No. 1"
+  },
+  {
+   "file": "music/kalinnikov_2.ogg",
+   "title": "File:Brahms, Symphony No. 1 in C Minor, Op. 68 - II. Andante sostenuto.ogg",
+   "size": 11582051,
+   "length": 517.248,
+   "q": "Kalinnikov Symphony No. 1"
+  }
+ ],
+ "km_unholy_knight": [
+  {
+   "file": "music/km_unholy_knight.mp3",
+   "title": "Unholy Knight",
+   "size": 4941701
+  }
+ ],
+ "km_thunderbird": [
+  {
+   "file": "music/km_thunderbird.mp3",
+   "title": "Thunderbird",
+   "size": 11573856
+  }
+ ],
+ "km_ever_mindful": [
+  {
+   "file": "music/km_ever_mindful.mp3",
+   "title": "Ever Mindful",
+   "size": 51172130
+  }
+ ],
+ "km_sneaky_snitch": [
+  {
+   "file": "music/km_sneaky_snitch.mp3",
+   "title": "Sneaky Snitch",
+   "size": 5466943
+  }
+ ],
+ "km_faceoff": [
+  {
+   "file": "music/km_faceoff.mp3",
+   "title": "Faceoff",
+   "size": 2927085
+  }
+ ],
+ "km_rising_game": [
+  {
+   "file": "music/km_rising_game.mp3",
+   "title": "Rising Game",
+   "size": 4590444
+  }
+ ],
+ "km_grim_idol": [
+  {
+   "file": "music/km_grim_idol.mp3",
+   "title": "Grim Idol",
+   "size": 7197840
+  }
+ ],
+ "km_strength_of_the_titans": [
+  {
+   "file": "music/km_strength_of_the_titans.mp3",
+   "title": "Strength of the Titans",
+   "size": 2612191
+  }
+ ],
+ "km_black_vortex": [
+  {
+   "file": "music/km_black_vortex.mp3",
+   "title": "Black Vortex",
+   "size": 6790920
+  }
+ ],
+ "km_killers": [
+  {
+   "file": "music/km_killers.mp3",
+   "title": "Killers",
+   "size": 9769089
+  }
+ ],
+ "km_midnight_tale": [
+  {
+   "file": "music/km_midnight_tale.mp3",
+   "title": "Midnight Tale",
+   "size": 6466790
+  }
+ ],
+ "km_hall_of_the_mountain_king": [
+  {
+   "file": "music/km_hall_of_the_mountain_king.mp3",
+   "title": "Hall of the Mountain King",
+   "size": 6123136
+  }
+ ],
+ "chopin_heroic": [
+  {
+   "file": "music/chopin_heroic_0.flac",
+   "title": "File:Chopin - Polonaise No. 6 in A-flat major, Op. 53 'H\u00e9ro\u00efque' (Luke Faulkner).flac",
+   "size": 22121141,
+   "length": 438.65006802721086,
+   "q": "Chopin Polonaise Op. 53"
+  },
+  {
+   "file": "music/chopin_heroic_1.oga",
+   "title": "File:Chopin - Polonaise Op. 53.oga",
+   "size": 875865,
+   "length": 121.09786848072562,
+   "q": "Chopin Polonaise Op. 53"
+  },
+  {
+   "file": "music/chopin_heroic_2.wav",
+   "title": "File:Chopin - Polonaise in A-flat Op-53 (Piano Performance by eld\u00fcendes\u00fcarez).wav",
+   "size": 73092968,
+   "length": 414.3589795918367,
+   "q": "Chopin Polonaise Op. 53"
+  },
+  {
+   "file": "music/chopin_heroic_3.mp3",
+   "title": "File:Heroic Age (ISRC USUAN1100848).mp3",
+   "size": 3902611,
+   "length": 97.462875,
+   "q": "Chopin Polonaise A-flat major Heroic"
+  },
+  {
+   "file": "music/chopin_heroic_4.mp3",
+   "title": "File:Heroic Reception (ISRC USUAN1100206).mp3",
+   "size": 1117333,
+   "length": 25.512,
+   "q": "Chopin Polonaise A-flat major Heroic"
+  },
+  {
+   "file": "music/chopin_heroic_5.ogg",
+   "title": "File:China Heroically Stands in the Universe.ogg",
+   "size": 774995,
+   "length": 35.619410430839004,
+   "q": "Chopin Polonaise A-flat major Heroic"
+  }
+ ],
+ "chopin_revolutionary": [
+  {
+   "file": "music/chopin_revolutionary_0.ogg",
+   "title": "File:Chopin Etude Op.10 No.12 Revolutionary - JMC, Han (Modern Piano Harmony).ogg",
+   "size": 2049884,
+   "length": 178.90249433106575,
+   "q": "Chopin Etude Op. 10 No. 12"
+  },
+  {
+   "file": "music/chopin_revolutionary_1.flac",
+   "title": "File:Chopin - 12 \u00c9tudes, Op. 10 - No. 10 in A-Flat major (Edward Neeman).flac",
+   "size": 8243623,
+   "length": 137.6809375,
+   "q": "Chopin Etude Op. 10 No. 12"
+  },
+  {
+   "file": "music/chopin_revolutionary_2.flac",
+   "title": "File:Chopin - 12 \u00c9tudes, Op. 10 - No. 12 in C minor 'Revolutionary' (Edward Neeman).flac",
+   "size": 10526372,
+   "length": 164.7945625,
+   "q": "Chopin Etude Op. 10 No. 12"
+  },
+  {
+   "file": "music/chopin_revolutionary_3.ogg",
+   "title": "File:Revolutionary Etude Chopin First exercise JMC, Han.ogg",
+   "size": 2001791,
+   "length": 192.65160997732426,
+   "q": "Chopin Revolutionary Etude"
+  },
+  {
+   "file": "music/chopin_revolutionary_4.wav",
+   "title": "File:Chopin - Etude in C Op-10 No-12 (Revolutionary) (Piano Performance by eld\u00fcendes\u00fcarez).wav",
+   "size": 29622316,
+   "length": 167.9267120181406,
+   "q": "Chopin Revolutionary Etude"
+  },
+  {
+   "file": "music/chopin_revolutionary_5.ogg",
+   "title": "File:Frederic Chopin - Opus 10 - Twelve Grand Etudes - c minor.ogg",
+   "size": 3055646,
+   "length": 164.36,
+   "q": "Chopin Revolutionary Etude"
+  }
+ ],
+ "chopin_funeral": [
+  {
+   "file": "music/chopin_funeral_0.ogg",
+   "title": "File:Funeral March Chopin Op 72 2.ogg",
+   "size": 5691110,
+   "length": 351.768,
+   "q": "Chopin Funeral March"
+  },
+  {
+   "file": "music/chopin_funeral_1.ogg",
+   "title": "File:Chopin - Preludes, Op. 28 - No. 20 'Funeral march'.ogg",
+   "size": 1350327,
+   "length": 90.5578231292517,
+   "q": "Chopin Funeral March"
+  },
+  {
+   "file": "music/chopin_funeral_2.ogg",
+   "title": "File:Chopin Pitman sonata no 2 in b flat minor funeral march III marche funebre lento.ogg",
+   "size": 12978873,
+   "length": 551.6538775510204,
+   "q": "Chopin Funeral March"
+  },
+  {
+   "file": "music/chopin_funeral_3.ogg",
+   "title": "File:Frederic Chopin Piano Sonata No.2 in B flat minor Op35 - III Marche Funebre.ogg",
+   "size": 7737214,
+   "length": 589.0438095238095,
+   "q": "Chopin Sonata No. 2 Marche funebre"
+  },
+  {
+   "file": "music/chopin_funeral_4.ogg",
+   "title": "File:Chopin Sonata no 2 3rd movement.ogg",
+   "size": 8968192,
+   "length": 450.9779591836735,
+   "q": "Chopin Sonata No. 2 Marche funebre"
+  },
+  {
+   "file": "music/chopin_funeral_5.ogg",
+   "title": "File:Frederic Chopin - Marche fun\u00e8bre.ogg",
+   "size": 953025,
+   "length": 101.25061224489797,
+   "q": "Chopin Sonata No. 2 Marche funebre"
+  }
+ ],
+ "chopin_military": [
+  {
+   "file": "music/chopin_military_0.flac",
+   "title": "File:Chopin - Polonaise No. 3 in A major, Op. 40 No. 1 'Military' (Aya Higuchi).flac",
+   "size": 48860929,
+   "length": 313.66362811791385,
+   "q": "Chopin Polonaise Op. 40 No. 1"
+  },
+  {
+   "file": "music/chopin_military_1.ogg",
+   "title": "File:Chopin - Polonaise op. 40 no 1.ogg",
+   "size": 4868288,
+   "length": 338.24266666666665,
+   "q": "Chopin Polonaise Op. 40 No. 1"
+  },
+  {
+   "file": "music/chopin_military_2.ogg",
+   "title": "File:Chopin - Polonaise op. 40 no 2.ogg",
+   "size": 6380916,
+   "length": 513.368,
+   "q": "Chopin Polonaise Op. 40 No. 1"
+  },
+  {
+   "file": "music/chopin_military_3.ogg",
+   "title": "File:Chopin-polonaise-in-a-military.ogg",
+   "size": 1735153,
+   "length": 216.6595918367347,
+   "q": "Chopin Military Polonaise"
+  },
+  {
+   "file": "music/chopin_military_4.wav",
+   "title": "File:Chopin - Polonaise in A Op-40 No-1 (Military) (Piano Performance by eld\u00fcendes\u00fcarez).wav",
+   "size": 44826668,
+   "length": 254.1191836734694,
+   "q": "Chopin Military Polonaise"
+  },
+  {
+   "file": "music/chopin_military_5.mp3",
+   "title": "File:Polonaise militaire in A major-Brunswick 15098-Josef Hofmann.mp3",
+   "size": 7428553,
+   "length": 185.66400310157664,
+   "q": "Chopin Military Polonaise"
+  }
+ ],
+ "chopin_ballade1": [
+  {
+   "file": "music/chopin_ballade1_0.mp3",
+   "title": "File:Chopin Ballade no. 1 in G minor, Op. 23 Frank L\u00e9vy.mp3",
+   "size": 10649881,
+   "length": 613.6080009386367,
+   "q": "Chopin Ballade No. 1"
+  },
+  {
+   "file": "music/chopin_ballade1_1.ogg",
+   "title": "File:Frederic Chopin - ballade no. 1 in g minor, op. 23.ogg",
+   "size": 12906323,
+   "length": 678.9365759637188,
+   "q": "Chopin Ballade No. 1"
+  },
+  {
+   "file": "music/chopin_ballade1_2.ogg",
+   "title": "File:Chopin, Fr\u00e9d\u00e9ric - Ballade no. 4 in f minor, op. 52.ogg",
+   "size": 16024390,
+   "length": 844.0304535147392,
+   "q": "Chopin Ballade No. 1"
+  },
+  {
+   "file": "music/chopin_ballade1_3.mp3",
+   "title": "File:Ballade no. 1 - Op. 23.mp3",
+   "size": 12382720,
+   "length": 613.6383434453859,
+   "q": "Chopin Ballade G minor Op. 23"
+  },
+  {
+   "file": "music/chopin_ballade1_4.ogg",
+   "title": "File:Fryderyk Chopin - Ballade n.1 - Eunmi Ko.ogg",
+   "size": 30361871,
+   "length": 572.4925833333333,
+   "q": "Chopin Ballade G minor Op. 23"
+  }
+ ]
+}

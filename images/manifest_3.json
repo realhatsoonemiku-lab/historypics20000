@@ -3509,5 +3509,35 @@
    "h": 98,
    "q": "Two Plus Four Agreement signing"
   }
+ ],
+ "de_nord_stream": [
+  {
+   "file": "images/de_nord_stream/0.jpg",
+   "title": "File:Lubmin Nord Stream Offshore-Rohr.jpg",
+   "w": 1600,
+   "h": 1200,
+   "q": "Nord Stream Lubmin"
+  },
+  {
+   "file": "images/de_nord_stream/1.jpg",
+   "title": "File:Nord Stream ceremony in Lubmin. November 8, 2011.jpg",
+   "w": 940,
+   "h": 580,
+   "q": "Nord Stream Lubmin"
+  },
+  {
+   "file": "images/de_nord_stream/2.jpg",
+   "title": "File:Nord Stream pipe in Kotka.jpg",
+   "w": 3612,
+   "h": 2472,
+   "q": "Nord Stream pipe"
+  },
+  {
+   "file": "images/de_nord_stream/3.jpg",
+   "title": "File:Nord Stream gasbideak.jpg",
+   "w": 900,
+   "h": 887,
+   "q": "Nord Stream pipe"
+  }
  ]
 }

@@ -2387,5 +2387,21 @@
    "h": 1676,
    "q": "Kazimierz Wielki \u017bydzi"
   }
+ ],
+ "pl_copernicus": [
+  {
+   "file": "images/pl_copernicus/0.jpg",
+   "title": "File:Jan Matejko-Astronomer Copernicus-Conversation with God.jpg",
+   "w": 4000,
+   "h": 2877,
+   "q": "Matejko Astronomer Copernicus"
+  },
+  {
+   "file": "images/pl_copernicus/1.jpg",
+   "title": "File:Jan Matejko - Nicolaus Copernicus. Sketch to the Painting \"Astronomer Copernicus, or Conversation with God\" - MNK IX-25 - National Museum Krak\u00f3w.jpg",
+   "w": 4000,
+   "h": 3191,
+   "q": "Matejko Astronomer Copernicus"
+  }
  ]
 }

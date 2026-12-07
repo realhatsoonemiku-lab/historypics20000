@@ -2273,5 +2273,28 @@
    "h": 2043,
    "q": "Sob\u00f3r Aleksandra Newskiego w Warszawie"
   }
+ ],
+ "pl_paderewski": [
+  {
+   "file": "images/pl_paderewski/0.jpg",
+   "title": "File:Ignacy Jan Paderewski.PNG",
+   "w": 630,
+   "h": 792,
+   "q": "Ignacy Jan Paderewski"
+  },
+  {
+   "file": "images/pl_paderewski/1.jpg",
+   "title": "File:Burne-Jones Ignacy Jan Paderewski.jpg",
+   "w": 1023,
+   "h": 1140,
+   "q": "Ignacy Jan Paderewski"
+  },
+  {
+   "file": "images/pl_paderewski/2.jpg",
+   "title": "File:Paderewski, the Stateman by Malvina Hoffman, 1923 NYT photograph.jpg",
+   "w": 950,
+   "h": 1487,
+   "q": "Paderewski photograph"
+  }
  ]
 }

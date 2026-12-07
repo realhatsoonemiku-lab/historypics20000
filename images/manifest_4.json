@@ -2197,5 +2197,21 @@
    "h": 1763,
    "q": "Bellotto Widok Warszawy"
   }
+ ],
+ "pl_somosierra": [
+  {
+   "file": "images/pl_somosierra/0.jpg",
+   "title": "File:WKossak025.jpg",
+   "w": 3000,
+   "h": 1717,
+   "q": "Somosierra charge"
+  },
+  {
+   "file": "images/pl_somosierra/1.jpg",
+   "title": "File:Battle of Somosierra by Piotr Micha\u0142owski.PNG",
+   "w": 682,
+   "h": 1024,
+   "q": "Somosierra charge"
+  }
  ]
 }

@@ -2932,5 +2932,28 @@
    "h": 492,
    "q": "Andriy Potebnia 1863"
   }
+ ],
+ "pr_andreev": [
+  {
+   "file": "images/pr_andreev/0.jpg",
+   "title": "File:Sculpture details of Soviet Military Cemetery, Warsaw.png",
+   "w": 3542,
+   "h": 3702,
+   "q": "Soviet military cemetery Warsaw"
+  },
+  {
+   "file": "images/pr_andreev/1.jpg",
+   "title": "File:Cmentarz Mauzoleum Zolnierzy Radzieckich Warsaw 2022 aerial.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Soviet military cemetery Warsaw"
+  },
+  {
+   "file": "images/pr_andreev/2.jpg",
+   "title": "File:Soviet military cemetery in Katowice (Kattowitz).jpg",
+   "w": 3549,
+   "h": 2446,
+   "q": "Cmentarz Mauzoleum \u017bo\u0142nierzy Radzieckich"
+  }
  ]
 }

@@ -3580,5 +3580,49 @@
    "h": 4016,
    "q": "Autobahn"
   }
+ ],
+ "de_china_vw": [
+  {
+   "file": "images/de_china_vw/0.jpg",
+   "title": "File:Volkswagen Group China headquarters (20220327132049).jpg",
+   "w": 4032,
+   "h": 2688,
+   "q": "Volkswagen China"
+  },
+  {
+   "file": "images/de_china_vw/1.jpg",
+   "title": "File:VOLKSWAGEN BORA (CHINA) 4th GENERATION.jpg",
+   "w": 6824,
+   "h": 4380,
+   "q": "Volkswagen China"
+  },
+  {
+   "file": "images/de_china_vw/2.jpg",
+   "title": "File:SAIC Volkswagen factory.jpg",
+   "w": 3968,
+   "h": 2976,
+   "q": "Volkswagen Shanghai"
+  },
+  {
+   "file": "images/de_china_vw/3.jpg",
+   "title": "File:SAIC Volkswagen Factory in Anting.jpg",
+   "w": 3968,
+   "h": 2976,
+   "q": "Volkswagen Shanghai"
+  },
+  {
+   "file": "images/de_china_vw/4.jpg",
+   "title": "File:D\u00fclmen, Sportzentrum S\u00fcd, Parkplatz -- 2026 -- 0223.jpg",
+   "w": 8064,
+   "h": 6048,
+   "q": "German cars China"
+  },
+  {
+   "file": "images/de_china_vw/5.jpg",
+   "title": "File:1961 Cooper T53 Donington Park 2023 01.jpg",
+   "w": 4515,
+   "h": 2822,
+   "q": "German cars China"
+  }
  ]
 }

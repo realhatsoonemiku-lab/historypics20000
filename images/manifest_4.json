@@ -3326,5 +3326,49 @@
    "h": 2953,
    "q": "Olaf Scholz Bundestag 2022"
   }
+ ],
+ "de_afd": [
+  {
+   "file": "images/de_afd/0.jpg",
+   "title": "File:(2026) AfD Ulrich Siegmund 160831044.jpg",
+   "w": 3072,
+   "h": 4096,
+   "q": "AfD Wahlkampf"
+  },
+  {
+   "file": "images/de_afd/1.jpg",
+   "title": "File:AfD-Hetze in die Tonne 01.jpg",
+   "w": 4480,
+   "h": 6720,
+   "q": "AfD Wahlkampf"
+  },
+  {
+   "file": "images/de_afd/2.jpg",
+   "title": "File:D\u00fclmen, Merfeld, Volvo PV 544 B18 -- 2021 -- 0075-9.jpg",
+   "w": 5987,
+   "h": 3742,
+   "q": "Alternative f\u00fcr Deutschland rally"
+  },
+  {
+   "file": "images/de_afd/3.jpg",
+   "title": "File:(2026) AfD Ulrich Siegmund 160603117.jpg",
+   "w": 3072,
+   "h": 4096,
+   "q": "Alternative f\u00fcr Deutschland rally"
+  },
+  {
+   "file": "images/de_afd/4.jpg",
+   "title": "File:Berlin-Biesdorf Zelt AfD-Landesparteitag 4v7.jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "AfD party conference"
+  },
+  {
+   "file": "images/de_afd/5.jpg",
+   "title": "File:Berlin-Biesdorf Zelt AfD-Landesparteitag 1v7.jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "AfD party conference"
+  }
  ]
 }

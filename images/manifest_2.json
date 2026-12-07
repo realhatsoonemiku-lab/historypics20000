@@ -3209,5 +3209,28 @@
    "h": 2625,
    "q": "Friedrich List portrait"
   }
+ ],
+ "de_bismarck_reichstag": [
+  {
+   "file": "images/de_bismarck_reichstag/0.jpg",
+   "title": "File:Germany 1887 Bismarck's Speech in the Berlin Parliament (Reichstag) Bronze Medal, obverse.jpg",
+   "w": 3380,
+   "h": 3291,
+   "q": "Bismarck Reichstag speech"
+  },
+  {
+   "file": "images/de_bismarck_reichstag/1.jpg",
+   "title": "File:Anton von Werner, Inauguration of the Reichstag, oil-painting 1893.png",
+   "w": 1280,
+   "h": 738,
+   "q": "Bismarck Reichstag speech"
+  },
+  {
+   "file": "images/de_bismarck_reichstag/2.jpg",
+   "title": "File:Bundesrath-Sitzungssaal (1889).png",
+   "w": 2625,
+   "h": 2209,
+   "q": "Reichstag 1889 Bismarck"
+  }
  ]
 }

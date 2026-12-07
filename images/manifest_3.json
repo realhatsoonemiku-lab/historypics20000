@@ -3652,5 +3652,21 @@
    "h": 738,
    "q": "Hanover fair"
   }
+ ],
+ "de_carfree_sunday": [
+  {
+   "file": "images/de_carfree_sunday/0.jpg",
+   "title": "File:Bundesweites Sonntagsfahrverbot wegen der \u00d6lkrise (Kiel 55.964).jpg",
+   "w": 1007,
+   "h": 674,
+   "q": "Sonntagsfahrverbot 1973"
+  },
+  {
+   "file": "images/de_carfree_sunday/1.jpg",
+   "title": "File:Bundesweites Sonntagsfahrverbot wegen der \u00d6lkrise (Kiel 55.966).jpg",
+   "w": 995,
+   "h": 671,
+   "q": "Sonntagsfahrverbot 1973"
+  }
  ]
 }

@@ -807,5 +807,33 @@
  "pr_frederick": [
   "Frederick the Great portrait Graff",
   "Frederick II of Prussia portrait"
+ ],
+ "pr_constantine": [
+  "Grand Duke Konstantin Pavlovich portrait",
+  "Constantine Pavlovich of Russia"
+ ],
+ "pr_red_square_1968": [
+  "1968 Red Square demonstration",
+  "Demonstration Red Square 25 August 1968"
+ ],
+ "pr_potebnia": [
+  "Andriy Potebnia 1863",
+  "Andrzej Potebnia grave"
+ ],
+ "pr_lodz_1905": [
+  "Łódź insurrection 1905",
+  "Lodz uprising 1905 barricade"
+ ],
+ "pr_1915_retreat": [
+  "Great Retreat 1915 Russian army Warsaw",
+  "Russian refugees 1915 bieżeństwo"
+ ],
+ "pr_bismarck_convention": [
+  "Otto von Bismarck 1863 portrait",
+  "Bismarck young portrait"
+ ],
+ "pr_herzen": [
+  "Alexander Herzen portrait",
+  "Kolokol Herzen newspaper"
  ]
 }

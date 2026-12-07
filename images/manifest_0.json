@@ -3358,5 +3358,35 @@
    "h": 869,
    "q": "Luther Worms 1521"
   }
+ ],
+ "de_wallenstein": [
+  {
+   "file": "images/de_wallenstein/0.jpg",
+   "title": "File:Albrecht von Wallenstein.jpeg",
+   "w": 2694,
+   "h": 3364,
+   "q": "Albrecht von Wallenstein portrait"
+  },
+  {
+   "file": "images/de_wallenstein/1.jpg",
+   "title": "File:Musea Brugge, HUB, 2014 GRO1483 III.jpg",
+   "w": 1336,
+   "h": 2000,
+   "q": "Albrecht von Wallenstein portrait"
+  },
+  {
+   "file": "images/de_wallenstein/2.jpg",
+   "title": "File:Anthonis van Dyck (Werkstatt) - Albrecht von Wallenstein - 84 - Bavarian State Painting Collections.jpg",
+   "w": 709,
+   "h": 852,
+   "q": "Wallenstein van Dyck"
+  },
+  {
+   "file": "images/de_wallenstein/3.jpg",
+   "title": "File:Van Dyck, de Jode II - Albert von Wallenstein (from the series Icones Principum Virorum) - Gothenburg Museum of Art - G 316-1940.tif",
+   "w": 2778,
+   "h": 3700,
+   "q": "Wallenstein van Dyck"
+  }
  ]
 }

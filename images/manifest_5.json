@@ -2431,5 +2431,35 @@
    "h": 2721,
    "q": "Gdynia 1930s"
   }
+ ],
+ "pl_soviet_invasion_1939": [
+  {
+   "file": "images/pl_soviet_invasion_1939/0.jpg",
+   "title": "File:Lviv 1939 Sov Cavalry.jpg",
+   "w": 477,
+   "h": 359,
+   "q": "Soviet invasion of Poland 1939"
+  },
+  {
+   "file": "images/pl_soviet_invasion_1939/1.jpg",
+   "title": "File:Soviet invasion on Poland 1939.jpg",
+   "w": 371,
+   "h": 500,
+   "q": "Soviet invasion of Poland 1939"
+  },
+  {
+   "file": "images/pl_soviet_invasion_1939/2.jpg",
+   "title": "File:Soviets entering Wilno.jpg",
+   "w": 800,
+   "h": 476,
+   "q": "Red Army enters Poland 1939"
+  },
+  {
+   "file": "images/pl_soviet_invasion_1939/3.jpg",
+   "title": "File:The German-soviet Invasion of Poland, 1939 HU87199.jpg",
+   "w": 800,
+   "h": 476,
+   "q": "Red Army enters Poland 1939"
+  }
  ]
 }

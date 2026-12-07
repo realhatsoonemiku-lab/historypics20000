@@ -1896,5 +1896,21 @@
    "length": 620.1139455782313,
    "q": "Chopin Concerto E minor Op. 11"
   }
+ ],
+ "rota": [
+  {
+   "file": "music/rota_0.ogg",
+   "title": "File:Rota 4 g\u0142osy.ogg",
+   "size": 1022738,
+   "length": 63.50045351473923,
+   "q": "Rota Nowowiejski"
+  },
+  {
+   "file": "music/rota_1.ogg",
+   "title": "File:Rota Akordy 02.ogg",
+   "size": 608628,
+   "length": 38.00045351473923,
+   "q": "Rota Nowowiejski"
+  }
  ]
 }

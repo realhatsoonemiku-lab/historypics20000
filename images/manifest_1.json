@@ -2634,5 +2634,42 @@
    "h": 707,
    "q": "Jan Henryk D\u0105browski"
   }
+ ],
+ "pl_chopin": [
+  {
+   "file": "images/pl_chopin/0.jpg",
+   "title": "File:Frederic Chopin photo.jpeg",
+   "w": 1180,
+   "h": 1664,
+   "q": "Fr\u00e9d\u00e9ric Chopin photograph 1849"
+  },
+  {
+   "file": "images/pl_chopin/1.jpg",
+   "title": "File:Fr\u00e9d\u00e9ric Chopin 1849.jpg",
+   "w": 2092,
+   "h": 3000,
+   "q": "Fr\u00e9d\u00e9ric Chopin photograph 1849"
+  },
+  {
+   "file": "images/pl_chopin/2.jpg",
+   "title": "File:Eug\u00e8ne Delacroix - Fr\u00e9d\u00e9ric Chopin - WGA06194.jpg",
+   "w": 800,
+   "h": 1075,
+   "q": "Chopin Delacroix"
+  },
+  {
+   "file": "images/pl_chopin/3.jpg",
+   "title": "File:ChopinSandDelacroix.jpg",
+   "w": 929,
+   "h": 727,
+   "q": "Chopin Delacroix"
+  },
+  {
+   "file": "images/pl_chopin/4.jpg",
+   "title": "File:Krakow 2024 228 MNK Czartoryski Museum - Chopin Portrait.jpg",
+   "w": 2860,
+   "h": 3190,
+   "q": "Fryderyk Chopin portrait"
+  }
  ]
 }

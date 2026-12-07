@@ -1672,5 +1672,49 @@
    "title": "Hall of the Mountain King",
    "size": 6123136
   }
+ ],
+ "chopin_heroic": [
+  {
+   "file": "music/chopin_heroic_0.flac",
+   "title": "File:Chopin - Polonaise No. 6 in A-flat major, Op. 53 'H\u00e9ro\u00efque' (Luke Faulkner).flac",
+   "size": 22121141,
+   "length": 438.65006802721086,
+   "q": "Chopin Polonaise Op. 53"
+  },
+  {
+   "file": "music/chopin_heroic_1.oga",
+   "title": "File:Chopin - Polonaise Op. 53.oga",
+   "size": 875865,
+   "length": 121.09786848072562,
+   "q": "Chopin Polonaise Op. 53"
+  },
+  {
+   "file": "music/chopin_heroic_2.wav",
+   "title": "File:Chopin - Polonaise in A-flat Op-53 (Piano Performance by eld\u00fcendes\u00fcarez).wav",
+   "size": 73092968,
+   "length": 414.3589795918367,
+   "q": "Chopin Polonaise Op. 53"
+  },
+  {
+   "file": "music/chopin_heroic_3.mp3",
+   "title": "File:Heroic Age (ISRC USUAN1100848).mp3",
+   "size": 3902611,
+   "length": 97.462875,
+   "q": "Chopin Polonaise A-flat major Heroic"
+  },
+  {
+   "file": "music/chopin_heroic_4.mp3",
+   "title": "File:Heroic Reception (ISRC USUAN1100206).mp3",
+   "size": 1117333,
+   "length": 25.512,
+   "q": "Chopin Polonaise A-flat major Heroic"
+  },
+  {
+   "file": "music/chopin_heroic_5.ogg",
+   "title": "File:China Heroically Stands in the Universe.ogg",
+   "size": 774995,
+   "length": 35.619410430839004,
+   "q": "Chopin Polonaise A-flat major Heroic"
+  }
  ]
 }

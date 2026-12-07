@@ -3218,5 +3218,28 @@
    "h": 500,
    "q": "Otto von Bismarck"
   }
+ ],
+ "de_siemens": [
+  {
+   "file": "images/de_siemens/0.jpg",
+   "title": "File:Werner-von-Siemens.png",
+   "w": 1494,
+   "h": 1909,
+   "q": "Werner von Siemens portrait"
+  },
+  {
+   "file": "images/de_siemens/1.jpg",
+   "title": "File:Werner von Siemens (1816-1892) portrait.png",
+   "w": 960,
+   "h": 705,
+   "q": "Werner von Siemens portrait"
+  },
+  {
+   "file": "images/de_siemens/2.jpg",
+   "title": "File:Wvs 1885.jpg",
+   "w": 386,
+   "h": 458,
+   "q": "Werner Siemens"
+  }
  ]
 }

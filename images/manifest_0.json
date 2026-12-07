@@ -3628,5 +3628,21 @@
    "h": 4480,
    "q": "Unterzeichnung Grundgesetz 23 Mai 1949"
   }
+ ],
+ "de_beetle": [
+  {
+   "file": "images/de_beetle/0.jpg",
+   "title": "File:1957 Volkswagen Beetle, export model, in front of Porta Nigra in Trier 2023-05-01.jpg",
+   "w": 4873,
+   "h": 3581,
+   "q": "Volkswagen Beetle"
+  },
+  {
+   "file": "images/de_beetle/1.jpg",
+   "title": "File:D\u00fclmen, Kirchspiel, VW 1303 -- 2017 -- 2279.jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "Volkswagen Beetle"
+  }
  ]
 }

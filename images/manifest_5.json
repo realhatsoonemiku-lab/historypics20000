@@ -2362,5 +2362,28 @@
    "h": 688,
    "q": "Polish exiles Siberia"
   }
+ ],
+ "pl_curie": [
+  {
+   "file": "images/pl_curie/0.jpg",
+   "title": "File:Marie Curie c. 1920s.jpg",
+   "w": 1549,
+   "h": 2105,
+   "q": "Marie Curie photograph"
+  },
+  {
+   "file": "images/pl_curie/1.jpg",
+   "title": "File:Paris - Universit\u00e9 Pierre-et-Marie-Curie - Squelette - Erinaceus europaeus - 2016 - 001.jpg",
+   "w": 5760,
+   "h": 3840,
+   "q": "Marie Curie photograph"
+  },
+  {
+   "file": "images/pl_curie/2.jpg",
+   "title": "File:Solvay conference 1927 Version2.jpg",
+   "w": 2126,
+   "h": 1463,
+   "q": "Maria Sk\u0142odowska-Curie"
+  }
  ]
 }

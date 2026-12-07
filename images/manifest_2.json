@@ -3405,5 +3405,21 @@
    "h": 960,
    "q": "IG Metall"
   }
+ ],
+ "de_kennedy_berlin": [
+  {
+   "file": "images/de_kennedy_berlin/0.jpg",
+   "title": "File:JFK speech Ich bin ein berliner 1.jpg",
+   "w": 3000,
+   "h": 2964,
+   "q": "Kennedy Berlin 1963 Ich bin ein Berliner"
+  },
+  {
+   "file": "images/de_kennedy_berlin/1.jpg",
+   "title": "File:JFK Ich bin ein Berliner - civis Romanus sum color.png",
+   "w": 600,
+   "h": 375,
+   "q": "Kennedy Berlin 1963 Ich bin ein Berliner"
+  }
  ]
 }

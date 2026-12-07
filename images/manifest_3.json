@@ -3539,5 +3539,35 @@
    "h": 887,
    "q": "Nord Stream pipe"
   }
+ ],
+ "de_isar_nuclear": [
+  {
+   "file": "images/de_isar_nuclear/0.jpg",
+   "title": "File:Isar Nuclear Power Plant Panorama.jpg",
+   "w": 4640,
+   "h": 1431,
+   "q": "Isar Nuclear Power Plant"
+  },
+  {
+   "file": "images/de_isar_nuclear/1.jpg",
+   "title": "File:Nuclear power plant Isar at night.jpg",
+   "w": 3991,
+   "h": 3007,
+   "q": "Isar Nuclear Power Plant"
+  },
+  {
+   "file": "images/de_isar_nuclear/2.jpg",
+   "title": "File:Kernkraftwerk Isar 02.jpg",
+   "w": 6016,
+   "h": 4010,
+   "q": "Kernkraftwerk Isar"
+  },
+  {
+   "file": "images/de_isar_nuclear/3.jpg",
+   "title": "File:Kernkraftwerk Isar 01.jpg",
+   "w": 5796,
+   "h": 3260,
+   "q": "Kernkraftwerk Isar"
+  }
  ]
 }

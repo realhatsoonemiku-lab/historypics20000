@@ -3526,5 +3526,35 @@
    "h": 2016,
    "q": "Treaty of Versailles signing 1919"
   }
+ ],
+ "de_stresemann": [
+  {
+   "file": "images/de_stresemann/0.jpg",
+   "title": "File:Bundesarchiv Bild 146-1989-040-27, Gustav Stresemann.jpg",
+   "w": 517,
+   "h": 790,
+   "q": "Gustav Stresemann"
+  },
+  {
+   "file": "images/de_stresemann/1.jpg",
+   "title": "File:Gustav Stresemann (cropped).jpg",
+   "w": 414,
+   "h": 614,
+   "q": "Gustav Stresemann"
+  },
+  {
+   "file": "images/de_stresemann/2.jpg",
+   "title": "File:Stresseman (i.e. Gustav Stresemann) - btv1b531719118.jpg",
+   "w": 6127,
+   "h": 8541,
+   "q": "Gustav Stresemann portrait"
+  },
+  {
+   "file": "images/de_stresemann/3.jpg",
+   "title": "File:Bundesarchiv Bild 146-1989-040-27, Gustav Stresemann (cropped).jpg",
+   "w": 517,
+   "h": 757,
+   "q": "Gustav Stresemann portrait"
+  }
  ]
 }

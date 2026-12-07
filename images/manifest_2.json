@@ -2335,5 +2335,21 @@
    "h": 2848,
    "q": "Rze\u017a Pragi"
   }
+ ],
+ "pl_poniatowski_jozef": [
+  {
+   "file": "images/pl_poniatowski_jozef/0.jpg",
+   "title": "File:J\u00f3zef Grassi - Ksi\u0105\u017c\u0119 J\u00f3zef Poniatowski 1792.jpg",
+   "w": 1400,
+   "h": 1855,
+   "q": "J\u00f3zef Poniatowski portrait"
+  },
+  {
+   "file": "images/pl_poniatowski_jozef/1.jpg",
+   "title": "File:Prince J\u00f3zef Poniatowski.jpg",
+   "w": 782,
+   "h": 1000,
+   "q": "J\u00f3zef Poniatowski portrait"
+  }
  ]
 }

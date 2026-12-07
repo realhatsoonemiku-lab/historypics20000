@@ -2842,5 +2842,35 @@
    "h": 440,
    "q": "Emperor Charlemagne Albrecht D\u00fcrer painting"
   }
+ ],
+ "de_lubeck": [
+  {
+   "file": "images/de_lubeck/0.jpg",
+   "title": "File:Holstentor in L\u00fcbeck 2015.jpg",
+   "w": 10958,
+   "h": 7306,
+   "q": "Holstentor L\u00fcbeck"
+  },
+  {
+   "file": "images/de_lubeck/1.jpg",
+   "title": "File:Holstentor in L\u00fcbeck Frontseite.jpg",
+   "w": 13574,
+   "h": 11402,
+   "q": "Holstentor L\u00fcbeck"
+  },
+  {
+   "file": "images/de_lubeck/2.jpg",
+   "title": "File:An der Obertrave-Luebeck-DSC 0482w.jpg",
+   "w": 3260,
+   "h": 2180,
+   "q": "L\u00fcbeck old town"
+  },
+  {
+   "file": "images/de_lubeck/3.jpg",
+   "title": "File:L\u00fcbeck, An der Obertrave, Ufer -- 2017 -- 0293.jpg",
+   "w": 3551,
+   "h": 5327,
+   "q": "L\u00fcbeck old town"
+  }
  ]
 }

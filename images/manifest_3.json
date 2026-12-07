@@ -2347,5 +2347,21 @@
    "h": 4135,
    "q": "Konstytucja 3 Maja Matejko"
   }
+ ],
+ "pl_suvorov": [
+  {
+   "file": "images/pl_suvorov/0.jpg",
+   "title": "File:Joseph Kreutzinger - Portrait of Count Alexander Suvorov - WGA12281.jpg",
+   "w": 961,
+   "h": 1253,
+   "q": "Alexander Suvorov portrait"
+  },
+  {
+   "file": "images/pl_suvorov/1.jpg",
+   "title": "File:Suvorov A A-bu Kruger.jpg",
+   "w": 1377,
+   "h": 1920,
+   "q": "Alexander Suvorov portrait"
+  }
  ]
 }

@@ -2243,5 +2243,35 @@
    "h": 531,
    "q": "szlachta sejmik"
   }
+ ],
+ "pl_jasna_gora": [
+  {
+   "file": "images/pl_jasna_gora/0.jpg",
+   "title": "File:Jasna G\u00f3ra 1655.jpg",
+   "w": 800,
+   "h": 601,
+   "q": "Siege of Jasna G\u00f3ra"
+  },
+  {
+   "file": "images/pl_jasna_gora/1.jpg",
+   "title": "File:Siege of Clari Montis (Jasna G\u00f3ra) in 1655.png",
+   "w": 1768,
+   "h": 1504,
+   "q": "Siege of Jasna G\u00f3ra"
+  },
+  {
+   "file": "images/pl_jasna_gora/2.jpg",
+   "title": "File:Monastery at Jasna G\u00f3ra Monastery, Cz\u0119stochowa.jpg",
+   "w": 5000,
+   "h": 3658,
+   "q": "Jasna G\u00f3ra monastery"
+  },
+  {
+   "file": "images/pl_jasna_gora/3.jpg",
+   "title": "File:Jasna G\u00f3ra - mosaic 01-removed from the wall.jpg",
+   "w": 1916,
+   "h": 2172,
+   "q": "Jasna G\u00f3ra monastery"
+  }
  ]
 }

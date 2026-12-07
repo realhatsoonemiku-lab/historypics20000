@@ -3520,5 +3520,35 @@
    "h": 3052,
    "q": "wind farm Germany"
   }
+ ],
+ "de_merz": [
+  {
+   "file": "images/de_merz/0.jpg",
+   "title": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3111 by Stepro.jpg",
+   "w": 3872,
+   "h": 2581,
+   "q": "Friedrich Merz"
+  },
+  {
+   "file": "images/de_merz/1.jpg",
+   "title": "File:2024-08-21 Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024 STP 3041 by Stepro (cropped).jpg",
+   "w": 1465,
+   "h": 2053,
+   "q": "Friedrich Merz"
+  },
+  {
+   "file": "images/de_merz/2.jpg",
+   "title": "File:Sanae Takaichi speaks with Friedrich Merz 000186337.jpg",
+   "w": 2600,
+   "h": 1649,
+   "q": "Friedrich Merz 2025"
+  },
+  {
+   "file": "images/de_merz/3.jpg",
+   "title": "File:Friedrich Merz Portrait (non-symmetric).png",
+   "w": 332,
+   "h": 423,
+   "q": "Friedrich Merz 2025"
+  }
  ]
 }

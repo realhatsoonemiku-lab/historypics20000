@@ -2190,5 +2190,35 @@
    "h": 825,
    "q": "Sigismund I the Old portrait"
   }
+ ],
+ "pl_batory_portrait": [
+  {
+   "file": "images/pl_batory_portrait/0.jpg",
+   "title": "File:Stefan Batory 11.PNG",
+   "w": 340,
+   "h": 494,
+   "q": "Stefan Batory portrait"
+  },
+  {
+   "file": "images/pl_batory_portrait/1.jpg",
+   "title": "File:Stefan Batory. \u0421\u0442\u044d\u0444\u0430\u043d \u0411\u0430\u0442\u043e\u0440\u044b (1583).jpg",
+   "w": 1000,
+   "h": 632,
+   "q": "Stefan Batory portrait"
+  },
+  {
+   "file": "images/pl_batory_portrait/2.jpg",
+   "title": "File:Kober Stephen Bathory.jpg",
+   "w": 481,
+   "h": 911,
+   "q": "Stephen Bathory king of Poland"
+  },
+  {
+   "file": "images/pl_batory_portrait/3.jpg",
+   "title": "File:Portrait of Stephen B\u00e1thory, collection of the Batthyaneum Library.jpg",
+   "w": 3175,
+   "h": 3962,
+   "q": "Stephen Bathory king of Poland"
+  }
  ]
 }

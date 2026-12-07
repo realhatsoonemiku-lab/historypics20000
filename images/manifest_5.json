@@ -3415,5 +3415,35 @@
    "q": "Adenauer de Gaulle 1963"
   }
  ],
- "de_pipeline_1970": []
+ "de_pipeline_1970": [],
+ "de_honecker": [
+  {
+   "file": "images/de_honecker/0.jpg",
+   "title": "File:Bundesarchiv Bild 183-R1220-401, Erich Honecker.jpg",
+   "w": 630,
+   "h": 800,
+   "q": "Erich Honecker"
+  },
+  {
+   "file": "images/de_honecker/1.jpg",
+   "title": "File:Bundesarchiv Bild 183-R0518-182, Erich Honecker.jpg",
+   "w": 590,
+   "h": 800,
+   "q": "Erich Honecker"
+  },
+  {
+   "file": "images/de_honecker/2.jpg",
+   "title": "File:East Germany 1972 Postage Stamp - Brezhnev and Honecker Meeting.jpg",
+   "w": 5667,
+   "h": 3418,
+   "q": "Honecker Brezhnev"
+  },
+  {
+   "file": "images/de_honecker/3.jpg",
+   "title": "File:Honecker 1.jpg",
+   "w": 554,
+   "h": 381,
+   "q": "Honecker Brezhnev"
+  }
+ ]
 }

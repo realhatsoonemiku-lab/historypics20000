@@ -3421,5 +3421,21 @@
    "h": 375,
    "q": "Kennedy Berlin 1963 Ich bin ein Berliner"
   }
+ ],
+ "de_kohl": [
+  {
+   "file": "images/de_kohl/0.jpg",
+   "title": "File:Helmut Kohl (1996) cropped.tif",
+   "w": 2117,
+   "h": 2837,
+   "q": "Helmut Kohl"
+  },
+  {
+   "file": "images/de_kohl/1.jpg",
+   "title": "File:Helmut Kohl (1996).jpg",
+   "w": 2433,
+   "h": 3356,
+   "q": "Helmut Kohl"
+  }
  ]
 }

@@ -3674,5 +3674,28 @@
    "h": 2809,
    "q": "Charles de Gaulle Konrad Adenauer"
   }
+ ],
+ "de_schmidt": [
+  {
+   "file": "images/de_schmidt/0.jpg",
+   "title": "File:Helmut Schmidt (13.07.1977).jpg",
+   "w": 1403,
+   "h": 1929,
+   "q": "Helmut Schmidt chancellor"
+  },
+  {
+   "file": "images/de_schmidt/1.jpg",
+   "title": "File:Bundeskanzler Helmut Schmidt (1).jpg",
+   "w": 2164,
+   "h": 2800,
+   "q": "Helmut Schmidt chancellor"
+  },
+  {
+   "file": "images/de_schmidt/2.jpg",
+   "title": "File:Bonn-helmut-schmidt-platz-arc-89-082017-03.jpg",
+   "w": 5184,
+   "h": 3456,
+   "q": "Helmut Schmidt"
+  }
  ]
 }

@@ -2281,5 +2281,42 @@
    "h": 614,
    "q": "Targowica Confederation"
   }
+ ],
+ "pl_november_night": [
+  {
+   "file": "images/pl_november_night/0.jpg",
+   "title": "File:Coat of arms of the November Uprising with the Polish Eagle and Vytis (Waykimas), 1830-1831.jpg",
+   "w": 731,
+   "h": 1007,
+   "q": "November Uprising 1830"
+  },
+  {
+   "file": "images/pl_november_night/1.jpg",
+   "title": "File:November Uprising in Warsaw 1830.PNG",
+   "w": 1209,
+   "h": 807,
+   "q": "November Uprising 1830"
+  },
+  {
+   "file": "images/pl_november_night/2.jpg",
+   "title": "File:Wojciech Kossak, Noc Listopadowa.jpg",
+   "w": 800,
+   "h": 423,
+   "q": "Noc listopadowa"
+  },
+  {
+   "file": "images/pl_november_night/3.jpg",
+   "title": "File:PL Stanis\u0142aw Wyspia\u0144ski-Noc listopadowa page005.jpg",
+   "w": 793,
+   "h": 611,
+   "q": "Noc listopadowa"
+  },
+  {
+   "file": "images/pl_november_night/4.jpg",
+   "title": "File:MWP 1830 Belweder.jpg",
+   "w": 1932,
+   "h": 1344,
+   "q": "Belweder 1830"
+  }
  ]
 }

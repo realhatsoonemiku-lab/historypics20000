@@ -3299,5 +3299,35 @@
    "h": 1718,
    "q": "Nationalversammlung Weimar 1919 Nationaltheater"
   }
+ ],
+ "de_hitler_1933": [
+  {
+   "file": "images/de_hitler_1933/0.jpg",
+   "title": "File:Adolf Hitler med Paul von Hindenburg.jpg",
+   "w": 1864,
+   "h": 1398,
+   "q": "Hitler Hindenburg 1933"
+  },
+  {
+   "file": "images/de_hitler_1933/1.jpg",
+   "title": "File:BASA-3K-15-383-1-Hitler and Hindenburg, Potsdam, 21.03.1933.jpeg",
+   "w": 2264,
+   "h": 1643,
+   "q": "Hitler Hindenburg 1933"
+  },
+  {
+   "file": "images/de_hitler_1933/2.jpg",
+   "title": "File:Die Woche Der Tag von Potsdam cover.jpg",
+   "w": 4720,
+   "h": 6111,
+   "q": "Day of Potsdam 1933"
+  },
+  {
+   "file": "images/de_hitler_1933/3.jpg",
+   "title": "File:Bundesarchiv Bild 183-S38324, Tag von Potsdam, Adolf Hitler, Paul v. Hindenburg.jpg",
+   "w": 1920,
+   "h": 1400,
+   "q": "Day of Potsdam 1933"
+  }
  ]
 }

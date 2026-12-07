@@ -2687,5 +2687,28 @@
    "h": 500,
    "q": "Minin Pozharsky monument flowers"
   }
+ ],
+ "pr_repnin": [
+  {
+   "file": "images/pr_repnin/0.jpg",
+   "title": "File:Nikolai Vasilyevich Repnin.jpg",
+   "w": 364,
+   "h": 454,
+   "q": "Nicholas Repnin portrait 1734"
+  },
+  {
+   "file": "images/pr_repnin/1.jpg",
+   "title": "File:Miniatur Generalfeldmarschall Repnin.jpg",
+   "w": 2200,
+   "h": 2849,
+   "q": "Nicholas Repnin portrait 1734"
+  },
+  {
+   "file": "images/pr_repnin/2.jpg",
+   "title": "File:Repnin, Grabowska, Lubomirska.jpeg",
+   "w": 800,
+   "h": 589,
+   "q": "Nikolai Vasilyevich Repnin"
+  }
  ]
 }

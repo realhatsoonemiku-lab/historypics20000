@@ -3324,5 +3324,35 @@
    "h": 820,
    "q": "Ruinen Berlin 1945"
   }
+ ],
+ "de_parl_council": [
+  {
+   "file": "images/de_parl_council/0.jpg",
+   "title": "File:2011-11-11 Bonn Museum Koenig Parlamentarischer Rat.jpg",
+   "w": 2195,
+   "h": 1776,
+   "q": "Parlamentarischer Rat 1948"
+  },
+  {
+   "file": "images/de_parl_council/1.jpg",
+   "title": "File:Stamp Germany 1998 MiNr1986 Parlamentarischer Rat.jpg",
+   "w": 830,
+   "h": 831,
+   "q": "Parlamentarischer Rat 1948"
+  },
+  {
+   "file": "images/de_parl_council/2.jpg",
+   "title": "File:Parlamentarischer Rat Bonn.png",
+   "w": 695,
+   "h": 505,
+   "q": "Parliamentary Council Bonn 1949"
+  },
+  {
+   "file": "images/de_parl_council/3.jpg",
+   "title": "File:201607bonn nr 25.jpg",
+   "w": 4611,
+   "h": 3195,
+   "q": "Parlamentarischer Rat Bonn Museum Koenig"
+  }
  ]
 }

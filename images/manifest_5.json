@@ -3241,5 +3241,21 @@
    "h": 458,
    "q": "Werner Siemens"
   }
+ ],
+ "de_zollverein": [
+  {
+   "file": "images/de_zollverein/0.jpg",
+   "title": "File:Kokerei Zollverein Essen - k\u00fchlt\u00fcrme - by db3em.jpg",
+   "w": 5391,
+   "h": 6543,
+   "q": "Zeche Zollverein Essen"
+  },
+  {
+   "file": "images/de_zollverein/1.jpg",
+   "title": "File:Zeche Zollverein abends.jpg",
+   "w": 13085,
+   "h": 8904,
+   "q": "Zeche Zollverein Essen"
+  }
  ]
 }

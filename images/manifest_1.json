@@ -2433,5 +2433,42 @@
    "h": 3458,
    "q": "Henryk Walezy"
   }
+ ],
+ "pl_hussars": [
+  {
+   "file": "images/pl_hussars/0.jpg",
+   "title": "File:Monument 1st armoured polish division Normandy Dday.jpg",
+   "w": 2817,
+   "h": 4025,
+   "q": "Polish winged hussars"
+  },
+  {
+   "file": "images/pl_hussars/1.jpg",
+   "title": "File:Husarz, J\u00f3zef Brandt, 1890.jpg",
+   "w": 426,
+   "h": 600,
+   "q": "Polish winged hussars"
+  },
+  {
+   "file": "images/pl_hussars/2.jpg",
+   "title": "File:Polish hussar woman.jpg",
+   "w": 600,
+   "h": 800,
+   "q": "husaria"
+  },
+  {
+   "file": "images/pl_hussars/3.jpg",
+   "title": "File:A cavalry battle scene by Philips Wouwerman (detail) 01.jpg",
+   "w": 1117,
+   "h": 900,
+   "q": "Polish hussar painting"
+  },
+  {
+   "file": "images/pl_hussars/4.jpg",
+   "title": "File:A cavalry battle scene by Philips Wouwerman (detail) 03.jpg",
+   "w": 667,
+   "h": 900,
+   "q": "Polish hussar painting"
+  }
  ]
 }

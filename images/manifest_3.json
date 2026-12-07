@@ -2054,5 +2054,21 @@
    "h": 2000,
    "q": "Kyiv territorial defense 2022 volunteers"
   }
+ ],
+ "pl_gniezno_doors": [
+  {
+   "file": "images/pl_gniezno_doors/0.jpg",
+   "title": "File:Gniezno Drzwi - modlitwa.JPG",
+   "w": 2307,
+   "h": 1538,
+   "q": "Gniezno Doors"
+  },
+  {
+   "file": "images/pl_gniezno_doors/1.jpg",
+   "title": "File:Gniezno Cathedral door.jpg",
+   "w": 1949,
+   "h": 3600,
+   "q": "Gniezno Doors"
+  }
  ]
 }

@@ -3389,5 +3389,35 @@
    "h": 800,
    "q": "Ludwig Erhard cigar"
   }
+ ],
+ "de_bundesbank": [
+  {
+   "file": "images/de_bundesbank/0.jpg",
+   "title": "File:Frankfurt, Europaturm und Deutsche Bundesbank.jpg",
+   "w": 5184,
+   "h": 2916,
+   "q": "Deutsche Bundesbank Frankfurt headquarters"
+  },
+  {
+   "file": "images/de_bundesbank/1.jpg",
+   "title": "File:Deutsche Bundesbank by Matthew Bisanz.jpg",
+   "w": 689,
+   "h": 517,
+   "q": "Deutsche Bundesbank Frankfurt headquarters"
+  },
+  {
+   "file": "images/de_bundesbank/2.jpg",
+   "title": "File:Frankfurt am Main, Europaturm (\"Tower of Europe\") and German Federal Bank (2024).jpg",
+   "w": 4979,
+   "h": 2801,
+   "q": "Bundesbank Zentrale Frankfurt"
+  },
+  {
+   "file": "images/de_bundesbank/3.jpg",
+   "title": "File:DeutscheBundesbank-EU-DfdB.jpg",
+   "w": 800,
+   "h": 525,
+   "q": "Bundesbank Zentrale Frankfurt"
+  }
  ]
 }

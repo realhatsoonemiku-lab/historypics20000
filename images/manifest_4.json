@@ -2723,5 +2723,21 @@
    "h": 305,
    "q": "Great Retreat 1915 Russian army Warsaw"
   }
+ ],
+ "pr_berling": [
+  {
+   "file": "images/pr_berling/0.jpg",
+   "title": "File:Polish flag 1945 Berlin.jpg",
+   "w": 800,
+   "h": 518,
+   "q": "Polish People's Army 1945 Berlin"
+  },
+  {
+   "file": "images/pr_berling/1.jpg",
+   "title": "File:Allies at the Brandenburg Gate, 1945.jpg",
+   "w": 2480,
+   "h": 1690,
+   "q": "Polish People's Army 1945 Berlin"
+  }
  ]
 }

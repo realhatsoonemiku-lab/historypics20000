@@ -1873,5 +1873,28 @@
    "length": 572.4925833333333,
    "q": "Chopin Ballade G minor Op. 23"
   }
+ ],
+ "chopin_concerto1": [
+  {
+   "file": "music/chopin_concerto1_0.ogg",
+   "title": "File:Chopin - Piano Concerto no. 1, Op. 11 (string quartet)-2.ogg",
+   "size": 11217071,
+   "length": 580.0827437641724,
+   "q": "Chopin Piano Concerto No. 1"
+  },
+  {
+   "file": "music/chopin_concerto1_1.ogg",
+   "title": "File:Chopin - Piano Concerto no. 1, Op. 11 (string quartet)-1.ogg",
+   "size": 23993506,
+   "length": 1175.0940816326531,
+   "q": "Chopin Piano Concerto No. 1"
+  },
+  {
+   "file": "music/chopin_concerto1_2.ogg",
+   "title": "File:Chopin - Piano Concerto no. 1, Op. 11 (string quartet)-3.ogg",
+   "size": 12853981,
+   "length": 620.1139455782313,
+   "q": "Chopin Concerto E minor Op. 11"
+  }
  ]
 }

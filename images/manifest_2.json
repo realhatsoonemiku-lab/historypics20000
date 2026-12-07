@@ -2681,5 +2681,28 @@
    "h": 2848,
    "q": "Warsaw Old Town rebuilt"
   }
+ ],
+ "pl_flag": [
+  {
+   "file": "images/pl_flag/0.jpg",
+   "title": "File:Poland\u2013United Kingdom Waving Flag Icon.png",
+   "w": 1119,
+   "h": 711,
+   "q": "Flag of Poland waving"
+  },
+  {
+   "file": "images/pl_flag/1.jpg",
+   "title": "File:Polish flags on Trafalgar Square.jpg",
+   "w": 1440,
+   "h": 1080,
+   "q": "Polish flag"
+  },
+  {
+   "file": "images/pl_flag/2.jpg",
+   "title": "File:20240504 Polish flag Panewniki Katowice Poland 01.jpg",
+   "w": 3000,
+   "h": 4000,
+   "q": "Polish flag"
+  }
  ]
 }

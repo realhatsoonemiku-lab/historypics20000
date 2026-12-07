@@ -2500,5 +2500,35 @@
    "h": 1568,
    "q": "Rzeczpospolita map 17th century"
   }
+ ],
+ "pl_vienna_1683": [
+  {
+   "file": "images/pl_vienna_1683/0.jpg",
+   "title": "File:Vatican Museums 2020 P45 Jan Matejko King John III Sobieski Sobieski sending Message of Victory to the Pope.jpg",
+   "w": 4839,
+   "h": 2526,
+   "q": "Sobieski at Vienna Matejko"
+  },
+  {
+   "file": "images/pl_vienna_1683/1.jpg",
+   "title": "File:King John III Sobieski sending Message of Victory to the Pope, after the Battle of Vienna 111.png",
+   "w": 1600,
+   "h": 799,
+   "q": "Sobieski at Vienna Matejko"
+  },
+  {
+   "file": "images/pl_vienna_1683/2.jpg",
+   "title": "File:Battle of Vienna 1683.PNG",
+   "w": 2272,
+   "h": 1704,
+   "q": "Battle of Vienna 1683 painting"
+  },
+  {
+   "file": "images/pl_vienna_1683/3.jpg",
+   "title": "File:Martin Battle of Vienna.jpg",
+   "w": 3296,
+   "h": 2584,
+   "q": "Battle of Vienna 1683 painting"
+  }
  ]
 }

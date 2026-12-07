@@ -3239,5 +3239,35 @@
    "h": 446,
    "q": "Krupp Essen 1880"
   }
+ ],
+ "de_wilhelm_ii": [
+  {
+   "file": "images/de_wilhelm_ii/0.jpg",
+   "title": "File:German Emperor Friedrich Wilhelm II by Wilhelm Schodde.jpg",
+   "w": 1980,
+   "h": 2386,
+   "q": "Wilhelm II German Emperor photograph"
+  },
+  {
+   "file": "images/de_wilhelm_ii/1.jpg",
+   "title": "File:German Emperor, Wilhelm II is speaking to the crowd in Berlin.jpg",
+   "w": 3926,
+   "h": 3892,
+   "q": "Wilhelm II German Emperor photograph"
+  },
+  {
+   "file": "images/de_wilhelm_ii/2.jpg",
+   "title": "File:Festessen Kaiser Wilhelm 1898 (front page).jpg",
+   "w": 4589,
+   "h": 6288,
+   "q": "Kaiser Wilhelm II"
+  },
+  {
+   "file": "images/de_wilhelm_ii/3.jpg",
+   "title": "File:S.M. Linienschiff Kaiser Wilhelm II - restoration, borderless.jpg",
+   "w": 11986,
+   "h": 7269,
+   "q": "Kaiser Wilhelm II"
+  }
  ]
 }

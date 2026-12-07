@@ -3080,7 +3080,29 @@
    "q": "Konstantin Rokossovsky portrait"
   }
  ],
- "pr_troops_leave_1993": [],
+ "pr_troops_leave_1993": [
+  {
+   "file": "images/pr_troops_leave_1993/0.jpg",
+   "title": "File:THE ARMY OF THE CUMBERLAND.-A TROOP TRAIN PASSING THROUGH THE BIG CUT ON THE LOUISVILLE AND NASHVILLE RAILROAD.jpg",
+   "w": 891,
+   "h": 1046,
+   "q": "Northern Group of Forces"
+  },
+  {
+   "file": "images/pr_troops_leave_1993/1.jpg",
+   "title": "File:Yom Kippur War. XXXVII.jpg",
+   "w": 1800,
+   "h": 1350,
+   "q": "Northern Group of Forces"
+  },
+  {
+   "file": "images/pr_troops_leave_1993/2.jpg",
+   "title": "File:Zdj T.Kuratewicz.jpg",
+   "w": 800,
+   "h": 600,
+   "q": "Soviet Army Legnica"
+  }
+ ],
  "pr_przewodow": [
   {
    "file": "images/pr_przewodow/0.jpg",

@@ -1936,5 +1936,21 @@
    "length": 32.00045351473923,
    "q": "Noskowski"
   }
+ ],
+ "elgar_nimrod": [
+  {
+   "file": "music/elgar_nimrod_0.ogg",
+   "title": "File:Elgar; Enigma variations, Theme IX. Nimrod.ogg",
+   "size": 1523858,
+   "length": 173.8187755102041,
+   "q": "Elgar Nimrod"
+  },
+  {
+   "file": "music/elgar_nimrod_1.ogg",
+   "title": "File:Ernest Shackleton-MySouthPolarExpedition.ogg",
+   "size": 866955,
+   "length": 219.14625850340136,
+   "q": "Elgar Nimrod"
+  }
  ]
 }

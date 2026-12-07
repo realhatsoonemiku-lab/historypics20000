@@ -2872,5 +2872,21 @@
    "h": 509,
    "q": "Warsaw Uprising insurgents"
   }
+ ],
+ "pl_poznan_1956": [
+  {
+   "file": "images/pl_poznan_1956/0.jpg",
+   "title": "File:Poznan 1956.jpg",
+   "w": 1024,
+   "h": 959,
+   "q": "Pozna\u0144 1956"
+  },
+  {
+   "file": "images/pl_poznan_1956/1.jpg",
+   "title": "File:Pozna\u0144 1956 protests.jpg",
+   "w": 300,
+   "h": 277,
+   "q": "Pozna\u0144 1956"
+  }
  ]
 }

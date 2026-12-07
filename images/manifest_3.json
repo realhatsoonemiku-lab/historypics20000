@@ -2492,5 +2492,21 @@
    "h": 251,
    "q": "Mikhail Tukhachevsky"
   }
+ ],
+ "pl_border_1939": [
+  {
+   "file": "images/pl_border_1939/0.jpg",
+   "title": "File:Danzig Police at Polish Border (1939-09-01).jpg",
+   "w": 1500,
+   "h": 1033,
+   "q": "Polish border 1 September 1939 Germans"
+  },
+  {
+   "file": "images/pl_border_1939/1.jpg",
+   "title": "File:Polish border 1939.jpg",
+   "w": 442,
+   "h": 297,
+   "q": "Polish border 1 September 1939 Germans"
+  }
  ]
 }

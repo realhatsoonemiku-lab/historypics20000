@@ -2872,5 +2872,28 @@
    "h": 5327,
    "q": "L\u00fcbeck old town"
   }
+ ],
+ "de_luther": [
+  {
+   "file": "images/de_luther/0.jpg",
+   "title": "File:Lucas Cranach d.\u00c4. - Martin Luther, 1528 (Veste Coburg).jpg",
+   "w": 2148,
+   "h": 3400,
+   "q": "Martin Luther Cranach 1529"
+  },
+  {
+   "file": "images/de_luther/1.jpg",
+   "title": "File:Lucas Cranach (I) workshop - Martin Luther (Uffizi).jpg",
+   "w": 479,
+   "h": 700,
+   "q": "Martin Luther Cranach 1529"
+  },
+  {
+   "file": "images/de_luther/2.jpg",
+   "title": "File:Lucas Cranach (I) - Bildnis Martin Luthers 1532 (Eremitage).jpg",
+   "w": 2805,
+   "h": 3840,
+   "q": "Martin Luther Lucas Cranach portrait"
+  }
  ]
 }

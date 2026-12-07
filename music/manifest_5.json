@@ -1928,5 +1928,28 @@
    "length": 197.69469387755103,
    "q": "Paderewski piano"
   }
+ ],
+ "beethoven_eroica_funeral": [
+  {
+   "file": "music/beethoven_eroica_funeral_0.mp3",
+   "title": "File:Inleiding Philharmonia Orchestra olv. Esa-Pekka Salonen (audio).mp3",
+   "size": 14094217,
+   "length": 2013.0744285714286,
+   "q": "Beethoven Symphony 3 Funeral March"
+  },
+  {
+   "file": "music/beethoven_eroica_funeral_1.oga",
+   "title": "File:Beethoven - Symphony No. 3 in E-flat major, Op. 55 - II. Marcia funebre (Part 3) (Berlin Philharmonic, Hans Pfitzner, 1929) - Polydor-66942a-923bi.oga",
+   "size": 31729597,
+   "length": 216.376,
+   "q": "Eroica Marcia funebre"
+  },
+  {
+   "file": "music/beethoven_eroica_funeral_2.oga",
+   "title": "File:Beethoven - Symphony No. 3 in E-flat major, Op. 55 - II. Marcia funebre (Part 4) (Berlin Philharmonic, Hans Pfitzner, 1929) - Polydor-66942b-924bi.oga",
+   "size": 32995180,
+   "length": 221.493,
+   "q": "Eroica Marcia funebre"
+  }
  ]
 }

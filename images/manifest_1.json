@@ -3685,5 +3685,21 @@
    "h": 1830,
    "q": "Helmut Kohl Fran\u00e7ois Mitterrand"
   }
+ ],
+ "de_reunification": [
+  {
+   "file": "images/de_reunification/0.jpg",
+   "title": "File:DBP 1990 1478 Deutsche Einheit.jpg",
+   "w": 1070,
+   "h": 670,
+   "q": "Deutsche Einheit 3 Oktober 1990"
+  },
+  {
+   "file": "images/de_reunification/1.jpg",
+   "title": "File:DBP 1990 1477 Deutsche Einheit.jpg",
+   "w": 1070,
+   "h": 670,
+   "q": "Deutsche Einheit 3 Oktober 1990"
+  }
  ]
 }

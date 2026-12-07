@@ -3292,5 +3292,28 @@
    "h": 800,
    "q": "Friedrich Ebert Reichspr\u00e4sident"
   }
+ ],
+ "de_unemployed_1930": [
+  {
+   "file": "images/de_unemployed_1930/0.jpg",
+   "title": "File:Bundesarchiv Bild 146-1985-054-02, Berlin, arbeitslose SA-M\u00e4nner.jpg",
+   "w": 800,
+   "h": 562,
+   "q": "Arbeitslose 1932"
+  },
+  {
+   "file": "images/de_unemployed_1930/1.jpg",
+   "title": "File:Bundesarchiv Bild 102-13499, Modell des Schienen-Zeppelin.jpg",
+   "w": 800,
+   "h": 528,
+   "q": "Arbeitslose 1932"
+  },
+  {
+   "file": "images/de_unemployed_1930/2.jpg",
+   "title": "File:Bundesarchiv Bild 102-10246, England, Arbeitslose vor Gewerkschaftshaus.jpg",
+   "w": 800,
+   "h": 576,
+   "q": "Great Depression Germany unemployment"
+  }
  ]
 }

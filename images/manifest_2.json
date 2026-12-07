@@ -2607,5 +2607,49 @@
    "h": 446,
    "q": "Wojciech Jaruzelski"
   }
+ ],
+ "pl_smolensk": [
+  {
+   "file": "images/pl_smolensk/0.jpg",
+   "title": "File:Celebrations of the 12th anniversary of the Smolensk air disaster.jpg",
+   "w": 729,
+   "h": 308,
+   "q": "Smolensk air disaster 2010"
+  },
+  {
+   "file": "images/pl_smolensk/1.jpg",
+   "title": "File:Putin on site Tu-154 crash 11.jpg",
+   "w": 2240,
+   "h": 3784,
+   "q": "Smolensk air disaster 2010"
+  },
+  {
+   "file": "images/pl_smolensk/2.jpg",
+   "title": "File:Tablica katastrofa smole\u0144ska Sejm.JPG",
+   "w": 4368,
+   "h": 3020,
+   "q": "Katastrofa smole\u0144ska"
+  },
+  {
+   "file": "images/pl_smolensk/3.jpg",
+   "title": "File:Tablica katastrofa smole\u0144ska Pa\u0142ac Prezydenki.JPG",
+   "w": 2765,
+   "h": 4394,
+   "q": "Katastrofa smole\u0144ska"
+  },
+  {
+   "file": "images/pl_smolensk/4.jpg",
+   "title": "File:Tu-154-crash-in-smolensk-20100410-11.jpg",
+   "w": 2333,
+   "h": 1555,
+   "q": "Smolensk Tu-154 crash"
+  },
+  {
+   "file": "images/pl_smolensk/5.jpg",
+   "title": "File:Putin on site Tu-154 crash 25.jpg",
+   "w": 545,
+   "h": 360,
+   "q": "Smolensk Tu-154 crash"
+  }
  ]
 }

@@ -3022,5 +3022,42 @@
    "h": 4500,
    "q": "Frankfurt skyline Main river"
   }
+ ],
+ "de_electors": [
+  {
+   "file": "images/de_electors/0.jpg",
+   "title": "File:Ausschnitt Codex Balduini Trevi.jpg",
+   "w": 423,
+   "h": 615,
+   "q": "Codex Balduini electors"
+  },
+  {
+   "file": "images/de_electors/1.jpg",
+   "title": "File:Bilderzyklus des Codex Balduini.jpg",
+   "w": 594,
+   "h": 479,
+   "q": "Codex Balduini electors"
+  },
+  {
+   "file": "images/de_electors/2.jpg",
+   "title": "File:Germany Seven Prince electors.png",
+   "w": 637,
+   "h": 435,
+   "q": "prince electors Holy Roman Empire"
+  },
+  {
+   "file": "images/de_electors/3.jpg",
+   "title": "File:Kaiser im Kreis der Kurf\u00fcrsten.jpg",
+   "w": 2071,
+   "h": 1306,
+   "q": "prince electors Holy Roman Empire"
+  },
+  {
+   "file": "images/de_electors/4.jpg",
+   "title": "File:Heinrich VII. Kurf\u00fcrsten.JPG",
+   "w": 784,
+   "h": 1088,
+   "q": "Kurf\u00fcrsten Codex Balduini Trevirensis"
+  }
  ]
 }

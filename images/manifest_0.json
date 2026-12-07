@@ -3848,5 +3848,42 @@
    "h": 900,
    "q": "Rhine river Germany"
   }
+ ],
+ "de_golden_twenties": [
+  {
+   "file": "images/de_golden_twenties/0.jpg",
+   "title": "File:Berlin Potsdamer Platz 009445.jpg",
+   "w": 1204,
+   "h": 908,
+   "q": "Berlin 1920s Potsdamer Platz"
+  },
+  {
+   "file": "images/de_golden_twenties/1.jpg",
+   "title": "File:Berlin Potsdamer Platz 000137B.jpg",
+   "w": 1535,
+   "h": 1220,
+   "q": "Berlin 1920s Potsdamer Platz"
+  },
+  {
+   "file": "images/de_golden_twenties/2.jpg",
+   "title": "File:Genthe - Royal Street French Quarter New Orleans 1920s - View With Wagon.jpg",
+   "w": 5565,
+   "h": 7574,
+   "q": "Berlin 1920s street"
+  },
+  {
+   "file": "images/de_golden_twenties/3.jpg",
+   "title": "File:Postcard Anhalter Bahnhof, Stresemannstrasse, Berlin 1920s (49975028021).jpg",
+   "w": 3272,
+   "h": 2130,
+   "q": "Berlin 1920s street"
+  },
+  {
+   "file": "images/de_golden_twenties/4.jpg",
+   "title": "File:Berlin Potsdamer Platz 000137A.jpg",
+   "w": 1602,
+   "h": 1219,
+   "q": "Potsdamer Platz 1920s"
+  }
  ]
 }

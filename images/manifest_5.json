@@ -3354,5 +3354,35 @@
    "h": 3195,
    "q": "Parlamentarischer Rat Bonn Museum Koenig"
   }
+ ],
+ "de_beetle_line": [
+  {
+   "file": "images/de_beetle_line/0.jpg",
+   "title": "File:VW K\u00e4fer (8435078068).jpg",
+   "w": 2510,
+   "h": 1411,
+   "q": "Volkswagen Beetle production 1950s Wolfsburg"
+  },
+  {
+   "file": "images/de_beetle_line/1.jpg",
+   "title": "File:VW K\u00e4fer (8073620504).jpg",
+   "w": 2007,
+   "h": 1129,
+   "q": "Volkswagen Beetle production 1950s Wolfsburg"
+  },
+  {
+   "file": "images/de_beetle_line/2.jpg",
+   "title": "File:D\u00fclmen, Kirchspiel, VW 1303 -- 2017 -- 2279.jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "VW K\u00e4fer Produktion"
+  },
+  {
+   "file": "images/de_beetle_line/3.jpg",
+   "title": "File:VW K\u00e4fer (7527372652).jpg",
+   "w": 1639,
+   "h": 922,
+   "q": "VW K\u00e4fer Produktion"
+  }
  ]
 }

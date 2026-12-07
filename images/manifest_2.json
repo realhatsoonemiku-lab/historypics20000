@@ -2128,5 +2128,21 @@
    "h": 3058,
    "q": "Wawel Hill"
   }
+ ],
+ "pl_henry_pious": [
+  {
+   "file": "images/pl_henry_pious/0.jpg",
+   "title": "File:Henryk II Pobo\u017cny seal.PNG",
+   "w": 999,
+   "h": 1173,
+   "q": "Henryk II Pobo\u017cny"
+  },
+  {
+   "file": "images/pl_henry_pious/1.jpg",
+   "title": "File:Henryk Pobozny.jpg",
+   "w": 1500,
+   "h": 1530,
+   "q": "Henryk II Pobo\u017cny"
+  }
  ]
 }

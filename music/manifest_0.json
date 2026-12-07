@@ -2014,5 +2014,28 @@
    "length": 765.2958125,
    "q": "Academic Festival Overture"
   }
+ ],
+ "strauss_zarathustra": [
+  {
+   "file": "music/strauss_zarathustra_0.ogg",
+   "title": "File:Also Sprach Zarathustra - Einleitung.ogg",
+   "size": 4307636,
+   "length": 86.0614739229025,
+   "q": "Also sprach Zarathustra"
+  },
+  {
+   "file": "music/strauss_zarathustra_1.mp3",
+   "title": "File:Sascha Ende - Also Sprach Zarathustra (feat. Richard Strauss) (cc-by) (filmmusic).mp3",
+   "size": 3652962,
+   "length": 91.297925,
+   "q": "Also sprach Zarathustra"
+  },
+  {
+   "file": "music/strauss_zarathustra_2.wav",
+   "title": "File:Strauss \"Also Sprach Zarathustra\" ending.wav",
+   "size": 7225388,
+   "length": 40.96,
+   "q": "Strauss Zarathustra"
+  }
  ]
 }

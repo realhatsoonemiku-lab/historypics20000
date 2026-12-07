@@ -3531,5 +3531,28 @@
    "h": 4320,
    "q": "German infantry World War I"
   }
+ ],
+ "de_ruhr_1923": [
+  {
+   "file": "images/de_ruhr_1923/0.jpg",
+   "title": "File:Bundesarchiv Bild 183-R09876, Ruhrbesetzung.jpg",
+   "w": 791,
+   "h": 544,
+   "q": "Occupation of the Ruhr 1923"
+  },
+  {
+   "file": "images/de_ruhr_1923/1.jpg",
+   "title": "File:Ruhr01181923.png",
+   "w": 2164,
+   "h": 1065,
+   "q": "Occupation of the Ruhr 1923"
+  },
+  {
+   "file": "images/de_ruhr_1923/2.jpg",
+   "title": "File:Ruhr Occupation, French Art Medal 1924 by Michel. Obverse.jpg",
+   "w": 1313,
+   "h": 1902,
+   "q": "Ruhrbesetzung 1923"
+  }
  ]
 }

@@ -2334,5 +2334,42 @@
    "h": 900,
    "q": "Szczerbiec coronation sword Wawel"
   }
+ ],
+ "pl_legnica": [
+  {
+   "file": "images/pl_legnica/0.jpg",
+   "title": "File:Bitwa pod Legnic\u0105.jpg",
+   "w": 614,
+   "h": 480,
+   "q": "Battle of Legnica 1241"
+  },
+  {
+   "file": "images/pl_legnica/1.jpg",
+   "title": "File:Battle of Legnica1241-From Legend of Saint Hedwig.jpg",
+   "w": 1112,
+   "h": 730,
+   "q": "Battle of Legnica 1241"
+  },
+  {
+   "file": "images/pl_legnica/2.jpg",
+   "title": "File:Bitwa pod Legnic\u0105 (cropped1to1).jpg",
+   "w": 436,
+   "h": 436,
+   "q": "Bitwa pod Legnic\u0105"
+  },
+  {
+   "file": "images/pl_legnica/3.jpg",
+   "title": "File:Hedwig von Schlesien.jpg",
+   "w": 1000,
+   "h": 1427,
+   "q": "Legnica Hedwig Codex"
+  },
+  {
+   "file": "images/pl_legnica/4.jpg",
+   "title": "File:Court workshop of Duke Ludwig I of Liegnitz and Brieg (Polish - Saint Hedwig of Silesia with Duke Ludwig of Legnica and Brieg and Duchess Agn\u00e9s - Google Art Project.jpg",
+   "w": 3148,
+   "h": 4447,
+   "q": "Legnica Hedwig Codex"
+  }
  ]
 }

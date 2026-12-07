@@ -2715,5 +2715,35 @@
    "h": 4095,
    "q": "Grottger"
   }
+ ],
+ "pl_pilsudski": [
+  {
+   "file": "images/pl_pilsudski/0.jpg",
+   "title": "File:Krak\u00f3w - J\u00f3zef Pi\u0142sudski 06.jpg",
+   "w": 4000,
+   "h": 6016,
+   "q": "J\u00f3zef Pi\u0142sudski photograph"
+  },
+  {
+   "file": "images/pl_pilsudski/1.jpg",
+   "title": "File:Warsaw 2023 289 J\u00f3zef Pi\u0142sudski Monument.jpg",
+   "w": 3000,
+   "h": 4512,
+   "q": "J\u00f3zef Pi\u0142sudski photograph"
+  },
+  {
+   "file": "images/pl_pilsudski/2.jpg",
+   "title": "File:Jacek Malczewski - Portrait of brigadier J\u00f3zef Pi\u0142sudski - MP 1191 - National Museum in Warsaw.jpg",
+   "w": 2500,
+   "h": 1667,
+   "q": "J\u00f3zef Pi\u0142sudski portrait"
+  },
+  {
+   "file": "images/pl_pilsudski/3.jpg",
+   "title": "File:Malczewski Brigadier J\u00f3zef Pi\u0142sudski.jpg",
+   "w": 2312,
+   "h": 1904,
+   "q": "J\u00f3zef Pi\u0142sudski portrait"
+  }
  ]
 }

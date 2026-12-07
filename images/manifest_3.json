@@ -3089,5 +3089,35 @@
    "h": 376,
    "q": "Gutenberg Bible page"
   }
+ ],
+ "de_defenestration": [
+  {
+   "file": "images/de_defenestration/0.jpg",
+   "title": "File:Story of Prague (1920), Defenestration of Prague in 1618.jpg",
+   "w": 2850,
+   "h": 2117,
+   "q": "Defenestration of Prague 1618"
+  },
+  {
+   "file": "images/de_defenestration/1.jpg",
+   "title": "File:Defenestration of Prague of 1618.jpg",
+   "w": 780,
+   "h": 577,
+   "q": "Defenestration of Prague 1618"
+  },
+  {
+   "file": "images/de_defenestration/2.jpg",
+   "title": "File:Prager Fenstersturz Wahrhafftige Zeitung aus Prag.JPG",
+   "w": 1364,
+   "h": 930,
+   "q": "Prager Fenstersturz 1618"
+  },
+  {
+   "file": "images/de_defenestration/3.jpg",
+   "title": "File:Prager.Fenstersturz.1618.jpg",
+   "w": 1530,
+   "h": 1112,
+   "q": "Prager Fenstersturz 1618"
+  }
  ]
 }

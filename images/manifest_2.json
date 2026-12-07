@@ -3232,5 +3232,35 @@
    "h": 2209,
    "q": "Reichstag 1889 Bismarck"
   }
+ ],
+ "de_bosch": [
+  {
+   "file": "images/de_bosch/0.jpg",
+   "title": "File:Portrait-robert-bosch-1881.webp",
+   "w": 1272,
+   "h": 1800,
+   "q": "Robert Bosch portrait"
+  },
+  {
+   "file": "images/de_bosch/1.jpg",
+   "title": "File:Bernhard Pankok - Bildnis Robert Bosch, 1919.jpg",
+   "w": 1412,
+   "h": 1833,
+   "q": "Robert Bosch portrait"
+  },
+  {
+   "file": "images/de_bosch/2.jpg",
+   "title": "File:Robert Bosch, 1925.jpg",
+   "w": 2567,
+   "h": 3543,
+   "q": "Robert Bosch"
+  },
+  {
+   "file": "images/de_bosch/3.jpg",
+   "title": "File:Robert Bosch mit Hut 1888 - 10031.jpg",
+   "w": 1283,
+   "h": 1776,
+   "q": "Robert Bosch"
+  }
  ]
 }

@@ -2771,7 +2771,36 @@
    "q": "Anders Army Persia 1942"
   }
  ],
- "pr_yeltsin_walesa": [],
+ "pr_yeltsin_walesa": [
+  {
+   "file": "images/pr_yeltsin_walesa/0.jpg",
+   "title": "File:Boris Yeltsin-1.jpg",
+   "w": 1280,
+   "h": 1916,
+   "q": "Boris Yeltsin 1993"
+  },
+  {
+   "file": "images/pr_yeltsin_walesa/1.jpg",
+   "title": "File:Boris Yeltsin 1993.jpg",
+   "w": 711,
+   "h": 748,
+   "q": "Boris Yeltsin 1993"
+  },
+  {
+   "file": "images/pr_yeltsin_walesa/2.jpg",
+   "title": "File:Boris Yeltsin (3x4 close cropped).jpg",
+   "w": 603,
+   "h": 804,
+   "q": "Boris Yeltsin portrait"
+  },
+  {
+   "file": "images/pr_yeltsin_walesa/3.jpg",
+   "title": "File:Boris Yeltsin Kremlin.ru.jpg",
+   "w": 3381,
+   "h": 5000,
+   "q": "Boris Yeltsin portrait"
+  }
+ ],
  "pr_marywilska": [],
  "pr_moscow_street": [
   {

@@ -3751,5 +3751,35 @@
    "q": "Gerhard Schr\u00f6der chancellor"
   }
  ],
- "de_athens_2011": []
+ "de_athens_2011": [],
+ "de_lng": [
+  {
+   "file": "images/de_lng/0.jpg",
+   "title": "File:LNG-Terminal Wilhelmshaven 2 5160.jpg",
+   "w": 5673,
+   "h": 3754,
+   "q": "LNG terminal Wilhelmshaven"
+  },
+  {
+   "file": "images/de_lng/1.jpg",
+   "title": "File:LNG-Terminal Wilhelmshaven 2 5162.jpg",
+   "w": 4151,
+   "h": 2767,
+   "q": "LNG terminal Wilhelmshaven"
+  },
+  {
+   "file": "images/de_lng/2.jpg",
+   "title": "File:FSRU-Schiff \"H\u00f6egh Esperanza\" in Wilhelmshaven (2024).jpg",
+   "w": 5184,
+   "h": 2074,
+   "q": "H\u00f6egh Esperanza Wilhelmshaven"
+  },
+  {
+   "file": "images/de_lng/3.jpg",
+   "title": "File:HOEGH ESPERANZA 4973.jpg",
+   "w": 3719,
+   "h": 2480,
+   "q": "H\u00f6egh Esperanza Wilhelmshaven"
+  }
+ ]
 }

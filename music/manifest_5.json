@@ -1974,5 +1974,21 @@
    "length": 103.824,
    "q": "Egmont Overture"
   }
+ ],
+ "haydn_kaiser": [
+  {
+   "file": "music/haydn_kaiser_0.ogg",
+   "title": "File:Gott erhalte Franz den Kaiser.ogg",
+   "size": 2774811,
+   "length": 213.5539375,
+   "q": "Gott erhalte Franz den Kaiser"
+  },
+  {
+   "file": "music/haydn_kaiser_1.ogg",
+   "title": "File:Gott erhalte, Gott besch\u00fctze - (1917 recording).ogg",
+   "size": 1488943,
+   "length": 167.10241666666667,
+   "q": "Gott erhalte Franz den Kaiser"
+  }
  ]
 }

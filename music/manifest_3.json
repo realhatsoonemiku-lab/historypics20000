@@ -1873,5 +1873,28 @@
    "length": 572.4925833333333,
    "q": "Chopin Ballade G minor Op. 23"
   }
+ ],
+ "chopin_fantaisie": [
+  {
+   "file": "music/chopin_fantaisie_0.ogg",
+   "title": "File:Frederic Chopin - Fantasy Impromptu Opus 66.ogg",
+   "size": 5684383,
+   "length": 311.1333333333333,
+   "q": "Chopin Fantaisie-Impromptu"
+  },
+  {
+   "file": "music/chopin_fantaisie_1.ogg",
+   "title": "File:Muriel-Nguyen-Xuan-Chopin-fantaisie-impromptu-opus66.ogg",
+   "size": 5049031,
+   "length": 292.01414965986396,
+   "q": "Chopin Fantaisie-Impromptu"
+  },
+  {
+   "file": "music/chopin_fantaisie_2.wav",
+   "title": "File:Chopin Fantaisie in F minor, Op.49.wav",
+   "size": 2850860,
+   "length": 16.16108843537415,
+   "q": "Chopin Fantaisie in F minor"
+  }
  ]
 }

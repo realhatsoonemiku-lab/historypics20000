@@ -3423,5 +3423,49 @@
    "h": 2054,
    "q": "Hindenburg and Ludendorff 1917"
   }
+ ],
+ "de_airbus": [
+  {
+   "file": "images/de_airbus/0.jpg",
+   "title": "File:Emirates Airbus A380-861 A6-EER MUC 2015 01.jpg",
+   "w": 4096,
+   "h": 2181,
+   "q": "Airbus A380"
+  },
+  {
+   "file": "images/de_airbus/1.jpg",
+   "title": "File:Singapore Airlines Airbus A380 at Sydney Airport room added.jpg",
+   "w": 4299,
+   "h": 2600,
+   "q": "Airbus A380"
+  },
+  {
+   "file": "images/de_airbus/2.jpg",
+   "title": "File:Airbus A320-214 F-GKXG Air France.jpg",
+   "w": 4608,
+   "h": 3456,
+   "q": "Airbus A320 Toulouse"
+  },
+  {
+   "file": "images/de_airbus/3.jpg",
+   "title": "File:Air France F-GKXY Airbus A320-214 Toulouse-Blagnac Airport (TLS LFBO) (52727652897).jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Airbus A320 Toulouse"
+  },
+  {
+   "file": "images/de_airbus/4.jpg",
+   "title": "File:Hamburg-Finkenwerder Airport Airbus Transport International Airbus A330-743L Beluga XL F-GXLO (DSC08192).jpg",
+   "w": 6654,
+   "h": 3743,
+   "q": "Airbus Hamburg Finkenwerder"
+  },
+  {
+   "file": "images/de_airbus/5.jpg",
+   "title": "File:Hamburg-Finkenwerder Airport Airbus Transport International Airbus A300B4-608ST Beluga F-GSTF (DSC03569).jpg",
+   "w": 6491,
+   "h": 3654,
+   "q": "Airbus Hamburg Finkenwerder"
+  }
  ]
 }

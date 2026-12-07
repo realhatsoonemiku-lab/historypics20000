@@ -1439,5 +1439,38 @@
  "de_trade_fair": [
   "Hannover Messe",
   "Hanover fair"
+ ],
+ "de_hindenburg_ludendorff": [
+  "Hindenburg Ludendorff",
+  "Hindenburg and Ludendorff 1917"
+ ],
+ "de_hitler_putsch": [
+  "Beer Hall Putsch 1923",
+  "Hitlerputsch 1923 Munich"
+ ],
+ "de_golden_twenties": [
+  "Berlin 1920s Potsdamer Platz",
+  "Berlin 1920s street",
+  "Potsdamer Platz 1920s"
+ ],
+ "de_marshall_plan": [
+  "Marshall Plan poster Germany",
+  "Marshall Plan Berlin 1948",
+  "Marshallplan"
+ ],
+ "de_june_1953": [
+  "Uprising of 17 June 1953 Berlin",
+  "17. Juni 1953 Panzer",
+  "East German uprising 1953"
+ ],
+ "de_carfree_sunday": [
+  "Sonntagsfahrverbot 1973",
+  "car-free Sunday 1973 autobahn",
+  "autofreier Sonntag 1973"
+ ],
+ "de_airbus": [
+  "Airbus A380",
+  "Airbus A320 Toulouse",
+  "Airbus Hamburg Finkenwerder"
  ]
 }

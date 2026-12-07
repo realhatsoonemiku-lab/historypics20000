@@ -2888,5 +2888,35 @@
    "h": 277,
    "q": "Pozna\u0144 1956"
   }
+ ],
+ "pl_solidarnosc": [
+  {
+   "file": "images/pl_solidarnosc/0.jpg",
+   "title": "File:Solidarno\u015b\u0107 logo FoP.jpg",
+   "w": 2436,
+   "h": 864,
+   "q": "Solidarno\u015b\u0107 logo"
+  },
+  {
+   "file": "images/pl_solidarnosc/1.jpg",
+   "title": "File:Solidarno\u015b\u0107 Walcz\u0105ca.jpg",
+   "w": 609,
+   "h": 149,
+   "q": "Solidarno\u015b\u0107 logo"
+  },
+  {
+   "file": "images/pl_solidarnosc/2.jpg",
+   "title": "File:Inicjatywa Pracownicza Kurdowie Ro\u017cawa.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Solidarity banner Poland"
+  },
+  {
+   "file": "images/pl_solidarnosc/3.jpg",
+   "title": "File:Solidarni z imigrantami naprawde obca jest tylko wladza.jpg",
+   "w": 4032,
+   "h": 3016,
+   "q": "Solidarity banner Poland"
+  }
  ]
 }

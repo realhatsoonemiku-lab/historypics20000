@@ -1952,5 +1952,14 @@
    "length": 37.62893424036281,
    "q": "BWV 565"
   }
+ ],
+ "wagner_meistersinger": [
+  {
+   "file": "music/wagner_meistersinger_0.wav",
+   "title": "File:Wagner Meistersinger Vorspiel bars 158-161.wav",
+   "size": 2621484,
+   "length": 14.86077097505669,
+   "q": "Wagner Die Meistersinger Vorspiel"
+  }
  ]
 }

@@ -1873,5 +1873,28 @@
    "length": 572.4925833333333,
    "q": "Chopin Ballade G minor Op. 23"
   }
+ ],
+ "chopin_nocturne": [
+  {
+   "file": "music/chopin_nocturne_0.ogg",
+   "title": "File:Chopin, Nocturne in C-sharp minor, Op. Posth.ogg",
+   "size": 5302273,
+   "length": 252.47138321995465,
+   "q": "Chopin Nocturne C-sharp minor"
+  },
+  {
+   "file": "music/chopin_nocturne_1.flac",
+   "title": "File:Chopin - Nocturne No. 7 in C-sharp minor, Op. 27 No. 1 (Luke Faulkner).flac",
+   "size": 12885819,
+   "length": 351.9811337868481,
+   "q": "Chopin Nocturne C-sharp minor"
+  },
+  {
+   "file": "music/chopin_nocturne_2.ogg",
+   "title": "File:Chopin Nocturne Op 9 No 2.ogg",
+   "size": 3287356,
+   "length": 203.36385487528344,
+   "q": "Chopin Nocturne Op. 9 No. 2"
+  }
  ]
 }

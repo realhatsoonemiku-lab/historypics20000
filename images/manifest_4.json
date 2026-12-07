@@ -3257,5 +3257,28 @@
    "h": 926,
    "q": "Trabant car GDR"
   }
+ ],
+ "de_euro_sign": [
+  {
+   "file": "images/de_euro_sign/0.jpg",
+   "title": "File:20230103 Euro-Skulptur Ottmar H\u00f6rl.jpg",
+   "w": 6016,
+   "h": 4016,
+   "q": "Euro sculpture Frankfurt"
+  },
+  {
+   "file": "images/de_euro_sign/1.jpg",
+   "title": "File:Euro sculpture and Oper Frankfurt.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Euro sculpture Frankfurt"
+  },
+  {
+   "file": "images/de_euro_sign/2.jpg",
+   "title": "File:Euro in 3D 1.jpg",
+   "w": 9792,
+   "h": 3672,
+   "q": "Euro-Skulptur Frankfurt"
+  }
  ]
 }

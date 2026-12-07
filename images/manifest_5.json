@@ -2401,5 +2401,35 @@
    "h": 484,
    "q": "Roman Dmowski"
   }
+ ],
+ "pl_gdynia": [
+  {
+   "file": "images/pl_gdynia/0.jpg",
+   "title": "File:Einfahrt Gotenhafen.jpg",
+   "w": 1933,
+   "h": 1277,
+   "q": "Gdynia port 1930s"
+  },
+  {
+   "file": "images/pl_gdynia/1.jpg",
+   "title": "File:CH-NB - Ostpreussen, Danzig (Gdansk) oder Gdynia (Gdingen)- Hafenarbeiter - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-13-101.jpg",
+   "w": 4597,
+   "h": 4801,
+   "q": "Gdynia port 1930s"
+  },
+  {
+   "file": "images/pl_gdynia/2.jpg",
+   "title": "File:Sport venue at Polanka Red\u0142owska, Gdynia, 1930s.jpg",
+   "w": 986,
+   "h": 658,
+   "q": "Gdynia 1930s"
+  },
+  {
+   "file": "images/pl_gdynia/3.jpg",
+   "title": "File:Gdynia, dworzec 1930-1939 (39492078).jpg",
+   "w": 4094,
+   "h": 2721,
+   "q": "Gdynia 1930s"
+  }
  ]
 }

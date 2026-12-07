@@ -1975,5 +1975,28 @@
    "length": 153.28072562358275,
    "q": "Moonlight Sonata first movement"
   }
+ ],
+ "deutschlandlied": [
+  {
+   "file": "music/deutschlandlied_0.ogg",
+   "title": "File:National Anthem of Germany.ogg",
+   "size": 1451356,
+   "length": 74.05714285714286,
+   "q": "Deutschlandlied"
+  },
+  {
+   "file": "music/deutschlandlied_1.oga",
+   "title": "File:Deutschlandlied (old recording).oga",
+   "size": 858301,
+   "length": 108.59972789115646,
+   "q": "Deutschlandlied"
+  },
+  {
+   "file": "music/deutschlandlied_2.ogg",
+   "title": "File:Auferstanden Aus Ruinen (Instrumental).ogg",
+   "size": 707620,
+   "length": 52.84571428571429,
+   "q": "German national anthem"
+  }
  ]
 }

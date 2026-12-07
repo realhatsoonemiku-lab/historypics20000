@@ -3599,5 +3599,35 @@
    "h": 3500,
    "q": "Landtag of Saxony-Anhalt"
   }
+ ],
+ "de_chancellery": [
+  {
+   "file": "images/de_chancellery/0.jpg",
+   "title": "File:Bundeskanzleramt - Berlin - Deutschland - Germany - 08.jpg",
+   "w": 5873,
+   "h": 4482,
+   "q": "German Chancellery Berlin"
+  },
+  {
+   "file": "images/de_chancellery/1.jpg",
+   "title": "File:Bundeskanzleramt - Berlin - Deutschland - Germany - 04.jpg",
+   "w": 5684,
+   "h": 3521,
+   "q": "German Chancellery Berlin"
+  },
+  {
+   "file": "images/de_chancellery/2.jpg",
+   "title": "File:Bundeskanzleramt Berlin 2015.jpg",
+   "w": 5184,
+   "h": 2916,
+   "q": "Bundeskanzleramt"
+  },
+  {
+   "file": "images/de_chancellery/3.jpg",
+   "title": "File:150515 Bundeskanzleramt (Berlin) Ostseite.jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "Bundeskanzleramt"
+  }
  ]
 }

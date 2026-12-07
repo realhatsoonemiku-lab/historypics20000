@@ -1967,5 +1967,28 @@
    "length": 275.625,
    "q": "Bach Orchestral Suite No. 3 Air"
   }
+ ],
+ "wagner_valkyries": [
+  {
+   "file": "music/wagner_valkyries_0.ogg",
+   "title": "File:Ride of the Valkyries.ogg",
+   "size": 3894083,
+   "length": 139.63635416666668,
+   "q": "Ride of the Valkyries"
+  },
+  {
+   "file": "music/wagner_valkyries_1.ogg",
+   "title": "File:Richard Wagner - Ride of the Valkyries.ogg",
+   "size": 2298306,
+   "length": 257.67473922902496,
+   "q": "Ride of the Valkyries"
+  },
+  {
+   "file": "music/wagner_valkyries_2.flac",
+   "title": "File:Wagner - Leitmotiv des W\u00e4lsungs.flac",
+   "size": 3167588,
+   "length": 20.108480725623583,
+   "q": "Walk\u00fcrenritt"
+  }
  ]
 }

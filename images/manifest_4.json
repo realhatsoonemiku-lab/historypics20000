@@ -3070,5 +3070,21 @@
    "h": 492,
    "q": "hyperinflation 1923 Germany money"
   }
+ ],
+ "de_reichstag_fire": [
+  {
+   "file": "images/de_reichstag_fire/0.jpg",
+   "title": "File:Reichstagsbrand.jpg",
+   "w": 1976,
+   "h": 2434,
+   "q": "Reichstag fire 1933"
+  },
+  {
+   "file": "images/de_reichstag_fire/1.jpg",
+   "title": "File:Interior-fire-damage-Reichstag-Berlin-Germany-1933.webp",
+   "w": 1600,
+   "h": 1273,
+   "q": "Reichstag fire 1933"
+  }
  ]
 }

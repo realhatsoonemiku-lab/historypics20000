@@ -3345,5 +3345,35 @@
    "h": 2991,
    "q": "Nuremberg trials 1946"
   }
+ ],
+ "de_bonn": [
+  {
+   "file": "images/de_bonn/0.jpg",
+   "title": "File:Bonn, ehem. Deutscher Bundestag -- 2017 -- 2140.jpg",
+   "w": 5307,
+   "h": 3538,
+   "q": "Bundeshaus Bonn"
+  },
+  {
+   "file": "images/de_bonn/1.jpg",
+   "title": "File:Bonn, ehem. Bundesrat -- 2017 -- 2141.jpg",
+   "w": 5032,
+   "h": 3355,
+   "q": "Bundeshaus Bonn"
+  },
+  {
+   "file": "images/de_bonn/2.jpg",
+   "title": "File:Bonn, Palais Schaumburg.jpg",
+   "w": 3648,
+   "h": 2736,
+   "q": "Palais Schaumburg Bonn"
+  },
+  {
+   "file": "images/de_bonn/3.jpg",
+   "title": "File:Bonn-Gronau Adenauerallee 139 Palais Schaumburg Sanierung 2022.jpg",
+   "w": 4864,
+   "h": 2582,
+   "q": "Palais Schaumburg Bonn"
+  }
  ]
 }

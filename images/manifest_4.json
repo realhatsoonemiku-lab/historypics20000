@@ -1904,5 +1904,35 @@
    "h": 550,
    "q": "Zjazd gnie\u017anie\u0144ski"
   }
+ ],
+ "pl_krakow_market": [
+  {
+   "file": "images/pl_krakow_market/0.jpg",
+   "title": "File:Anti-Ukrainian protest Krak\u00f3w. Main Market square, Old Town, Krak\u00f3w, Poland.jpg",
+   "w": 3800,
+   "h": 2533,
+   "q": "Krak\u00f3w Main Market Square"
+  },
+  {
+   "file": "images/pl_krakow_market/1.jpg",
+   "title": "File:Anti-Ukrainian protest Krakow, Main Market square, Old Town, Krak\u00f3w, Poland.jpg",
+   "w": 3800,
+   "h": 2533,
+   "q": "Krak\u00f3w Main Market Square"
+  },
+  {
+   "file": "images/pl_krakow_market/2.jpg",
+   "title": "File:Food at a folk art fair on Rynek G\u0142\u00f3wny in Krak\u00f3w 04.jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "Rynek G\u0142\u00f3wny Krak\u00f3w"
+  },
+  {
+   "file": "images/pl_krakow_market/3.jpg",
+   "title": "File:Food at a folk art fair on Rynek G\u0142\u00f3wny in Krak\u00f3w 05.jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "Rynek G\u0142\u00f3wny Krak\u00f3w"
+  }
  ]
 }

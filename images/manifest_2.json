@@ -3029,5 +3029,28 @@
    "h": 3120,
    "q": "Bundesverfassungsgericht"
   }
+ ],
+ "de_golden_bull": [
+  {
+   "file": "images/de_golden_bull/0.jpg",
+   "title": "File:Goldene Bulle - Komplettansicht.JPG",
+   "w": 4320,
+   "h": 3240,
+   "q": "Golden Bull 1356"
+  },
+  {
+   "file": "images/de_golden_bull/1.jpg",
+   "title": "File:Holy Roman Empire at the Golden Bull of 1356.png",
+   "w": 4872,
+   "h": 4672,
+   "q": "Golden Bull 1356"
+  },
+  {
+   "file": "images/de_golden_bull/2.jpg",
+   "title": "File:Goldene Bulle Nahaufnahme.jpg",
+   "w": 2127,
+   "h": 2094,
+   "q": "Goldene Bulle"
+  }
  ]
 }

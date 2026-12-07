@@ -10,14 +10,20 @@ def get(url, tries=6):
             if e.code == 429 and i < tries - 1:
                 print("429 wait", flush=True); time.sleep(20 * (i + 1)); continue
             raise
+import sys
 M = json.load(open("music.json"))
+SH, NSH = (int(sys.argv[1]), int(sys.argv[2])) if len(sys.argv) > 2 else (0, 1)
 os.makedirs("music", exist_ok=True)
-MF = "music/manifest.json"
+MF = f"music/manifest_{SH}.json" if NSH > 1 else "music/manifest.json"
 man = json.load(open(MF)) if os.path.exists(MF) else {}
+if os.path.exists("music/manifest.json"):
+    for k_, v_ in json.load(open("music/manifest.json")).items():
+        if v_: man.setdefault(k_, v_)
 def commit():
     json.dump(man, open(MF, "w"), indent=1)
     os.system('git add music && git commit -qm music && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 3; done')
-for name in M["incompetech"]:
+for ii_, name in enumerate(M["incompetech"]):
+    if SH != 0: break
     key = "km_" + name.lower().replace(" ", "_").replace("-", "")
     if man.get(key): continue
     url = "https://incompetech.com/music/royalty-free/mp3-royaltyfree/" + urllib.parse.quote(name) + ".mp3"
@@ -28,7 +34,8 @@ for name in M["incompetech"]:
         print("ERR", name, e); man[key] = []
     print(key, len(man[key]), flush=True); time.sleep(2)
 commit()
-for key, qs in M["commons"].items():
+for ki_, (key, qs) in enumerate(M["commons"].items()):
+    if ki_ % NSH != SH: continue
     if man.get(key): continue
     out = []; seen = set()
     for q in qs:
@@ -42,9 +49,9 @@ for key, qs in M["commons"].items():
         n = 0
         for p in pages:
             t = p["title"]
-            if t in seen or n >= 3: continue
+            if t in seen or n >= 2 or len(out) >= 3: continue
             ii = p.get("imageinfo", [{}])[0]
-            if (ii.get("size") or 0) > 90e6 or (ii.get("size") or 0) < 200e3: continue
+            if (ii.get("size") or 0) > 45e6 or (ii.get("size") or 0) < 200e3: continue
             ln = 0
             for m in ii.get("metadata") or []:
                 if m.get("name") in ("length", "playtime_seconds"):

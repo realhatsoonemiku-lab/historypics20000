@@ -8,10 +8,14 @@ permissions:
 jobs:
   music:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - run: |
           git config user.name "fetch-bot"
           git config user.email "fetch-bot@users.noreply.github.com"
-          python3 fetch_music.py
+          python3 fetch_music.py ${{ matrix.shard }} 6

@@ -2704,5 +2704,35 @@
    "h": 4000,
    "q": "Polish flag"
   }
+ ],
+ "pl_lithuania_vilnius": [
+  {
+   "file": "images/pl_lithuania_vilnius/0.jpg",
+   "title": "File:Gedimino pilis by Augustas Didzgalvis.jpg",
+   "w": 1800,
+   "h": 1200,
+   "q": "Vilnius Gediminas tower"
+  },
+  {
+   "file": "images/pl_lithuania_vilnius/1.jpg",
+   "title": "File:Vilnius Modern Skyline At Dusk, Lithuania - Diliff.jpg",
+   "w": 12000,
+   "h": 6258,
+   "q": "Vilnius Gediminas tower"
+  },
+  {
+   "file": "images/pl_lithuania_vilnius/2.jpg",
+   "title": "File:Vilnius old town by Augustas Didzgalvis.jpg",
+   "w": 1800,
+   "h": 1200,
+   "q": "Vilnius old town"
+  },
+  {
+   "file": "images/pl_lithuania_vilnius/3.jpg",
+   "title": "File:Vilnius Old Town Skyline at dusk, Lithuania - Diliff.jpg",
+   "w": 9000,
+   "h": 3772,
+   "q": "Vilnius old town"
+  }
  ]
 }

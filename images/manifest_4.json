@@ -2137,5 +2137,28 @@
    "h": 4032,
    "q": "August II Mocny"
   }
+ ],
+ "pl_constitution_doc": [
+  {
+   "file": "images/pl_constitution_doc/0.jpg",
+   "title": "File:Ustawa rz\u0105dowa czyli Konstytucya 3 maja 1791 ornament.jpg",
+   "w": 559,
+   "h": 81,
+   "q": "Ustawa Rz\u0105dowa 1791"
+  },
+  {
+   "file": "images/pl_constitution_doc/1.jpg",
+   "title": "File:Constitution of May 3 in Lithuanian language.jpg",
+   "w": 800,
+   "h": 1201,
+   "q": "Ustawa Rz\u0105dowa 1791"
+  },
+  {
+   "file": "images/pl_constitution_doc/2.jpg",
+   "title": "File:Anniversary anthem of Constitution of May 3 1791.jpg",
+   "w": 719,
+   "h": 536,
+   "q": "Constitution 3 May 1791 document"
+  }
  ]
 }

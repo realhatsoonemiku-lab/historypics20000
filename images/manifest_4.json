@@ -2063,5 +2063,49 @@
    "h": 5184,
    "q": "Kolumna Zygmunta"
   }
+ ],
+ "pl_deluge": [
+  {
+   "file": "images/pl_deluge/0.jpg",
+   "title": "File:The occupation of the Polish\u2013Lithuanian Commonwealth (union state of the Crown of the Kingdom of Poland and Grand Duchy of Lithuania) during The Deluge and Chmielnicki's Uprising.png",
+   "w": 2000,
+   "h": 1568,
+   "q": "Potop szwedzki"
+  },
+  {
+   "file": "images/pl_deluge/1.jpg",
+   "title": "File:Tablica potop szwedzki Barbakan.JPG",
+   "w": 4100,
+   "h": 2627,
+   "q": "Potop szwedzki"
+  },
+  {
+   "file": "images/pl_deluge/2.jpg",
+   "title": "File:Adam Mickiewicz Portrait detail.jpg",
+   "w": 2000,
+   "h": 2662,
+   "q": "Swedish Deluge Poland painting"
+  },
+  {
+   "file": "images/pl_deluge/3.jpg",
+   "title": "File:Jan Sobieski III Portrait.jpg",
+   "w": 3244,
+   "h": 3906,
+   "q": "Swedish Deluge Poland painting"
+  },
+  {
+   "file": "images/pl_deluge/4.jpg",
+   "title": "File:Henryk Pillati - After the battle \u2013 The Swedes in Poland in 1655 - MP 1936 MNW - National Museum in Warsaw.jpg",
+   "w": 2500,
+   "h": 1846,
+   "q": "Swedes Warsaw 1655"
+  },
+  {
+   "file": "images/pl_deluge/5.jpg",
+   "title": "File:Pochod Szwedow do Kiejdan.jpg",
+   "w": 800,
+   "h": 484,
+   "q": "Swedes Warsaw 1655"
+  }
  ]
 }

@@ -3022,5 +3022,21 @@
    "h": 2795,
    "q": "Polish white eagle emblem"
   }
+ ],
+ "pl_slavic_gods": [
+  {
+   "file": "images/pl_slavic_gods/0.jpg",
+   "title": "File:Zbruch idol transparent.png",
+   "w": 280,
+   "h": 464,
+   "q": "\u015awiatowid Zbruch idol"
+  },
+  {
+   "file": "images/pl_slavic_gods/1.jpg",
+   "title": "File:O98 Idol von Sbrutsch mit Darstellung von Unterwelt, Erde und des Himmels, zirka 10. Jh. n. Chr..JPG",
+   "w": 800,
+   "h": 1208,
+   "q": "\u015awiatowid Zbruch idol"
+  }
  ]
 }

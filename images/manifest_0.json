@@ -3321,5 +3321,42 @@
    "h": 2672,
    "q": "N\u00fcrnberg Altstadt"
   }
+ ],
+ "de_worms": [
+  {
+   "file": "images/de_worms/0.jpg",
+   "title": "File:Luther at the Diet of Worms.jpg",
+   "w": 1000,
+   "h": 528,
+   "q": "Luther at the Diet of Worms"
+  },
+  {
+   "file": "images/de_worms/1.jpg",
+   "title": "File:Summons for Luther to appear at the Diet of Worms.jpg",
+   "w": 905,
+   "h": 688,
+   "q": "Luther at the Diet of Worms"
+  },
+  {
+   "file": "images/de_worms/2.jpg",
+   "title": "File:Anton von Werner Luther vor dem Reichstag zu Worms Entwurf 1870.jpg",
+   "w": 4000,
+   "h": 2263,
+   "q": "Luther vor dem Reichstag zu Worms Anton von Werner"
+  },
+  {
+   "file": "images/de_worms/3.jpg",
+   "title": "File:Luther-in-Worms-auf-Rt.jpg",
+   "w": 800,
+   "h": 546,
+   "q": "Luther Worms 1521"
+  },
+  {
+   "file": "images/de_worms/4.jpg",
+   "title": "File:Schwerdgeburth Luther Worms (1853).jpg",
+   "w": 1354,
+   "h": 869,
+   "q": "Luther Worms 1521"
+  }
  ]
 }

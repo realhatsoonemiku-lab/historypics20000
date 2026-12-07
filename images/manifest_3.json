@@ -2815,5 +2815,35 @@
    "h": 1080,
    "q": "Pushkin portrait Tropinin"
   }
+ ],
+ "pr_soviet_invasion_1939": [
+  {
+   "file": "images/pr_soviet_invasion_1939/0.jpg",
+   "title": "File:Lviv 1939 Sov Cavalry.jpg",
+   "w": 477,
+   "h": 359,
+   "q": "Soviet invasion of Poland 1939"
+  },
+  {
+   "file": "images/pr_soviet_invasion_1939/1.jpg",
+   "title": "File:Soviet invasion on Poland 1939.jpg",
+   "w": 371,
+   "h": 500,
+   "q": "Soviet invasion of Poland 1939"
+  },
+  {
+   "file": "images/pr_soviet_invasion_1939/2.jpg",
+   "title": "File:Soviets entering Wilno.jpg",
+   "w": 800,
+   "h": 476,
+   "q": "Red Army enters Poland September 1939"
+  },
+  {
+   "file": "images/pr_soviet_invasion_1939/3.jpg",
+   "title": "File:Rozkaz sowiecki Lw\u00f3w 22.09.1939.jpg",
+   "w": 515,
+   "h": 767,
+   "q": "Red Army enters Poland September 1939"
+  }
  ]
 }

@@ -2764,5 +2764,35 @@
    "h": 2510,
    "q": "Wladyslaw IV Vasa Rubens"
   }
+ ],
+ "pr_union_state": [
+  {
+   "file": "images/pr_union_state/0.jpg",
+   "title": "File:Meeting of Vladimir Putin and Alexander Lukashenko 02 (22-02-2021).jpg",
+   "w": 1880,
+   "h": 1160,
+   "q": "Lukashenko Putin meeting"
+  },
+  {
+   "file": "images/pr_union_state/1.jpg",
+   "title": "File:Meeting of Vladimir Putin with Alexander Lukashenko, Bishkek, November 2025.jpg",
+   "w": 1880,
+   "h": 1160,
+   "q": "Lukashenko Putin meeting"
+  },
+  {
+   "file": "images/pr_union_state/2.jpg",
+   "title": "File:Vladimir Putin with President of Belarus Alexander Lukashenko and President of Kazakhstan Nursultan Nazarbayev in Minsk.jpeg",
+   "w": 650,
+   "h": 434,
+   "q": "Union State Russia Belarus Lukashenko Putin"
+  },
+  {
+   "file": "images/pr_union_state/3.jpg",
+   "title": "File:Vladimir Putin with Alexander Lukashenko-3.jpg",
+   "w": 500,
+   "h": 334,
+   "q": "Union State Russia Belarus Lukashenko Putin"
+  }
  ]
 }

@@ -2973,5 +2973,35 @@
    "h": 528,
    "q": "Dostoevsky 1879 photograph"
   }
+ ],
+ "de_aachen_cathedral": [
+  {
+   "file": "images/de_aachen_cathedral/0.jpg",
+   "title": "File:Aachen Germany Imperial-Cathedral-12a.jpg",
+   "w": 3117,
+   "h": 4676,
+   "q": "Aachen Cathedral Palatine Chapel interior"
+  },
+  {
+   "file": "images/de_aachen_cathedral/1.jpg",
+   "title": "File:Hendrick van Steenwyck d. \u00c4. - Inneres des Aachener Domes - 4525 - Bavarian State Painting Collections.jpg",
+   "w": 1200,
+   "h": 854,
+   "q": "Aachen Cathedral Palatine Chapel interior"
+  },
+  {
+   "file": "images/de_aachen_cathedral/2.jpg",
+   "title": "File:Akisgrango Kapera Palatinoa.jpg",
+   "w": 5280,
+   "h": 3504,
+   "q": "Aachener Dom Pfalzkapelle"
+  },
+  {
+   "file": "images/de_aachen_cathedral/3.jpg",
+   "title": "File:Ceiling Civitas Dei, Entrance of the Cathedral, Aachen, Germany.jpg",
+   "w": 2760,
+   "h": 3328,
+   "q": "Aachener Dom Pfalzkapelle"
+  }
  ]
 }

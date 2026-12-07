@@ -3556,5 +3556,28 @@
    "h": 757,
    "q": "Gustav Stresemann portrait"
   }
+ ],
+ "de_truemmerfrauen": [
+  {
+   "file": "images/de_truemmerfrauen/0.jpg",
+   "title": "File:Tr\u00fcmmerfrauen-Denkmal Mannheim 2018.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Tr\u00fcmmerfrauen"
+  },
+  {
+   "file": "images/de_truemmerfrauen/1.jpg",
+   "title": "File:Wien Denkmal Tr\u00fcmmerfrauen.jpg",
+   "w": 4608,
+   "h": 3456,
+   "q": "Tr\u00fcmmerfrauen"
+  },
+  {
+   "file": "images/de_truemmerfrauen/2.jpg",
+   "title": "File:Germany Under Allied Occupation, 1945 BU8684.jpg",
+   "w": 762,
+   "h": 800,
+   "q": "rubble women Berlin 1945"
+  }
  ]
 }

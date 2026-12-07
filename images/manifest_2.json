@@ -3119,5 +3119,42 @@
    "h": 1909,
    "q": "Peasants War woodcut"
   }
+ ],
+ "de_westphalia": [
+  {
+   "file": "images/de_westphalia/0.jpg",
+   "title": "File:Westfaelischer Friede in Muenster (Gerard Terborch 1648).jpg",
+   "w": 6000,
+   "h": 4649,
+   "q": "Ratification of the Treaty of M\u00fcnster ter Borch"
+  },
+  {
+   "file": "images/de_westphalia/1.jpg",
+   "title": "File:The Ratification of the Treaty of Munster, Gerard Ter Borch (1648).jpg",
+   "w": 1600,
+   "h": 1222,
+   "q": "Ratification of the Treaty of M\u00fcnster ter Borch"
+  },
+  {
+   "file": "images/de_westphalia/2.jpg",
+   "title": "File:Europe in 1648 (Peace of Westphalia).jpg",
+   "w": 1577,
+   "h": 1091,
+   "q": "Peace of Westphalia 1648"
+  },
+  {
+   "file": "images/de_westphalia/3.jpg",
+   "title": "File:Germany at the Peace of Westphalia (1648).jpg",
+   "w": 4014,
+   "h": 3110,
+   "q": "Peace of Westphalia 1648"
+  },
+  {
+   "file": "images/de_westphalia/4.jpg",
+   "title": "File:Gey Westf\u00e4lischer Friede.jpg",
+   "w": 800,
+   "h": 591,
+   "q": "Westf\u00e4lischer Friede"
+  }
  ]
 }

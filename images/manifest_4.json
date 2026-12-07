@@ -3280,5 +3280,21 @@
    "h": 3672,
    "q": "Euro-Skulptur Frankfurt"
   }
+ ],
+ "de_nord_stream_leak": [
+  {
+   "file": "images/de_nord_stream_leak/0.jpg",
+   "title": "File:Nord Stream gasbideak.jpg",
+   "w": 900,
+   "h": 887,
+   "q": "Nord Stream gas leak 2022"
+  },
+  {
+   "file": "images/de_nord_stream_leak/1.jpg",
+   "title": "File:Nord Stream Anschlag.png",
+   "w": 596,
+   "h": 616,
+   "q": "Nord Stream gas leak 2022"
+  }
  ]
 }

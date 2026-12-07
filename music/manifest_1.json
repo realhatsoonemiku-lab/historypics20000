@@ -1962,5 +1962,28 @@
    "q": "Wagner Die Meistersinger Vorspiel"
   }
  ],
- "schumann_rhenish": []
+ "schumann_rhenish": [],
+ "pachelbel": [
+  {
+   "file": "music/pachelbel_0.ogg",
+   "title": "File:Pachelbel - Canon in D major, P. 37 (Guitar).ogg",
+   "size": 2264836,
+   "length": 201.06448979591838,
+   "q": "Pachelbel Canon"
+  },
+  {
+   "file": "music/pachelbel_1.mp3",
+   "title": "File:Pachelbel Canon 1694 arrangement.mp3",
+   "size": 1840527,
+   "length": 230.00816366271755,
+   "q": "Pachelbel Canon"
+  },
+  {
+   "file": "music/pachelbel_2.mp3",
+   "title": "File:Canon in D Major (ISRC USUAN1100301).mp3",
+   "size": 5226209,
+   "length": 264.67269161853653,
+   "q": "Canon in D"
+  }
+ ]
 }

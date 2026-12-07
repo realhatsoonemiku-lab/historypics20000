@@ -3003,5 +3003,49 @@
    "h": 3328,
    "q": "Aachener Dom Pfalzkapelle"
   }
+ ],
+ "de_hanse_cog": [
+  {
+   "file": "images/de_hanse_cog/0.jpg",
+   "title": "File:Bremen-Industrieh\u00e4fen - Roland-M\u00fchle & Koggennachbau \"Roland von Bremen\" (2024).jpg",
+   "w": 3888,
+   "h": 4860,
+   "q": "Bremen cog Hanseatic"
+  },
+  {
+   "file": "images/de_hanse_cog/1.jpg",
+   "title": "File:Kogge RolandvonBremen Ubena.jpg",
+   "w": 2560,
+   "h": 1920,
+   "q": "Bremen cog Hanseatic"
+  },
+  {
+   "file": "images/de_hanse_cog/2.jpg",
+   "title": "File:Seal with Amsterdam cog ship in Hanseatic Museum in Bergen 2010.jpg",
+   "w": 2560,
+   "h": 1920,
+   "q": "Hanseatic cog ship"
+  },
+  {
+   "file": "images/de_hanse_cog/3.jpg",
+   "title": "File:Cast metal manhole cover - Dortmund Hansaplatz, displays a 'Hansakogge' (typical ship of the Hanseatic League) 2019-10-12.jpg",
+   "w": 6940,
+   "h": 5094,
+   "q": "Hanseatic cog ship"
+  },
+  {
+   "file": "images/de_hanse_cog/4.jpg",
+   "title": "File:Hanse Kogge S Kiel 22-06-2022 (1).jpg",
+   "w": 1920,
+   "h": 2560,
+   "q": "Hansekogge"
+  },
+  {
+   "file": "images/de_hanse_cog/5.jpg",
+   "title": "File:Skulptur An der Hansekogge 21 (Frife) Die Kogge&Nikolaus Bode&19822.jpg",
+   "w": 2970,
+   "h": 3916,
+   "q": "Hansekogge"
+  }
  ]
 }

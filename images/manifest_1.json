@@ -3365,5 +3365,21 @@
    "h": 3648,
    "q": "Jakob Fugger portrait"
   }
+ ],
+ "de_wartburg": [
+  {
+   "file": "images/de_wartburg/0.jpg",
+   "title": "File:Thuringia Eisenach asv2020-07 img23 Wartburg Castle.jpg",
+   "w": 7616,
+   "h": 4284,
+   "q": "Wartburg castle"
+  },
+  {
+   "file": "images/de_wartburg/1.jpg",
+   "title": "File:Outside view of Wartburg Castle (4).jpg",
+   "w": 6280,
+   "h": 3554,
+   "q": "Wartburg castle"
+  }
  ]
 }

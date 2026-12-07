@@ -3731,5 +3731,49 @@
    "h": 1200,
    "q": "Agenda 2010"
   }
+ ],
+ "de_refugees_2015": [
+  {
+   "file": "images/de_refugees_2015/0.jpg",
+   "title": "File:2015 Madeira Samsung (222).jpg",
+   "w": 1404,
+   "h": 609,
+   "q": "refugees Munich Hauptbahnhof 2015"
+  },
+  {
+   "file": "images/de_refugees_2015/1.jpg",
+   "title": "File:2015 Madeira Samsung (223).jpg",
+   "w": 5312,
+   "h": 2988,
+   "q": "refugees Munich Hauptbahnhof 2015"
+  },
+  {
+   "file": "images/de_refugees_2015/2.jpg",
+   "title": "File:Wzwz 141222 munich against racism j.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Refugees welcome Munich 2015"
+  },
+  {
+   "file": "images/de_refugees_2015/3.jpg",
+   "title": "File:M\u00fcnchen \u2014 Tegernseer Landstra\u00dfe Stadelheimer Stra\u00dfe (Wohncontainer).JPG",
+   "w": 5312,
+   "h": 2988,
+   "q": "Refugees welcome Munich 2015"
+  },
+  {
+   "file": "images/de_refugees_2015/4.jpg",
+   "title": "File:20151030 Syrians and Iraq refugees arrive at Skala Sykamias Lesvos Greece 2.jpg",
+   "w": 5000,
+   "h": 3337,
+   "q": "refugees Germany 2015"
+  },
+  {
+   "file": "images/de_refugees_2015/5.jpg",
+   "title": "File:Refugee camp Dresden Schnorrstra\u00dfe 2015 124918873.jpg",
+   "w": 3648,
+   "h": 1949,
+   "q": "refugees Germany 2015"
+  }
  ]
 }

@@ -2100,5 +2100,21 @@
    "h": 3821,
    "q": "Wawel Cathedral"
   }
+ ],
+ "pl_malbork": [
+  {
+   "file": "images/pl_malbork/0.jpg",
+   "title": "File:Panorama of Malbork Castle, part 4.jpg",
+   "w": 4138,
+   "h": 2706,
+   "q": "Malbork Castle"
+  },
+  {
+   "file": "images/pl_malbork/1.jpg",
+   "title": "File:Malbork Castle 2023 008.jpg",
+   "w": 2814,
+   "h": 4232,
+   "q": "Malbork Castle"
+  }
  ]
 }

@@ -2530,5 +2530,35 @@
    "h": 2584,
    "q": "Battle of Vienna 1683 painting"
   }
+ ],
+ "pl_stanislaw_august": [
+  {
+   "file": "images/pl_stanislaw_august/0.jpg",
+   "title": "File:Death of Stanis\u0142aw August Poniatowski.PNG",
+   "w": 2690,
+   "h": 2669,
+   "q": "Stanis\u0142aw August Poniatowski Bacciarelli"
+  },
+  {
+   "file": "images/pl_stanislaw_august/1.jpg",
+   "title": "File:Marcello Bacciarelli - Portrait of Stanis\u0142aw August Poniatowski - MP 1098 MNW - National Museum in Warsaw.jpg",
+   "w": 647,
+   "h": 800,
+   "q": "Stanis\u0142aw August Poniatowski Bacciarelli"
+  },
+  {
+   "file": "images/pl_stanislaw_august/2.jpg",
+   "title": "File:Jacques-Louis David - Equestrian portrait of Stanis\u0142aw Kostka Potocki - Google Art Project.jpg",
+   "w": 2537,
+   "h": 3501,
+   "q": "Stanis\u0142aw August portrait"
+  },
+  {
+   "file": "images/pl_stanislaw_august/3.jpg",
+   "title": "File:Per Krafft - Portrait of Stanis\u0142aw August Poniatowski, King of Poland - MP 4511 - National Museum in Warsaw.jpg",
+   "w": 3691,
+   "h": 4941,
+   "q": "Stanis\u0142aw August portrait"
+  }
  ]
 }

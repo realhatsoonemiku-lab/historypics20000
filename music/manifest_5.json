@@ -1905,5 +1905,28 @@
    "length": 106.461,
    "q": "Gaude Mater Polonia"
   }
+ ],
+ "paderewski": [
+  {
+   "file": "music/paderewski_0.ogg",
+   "title": "File:Paderewski - Minuet in G, Op. 14 no 1.ogg",
+   "size": 3892571,
+   "length": 234.3056875,
+   "q": "Paderewski Minuet"
+  },
+  {
+   "file": "music/paderewski_1.ogg",
+   "title": "File:Minuet in G (Beethoven), piano.ogg",
+   "size": 945117,
+   "length": 143.51673469387754,
+   "q": "Paderewski Minuet"
+  },
+  {
+   "file": "music/paderewski_2.ogg",
+   "title": "File:Paderewski - Steinway grand piano.ogg",
+   "size": 3244751,
+   "length": 197.69469387755103,
+   "q": "Paderewski piano"
+  }
  ]
 }

@@ -3082,5 +3082,42 @@
    "h": 427,
    "q": "Gutenberg engraving"
   }
+ ],
+ "de_peasants_war": [
+  {
+   "file": "images/de_peasants_war/0.jpg",
+   "title": "File:Arrival of peasants to Stuttgart, 1525.jpg",
+   "w": 2512,
+   "h": 1816,
+   "q": "German Peasants War 1525"
+  },
+  {
+   "file": "images/de_peasants_war/1.jpg",
+   "title": "File:The loyal peasants of Wellerbach and Ramstein capture the rebellious peasants of Bolbenhausen for the Elector in 1525. (After the painting by F. Piloty.jpg",
+   "w": 1396,
+   "h": 1442,
+   "q": "German Peasants War 1525"
+  },
+  {
+   "file": "images/de_peasants_war/2.jpg",
+   "title": "File:Freiburg Bauernkrieg 1525.jpg",
+   "w": 2601,
+   "h": 1588,
+   "q": "Bauernkrieg 1525"
+  },
+  {
+   "file": "images/de_peasants_war/3.jpg",
+   "title": "File:B-1523-Bauernkrieg.jpg",
+   "w": 2459,
+   "h": 3274,
+   "q": "Peasants War woodcut"
+  },
+  {
+   "file": "images/de_peasants_war/4.jpg",
+   "title": "File:Rudolf Schiestl Anno Domini 1525.tif",
+   "w": 1425,
+   "h": 1909,
+   "q": "Peasants War woodcut"
+  }
  ]
 }

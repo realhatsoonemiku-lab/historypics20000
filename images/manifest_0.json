@@ -2709,5 +2709,35 @@
    "h": 3317,
    "q": "Strajk dzieci wrzesi\u0144skich"
   }
+ ],
+ "pl_versailles": [
+  {
+   "file": "images/pl_versailles/0.jpg",
+   "title": "File:Signing of the Treaty of Versailles, by John Christen Johansen.jpg",
+   "w": 1000,
+   "h": 1090,
+   "q": "Treaty of Versailles signing"
+  },
+  {
+   "file": "images/pl_versailles/1.jpg",
+   "title": "File:Arrangement of tables for signing of Treaty of Versailles 1919-06-27.JPEG",
+   "w": 2784,
+   "h": 2016,
+   "q": "Treaty of Versailles signing"
+  },
+  {
+   "file": "images/pl_versailles/2.jpg",
+   "title": "File:Orpen, William (Sir) (RA) - The Signing of Peace in the Hall of Mirrors, Versailles, 28th June 1919 - Google Art Project.jpg",
+   "w": 2568,
+   "h": 3082,
+   "q": "Signing of Peace Versailles Orpen"
+  },
+  {
+   "file": "images/pl_versailles/3.jpg",
+   "title": "File:William Orpen - The Signing of Peace in the Hall of Mirrors - Detail 3.jpg",
+   "w": 2270,
+   "h": 1920,
+   "q": "Signing of Peace Versailles Orpen"
+  }
  ]
 }

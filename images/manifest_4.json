@@ -2455,5 +2455,42 @@
    "h": 647,
    "q": "Okr\u0105g\u0142y St\u00f3\u0142 1989"
   }
+ ],
+ "pl_army_parade": [
+  {
+   "file": "images/pl_army_parade/0.jpg",
+   "title": "File:Polish Armed Forces Day Parade (7972288).jpg",
+   "w": 5229,
+   "h": 3486,
+   "q": "Polish Army parade 2023"
+  },
+  {
+   "file": "images/pl_army_parade/1.jpg",
+   "title": "File:Polish Armed Forces Day Parade (7972289).jpg",
+   "w": 4775,
+   "h": 3183,
+   "q": "Polish Army parade 2023"
+  },
+  {
+   "file": "images/pl_army_parade/2.jpg",
+   "title": "File:Defilada \u201eSilna Bia\u0142o-Czerwona\u201d na \u015awi\u0119to Wojska Polskiego, 2023, 3.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Defilada Wojska Polskiego 2023"
+  },
+  {
+   "file": "images/pl_army_parade/3.jpg",
+   "title": "File:Defilada \u201eSilna Bia\u0142o-Czerwona\u201d na \u015awi\u0119to Wojska Polskiego, 2023, 2.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Defilada Wojska Polskiego 2023"
+  },
+  {
+   "file": "images/pl_army_parade/4.jpg",
+   "title": "File:Polish Army T-72 at Armed Forces Day parade Warsaw - DSCF0736.jpg",
+   "w": 3203,
+   "h": 2386,
+   "q": "Polish Army Day parade"
+  }
  ]
 }

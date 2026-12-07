@@ -3056,5 +3056,28 @@
    "q": "Kajetan So\u0142tyk bishop portrait"
   }
  ],
- "pr_dzerzhinsky_fall": []
+ "pr_dzerzhinsky_fall": [],
+ "pr_rokossovsky": [
+  {
+   "file": "images/pr_rokossovsky/0.jpg",
+   "title": "File:Konstanty Rokossowski.jpg",
+   "w": 750,
+   "h": 1015,
+   "q": "Konstanty Rokossowski Marshal of Poland"
+  },
+  {
+   "file": "images/pr_rokossovsky/1.jpg",
+   "title": "File:Marshal of Poland Konstanty Rokossowski portrait.jpg",
+   "w": 577,
+   "h": 780,
+   "q": "Konstanty Rokossowski Marshal of Poland"
+  },
+  {
+   "file": "images/pr_rokossovsky/2.jpg",
+   "title": "File:Konstantin Rokossovsky colorized by colorbykevin.jpg",
+   "w": 1680,
+   "h": 2271,
+   "q": "Konstantin Rokossovsky portrait"
+  }
+ ]
 }

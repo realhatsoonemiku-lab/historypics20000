@@ -2948,5 +2948,49 @@
    "h": 1985,
    "q": "Poland European Union 2004"
   }
+ ],
+ "pl_warsaw_skyline": [
+  {
+   "file": "images/pl_warsaw_skyline/0.jpg",
+   "title": "File:Warsaw 2023 039 Palace Cathedral Skyline.jpg",
+   "w": 4512,
+   "h": 3000,
+   "q": "Warsaw skyline"
+  },
+  {
+   "file": "images/pl_warsaw_skyline/1.jpg",
+   "title": "File:A Warsaw skyline at dusk 3345h5u5.jpg",
+   "w": 3253,
+   "h": 1791,
+   "q": "Warsaw skyline"
+  },
+  {
+   "file": "images/pl_warsaw_skyline/2.jpg",
+   "title": "File:Warsaw by night (1) (570505127).jpg",
+   "w": 3872,
+   "h": 2592,
+   "q": "Warsaw skyline night"
+  },
+  {
+   "file": "images/pl_warsaw_skyline/3.jpg",
+   "title": "File:Warsaw by night (2) (570526545).jpg",
+   "w": 3872,
+   "h": 2592,
+   "q": "Warsaw skyline night"
+  },
+  {
+   "file": "images/pl_warsaw_skyline/4.jpg",
+   "title": "File:Aw152DSC 1145.jpg",
+   "w": 2891,
+   "h": 1912,
+   "q": "Warszawa panorama"
+  },
+  {
+   "file": "images/pl_warsaw_skyline/5.jpg",
+   "title": "File:Budynek \u201eTatr\u201d na Dynasach (61964).jpg",
+   "w": 1254,
+   "h": 1071,
+   "q": "Warszawa panorama"
+  }
  ]
 }

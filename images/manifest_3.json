@@ -3449,5 +3449,49 @@
    "h": 201,
    "q": "Willy Brandt portrait"
   }
+ ],
+ "de_wall_1989": [
+  {
+   "file": "images/de_wall_1989/0.jpg",
+   "title": "File:Juggling on the Berlin Wall 1a.jpg",
+   "w": 1179,
+   "h": 1743,
+   "q": "Fall of the Berlin Wall 1989"
+  },
+  {
+   "file": "images/de_wall_1989/1.jpg",
+   "title": "File:West and East Germans at the Brandenburg Gate in 1989.jpg",
+   "w": 661,
+   "h": 498,
+   "q": "Fall of the Berlin Wall 1989"
+  },
+  {
+   "file": "images/de_wall_1989/2.jpg",
+   "title": "File:BrandenburgerTorDezember1989-sw.jpg",
+   "w": 2706,
+   "h": 1790,
+   "q": "Berlin Wall 1989 crowd Brandenburg Gate"
+  },
+  {
+   "file": "images/de_wall_1989/3.jpg",
+   "title": "File:BrandenburgerTorDezember1989.jpg",
+   "w": 2780,
+   "h": 1870,
+   "q": "Berlin Wall 1989 crowd Brandenburg Gate"
+  },
+  {
+   "file": "images/de_wall_1989/4.jpg",
+   "title": "File:Gedenkst\u00e4tte Mauerfall 1989 Schwedter Stra\u00dfe Berlin 02.jpg",
+   "w": 3174,
+   "h": 3543,
+   "q": "Mauerfall 1989"
+  },
+  {
+   "file": "images/de_wall_1989/5.jpg",
+   "title": "File:Gedenkst\u00e4tte Mauerfall 1989 Schwedter Stra\u00dfe Berlin 10.jpg",
+   "w": 3200,
+   "h": 5632,
+   "q": "Mauerfall 1989"
+  }
  ]
 }

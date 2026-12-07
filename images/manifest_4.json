@@ -3227,5 +3227,35 @@
    "h": 1200,
    "q": "Warschauer Kniefall"
   }
+ ],
+ "de_trabant": [
+  {
+   "file": "images/de_trabant/0.jpg",
+   "title": "File:Trabant P 601 S, Bj. 1986 (Foto Sp 2016-06-05).JPG",
+   "w": 3088,
+   "h": 2058,
+   "q": "Trabant 601"
+  },
+  {
+   "file": "images/de_trabant/1.jpg",
+   "title": "File:Cream Trabant 601 S side view.jpg",
+   "w": 2888,
+   "h": 1320,
+   "q": "Trabant 601"
+  },
+  {
+   "file": "images/de_trabant/2.jpg",
+   "title": "File:Trabant (2560030746).jpg",
+   "w": 3072,
+   "h": 2304,
+   "q": "Trabant car GDR"
+  },
+  {
+   "file": "images/de_trabant/3.jpg",
+   "title": "File:Trabant 601 K\u00fcbel front.jpg",
+   "w": 1551,
+   "h": 926,
+   "q": "Trabant car GDR"
+  }
  ]
 }

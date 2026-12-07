@@ -2950,5 +2950,28 @@
    "h": 480,
    "q": "Katyn massacre 1943 graves"
   }
+ ],
+ "pr_dostoevsky": [
+  {
+   "file": "images/pr_dostoevsky/0.jpg",
+   "title": "File:Vasily Perov - \u041f\u043e\u0440\u0442\u0440\u0435\u0442 \u0424.\u041c.\u0414\u043e\u0441\u0442\u043e\u0435\u0432\u0441\u043a\u043e\u0433\u043e - Google Art Project.jpg",
+   "w": 3200,
+   "h": 4000,
+   "q": "Fyodor Dostoevsky portrait Perov"
+  },
+  {
+   "file": "images/pr_dostoevsky/1.jpg",
+   "title": "File:Dostoevsky 1872.jpg",
+   "w": 1400,
+   "h": 1746,
+   "q": "Fyodor Dostoevsky portrait Perov"
+  },
+  {
+   "file": "images/pr_dostoevsky/2.jpg",
+   "title": "File:Dostoevsky 1879.jpg",
+   "w": 407,
+   "h": 528,
+   "q": "Dostoevsky 1879 photograph"
+  }
  ]
 }

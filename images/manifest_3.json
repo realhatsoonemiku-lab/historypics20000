@@ -2508,5 +2508,28 @@
    "h": 297,
    "q": "Polish border 1 September 1939 Germans"
   }
+ ],
+ "pl_ghetto_uprising": [
+  {
+   "file": "images/pl_ghetto_uprising/0.jpg",
+   "title": "File:Stroop Report - Warsaw Ghetto Uprising 06b.jpg",
+   "w": 2766,
+   "h": 1964,
+   "q": "Warsaw Ghetto Uprising"
+  },
+  {
+   "file": "images/pl_ghetto_uprising/1.jpg",
+   "title": "File:Stroop Report - Warsaw Ghetto Uprising 13.jpg",
+   "w": 2100,
+   "h": 2937,
+   "q": "Warsaw Ghetto Uprising"
+  },
+  {
+   "file": "images/pl_ghetto_uprising/2.jpg",
+   "title": "File:Stroop Report - Warsaw Ghetto Uprising 03.jpg",
+   "w": 1868,
+   "h": 1289,
+   "q": "Stroop Report photo"
+  }
  ]
 }

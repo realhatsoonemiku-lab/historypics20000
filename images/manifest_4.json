@@ -2432,5 +2432,28 @@
    "h": 3679,
    "q": "Jan Pawe\u0142 II"
   }
+ ],
+ "pl_round_table": [
+  {
+   "file": "images/pl_round_table/0.jpg",
+   "title": "File:Okr\u0105g\u0142y St\u00f3\u0142 Pa\u0142ac Prezydencki w Warszawie 2019.jpg",
+   "w": 7321,
+   "h": 4886,
+   "q": "Polish Round Table 1989"
+  },
+  {
+   "file": "images/pl_round_table/1.jpg",
+   "title": "File:Gda\u0144sk-flag with logo of 30. anniversary of Round Table.jpg",
+   "w": 2048,
+   "h": 1536,
+   "q": "Polish Round Table 1989"
+  },
+  {
+   "file": "images/pl_round_table/2.jpg",
+   "title": "File:Okr\u0105g\u0142y St\u00f3\u0142 1989.jpg",
+   "w": 1024,
+   "h": 647,
+   "q": "Okr\u0105g\u0142y St\u00f3\u0142 1989"
+  }
  ]
 }

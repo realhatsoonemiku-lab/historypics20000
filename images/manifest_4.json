@@ -2402,5 +2402,35 @@
    "h": 1173,
    "q": "Big Three Yalta"
   }
+ ],
+ "pl_jp2": [
+  {
+   "file": "images/pl_jp2/0.jpg",
+   "title": "File:Pope John Paul-II.jpg",
+   "w": 708,
+   "h": 833,
+   "q": "Pope John Paul II portrait"
+  },
+  {
+   "file": "images/pl_jp2/1.jpg",
+   "title": "File:George H W Bush and Pope John Paul II (cropped).jpg",
+   "w": 589,
+   "h": 872,
+   "q": "Pope John Paul II portrait"
+  },
+  {
+   "file": "images/pl_jp2/2.jpg",
+   "title": "File:JPII 29 09 2004 2.JPG",
+   "w": 1280,
+   "h": 960,
+   "q": "Jan Pawe\u0142 II"
+  },
+  {
+   "file": "images/pl_jp2/3.jpg",
+   "title": "File:EFE CM-112 Juan Pablo II - Concepci\u00f3n.jpg",
+   "w": 5960,
+   "h": 3679,
+   "q": "Jan Pawe\u0142 II"
+  }
  ]
 }

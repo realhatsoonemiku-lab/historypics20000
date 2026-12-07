@@ -1942,5 +1942,28 @@
    "length": 241.33333333333334,
    "q": "Wieniawski"
   }
+ ],
+ "beethoven5": [
+  {
+   "file": "music/beethoven5_0.ogg",
+   "title": "File:Ludwig van Beethoven - Symphonie 5 c-moll - 1. Allegro con brio.ogg",
+   "size": 7242148,
+   "length": 436.02222222222224,
+   "q": "Beethoven Symphony No. 5"
+  },
+  {
+   "file": "music/beethoven5_1.ogg",
+   "title": "File:Beethoven Symphony No. 5 Movement 2, La Folia Variation (measures 166 - 183).ogg",
+   "size": 499957,
+   "length": 27.039637188208616,
+   "q": "Beethoven Symphony No. 5"
+  },
+  {
+   "file": "music/beethoven5_2.oga",
+   "title": "File:Victor Concert Orchestra 1917 Beethoven 5th symphony fourth movement.oga",
+   "size": 7656895,
+   "length": 532.8180498866213,
+   "q": "Beethoven 5th Symphony first movement"
+  }
  ]
 }

@@ -1882,5 +1882,21 @@
    "length": 147.23773242630386,
    "q": "Bogurodzica"
   }
+ ],
+ "warszawianka": [
+  {
+   "file": "music/warszawianka_0.ogg",
+   "title": "File:Jan Stern - Warszawianka 1905.ogg",
+   "size": 1956940,
+   "length": 146.15866213151926,
+   "q": "Warszawianka"
+  },
+  {
+   "file": "music/warszawianka_1.opus",
+   "title": "File:Whirlwinds of Danger - Warszawianka 1905 (piano-vocals).opus",
+   "size": 2243420,
+   "length": 134.301,
+   "q": "Warszawianka"
+  }
  ]
 }

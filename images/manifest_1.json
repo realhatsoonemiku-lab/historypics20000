@@ -3798,5 +3798,35 @@
    "h": 3148,
    "q": "Volkswagen Werk Wolfsburg"
   }
+ ],
+ "de_leopard": [
+  {
+   "file": "images/de_leopard/0.jpg",
+   "title": "File:Leopard 2 A5 der Bundeswehr.jpg",
+   "w": 2646,
+   "h": 1771,
+   "q": "Leopard 2 tank Bundeswehr"
+  },
+  {
+   "file": "images/de_leopard/1.jpg",
+   "title": "File:Leopard 2 PL.jpg",
+   "w": 1024,
+   "h": 768,
+   "q": "Leopard 2 tank Bundeswehr"
+  },
+  {
+   "file": "images/de_leopard/2.jpg",
+   "title": "File:Leopard 2A7.jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "Leopard 2A7"
+  },
+  {
+   "file": "images/de_leopard/3.jpg",
+   "title": "File:Tank Leopard 2A7 NATO Days 2022.jpg",
+   "w": 4608,
+   "h": 2304,
+   "q": "Leopard 2A7"
+  }
  ]
 }

@@ -3505,5 +3505,49 @@
    "h": 334,
    "q": "Schr\u00f6der Putin"
   }
+ ],
+ "de_bundestag": [
+  {
+   "file": "images/de_bundestag/0.jpg",
+   "title": "File:Anna Aeikens, MdB; Rede am 16.09.2025 im Deutschen Bundestag in Berlin.png",
+   "w": 4272,
+   "h": 2848,
+   "q": "Bundestag plenary hall"
+  },
+  {
+   "file": "images/de_bundestag/1.jpg",
+   "title": "File:Reichstag Plenarsaal des Bundestags.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Bundestag plenary hall"
+  },
+  {
+   "file": "images/de_bundestag/2.jpg",
+   "title": "File:Berlin-Reichstag-Plenarsaal des Bundestags-04-2022-gje.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Plenarsaal Bundestag Reichstag"
+  },
+  {
+   "file": "images/de_bundestag/3.jpg",
+   "title": "File:Berlin-Reichstag-Plenarsaal des Bundestags-02-2022-gje.jpg",
+   "w": 3024,
+   "h": 4032,
+   "q": "Plenarsaal Bundestag Reichstag"
+  },
+  {
+   "file": "images/de_bundestag/4.jpg",
+   "title": "File:Bundestag.jpg",
+   "w": 398,
+   "h": 265,
+   "q": "German Bundestag session"
+  },
+  {
+   "file": "images/de_bundestag/5.jpg",
+   "title": "File:2020-10-29 Peter Boehringer MdB AfD by OlafKosinsky 1995.jpg",
+   "w": 3648,
+   "h": 5472,
+   "q": "German Bundestag session"
+  }
  ]
 }

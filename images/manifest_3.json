@@ -2476,5 +2476,21 @@
    "h": 1365,
    "q": "Odzyskanie niepodleg\u0142o\u015bci 1918"
   }
+ ],
+ "pl_tukhachevsky": [
+  {
+   "file": "images/pl_tukhachevsky/0.jpg",
+   "title": "File:Mikhail Tukhachevsky.jpg",
+   "w": 965,
+   "h": 1297,
+   "q": "Mikhail Tukhachevsky"
+  },
+  {
+   "file": "images/pl_tukhachevsky/1.jpg",
+   "title": "File:Tukhachevsky-mikhail-2.jpg",
+   "w": 153,
+   "h": 251,
+   "q": "Mikhail Tukhachevsky"
+  }
  ]
 }

@@ -1760,5 +1760,49 @@
    "length": 164.36,
    "q": "Chopin Revolutionary Etude"
   }
+ ],
+ "chopin_funeral": [
+  {
+   "file": "music/chopin_funeral_0.ogg",
+   "title": "File:Funeral March Chopin Op 72 2.ogg",
+   "size": 5691110,
+   "length": 351.768,
+   "q": "Chopin Funeral March"
+  },
+  {
+   "file": "music/chopin_funeral_1.ogg",
+   "title": "File:Chopin - Preludes, Op. 28 - No. 20 'Funeral march'.ogg",
+   "size": 1350327,
+   "length": 90.5578231292517,
+   "q": "Chopin Funeral March"
+  },
+  {
+   "file": "music/chopin_funeral_2.ogg",
+   "title": "File:Chopin Pitman sonata no 2 in b flat minor funeral march III marche funebre lento.ogg",
+   "size": 12978873,
+   "length": 551.6538775510204,
+   "q": "Chopin Funeral March"
+  },
+  {
+   "file": "music/chopin_funeral_3.ogg",
+   "title": "File:Frederic Chopin Piano Sonata No.2 in B flat minor Op35 - III Marche Funebre.ogg",
+   "size": 7737214,
+   "length": 589.0438095238095,
+   "q": "Chopin Sonata No. 2 Marche funebre"
+  },
+  {
+   "file": "music/chopin_funeral_4.ogg",
+   "title": "File:Chopin Sonata no 2 3rd movement.ogg",
+   "size": 8968192,
+   "length": 450.9779591836735,
+   "q": "Chopin Sonata No. 2 Marche funebre"
+  },
+  {
+   "file": "music/chopin_funeral_5.ogg",
+   "title": "File:Frederic Chopin - Marche fun\u00e8bre.ogg",
+   "size": 953025,
+   "length": 101.25061224489797,
+   "q": "Chopin Sonata No. 2 Marche funebre"
+  }
  ]
 }

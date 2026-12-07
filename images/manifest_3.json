@@ -2416,5 +2416,35 @@
    "h": 270,
    "q": "Mickiewicz Ruszczyc"
   }
+ ],
+ "pl_warsaw_citadel": [
+  {
+   "file": "images/pl_warsaw_citadel/0.jpg",
+   "title": "File:Warsaw Citadel aerial photographs 2019 P03.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Warsaw Citadel"
+  },
+  {
+   "file": "images/pl_warsaw_citadel/1.jpg",
+   "title": "File:Warsaw Citadel aerial photographs 2019 P01.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Warsaw Citadel"
+  },
+  {
+   "file": "images/pl_warsaw_citadel/2.jpg",
+   "title": "File:Cytadela Warszawska Brama Strace\u0144 2017.jpg",
+   "w": 7107,
+   "h": 4791,
+   "q": "Cytadela Warszawska Brama Strace\u0144"
+  },
+  {
+   "file": "images/pl_warsaw_citadel/3.jpg",
+   "title": "File:Cytadela Warszawska - Brama Strace\u0144 (d. Wrota Iwanowskie).jpg",
+   "w": 5917,
+   "h": 3945,
+   "q": "Cytadela Warszawska Brama Strace\u0144"
+  }
  ]
 }

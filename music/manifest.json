@@ -1848,5 +1848,42 @@
    "length": 185.66400310157664,
    "q": "Chopin Military Polonaise"
   }
+ ],
+ "chopin_ballade1": [
+  {
+   "file": "music/chopin_ballade1_0.mp3",
+   "title": "File:Chopin Ballade no. 1 in G minor, Op. 23 Frank L\u00e9vy.mp3",
+   "size": 10649881,
+   "length": 613.6080009386367,
+   "q": "Chopin Ballade No. 1"
+  },
+  {
+   "file": "music/chopin_ballade1_1.ogg",
+   "title": "File:Frederic Chopin - ballade no. 1 in g minor, op. 23.ogg",
+   "size": 12906323,
+   "length": 678.9365759637188,
+   "q": "Chopin Ballade No. 1"
+  },
+  {
+   "file": "music/chopin_ballade1_2.ogg",
+   "title": "File:Chopin, Fr\u00e9d\u00e9ric - Ballade no. 4 in f minor, op. 52.ogg",
+   "size": 16024390,
+   "length": 844.0304535147392,
+   "q": "Chopin Ballade No. 1"
+  },
+  {
+   "file": "music/chopin_ballade1_3.mp3",
+   "title": "File:Ballade no. 1 - Op. 23.mp3",
+   "size": 12382720,
+   "length": 613.6383434453859,
+   "q": "Chopin Ballade G minor Op. 23"
+  },
+  {
+   "file": "music/chopin_ballade1_4.ogg",
+   "title": "File:Fryderyk Chopin - Ballade n.1 - Eunmi Ko.ogg",
+   "size": 30361871,
+   "length": 572.4925833333333,
+   "q": "Chopin Ballade G minor Op. 23"
+  }
  ]
 }

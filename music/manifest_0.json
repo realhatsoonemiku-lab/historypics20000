@@ -1897,5 +1897,28 @@
    "length": 27.76816326530612,
    "q": "Chopin Prelude E minor"
   }
+ ],
+ "mazurek": [
+  {
+   "file": "music/mazurek_0.ogg",
+   "title": "File:Mazurek D\u0105browskiego (1930).ogg",
+   "size": 1579737,
+   "length": 142.63399092970522,
+   "q": "Mazurek D\u0105browskiego"
+  },
+  {
+   "file": "music/mazurek_1.ogg",
+   "title": "File:Mazurek D\u0105browskiego (1901).ogg",
+   "size": 1195437,
+   "length": 109.56700680272108,
+   "q": "Mazurek D\u0105browskiego"
+  },
+  {
+   "file": "music/mazurek_2.ogg",
+   "title": "File:National-Anthem-of-the-Polish-People's-Republic.ogg",
+   "size": 670298,
+   "length": 47.9027664399093,
+   "q": "Polish national anthem"
+  }
  ]
 }

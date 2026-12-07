@@ -2085,5 +2085,35 @@
    "h": 746,
    "q": "Bitwa pod Grunwaldem Matejko"
   }
+ ],
+ "pl_wawel_courtyard": [
+  {
+   "file": "images/pl_wawel_courtyard/0.jpg",
+   "title": "File:Arcaded Courtyard at Wawel Castle, Krakow.jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Wawel arcaded courtyard"
+  },
+  {
+   "file": "images/pl_wawel_courtyard/1.jpg",
+   "title": "File:Poland (Krakow) Arcaded courtyard of Wawel Royal Castle (37087042994).jpg",
+   "w": 3411,
+   "h": 2729,
+   "q": "Wawel arcaded courtyard"
+  },
+  {
+   "file": "images/pl_wawel_courtyard/2.jpg",
+   "title": "File:The 16th century Renaissance inner courtyard of Wawel Castle (9156965749).jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Wawel renaissance courtyard"
+  },
+  {
+   "file": "images/pl_wawel_courtyard/3.jpg",
+   "title": "File:Wawel Castle, 16th century Renaissance inner courtyard - panoramio.jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Wawel renaissance courtyard"
+  }
  ]
 }

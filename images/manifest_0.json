@@ -2776,5 +2776,42 @@
    "h": 3565,
    "q": "Warszawa przedwojenna"
   }
+ ],
+ "pl_katyn": [
+  {
+   "file": "images/pl_katyn/0.jpg",
+   "title": "File:2015 K\u0142odzko, ratusz 04.JPG",
+   "w": 2383,
+   "h": 4068,
+   "q": "Katyn massacre"
+  },
+  {
+   "file": "images/pl_katyn/1.jpg",
+   "title": "File:Katyn massacre 5.jpg",
+   "w": 600,
+   "h": 480,
+   "q": "Katyn massacre"
+  },
+  {
+   "file": "images/pl_katyn/2.jpg",
+   "title": "File:Stewart and Gilder review exhumed documents at the Katyn grave site.jpg",
+   "w": 196,
+   "h": 257,
+   "q": "Katy\u0144 1943 exhumation"
+  },
+  {
+   "file": "images/pl_katyn/3.jpg",
+   "title": "File:Toronto-katyn-memorial.jpg",
+   "w": 1395,
+   "h": 1798,
+   "q": "Katyn memorial"
+  },
+  {
+   "file": "images/pl_katyn/4.jpg",
+   "title": "File:Katyn Spring Toronto.jpg",
+   "w": 450,
+   "h": 675,
+   "q": "Katyn memorial"
+  }
  ]
 }

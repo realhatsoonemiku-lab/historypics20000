@@ -3448,5 +3448,28 @@
    "h": 3494,
    "q": "V\u00f6lkerschlacht bei Leipzig"
   }
+ ],
+ "de_versailles_1871": [
+  {
+   "file": "images/de_versailles_1871/0.jpg",
+   "title": "File:A v Werner - Kaiserproklamation am 18 Januar 1871 (3. Fassung 1885).jpg",
+   "w": 1482,
+   "h": 1097,
+   "q": "Proclamation of the German Empire Anton von Werner"
+  },
+  {
+   "file": "images/de_versailles_1871/1.jpg",
+   "title": "File:Anton von Werner - Kaiserproklamation am 18. Januar 1871 (3. Fassung 1885).jpg",
+   "w": 1482,
+   "h": 1097,
+   "q": "Proclamation of the German Empire Anton von Werner"
+  },
+  {
+   "file": "images/de_versailles_1871/2.jpg",
+   "title": "File:Anton von Werner - Kaiserproklamation in Versailles 1871.jpg",
+   "w": 1292,
+   "h": 1095,
+   "q": "Kaiserproklamation Versailles 1871"
+  }
  ]
 }

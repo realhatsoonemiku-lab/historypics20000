@@ -3199,5 +3199,35 @@
    "h": 567,
    "q": "Mieszko baptism"
   }
+ ],
+ "pr_red_square_1968": [
+  {
+   "file": "images/pr_red_square_1968/0.jpg",
+   "title": "File:Za vashu i nashu svobodu.jpg",
+   "w": 354,
+   "h": 135,
+   "q": "1968 Red Square demonstration"
+  },
+  {
+   "file": "images/pr_red_square_1968/1.jpg",
+   "title": "File:Samizdat Natalya Gorbanevskaya Noon Cover.jpg",
+   "w": 2448,
+   "h": 3264,
+   "q": "1968 Red Square demonstration"
+  },
+  {
+   "file": "images/pr_red_square_1968/2.jpg",
+   "title": "File:8 25 08Moscow.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Demonstration Red Square 25 August 1968"
+  },
+  {
+   "file": "images/pr_red_square_1968/3.jpg",
+   "title": "File:8 25 08Moscow2.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Demonstration Red Square 25 August 1968"
+  }
  ]
 }

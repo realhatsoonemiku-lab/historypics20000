@@ -3400,5 +3400,28 @@
    "h": 2661,
    "q": "Ursula von der Leyen European Commission"
   }
+ ],
+ "de_hindenburg_ludendorff": [
+  {
+   "file": "images/de_hindenburg_ludendorff/0.jpg",
+   "title": "File:Hindenburg, Kaiser, Ludendorff HD-SN-99-02150.JPG",
+   "w": 2962,
+   "h": 2048,
+   "q": "Hindenburg Ludendorff"
+  },
+  {
+   "file": "images/de_hindenburg_ludendorff/1.jpg",
+   "title": "File:Bundesarchiv Bild 146-1970-073-47, Paul v. Hindenburg, Erich Ludendorff.jpg",
+   "w": 560,
+   "h": 800,
+   "q": "Hindenburg Ludendorff"
+  },
+  {
+   "file": "images/de_hindenburg_ludendorff/2.jpg",
+   "title": "File:Hindenburg and ludendorff.jpg",
+   "w": 1420,
+   "h": 2054,
+   "q": "Hindenburg and Ludendorff 1917"
+  }
  ]
 }

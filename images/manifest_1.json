@@ -2371,5 +2371,21 @@
    "h": 4447,
    "q": "Legnica Hedwig Codex"
   }
+ ],
+ "pl_casimir_jews": [
+  {
+   "file": "images/pl_casimir_jews/0.jpg",
+   "title": "File:Wojciech Gerson - Reception of the Jews - MP 2035 - National Museum in Warsaw.jpg",
+   "w": 2500,
+   "h": 1905,
+   "q": "Kazimierz Wielki \u017bydzi"
+  },
+  {
+   "file": "images/pl_casimir_jews/1.jpg",
+   "title": "File:Gerson Reception of the Jews.png",
+   "w": 2300,
+   "h": 1676,
+   "q": "Kazimierz Wielki \u017bydzi"
+  }
  ]
 }

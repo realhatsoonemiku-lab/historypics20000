@@ -2651,5 +2651,35 @@
    "h": 360,
    "q": "Smolensk Tu-154 crash"
   }
+ ],
+ "pl_old_town_rebuilt": [
+  {
+   "file": "images/pl_old_town_rebuilt/0.jpg",
+   "title": "File:Old Town Market Square, 2026.., Warsaw, Poland.jpg",
+   "w": 3630,
+   "h": 2604,
+   "q": "Warsaw Old Town Market Square"
+  },
+  {
+   "file": "images/pl_old_town_rebuilt/1.jpg",
+   "title": "File:Old Town Market Square., 2026, Warsaw, Poland.jpg",
+   "w": 4358,
+   "h": 2780,
+   "q": "Warsaw Old Town Market Square"
+  },
+  {
+   "file": "images/pl_old_town_rebuilt/2.jpg",
+   "title": "File:Warsaw's Old Town Market Place (9629393863).jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Warsaw Old Town rebuilt"
+  },
+  {
+   "file": "images/pl_old_town_rebuilt/3.jpg",
+   "title": "File:Warsaw's Old Town Market Place (9629660183).jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Warsaw Old Town rebuilt"
+  }
  ]
 }

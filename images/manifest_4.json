@@ -2638,7 +2638,36 @@
    "q": "Soviet deportations Poles Kazakhstan"
   }
  ],
- "pr_katyn_1990": [],
+ "pr_katyn_1990": [
+  {
+   "file": "images/pr_katyn_1990/0.jpg",
+   "title": "File:Wojciech jaruzelski 2006.jpg",
+   "w": 480,
+   "h": 640,
+   "q": "Wojciech Jaruzelski"
+  },
+  {
+   "file": "images/pr_katyn_1990/1.jpg",
+   "title": "File:Wojciech Jaruzelski 1980s.jpg",
+   "w": 253,
+   "h": 446,
+   "q": "Wojciech Jaruzelski"
+  },
+  {
+   "file": "images/pr_katyn_1990/2.jpg",
+   "title": "File:Mikhail and Raisa Gorbachev in Ottawa 29 May 1990.jpg",
+   "w": 5353,
+   "h": 3539,
+   "q": "Mikhail Gorbachev 1990"
+  },
+  {
+   "file": "images/pr_katyn_1990/3.jpg",
+   "title": "File:Gorbachev's visit to Lithuania (Vilnius, 1990).jpg",
+   "w": 6176,
+   "h": 4045,
+   "q": "Mikhail Gorbachev 1990"
+  }
+ ],
  "pr_belarus_border_2021": [
   {
    "file": "images/pr_belarus_border_2021/0.jpg",

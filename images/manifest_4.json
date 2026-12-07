@@ -3197,5 +3197,35 @@
    "h": 1530,
    "q": "Deutsche Mark banknotes"
   }
+ ],
+ "de_kniefall": [
+  {
+   "file": "images/de_kniefall/0.jpg",
+   "title": "File:EuroKniefall.png",
+   "w": 518,
+   "h": 515,
+   "q": "Willy Brandt Kniefall Warsaw"
+  },
+  {
+   "file": "images/de_kniefall/1.jpg",
+   "title": "File:WillybrandtBarryKent.JPG",
+   "w": 888,
+   "h": 757,
+   "q": "Willy Brandt Kniefall Warsaw"
+  },
+  {
+   "file": "images/de_kniefall/2.jpg",
+   "title": "File:1970 Events montage 16-grid version.jpg",
+   "w": 4096,
+   "h": 3711,
+   "q": "Warschauer Kniefall"
+  },
+  {
+   "file": "images/de_kniefall/3.jpg",
+   "title": "File:Willy Brandt Square 02.jpg",
+   "w": 905,
+   "h": 1200,
+   "q": "Warschauer Kniefall"
+  }
  ]
 }

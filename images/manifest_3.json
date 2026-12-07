@@ -3149,5 +3149,21 @@
    "h": 4429,
    "q": "Historic City Hall M\u00fcnster"
   }
+ ],
+ "de_napoleon_berlin": [
+  {
+   "file": "images/de_napoleon_berlin/0.jpg",
+   "title": "File:Charles Meynier - Napoleon in Berlin.png",
+   "w": 1400,
+   "h": 935,
+   "q": "Napoleon entering Berlin 1806"
+  },
+  {
+   "file": "images/de_napoleon_berlin/1.jpg",
+   "title": "File:Charles Meynier - Entr\u00e9e de Napol\u00e9on \u00e0 Berlin. 27 octobre 1806.jpg",
+   "w": 3200,
+   "h": 2119,
+   "q": "Napoleon entering Berlin 1806"
+  }
  ]
 }

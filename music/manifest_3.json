@@ -1921,5 +1921,28 @@
    "length": 185.68666666666667,
    "q": "My, Pierwsza Brygada"
   }
+ ],
+ "beethoven9": [
+  {
+   "file": "music/beethoven9_0.ogg",
+   "title": "File:Ode to Joy.ogg",
+   "size": 493585,
+   "length": 38.579954648526076,
+   "q": "Beethoven Symphony No. 9 Ode to Joy"
+  },
+  {
+   "file": "music/beethoven9_1.ogg",
+   "title": "File:Ode to Joy on the Netherlands Carillon.ogg",
+   "size": 4560454,
+   "length": 248.13714285714286,
+   "q": "Beethoven Symphony No. 9 Ode to Joy"
+  },
+  {
+   "file": "music/beethoven9_2.wav",
+   "title": "File:Beethoven Symphony No. 9, finale opening bars.wav",
+   "size": 2162732,
+   "length": 12.26013605442177,
+   "q": "Beethoven Symphony 9 finale"
+  }
  ]
 }

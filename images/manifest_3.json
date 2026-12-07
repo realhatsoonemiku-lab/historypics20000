@@ -2877,5 +2877,35 @@
    "h": 651,
    "q": "9K720 Iskander"
   }
+ ],
+ "pr_kaliningrad": [
+  {
+   "file": "images/pr_kaliningrad/0.jpg",
+   "title": "File:Kaliningrad town hall seen from Pobedy square.jpg",
+   "w": 2288,
+   "h": 1712,
+   "q": "Kaliningrad city"
+  },
+  {
+   "file": "images/pr_kaliningrad/1.jpg",
+   "title": "File:Kaliningrad 2025-05 00477.JPG",
+   "w": 3900,
+   "h": 5200,
+   "q": "Kaliningrad city"
+  },
+  {
+   "file": "images/pr_kaliningrad/2.jpg",
+   "title": "File:Kaliningrad, Russia, Pregolya River, Kant Island and the Cathedral at night.jpg",
+   "w": 6240,
+   "h": 4160,
+   "q": "Kaliningrad cathedral Kant island"
+  },
+  {
+   "file": "images/pr_kaliningrad/3.jpg",
+   "title": "File:Kaliningrad Kant Island -0.3\u00b0 2512x2016.jpg",
+   "w": 2512,
+   "h": 2016,
+   "q": "Kaliningrad cathedral Kant island"
+  }
  ]
 }

@@ -3697,5 +3697,35 @@
    "h": 3456,
    "q": "Helmut Schmidt"
   }
+ ],
+ "de_leipzig_1989": [
+  {
+   "file": "images/de_leipzig_1989/0.jpg",
+   "title": "File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg",
+   "w": 779,
+   "h": 532,
+   "q": "Monday demonstrations Leipzig 1989"
+  },
+  {
+   "file": "images/de_leipzig_1989/1.jpg",
+   "title": "File:1989-11-Leipzig-Montagsdemonstration.jpg",
+   "w": 4877,
+   "h": 6877,
+   "q": "Monday demonstrations Leipzig 1989"
+  },
+  {
+   "file": "images/de_leipzig_1989/2.jpg",
+   "title": "File:2026-10-09 Lichtfest Matth\u00e4ikirchhof.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Montagsdemonstration Leipzig"
+  },
+  {
+   "file": "images/de_leipzig_1989/3.jpg",
+   "title": "File:Lichtfest Leipzig 2012.JPG",
+   "w": 3184,
+   "h": 2120,
+   "q": "Montagsdemonstration Leipzig"
+  }
  ]
 }

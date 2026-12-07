@@ -3388,5 +3388,35 @@
    "h": 3700,
    "q": "Wallenstein van Dyck"
   }
+ ],
+ "de_potsdam_giants": [
+  {
+   "file": "images/de_potsdam_giants/0.jpg",
+   "title": "File:Langer Kerl Schwerid Rediwanoff.jpg",
+   "w": 2208,
+   "h": 6098,
+   "q": "Potsdam Giants"
+  },
+  {
+   "file": "images/de_potsdam_giants/1.jpg",
+   "title": "File:Ludwig Burger - \"Lange Berle\" presented to the king in Potsdam.jpg",
+   "w": 2060,
+   "h": 2578,
+   "q": "Potsdam Giants"
+  },
+  {
+   "file": "images/de_potsdam_giants/2.jpg",
+   "title": "File:Lange Kerls Grenadier.JPG",
+   "w": 1318,
+   "h": 2540,
+   "q": "Lange Kerls"
+  },
+  {
+   "file": "images/de_potsdam_giants/3.jpg",
+   "title": "File:1718 Merk Grenadier Lange Kerls anagoria.JPG",
+   "w": 2208,
+   "h": 6088,
+   "q": "Potsdam Grenadiers"
+  }
  ]
 }

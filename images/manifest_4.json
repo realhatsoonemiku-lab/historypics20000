@@ -2107,5 +2107,35 @@
    "h": 484,
    "q": "Swedes Warsaw 1655"
   }
+ ],
+ "pl_augustus_strong": [
+  {
+   "file": "images/pl_augustus_strong/0.jpg",
+   "title": "File:Silvestre Augustus II the Strong.jpg",
+   "w": 564,
+   "h": 730,
+   "q": "Augustus II the Strong portrait"
+  },
+  {
+   "file": "images/pl_augustus_strong/1.jpg",
+   "title": "File:Portrait of Augustus II the Strong.jpg",
+   "w": 909,
+   "h": 1236,
+   "q": "Augustus II the Strong portrait"
+  },
+  {
+   "file": "images/pl_augustus_strong/2.jpg",
+   "title": "File:Coat of arms of the Polish\u2013Lithuanian Commonwealth with Polish Eagle and Lithuanian Vytis (Waykimas) during the reign of Augustus II the Strong, 18th century.jpg",
+   "w": 442,
+   "h": 595,
+   "q": "August II Mocny"
+  },
+  {
+   "file": "images/pl_augustus_strong/3.jpg",
+   "title": "File:Glass with Polish Eagle, Lithuanian Vytis (Waykimas), and initials of Augustus II the Strong, dating to the late 17th century\u2013early 18th century.jpg",
+   "w": 3024,
+   "h": 4032,
+   "q": "August II Mocny"
+  }
  ]
 }

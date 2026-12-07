@@ -1716,5 +1716,49 @@
    "length": 35.619410430839004,
    "q": "Chopin Polonaise A-flat major Heroic"
   }
+ ],
+ "chopin_revolutionary": [
+  {
+   "file": "music/chopin_revolutionary_0.ogg",
+   "title": "File:Chopin Etude Op.10 No.12 Revolutionary - JMC, Han (Modern Piano Harmony).ogg",
+   "size": 2049884,
+   "length": 178.90249433106575,
+   "q": "Chopin Etude Op. 10 No. 12"
+  },
+  {
+   "file": "music/chopin_revolutionary_1.flac",
+   "title": "File:Chopin - 12 \u00c9tudes, Op. 10 - No. 10 in A-Flat major (Edward Neeman).flac",
+   "size": 8243623,
+   "length": 137.6809375,
+   "q": "Chopin Etude Op. 10 No. 12"
+  },
+  {
+   "file": "music/chopin_revolutionary_2.flac",
+   "title": "File:Chopin - 12 \u00c9tudes, Op. 10 - No. 12 in C minor 'Revolutionary' (Edward Neeman).flac",
+   "size": 10526372,
+   "length": 164.7945625,
+   "q": "Chopin Etude Op. 10 No. 12"
+  },
+  {
+   "file": "music/chopin_revolutionary_3.ogg",
+   "title": "File:Revolutionary Etude Chopin First exercise JMC, Han.ogg",
+   "size": 2001791,
+   "length": 192.65160997732426,
+   "q": "Chopin Revolutionary Etude"
+  },
+  {
+   "file": "music/chopin_revolutionary_4.wav",
+   "title": "File:Chopin - Etude in C Op-10 No-12 (Revolutionary) (Piano Performance by eld\u00fcendes\u00fcarez).wav",
+   "size": 29622316,
+   "length": 167.9267120181406,
+   "q": "Chopin Revolutionary Etude"
+  },
+  {
+   "file": "music/chopin_revolutionary_5.ogg",
+   "title": "File:Frederic Chopin - Opus 10 - Twelve Grand Etudes - c minor.ogg",
+   "size": 3055646,
+   "length": 164.36,
+   "q": "Chopin Revolutionary Etude"
+  }
  ]
 }

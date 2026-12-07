@@ -1896,5 +1896,28 @@
    "length": 394.7392290249433,
    "q": "Chopin Scherzo B-flat minor"
   }
+ ],
+ "moniuszko": [
+  {
+   "file": "music/moniuszko_0.wav",
+   "title": "File:LL-Q13275 (som)-Mohamed diiroow-Ma ogtahay halka uu suuqu ku yaallo.wav",
+   "size": 271660,
+   "length": 2.8293333333333335,
+   "q": "Moniuszko Halka"
+  },
+  {
+   "file": "music/moniuszko_1.wav",
+   "title": "File:LL-Q13275 (som)-ash (1llahz)-Qofka shaqo fiican haya wuxuu dareemaa deganaansho, halka shaqo la\u2019aantu ay keenayso walaac iyo niyad jab..wav",
+   "size": 772140,
+   "length": 8.042666666666667,
+   "q": "Moniuszko Halka"
+  },
+  {
+   "file": "music/moniuszko_2.wav",
+   "title": "File:LL-Q809 (pol)-DrPZ-Stanis\u0142aw Moniuszko.wav",
+   "size": 202796,
+   "length": 2.112,
+   "q": "Moniuszko"
+  }
  ]
 }

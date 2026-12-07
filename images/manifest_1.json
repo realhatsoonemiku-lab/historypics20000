@@ -3098,5 +3098,21 @@
    "h": 3000,
    "q": "Casimir Pulaski Bar Confederation"
   }
+ ],
+ "pr_tuchola": [
+  {
+   "file": "images/pr_tuchola/0.jpg",
+   "title": "File:Walerian Guss.jpg",
+   "w": 373,
+   "h": 527,
+   "q": "Tuchola internment camp"
+  },
+  {
+   "file": "images/pr_tuchola/1.jpg",
+   "title": "File:Roman Karaszkiewicz.jpg",
+   "w": 379,
+   "h": 520,
+   "q": "Tuchola internment camp"
+  }
  ]
 }

@@ -3781,5 +3781,28 @@
    "h": 2480,
    "q": "H\u00f6egh Esperanza Wilhelmshaven"
   }
+ ],
+ "de_reichstag_dome": [
+  {
+   "file": "images/de_reichstag_dome/0.jpg",
+   "title": "File:Reichstag building Berlin view from west before sunset.jpg",
+   "w": 8347,
+   "h": 3157,
+   "q": "Reichstag dome"
+  },
+  {
+   "file": "images/de_reichstag_dome/1.jpg",
+   "title": "File:Interior of the Reichstag dome 2015 2.jpg",
+   "w": 5184,
+   "h": 3456,
+   "q": "Reichstag dome"
+  },
+  {
+   "file": "images/de_reichstag_dome/2.jpg",
+   "title": "File:Reichstag pano.jpg",
+   "w": 8085,
+   "h": 3322,
+   "q": "Reichstag building Berlin"
+  }
  ]
 }

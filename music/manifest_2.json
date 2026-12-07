@@ -1873,5 +1873,28 @@
    "length": 572.4925833333333,
    "q": "Chopin Ballade G minor Op. 23"
   }
+ ],
+ "chopin_scherzo2": [
+  {
+   "file": "music/chopin_scherzo2_0.ogg",
+   "title": "File:Chopin Scherzo no. 2 in B flat minor, Op. 31, Alice Gi-Young Hwang.ogg",
+   "size": 6338796,
+   "length": 554.8418820861679,
+   "q": "Chopin Scherzo No. 2"
+  },
+  {
+   "file": "music/chopin_scherzo2_1.ogg",
+   "title": "File:Frederic Chopin - scherzo no. 2 in b flat minor, op. 31.ogg",
+   "size": 9314437,
+   "length": 536.4506122448979,
+   "q": "Chopin Scherzo No. 2"
+  },
+  {
+   "file": "music/chopin_scherzo2_2.ogg",
+   "title": "File:Frederic Chopin Piano Sonata No.2 in B flat minor Op35 - II Scherzo.ogg",
+   "size": 5821968,
+   "length": 394.7392290249433,
+   "q": "Chopin Scherzo B-flat minor"
+  }
  ]
 }

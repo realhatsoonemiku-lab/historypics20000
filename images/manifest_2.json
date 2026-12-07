@@ -2561,5 +2561,21 @@
    "h": 924,
    "q": "Soviet army Vistula 1944"
   }
+ ],
+ "pl_gomulka": [
+  {
+   "file": "images/pl_gomulka/0.jpg",
+   "title": "File:Bia\u0142ystok 2023 140 Communist Leaders Busted.jpg",
+   "w": 2780,
+   "h": 4181,
+   "q": "W\u0142adys\u0142aw Gomu\u0142ka"
+  },
+  {
+   "file": "images/pl_gomulka/1.jpg",
+   "title": "File:W\u0142adys\u0142aw Gomu\u0142ka 1960.jpg",
+   "w": 520,
+   "h": 702,
+   "q": "W\u0142adys\u0142aw Gomu\u0142ka"
+  }
  ]
 }

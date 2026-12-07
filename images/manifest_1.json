@@ -3602,5 +3602,28 @@
    "h": 784,
    "q": "Konrad Adenauer portrait 1950s"
   }
+ ],
+ "de_gastarbeiter": [
+  {
+   "file": "images/de_gastarbeiter/0.jpg",
+   "title": "File:Geschichtsbilder Armando Rodrigues de S\u00e1 Der millionste Gastarbeiter, das Moped und die bundesdeutsche Einwanderungsgesellscha.jpg",
+   "w": 1024,
+   "h": 682,
+   "q": "Armando Rodrigues de S\u00e1"
+  },
+  {
+   "file": "images/de_gastarbeiter/1.jpg",
+   "title": "File:Apresenta\u00e7\u00e3o das Regi\u00f5es Aut\u00f3nomas, de Paulo Miguel Rodrigues, Feira do Livro de Lisboa, Funda\u00e7\u00e3o Francisco Manuel dos Santos, junho de 2026, Portugal - Image 289032.jpg",
+   "w": 2560,
+   "h": 1875,
+   "q": "Armando Rodrigues de S\u00e1"
+  },
+  {
+   "file": "images/de_gastarbeiter/2.jpg",
+   "title": "File:Europabr\u00fccke (Brenner Autobahn A13).jpg",
+   "w": 8346,
+   "h": 5584,
+   "q": "guest workers Germany 1960s"
+  }
  ]
 }

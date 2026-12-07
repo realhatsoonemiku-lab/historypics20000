@@ -2446,5 +2446,35 @@
    "h": 3945,
    "q": "Cytadela Warszawska Brama Strace\u0144"
   }
+ ],
+ "pl_independence_1918": [
+  {
+   "file": "images/pl_independence_1918/0.jpg",
+   "title": "File:J\u00f3zef Pi\u0142sudski in Warsaw (1918-11-11).jpg",
+   "w": 1234,
+   "h": 846,
+   "q": "11 November 1918 Warsaw"
+  },
+  {
+   "file": "images/pl_independence_1918/1.jpg",
+   "title": "File:POL Warsaw 11th nov uhlans.jpg",
+   "w": 1200,
+   "h": 900,
+   "q": "11 November 1918 Warsaw"
+  },
+  {
+   "file": "images/pl_independence_1918/2.jpg",
+   "title": "File:Narodowe \u015awi\u0119to Niepodleg\u0142o\u015bci 2012 01.JPG",
+   "w": 3264,
+   "h": 2448,
+   "q": "Odzyskanie niepodleg\u0142o\u015bci 1918"
+  },
+  {
+   "file": "images/pl_independence_1918/3.jpg",
+   "title": "File:Narodowe \u015awi\u0119to Niepodleg\u0142o\u015bci (11620231915).jpg",
+   "w": 2048,
+   "h": 1365,
+   "q": "Odzyskanie niepodleg\u0142o\u015bci 1918"
+  }
  ]
 }

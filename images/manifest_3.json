@@ -3419,5 +3419,35 @@
    "h": 525,
    "q": "Bundesbank Zentrale Frankfurt"
   }
+ ],
+ "de_brandt": [
+  {
+   "file": "images/de_brandt/0.jpg",
+   "title": "File:Recklinghausen, Willy-Brandt-Park -- 2013 -- 1.jpg",
+   "w": 5184,
+   "h": 3456,
+   "q": "Willy Brandt"
+  },
+  {
+   "file": "images/de_brandt/1.jpg",
+   "title": "File:Bundesarchiv B 145 Bild-F057884-0009, Willy Brandt.jpg",
+   "w": 552,
+   "h": 776,
+   "q": "Willy Brandt"
+  },
+  {
+   "file": "images/de_brandt/2.jpg",
+   "title": "File:Willy-Brandt-Haus, Berlin, 151024, ako.jpg",
+   "w": 5800,
+   "h": 3866,
+   "q": "Willy Brandt portrait"
+  },
+  {
+   "file": "images/de_brandt/3.jpg",
+   "title": "File:Willy Brandt-01 (full portrait).png",
+   "w": 165,
+   "h": 201,
+   "q": "Willy Brandt portrait"
+  }
  ]
 }

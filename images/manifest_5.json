@@ -2159,5 +2159,49 @@
    "h": 598,
    "q": "Ho\u0142d Szujskich"
   }
+ ],
+ "pl_gdansk": [
+  {
+   "file": "images/pl_gdansk/0.jpg",
+   "title": "File:02024 0346 Long Market Square.jpg",
+   "w": 4728,
+   "h": 3152,
+   "q": "Gda\u0144sk Long Market"
+  },
+  {
+   "file": "images/pl_gdansk/1.jpg",
+   "title": "File:02024 0345 Long Market Square.jpg",
+   "w": 2896,
+   "h": 1930,
+   "q": "Gda\u0144sk Long Market"
+  },
+  {
+   "file": "images/pl_gdansk/2.jpg",
+   "title": "File:Old Town houses and port crane along Mot\u0142awa, Gda\u0144sk, evening.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Gda\u0144sk old town Mot\u0142awa"
+  },
+  {
+   "file": "images/pl_gdansk/3.jpg",
+   "title": "File:Old Town houses and port crane along Mot\u0142awa, Gda\u0144sk.jpg",
+   "w": 3720,
+   "h": 2790,
+   "q": "Gda\u0144sk old town Mot\u0142awa"
+  },
+  {
+   "file": "images/pl_gdansk/4.jpg",
+   "title": "File:\u017buraw in Gda\u0144sk.jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Danzig crane"
+  },
+  {
+   "file": "images/pl_gdansk/5.jpg",
+   "title": "File:Gda\u0144sk, \u017buraw (WLZ14).JPG",
+   "w": 4600,
+   "h": 2800,
+   "q": "Danzig crane"
+  }
  ]
 }

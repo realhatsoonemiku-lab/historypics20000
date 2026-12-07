@@ -2583,5 +2583,28 @@
    "h": 2000,
    "q": "K2PL tank"
   }
+ ],
+ "pl_belarus_border": [
+  {
+   "file": "images/pl_belarus_border/0.jpg",
+   "title": "File:Poland Belarus border barrier 2023.jpg",
+   "w": 2048,
+   "h": 1365,
+   "q": "Poland Belarus border fence"
+  },
+  {
+   "file": "images/pl_belarus_border/1.jpg",
+   "title": "File:4697 Berastavitsa garrison border Belarus-Poland.JPG",
+   "w": 5520,
+   "h": 3680,
+   "q": "Poland Belarus border fence"
+  },
+  {
+   "file": "images/pl_belarus_border/2.jpg",
+   "title": "File:20220630 Zapora na granicy polsko-bia\u0142oruskiej 004.jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "Polish Belarusian border barrier"
+  }
  ]
 }

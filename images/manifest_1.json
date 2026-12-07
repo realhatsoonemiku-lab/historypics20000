@@ -3342,5 +3342,28 @@
    "h": 4340,
    "q": "Reichskrone Wien"
   }
+ ],
+ "de_fugger": [
+  {
+   "file": "images/de_fugger/0.jpg",
+   "title": "File:Albrecht D\u00fcrer, Bildnis Jakob Fugger der Reiche, c1520. BSTGS 717.jpg",
+   "w": 2124,
+   "h": 3000,
+   "q": "Jakob Fugger D\u00fcrer"
+  },
+  {
+   "file": "images/de_fugger/1.jpg",
+   "title": "File:Jakob Fugger by D\u00fcrer (cropped).jpg",
+   "w": 940,
+   "h": 1196,
+   "q": "Jakob Fugger D\u00fcrer"
+  },
+  {
+   "file": "images/de_fugger/2.jpg",
+   "title": "File:Detail of Albrecht Duhrer Portrait of Jakob Fugger (The Rich) - Schaezlerpalais - Augsburg - Germany.jpg",
+   "w": 2736,
+   "h": 3648,
+   "q": "Jakob Fugger portrait"
+  }
  ]
 }

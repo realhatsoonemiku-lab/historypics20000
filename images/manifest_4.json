@@ -2911,5 +2911,35 @@
    "h": 628,
    "q": "Sack of Magdeburg 1631"
   }
+ ],
+ "de_great_elector": [
+  {
+   "file": "images/de_great_elector/0.jpg",
+   "title": "File:Frans Luycx - Frederick William, Elector of Brandenburg, at three-quarter-length.jpg",
+   "w": 928,
+   "h": 1219,
+   "q": "Frederick William Great Elector"
+  },
+  {
+   "file": "images/de_great_elector/1.jpg",
+   "title": "File:Anton Hoffmann - Elector Frederick William crosses the Curonian Lagoon on a sled, 1679.jpg",
+   "w": 2084,
+   "h": 1249,
+   "q": "Frederick William Great Elector"
+  },
+  {
+   "file": "images/de_great_elector/2.jpg",
+   "title": "File:Gro\u00dfer Kurf\u00fcrst Charlottenburg.jpg",
+   "w": 4200,
+   "h": 2856,
+   "q": "Friedrich Wilhelm Gro\u00dfer Kurf\u00fcrst"
+  },
+  {
+   "file": "images/de_great_elector/3.jpg",
+   "title": "File:Baen, Jan de -after- Portrait Frederick William Elector of Brandenburg - Schloss Caputh.jpg",
+   "w": 2695,
+   "h": 3360,
+   "q": "Friedrich Wilhelm Gro\u00dfer Kurf\u00fcrst"
+  }
  ]
 }

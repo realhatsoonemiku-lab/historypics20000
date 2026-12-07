@@ -2932,5 +2932,35 @@
    "h": 2592,
    "q": "\u0141\u00f3d\u017a insurrection 1905"
   }
+ ],
+ "pr_rail_sabotage": [
+  {
+   "file": "images/pr_rail_sabotage/0.jpg",
+   "title": "File:D\u0119blin dworzec.JPG",
+   "w": 3648,
+   "h": 2736,
+   "q": "D\u0119blin railway station"
+  },
+  {
+   "file": "images/pr_rail_sabotage/1.jpg",
+   "title": "File:01.07.17 D\u0119blin EN57AL-1728 (35860685105).jpg",
+   "w": 6016,
+   "h": 3868,
+   "q": "D\u0119blin railway station"
+  },
+  {
+   "file": "images/pr_rail_sabotage/2.jpg",
+   "title": "File:Parczew-19JJXQWQ-railway-line-30.jpg",
+   "w": 3648,
+   "h": 2736,
+   "q": "railway line Poland Lublin"
+  },
+  {
+   "file": "images/pr_rail_sabotage/3.jpg",
+   "title": "File:Pa\u0142ecznica ~22kvggjk~ railway line 30.jpg",
+   "w": 5184,
+   "h": 3888,
+   "q": "railway line Poland Lublin"
+  }
  ]
 }

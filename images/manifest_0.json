@@ -2506,5 +2506,35 @@
    "h": 1543,
    "q": "Zygmunt III Waza"
   }
+ ],
+ "pl_sobieski": [
+  {
+   "file": "images/pl_sobieski/0.jpg",
+   "title": "File:Jan Tricius - Portrait of John III Sobieski (ca. 1680) - Google Art Project.jpg",
+   "w": 3291,
+   "h": 4000,
+   "q": "Jan III Sobieski portrait"
+  },
+  {
+   "file": "images/pl_sobieski/1.jpg",
+   "title": "File:Jan Tricius - Portrait of John III Sobieski - Google Art Project.jpg",
+   "w": 2930,
+   "h": 4001,
+   "q": "Jan III Sobieski portrait"
+  },
+  {
+   "file": "images/pl_sobieski/2.jpg",
+   "title": "File:Tablica upami\u0119tniaj\u0105ca kr\u00f3la Jana III Sobieskiego oraz dwusetn\u0105 rocznic\u0119 Odsieczy Wiede\u0144skiej, Bazylika Mariacka w Krakowie, 20240706 1935 0597.jpg",
+   "w": 3017,
+   "h": 4943,
+   "q": "John III Sobieski"
+  },
+  {
+   "file": "images/pl_sobieski/3.jpg",
+   "title": "File:John III Sobieski of Poland.PNG",
+   "w": 349,
+   "h": 465,
+   "q": "John III Sobieski"
+  }
  ]
 }

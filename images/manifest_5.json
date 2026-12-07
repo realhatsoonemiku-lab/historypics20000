@@ -3549,5 +3549,28 @@
    "h": 5472,
    "q": "German Bundestag session"
   }
+ ],
+ "de_brandenburg_gate": [
+  {
+   "file": "images/de_brandenburg_gate/0.jpg",
+   "title": "File:Brandenburg Gate Quadriga at Night.jpg",
+   "w": 3032,
+   "h": 2274,
+   "q": "Brandenburg Gate"
+  },
+  {
+   "file": "images/de_brandenburg_gate/1.jpg",
+   "title": "File:Brandenburger Tor nachts.jpg",
+   "w": 5138,
+   "h": 2584,
+   "q": "Brandenburg Gate"
+  },
+  {
+   "file": "images/de_brandenburg_gate/2.jpg",
+   "title": "File:Brandenburger Tor morgens.jpg",
+   "w": 5009,
+   "h": 3347,
+   "q": "Brandenburger Tor night"
+  }
  ]
 }

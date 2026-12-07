@@ -3176,5 +3176,28 @@
    "h": 800,
    "q": "Zapad 2021 exercise"
   }
+ ],
+ "pr_mieszko_vladimir": [
+  {
+   "file": "images/pr_mieszko_vladimir/0.jpg",
+   "title": "File:Matejko Christianization of Poland.jpg",
+   "w": 1634,
+   "h": 1175,
+   "q": "Baptism of Mieszko I painting"
+  },
+  {
+   "file": "images/pr_mieszko_vladimir/1.jpg",
+   "title": "File:Baptism of Mieszko I door cathedral Katowice.jpg",
+   "w": 701,
+   "h": 676,
+   "q": "Mieszko baptism"
+  },
+  {
+   "file": "images/pr_mieszko_vladimir/2.jpg",
+   "title": "File:Baptism of Poland.Mural in Gniezno.JPG",
+   "w": 800,
+   "h": 567,
+   "q": "Mieszko baptism"
+  }
  ]
 }

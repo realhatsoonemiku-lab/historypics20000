@@ -3153,5 +3153,49 @@
    "h": 4385,
    "q": "Deutsche Mark 1948"
   }
+ ],
+ "de_dmark_coin": [
+  {
+   "file": "images/de_dmark_coin/0.jpg",
+   "title": "File:5 Deutsche Mark 1970 D.jpg",
+   "w": 1664,
+   "h": 832,
+   "q": "Deutsche Mark coin"
+  },
+  {
+   "file": "images/de_dmark_coin/1.jpg",
+   "title": "File:2 Deutsche Mark 1970 F.jpg",
+   "w": 1472,
+   "h": 736,
+   "q": "Deutsche Mark coin"
+  },
+  {
+   "file": "images/de_dmark_coin/2.jpg",
+   "title": "File:5 Mark Otto of Bayern 1913 D.png",
+   "w": 2976,
+   "h": 1493,
+   "q": "D-Mark M\u00fcnzen"
+  },
+  {
+   "file": "images/de_dmark_coin/3.jpg",
+   "title": "File:German New Guinea 1895-A 20 Mark.jpg",
+   "w": 4533,
+   "h": 2336,
+   "q": "D-Mark M\u00fcnzen"
+  },
+  {
+   "file": "images/de_dmark_coin/4.jpg",
+   "title": "File:FRG-2a-Allied West Germany-1 Deutsche Mark (1948).jpg",
+   "w": 3706,
+   "h": 4385,
+   "q": "Deutsche Mark banknotes"
+  },
+  {
+   "file": "images/de_dmark_coin/5.jpg",
+   "title": "File:Banknote mit dem Nominalwert 10 Deutsche Mark (Serie 1961), Wertseite, ausgegeben 1980.jpg",
+   "w": 3021,
+   "h": 1530,
+   "q": "Deutsche Mark banknotes"
+  }
  ]
 }

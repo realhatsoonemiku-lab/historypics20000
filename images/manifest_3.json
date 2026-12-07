@@ -3329,5 +3329,35 @@
    "h": 1400,
    "q": "Day of Potsdam 1933"
   }
+ ],
+ "de_potsdam_conf": [
+  {
+   "file": "images/de_potsdam_conf/0.jpg",
+   "title": "File:L to R, British Prime Minister Winston Churchill, President Harry S. Truman, and Soviet leader Josef Stalin in the... - NARA - 198958.jpg",
+   "w": 3000,
+   "h": 2443,
+   "q": "Potsdam Conference 1945"
+  },
+  {
+   "file": "images/de_potsdam_conf/1.jpg",
+   "title": "File:Joseph Stalin, Winston Churchill and President Truman (Potsdam Conference, July 1945).jpg",
+   "w": 559,
+   "h": 444,
+   "q": "Potsdam Conference 1945"
+  },
+  {
+   "file": "images/de_potsdam_conf/2.jpg",
+   "title": "File:Churchill, Truman, Stalin (Potsdam).jpg",
+   "w": 566,
+   "h": 448,
+   "q": "Potsdam Conference Churchill Truman Stalin"
+  },
+  {
+   "file": "images/de_potsdam_conf/3.jpg",
+   "title": "File:Potsdam Truman Churchill Stalin 1945 Jul 17.png",
+   "w": 782,
+   "h": 515,
+   "q": "Potsdam Conference Churchill Truman Stalin"
+  }
  ]
 }

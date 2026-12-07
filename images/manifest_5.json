@@ -3047,5 +3047,42 @@
    "h": 3916,
    "q": "Hansekogge"
   }
+ ],
+ "de_wittenberg": [
+  {
+   "file": "images/de_wittenberg/0.jpg",
+   "title": "File:Lutherstadt Wittenberg, Schlosskirche, die Thesent\u00fcr.jpg",
+   "w": 2952,
+   "h": 5215,
+   "q": "Schlosskirche Wittenberg thesis door"
+  },
+  {
+   "file": "images/de_wittenberg/1.jpg",
+   "title": "File:Wittenberg, Schlosskirche (Juni 2026) 1.jpg",
+   "w": 4984,
+   "h": 3323,
+   "q": "All Saints Church Wittenberg"
+  },
+  {
+   "file": "images/de_wittenberg/2.jpg",
+   "title": "File:Wittenberg, Schlosskirche (Juni 2026) 3.jpg",
+   "w": 5343,
+   "h": 3562,
+   "q": "All Saints Church Wittenberg"
+  },
+  {
+   "file": "images/de_wittenberg/3.jpg",
+   "title": "File:Thesent\u00fcr (Schlosskirche Wittenberg).jpg",
+   "w": 4608,
+   "h": 3456,
+   "q": "Wittenberg Thesent\u00fcr"
+  },
+  {
+   "file": "images/de_wittenberg/4.jpg",
+   "title": "File:Thesent\u00fcr (Schlosskirche Wittenberg) (2).jpg",
+   "w": 3456,
+   "h": 4608,
+   "q": "Wittenberg Thesent\u00fcr"
+  }
  ]
 }

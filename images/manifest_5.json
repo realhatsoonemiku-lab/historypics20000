@@ -2802,5 +2802,35 @@
    "h": 1796,
    "q": "Moscow street people winter"
   }
+ ],
+ "pr_frederick": [
+  {
+   "file": "images/pr_frederick/0.jpg",
+   "title": "File:Portrait of Frederick II (the Great), King of Prussia, by Anton Graff at Sanssouci.jpg",
+   "w": 1019,
+   "h": 1265,
+   "q": "Frederick the Great portrait Graff"
+  },
+  {
+   "file": "images/pr_frederick/1.jpg",
+   "title": "File:Graff - Frederick Henry of Prussia - Goethe Museum, Frankfurt.png",
+   "w": 972,
+   "h": 1186,
+   "q": "Frederick the Great portrait Graff"
+  },
+  {
+   "file": "images/pr_frederick/2.jpg",
+   "title": "File:Friedrich1763o.jpg",
+   "w": 638,
+   "h": 788,
+   "q": "Frederick II of Prussia portrait"
+  },
+  {
+   "file": "images/pr_frederick/3.jpg",
+   "title": "File:Friedrich II (Therbusch).jpg",
+   "w": 941,
+   "h": 1082,
+   "q": "Frederick II of Prussia portrait"
+  }
  ]
 }

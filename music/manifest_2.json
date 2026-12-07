@@ -2004,5 +2004,28 @@
    "length": 14.614331065759638,
    "q": "Siegfried Funeral March"
   }
+ ],
+ "mendelssohn_hebrides": [
+  {
+   "file": "music/mendelssohn_hebrides_0.ogg",
+   "title": "File:Mendelssohn - Hebrides Overture Fingal's Cave.ogg",
+   "size": 14906561,
+   "length": 682.608,
+   "q": "Mendelssohn Hebrides Overture"
+  },
+  {
+   "file": "music/mendelssohn_hebrides_1.wav",
+   "title": "File:Hebrides Overture opening theme 01.wav",
+   "size": 1294380,
+   "length": 7.337505668934241,
+   "q": "Mendelssohn Hebrides Overture"
+  },
+  {
+   "file": "music/mendelssohn_hebrides_2.mp3",
+   "title": "File:Inleiding Kammerorchester Basel olv. Christian Zacharias (audio).mp3",
+   "size": 15077980,
+   "length": 1884.41475,
+   "q": "Fingal's Cave"
+  }
  ]
 }

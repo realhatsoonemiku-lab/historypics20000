@@ -2640,5 +2640,35 @@
    "h": 1568,
    "q": "Rozbiory Polski mapa"
   }
+ ],
+ "pl_olszynka": [
+  {
+   "file": "images/pl_olszynka/0.jpg",
+   "title": "File:Kossak Battle of Olszynka Grochowska.jpg",
+   "w": 2403,
+   "h": 1537,
+   "q": "Battle of Olszynka Grochowska"
+  },
+  {
+   "file": "images/pl_olszynka/1.jpg",
+   "title": "File:A.D. 1831 February 25, Battle of Olszynka Grochowska.jpg",
+   "w": 1289,
+   "h": 939,
+   "q": "Battle of Olszynka Grochowska"
+  },
+  {
+   "file": "images/pl_olszynka/2.jpg",
+   "title": "File:Kossak Olszynka Grochowska.jpg",
+   "w": 2500,
+   "h": 1789,
+   "q": "Bitwa o Olszynk\u0119 Grochowsk\u0105"
+  },
+  {
+   "file": "images/pl_olszynka/3.jpg",
+   "title": "File:Kossak Olszynka Grochowska 1930.jpg",
+   "w": 1500,
+   "h": 1057,
+   "q": "Bitwa o Olszynk\u0119 Grochowsk\u0105"
+  }
  ]
 }

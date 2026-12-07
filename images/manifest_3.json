@@ -2363,5 +2363,35 @@
    "h": 1920,
    "q": "Alexander Suvorov portrait"
   }
+ ],
+ "pl_napoleon_warsaw": [
+  {
+   "file": "images/pl_napoleon_warsaw/0.jpg",
+   "title": "File:Granting of the Constitution of the Duchy of Warsaw by Napoleon.PNG",
+   "w": 2659,
+   "h": 3107,
+   "q": "Napoleon Duchy of Warsaw"
+  },
+  {
+   "file": "images/pl_napoleon_warsaw/1.jpg",
+   "title": "File:Marcello Bacciarelli - Granting of the Constitution of the Duchy of Warsaw by Napoleon - MP 2950 MNW - National Museum in Warsaw.jpg",
+   "w": 659,
+   "h": 800,
+   "q": "Napoleon Duchy of Warsaw"
+  },
+  {
+   "file": "images/pl_napoleon_warsaw/2.jpg",
+   "title": "File:Warsaw 2023 214 Krasinski Palace Valerius Statue.jpg",
+   "w": 1951,
+   "h": 2935,
+   "q": "Napoleon in Warsaw"
+  },
+  {
+   "file": "images/pl_napoleon_warsaw/3.jpg",
+   "title": "File:Duchy of Warsaw 1809-1815.PNG",
+   "w": 2295,
+   "h": 2275,
+   "q": "Napoleon in Warsaw"
+  }
  ]
 }

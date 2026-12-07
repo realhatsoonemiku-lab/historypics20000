@@ -2287,5 +2287,42 @@
    "h": 2333,
    "q": "Babi Yar memorial Kyiv"
   }
+ ],
+ "pl_baptism_matejko": [
+  {
+   "file": "images/pl_baptism_matejko/0.jpg",
+   "title": "File:Jan Matejko p0208 - Chrzest W\u0142adys\u0142awa Warne\u0144czyka (r. 1881).png",
+   "w": 2015,
+   "h": 1343,
+   "q": "Matejko Chrzest Polski"
+  },
+  {
+   "file": "images/pl_baptism_matejko/1.jpg",
+   "title": "File:Jan Matejko - Chrzest W\u0142adys\u0142awa Warne\u0144czyka 18.II.1425.jpg",
+   "w": 2185,
+   "h": 1467,
+   "q": "Matejko Chrzest Polski"
+  },
+  {
+   "file": "images/pl_baptism_matejko/2.jpg",
+   "title": "File:Baptism of W\u0142adys\u0142aw III of Poland 18 02 1425.PNG",
+   "w": 760,
+   "h": 515,
+   "q": "Baptism of Poland Matejko"
+  },
+  {
+   "file": "images/pl_baptism_matejko/3.jpg",
+   "title": "File:Baptism of Poland.Mural in Gniezno.JPG",
+   "w": 800,
+   "h": 567,
+   "q": "Chrzest Mieszka I"
+  },
+  {
+   "file": "images/pl_baptism_matejko/4.jpg",
+   "title": "File:Millennium Baptism Poland Stanis\u0142aw Adamski Herbert Bednorz.jpg",
+   "w": 3500,
+   "h": 2726,
+   "q": "Chrzest Mieszka I"
+  }
  ]
 }

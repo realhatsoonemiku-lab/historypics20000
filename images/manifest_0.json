@@ -3644,5 +3644,35 @@
    "h": 3648,
    "q": "Volkswagen Beetle"
   }
+ ],
+ "de_reims_1962": [
+  {
+   "file": "images/de_reims_1962/0.jpg",
+   "title": "File:Bundesarchiv B 145 Bild-F013405-0034, Frankreich, Staatsbesuch Konrad Adenauer, Abflug.jpg",
+   "w": 796,
+   "h": 512,
+   "q": "Adenauer de Gaulle Reims 1962"
+  },
+  {
+   "file": "images/de_reims_1962/1.jpg",
+   "title": "File:Bundesarchiv B 145 Bild-F013405-0020, Frankreich, Staatsbesuch Konrad Adenauer.jpg",
+   "w": 792,
+   "h": 501,
+   "q": "Adenauer de Gaulle Reims 1962"
+  },
+  {
+   "file": "images/de_reims_1962/2.jpg",
+   "title": "File:Charles de Gaulle and Konrad Adenauer (1958).jpg",
+   "w": 350,
+   "h": 350,
+   "q": "Charles de Gaulle Konrad Adenauer"
+  },
+  {
+   "file": "images/de_reims_1962/3.jpg",
+   "title": "File:Bundesarchiv B 145 Bild-F015916-0028, Schloss Ernich, Charles de Gaulle, Konrad Adenauer.jpg",
+   "w": 3845,
+   "h": 2809,
+   "q": "Charles de Gaulle Konrad Adenauer"
+  }
  ]
 }

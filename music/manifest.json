@@ -1804,5 +1804,49 @@
    "length": 101.25061224489797,
    "q": "Chopin Sonata No. 2 Marche funebre"
   }
+ ],
+ "chopin_military": [
+  {
+   "file": "music/chopin_military_0.flac",
+   "title": "File:Chopin - Polonaise No. 3 in A major, Op. 40 No. 1 'Military' (Aya Higuchi).flac",
+   "size": 48860929,
+   "length": 313.66362811791385,
+   "q": "Chopin Polonaise Op. 40 No. 1"
+  },
+  {
+   "file": "music/chopin_military_1.ogg",
+   "title": "File:Chopin - Polonaise op. 40 no 1.ogg",
+   "size": 4868288,
+   "length": 338.24266666666665,
+   "q": "Chopin Polonaise Op. 40 No. 1"
+  },
+  {
+   "file": "music/chopin_military_2.ogg",
+   "title": "File:Chopin - Polonaise op. 40 no 2.ogg",
+   "size": 6380916,
+   "length": 513.368,
+   "q": "Chopin Polonaise Op. 40 No. 1"
+  },
+  {
+   "file": "music/chopin_military_3.ogg",
+   "title": "File:Chopin-polonaise-in-a-military.ogg",
+   "size": 1735153,
+   "length": 216.6595918367347,
+   "q": "Chopin Military Polonaise"
+  },
+  {
+   "file": "music/chopin_military_4.wav",
+   "title": "File:Chopin - Polonaise in A Op-40 No-1 (Military) (Piano Performance by eld\u00fcendes\u00fcarez).wav",
+   "size": 44826668,
+   "length": 254.1191836734694,
+   "q": "Chopin Military Polonaise"
+  },
+  {
+   "file": "music/chopin_military_5.mp3",
+   "title": "File:Polonaise militaire in A major-Brunswick 15098-Josef Hofmann.mp3",
+   "size": 7428553,
+   "length": 185.66400310157664,
+   "q": "Chopin Military Polonaise"
+  }
  ]
 }

@@ -2213,5 +2213,35 @@
    "h": 2813,
    "q": "Stefan Batory pod Pskowem"
   }
+ ],
+ "pl_szlachta": [
+  {
+   "file": "images/pl_szlachta/0.jpg",
+   "title": "File:Szlachta in costumes of the Voivodeships of the Polish-Lithuanian Commonwealth.PNG",
+   "w": 880,
+   "h": 555,
+   "q": "Polish nobility szlachta painting"
+  },
+  {
+   "file": "images/pl_szlachta/1.jpg",
+   "title": "File:Strobel Jerzy Ossoli\u0144ski.jpg",
+   "w": 441,
+   "h": 550,
+   "q": "Polish nobility szlachta painting"
+  },
+  {
+   "file": "images/pl_szlachta/2.jpg",
+   "title": "File:Uchwa\u0142a sejmiku wojew\u00f3dztw pozna\u0144skiego i kaliskiego w \u015arodzie Wielkopolskiej zatwierdzaj\u0105ca wyb\u00f3r Zygmunta III na kr\u00f3la,1587 r..jpg",
+   "w": 1235,
+   "h": 2000,
+   "q": "szlachta sejmik"
+  },
+  {
+   "file": "images/pl_szlachta/3.jpg",
+   "title": "File:Norblin - Bojka szlachty na sejmiku (IV).jpg",
+   "w": 806,
+   "h": 531,
+   "q": "szlachta sejmik"
+  }
  ]
 }

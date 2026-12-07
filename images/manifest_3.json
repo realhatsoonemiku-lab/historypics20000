@@ -2962,5 +2962,35 @@
    "h": 3888,
    "q": "railway line Poland Lublin"
   }
+ ],
+ "pr_alexander_i": [
+  {
+   "file": "images/pr_alexander_i/0.jpg",
+   "title": "File:George Dawe (1781-1829) - Alexander I, Emperor of Russia (1777-1825) - RCIN 400098 - Royal Collection.jpg",
+   "w": 1454,
+   "h": 2250,
+   "q": "Alexander I of Russia by George Dawe"
+  },
+  {
+   "file": "images/pr_alexander_i/1.jpg",
+   "title": "File:George Dawe (1781-1829) - Alexander I, Emperor of Russia (1777-1825) - RCIN 400570 - Royal Collection.jpg",
+   "w": 1127,
+   "h": 1650,
+   "q": "Alexander I of Russia by George Dawe"
+  },
+  {
+   "file": "images/pr_alexander_i/2.jpg",
+   "title": "File:Alexander I by Lawrence (1814-18, Royal collection).jpg",
+   "w": 983,
+   "h": 1500,
+   "q": "Emperor Alexander I portrait"
+  },
+  {
+   "file": "images/pr_alexander_i/3.jpg",
+   "title": "File:Alexander I of Russia by G.Dawe (1826, Peterhof).jpg",
+   "w": 1250,
+   "h": 2080,
+   "q": "Emperor Alexander I portrait"
+  }
  ]
 }

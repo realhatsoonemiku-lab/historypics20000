@@ -2324,5 +2324,28 @@
    "h": 2726,
    "q": "Chrzest Mieszka I"
   }
+ ],
+ "pl_chrobry_kyiv": [
+  {
+   "file": "images/pl_chrobry_kyiv/0.jpg",
+   "title": "File:Matejko-chrobry at Kiev (Kijow).jpg",
+   "w": 500,
+   "h": 745,
+   "q": "Boles\u0142aw Chrobry Z\u0142ota Brama Kij\u00f3w"
+  },
+  {
+   "file": "images/pl_chrobry_kyiv/1.jpg",
+   "title": "File:Boleslaw Chrobry with Swietopelk near The Golden Gate in Kyiv MNK ND 11610.jpg",
+   "w": 2692,
+   "h": 4000,
+   "q": "Boleslaw the Brave Golden Gate Kiev"
+  },
+  {
+   "file": "images/pl_chrobry_kyiv/2.jpg",
+   "title": "File:Boleslaw Chrobry with Swietopelk near The Golden Gate in Kyiv MNK ND 11610 (cropped).jpg",
+   "w": 1105,
+   "h": 1638,
+   "q": "Boleslaw the Brave Golden Gate Kiev"
+  }
  ]
 }

@@ -3174,5 +3174,49 @@
    "h": 5472,
    "q": "Humboldt-Universit\u00e4t Unter den Linden"
   }
+ ],
+ "de_bismarck": [
+  {
+   "file": "images/de_bismarck/0.jpg",
+   "title": "File:Otto-von-Bismarck-Allee Berlin 2021-12-11 01.jpg",
+   "w": 8368,
+   "h": 5584,
+   "q": "Otto von Bismarck photograph"
+  },
+  {
+   "file": "images/de_bismarck/1.jpg",
+   "title": "File:Otto-von-Bismarck-Allee Berlin 2021-12-11 02.jpg",
+   "w": 8368,
+   "h": 5584,
+   "q": "Otto von Bismarck photograph"
+  },
+  {
+   "file": "images/de_bismarck/2.jpg",
+   "title": "File:Portrait of Prince Otto von Bismarck (by Franz Seraph von Lenbach).jpg",
+   "w": 3065,
+   "h": 3723,
+   "q": "Bismarck portrait Lenbach"
+  },
+  {
+   "file": "images/de_bismarck/3.jpg",
+   "title": "File:Franz von Lenbach - Otto F\u00fcrst von Bismarck - 12557 - Bavarian State Painting Collections.jpg",
+   "w": 610,
+   "h": 768,
+   "q": "Bismarck portrait Lenbach"
+  },
+  {
+   "file": "images/de_bismarck/4.jpg",
+   "title": "File:Bundesarchiv Bild 146-2005-0057, Otto von Bismarck.jpg",
+   "w": 531,
+   "h": 789,
+   "q": "Otto von Bismarck"
+  },
+  {
+   "file": "images/de_bismarck/5.jpg",
+   "title": "File:Otto von Bismarck portrait 1873.jpg",
+   "w": 350,
+   "h": 500,
+   "q": "Otto von Bismarck"
+  }
  ]
 }

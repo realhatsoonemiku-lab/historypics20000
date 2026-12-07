@@ -3404,5 +3404,21 @@
    "h": 2648,
    "q": "Gustav II Adolf"
   }
+ ],
+ "de_sanssouci": [
+  {
+   "file": "images/de_sanssouci/0.jpg",
+   "title": "File:Aerial image of Sanssouci (view from the south).jpg",
+   "w": 3600,
+   "h": 3400,
+   "q": "Sanssouci palace Potsdam"
+  },
+  {
+   "file": "images/de_sanssouci/1.jpg",
+   "title": "File:20220810 Schloss Sanssouci 10.jpg",
+   "w": 6016,
+   "h": 4016,
+   "q": "Sanssouci palace Potsdam"
+  }
  ]
 }

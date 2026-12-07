@@ -2992,5 +2992,35 @@
    "h": 2080,
    "q": "Emperor Alexander I portrait"
   }
+ ],
+ "de_frankfurt_skyline": [
+  {
+   "file": "images/de_frankfurt_skyline/0.jpg",
+   "title": "File:Skyline Frankfurt am Main 2015.jpg",
+   "w": 8003,
+   "h": 5622,
+   "q": "Frankfurt am Main skyline"
+  },
+  {
+   "file": "images/de_frankfurt_skyline/1.jpg",
+   "title": "File:Skyline Frankfurt am Main.jpg",
+   "w": 3888,
+   "h": 2592,
+   "q": "Frankfurt am Main skyline"
+  },
+  {
+   "file": "images/de_frankfurt_skyline/2.jpg",
+   "title": "File:Seat of the European Central Bank and Frankfurt Skyline at dawn 20150422 1.jpg",
+   "w": 6803,
+   "h": 3570,
+   "q": "Frankfurt skyline Main river"
+  },
+  {
+   "file": "images/de_frankfurt_skyline/3.jpg",
+   "title": "File:Frankfurt Am Main-Stadtpanorama von der Ignatz-Bubis-Bruecke am Mittag-20100424.jpg",
+   "w": 12800,
+   "h": 4500,
+   "q": "Frankfurt skyline Main river"
+  }
  ]
 }

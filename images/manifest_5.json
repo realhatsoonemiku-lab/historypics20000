@@ -3415,7 +3415,64 @@
    "q": "Adenauer de Gaulle 1963"
   }
  ],
- "de_pipeline_1970": [],
+ "de_pipeline_1970": [
+  {
+   "file": "images/de_pipeline_1970/0.jpg",
+   "title": "File:Gas Pipeline under construction - geograph.org.uk - 21636.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "gas pipeline construction"
+  },
+  {
+   "file": "images/de_pipeline_1970/1.jpg",
+   "title": "File:Gas pipeline under construction - geograph.org.uk - 642369.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "gas pipeline construction"
+  },
+  {
+   "file": "images/de_pipeline_1970/2.jpg",
+   "title": "File:S\u00fcddeutsche Erdgasleitung im Bau (55014).jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Erdgasleitung Bau"
+  },
+  {
+   "file": "images/de_pipeline_1970/3.jpg",
+   "title": "File:Bau der S\u00fcddeutschen Erdgasleitung (71271).jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Erdgasleitung Bau"
+  },
+  {
+   "file": "images/de_pipeline_1970/4.jpg",
+   "title": "File:Baumgarten an der March - Erdgasstation.JPG",
+   "w": 4622,
+   "h": 2832,
+   "q": "Transgas pipeline"
+  },
+  {
+   "file": "images/de_pipeline_1970/5.jpg",
+   "title": "File:Baumgarten an der March - Erdgasstation (b).JPG",
+   "w": 5280,
+   "h": 2970,
+   "q": "Transgas pipeline"
+  },
+  {
+   "file": "images/de_pipeline_1970/6.jpg",
+   "title": "File:1983 CPA 5445.jpg",
+   "w": 880,
+   "h": 416,
+   "q": "Brotherhood pipeline"
+  },
+  {
+   "file": "images/de_pipeline_1970/7.jpg",
+   "title": "File:Gaspipe Urengoj Uzhorod.jpg",
+   "w": 1932,
+   "h": 817,
+   "q": "Brotherhood pipeline"
+  }
+ ],
  "de_honecker": [
   {
    "file": "images/de_honecker/0.jpg",

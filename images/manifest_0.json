@@ -2813,5 +2813,35 @@
    "h": 675,
    "q": "Katyn memorial"
   }
+ ],
+ "pl_anders": [
+  {
+   "file": "images/pl_anders/0.jpg",
+   "title": "File:Gen. W\u0142adys\u0142aw Anders dokonuje inspekcji oddzia\u0142\u00f3w Armii Polskiej w ZSRR.jpg",
+   "w": 3500,
+   "h": 2539,
+   "q": "W\u0142adys\u0142aw Anders"
+  },
+  {
+   "file": "images/pl_anders/1.jpg",
+   "title": "File:Wladyslaw Anders.jpg",
+   "w": 299,
+   "h": 400,
+   "q": "W\u0142adys\u0142aw Anders"
+  },
+  {
+   "file": "images/pl_anders/2.jpg",
+   "title": "File:The Polish Army in the Soviet Union, 1941-1942 Gen. Sikorski, Anders, Okulicki.jpg",
+   "w": 800,
+   "h": 484,
+   "q": "Anders Army"
+  },
+  {
+   "file": "images/pl_anders/3.jpg",
+   "title": "File:The Polish Army in the Soviet Union, 1941-1942 Gen. Sikorski, Anders, Okulicki MH 001696.jpg",
+   "w": 800,
+   "h": 501,
+   "q": "Anders Army"
+  }
  ]
 }

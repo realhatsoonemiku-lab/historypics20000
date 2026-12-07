@@ -2734,5 +2734,35 @@
    "h": 3772,
    "q": "Vilnius old town"
   }
+ ],
+ "pr_wladyslaw_vasa": [
+  {
+   "file": "images/pr_wladyslaw_vasa/0.jpg",
+   "title": "File:Danckers de Rij W\u0142adys\u0142aw IV Vasa.jpg",
+   "w": 1159,
+   "h": 1949,
+   "q": "W\u0142adys\u0142aw IV Vasa portrait"
+  },
+  {
+   "file": "images/pr_wladyslaw_vasa/1.jpg",
+   "title": "File:Danckers de Rij W\u0142adys\u0142aw IV Vasa (detail) 01.jpg",
+   "w": 2472,
+   "h": 3976,
+   "q": "W\u0142adys\u0142aw IV Vasa portrait"
+  },
+  {
+   "file": "images/pr_wladyslaw_vasa/2.jpg",
+   "title": "File:Rubens Prince W\u0142adys\u0142aw Vasa.jpg",
+   "w": 3453,
+   "h": 4798,
+   "q": "Wladyslaw IV Vasa Rubens"
+  },
+  {
+   "file": "images/pr_wladyslaw_vasa/3.jpg",
+   "title": "File:Rubens Wladyslaw Vasa.jpg",
+   "w": 2000,
+   "h": 2510,
+   "q": "Wladyslaw IV Vasa Rubens"
+  }
  ]
 }

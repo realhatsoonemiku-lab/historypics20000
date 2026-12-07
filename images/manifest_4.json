@@ -2598,5 +2598,21 @@
    "h": 1423,
    "q": "Expulsion of the Poles from the Kremlin Lissner"
   }
+ ],
+ "pr_muravyov": [
+  {
+   "file": "images/pr_muravyov/0.jpg",
+   "title": "File:Portrait of Muravyov-Vilensky.jpg",
+   "w": 419,
+   "h": 700,
+   "q": "Mikhail Muravyov-Vilensky portrait"
+  },
+  {
+   "file": "images/pr_muravyov/1.jpg",
+   "title": "File:Mikhail-Nikolayevich-Muravyov.jpg",
+   "w": 521,
+   "h": 753,
+   "q": "Mikhail Muravyov-Vilensky portrait"
+  }
  ]
 }

@@ -2782,5 +2782,28 @@
    "h": 443,
    "q": "Bitwa Warszawska 1920"
   }
+ ],
+ "pl_westerplatte": [
+  {
+   "file": "images/pl_westerplatte/0.jpg",
+   "title": "File:Bundesarchiv Bild 183-2008-0513-500, Danzig, Westerplatte, Wald.jpg",
+   "w": 800,
+   "h": 552,
+   "q": "Westerplatte 1939"
+  },
+  {
+   "file": "images/pl_westerplatte/1.jpg",
+   "title": "File:Schleswig Holstein firing Westerplatte September 1939.jpg",
+   "w": 800,
+   "h": 519,
+   "q": "Westerplatte 1939"
+  },
+  {
+   "file": "images/pl_westerplatte/2.jpg",
+   "title": "File:Schleswig-Holstein podczas ostrza\u0142u Westerplatte.jpg",
+   "w": 1861,
+   "h": 1344,
+   "q": "Schleswig-Holstein Westerplatte"
+  }
  ]
 }

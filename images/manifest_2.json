@@ -2273,5 +2273,21 @@
    "h": 2172,
    "q": "Jasna G\u00f3ra monastery"
   }
+ ],
+ "pl_vienna_letter": [
+  {
+   "file": "images/pl_vienna_letter/0.jpg",
+   "title": "File:King John III Sobieski sending Message of Victory to the Pope, after the Battle of Vienna 111.png",
+   "w": 1600,
+   "h": 799,
+   "q": "Sobieski sending message of victory to the Pope"
+  },
+  {
+   "file": "images/pl_vienna_letter/1.jpg",
+   "title": "File:Vatican Museums 2020 P45 Jan Matejko King John III Sobieski Sobieski sending Message of Victory to the Pope.jpg",
+   "w": 4839,
+   "h": 2526,
+   "q": "Sobieski sending message of victory to the Pope"
+  }
  ]
 }

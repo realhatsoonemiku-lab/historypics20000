@@ -2545,5 +2545,49 @@
    "h": 4016,
    "q": "Tatra Mountains"
   }
+ ],
+ "pl_moscow_1612_holiday": [
+  {
+   "file": "images/pl_moscow_1612_holiday/0.jpg",
+   "title": "File:Unity-day-russia-4-november-2013-stavropol.jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Unity Day Russia November 4"
+  },
+  {
+   "file": "images/pl_moscow_1612_holiday/1.jpg",
+   "title": "File:Festival of Day of People's Unity on Red Square 2017 04.jpg",
+   "w": 1600,
+   "h": 1133,
+   "q": "Unity Day Russia November 4"
+  },
+  {
+   "file": "images/pl_moscow_1612_holiday/2.jpg",
+   "title": "File:LDPR meeting 4 November 2019 01.jpg",
+   "w": 2000,
+   "h": 1333,
+   "q": "Den narodnogo edinstva"
+  },
+  {
+   "file": "images/pl_moscow_1612_holiday/3.jpg",
+   "title": "File:LDPR meeting 4 November 2019 02.jpg",
+   "w": 2000,
+   "h": 1334,
+   "q": "Den narodnogo edinstva"
+  },
+  {
+   "file": "images/pl_moscow_1612_holiday/4.jpg",
+   "title": "File:Moscow - 2026 - Bas-relief of the monument to Minin and Pozharsky (panorama).jpg",
+   "w": 11098,
+   "h": 4705,
+   "q": "Minin Pozharsky monument Red Square"
+  },
+  {
+   "file": "images/pl_moscow_1612_holiday/5.jpg",
+   "title": "File:Moscow - 2026 - Monument to Minin and Pozharsky (back).jpg",
+   "w": 8476,
+   "h": 5719,
+   "q": "Minin Pozharsky monument Red Square"
+  }
  ]
 }

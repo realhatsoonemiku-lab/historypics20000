@@ -2926,5 +2926,35 @@
    "h": 3699,
    "q": "Poland joins NATO"
   }
+ ],
+ "pl_abrams_poland": [
+  {
+   "file": "images/pl_abrams_poland/0.jpg",
+   "title": "File:Polish Land Forces train on their newly equipped M1A2 Abrams Main Battle Tank during the M1A2 Abrams Tank Training Academy class at Biedrusko Training Area, Poland, 7 September 2023.jpg",
+   "w": 1008,
+   "h": 650,
+   "q": "M1A2 Abrams Poland"
+  },
+  {
+   "file": "images/pl_abrams_poland/1.jpg",
+   "title": "File:1st Battalion, 9th Cavalry Regiment NATO enhanced forward presence Battle Group Poland Mark Brzezinski the U.S. Ambassador to Poland M1A2 Abrams in Warsaw, Poland, 15 August 2023 (cropped).jpg",
+   "w": 794,
+   "h": 1192,
+   "q": "M1A2 Abrams Poland"
+  },
+  {
+   "file": "images/pl_abrams_poland/2.jpg",
+   "title": "File:Polish Land Forces train on newly equipped U S M1A2 Abrams Main Battle Tanks (8009556).jpg",
+   "w": 3888,
+   "h": 2592,
+   "q": "Polish Abrams tanks"
+  },
+  {
+   "file": "images/pl_abrams_poland/3.jpg",
+   "title": "File:B\u0142aszczak Abrams for Poland we reinforce the potential of the Polish Armed Forces.jpg",
+   "w": 2000,
+   "h": 1125,
+   "q": "Polish Abrams tanks"
+  }
  ]
 }

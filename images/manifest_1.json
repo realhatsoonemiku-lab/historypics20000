@@ -2805,5 +2805,35 @@
    "h": 1344,
    "q": "Schleswig-Holstein Westerplatte"
   }
+ ],
+ "pl_enigma": [
+  {
+   "file": "images/pl_enigma/0.jpg",
+   "title": "File:Enigma rotor exploded view.png",
+   "w": 1200,
+   "h": 1428,
+   "q": "Enigma machine"
+  },
+  {
+   "file": "images/pl_enigma/1.jpg",
+   "title": "File:Enigma-IMG 0487-black.jpg",
+   "w": 5616,
+   "h": 3744,
+   "q": "Enigma machine"
+  },
+  {
+   "file": "images/pl_enigma/2.jpg",
+   "title": "File:Marian Rejewski, Henryk Zygalski and Jerzy R\u00f3\u017cycki as a ardboard display.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Rejewski R\u00f3\u017cycki Zygalski"
+  },
+  {
+   "file": "images/pl_enigma/3.jpg",
+   "title": "File:Henryk Zygalski, Jerzy R\u00f3\u017cycki i Marian Rejewski w o\u015brodku Bruno pod Pary\u017cem, 1940 rok.png",
+   "w": 1440,
+   "h": 820,
+   "q": "Rejewski R\u00f3\u017cycki Zygalski"
+  }
  ]
 }

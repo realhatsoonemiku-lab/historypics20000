@@ -3584,5 +3584,49 @@
    "h": 729,
    "q": "Dresden ruins 1945"
   }
+ ],
+ "de_basic_law": [
+  {
+   "file": "images/de_basic_law/0.jpg",
+   "title": "File:Bayern Ablehnung Grundgesetz 2.jpg",
+   "w": 1741,
+   "h": 2306,
+   "q": "Grundgesetz 1949 original"
+  },
+  {
+   "file": "images/de_basic_law/1.jpg",
+   "title": "File:Grundgesetz Verk\u00fcndungsformel.jpg",
+   "w": 760,
+   "h": 849,
+   "q": "Grundgesetz 1949 original"
+  },
+  {
+   "file": "images/de_basic_law/2.jpg",
+   "title": "File:Die Pelztier- und Fellnamen, schwedisch und deutsch --- P\u00e4lsdjur- och skinnamen, Svenska och Tyska.jpg",
+   "w": 5810,
+   "h": 4048,
+   "q": "Basic Law Germany 1949 signing"
+  },
+  {
+   "file": "images/de_basic_law/3.jpg",
+   "title": "File:Die Pelztier- und Fellnamen, russisch und deutsch.jpg",
+   "w": 9167,
+   "h": 4340,
+   "q": "Basic Law Germany 1949 signing"
+  },
+  {
+   "file": "images/de_basic_law/4.jpg",
+   "title": "File:75 Jahre Grundgesetz - Sch\u00fcler-innen diskutieren mit OB Reker und Bundesinnenminister a.D. Gerhart Baum-2323.jpg",
+   "w": 5791,
+   "h": 3861,
+   "q": "Unterzeichnung Grundgesetz 23 Mai 1949"
+  },
+  {
+   "file": "images/de_basic_law/5.jpg",
+   "title": "File:75 Jahre Grundgesetz - Sch\u00fcler-innen diskutieren mit OB Reker und Bundesinnenminister a.D. Gerhart Baum-2318.jpg",
+   "w": 6720,
+   "h": 4480,
+   "q": "Unterzeichnung Grundgesetz 23 Mai 1949"
+  }
  ]
 }

@@ -1913,5 +1913,21 @@
    "q": "Rota Nowowiejski"
   }
  ],
- "karlowicz": []
+ "karlowicz": [],
+ "dvorak_new_world4": [
+  {
+   "file": "music/dvorak_new_world4_0.ogg",
+   "title": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - iii. molto vivace.ogg",
+   "size": 11005365,
+   "length": 505.536,
+   "q": "Dvorak Symphony 9 4th movement"
+  },
+  {
+   "file": "music/dvorak_new_world4_1.ogg",
+   "title": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - iv. allegro con fuoco.ogg",
+   "size": 15295639,
+   "length": 702.888,
+   "q": "New World Symphony Allegro con fuoco"
+  }
+ ]
 }

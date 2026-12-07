@@ -2605,5 +2605,21 @@
    "h": 4000,
    "q": "John Paul II Poland 1979"
   }
+ ],
+ "pl_popieluszko": [
+  {
+   "file": "images/pl_popieluszko/0.jpg",
+   "title": "File:Jerzy Popieluszko.jpg",
+   "w": 1600,
+   "h": 1874,
+   "q": "Jerzy Popie\u0142uszko"
+  },
+  {
+   "file": "images/pl_popieluszko/1.jpg",
+   "title": "File:Battle Group Tours Warsaw Museum of Blessed Father Jerzy Popieluszko in Warsaw Poland.jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Jerzy Popie\u0142uszko"
+  }
  ]
 }

@@ -2220,5 +2220,42 @@
    "h": 3962,
    "q": "Stephen Bathory king of Poland"
   }
+ ],
+ "pl_election": [
+  {
+   "file": "images/pl_election/0.jpg",
+   "title": "File:Royal election of Stanis\u0142aw August on Wola by Bernardo Bellotto 1776.png",
+   "w": 3435,
+   "h": 2445,
+   "q": "Royal election Poland Wola"
+  },
+  {
+   "file": "images/pl_election/1.jpg",
+   "title": "File:National Museum in Poznan - Election of Stanislaw II August of Poland at Wola in 1764.JPG",
+   "w": 2620,
+   "h": 1890,
+   "q": "Royal election Poland Wola"
+  },
+  {
+   "file": "images/pl_election/2.jpg",
+   "title": "File:Bellotto Election of Stanislas Augustus.jpg",
+   "w": 2044,
+   "h": 1460,
+   "q": "Election of Augustus II Canaletto"
+  },
+  {
+   "file": "images/pl_election/3.jpg",
+   "title": "File:Bellotto Election of Stanislas Augustus (detail) 02.jpg",
+   "w": 1960,
+   "h": 2256,
+   "q": "Election of Augustus II Canaletto"
+  },
+  {
+   "file": "images/pl_election/4.jpg",
+   "title": "File:Jean-Pierre Norblin de La Gourdaine 001.jpg",
+   "w": 737,
+   "h": 373,
+   "q": "elekcja Wola"
+  }
  ]
 }

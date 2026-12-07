@@ -3804,5 +3804,49 @@
    "h": 3322,
    "q": "Reichstag building Berlin"
   }
+ ],
+ "de_rhine": [
+  {
+   "file": "images/de_rhine/0.jpg",
+   "title": "File:Namedy castle 2023.jpg",
+   "w": 3320,
+   "h": 1644,
+   "q": "Rhine Valley castle"
+  },
+  {
+   "file": "images/de_rhine/1.jpg",
+   "title": "File:Namedy castle NO.jpg",
+   "w": 1440,
+   "h": 1920,
+   "q": "Rhine Valley castle"
+  },
+  {
+   "file": "images/de_rhine/2.jpg",
+   "title": "File:Aerial image of the Upper Middle Rhine Valley.jpg",
+   "w": 5200,
+   "h": 3600,
+   "q": "Middle Rhine Valley"
+  },
+  {
+   "file": "images/de_rhine/3.jpg",
+   "title": "File:Rhine River at Lorelei Middle Rhine valley Germany.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Middle Rhine Valley"
+  },
+  {
+   "file": "images/de_rhine/4.jpg",
+   "title": "File:Rhine Crossing - US Navy ferrying troops across the Rhine River at Oberwesel, Germany.jpg",
+   "w": 2633,
+   "h": 3000,
+   "q": "Rhine river Germany"
+  },
+  {
+   "file": "images/de_rhine/5.jpg",
+   "title": "File:Germany, North Rhine-Westphalia, Rhine River 2021 - SS.jpg",
+   "w": 1200,
+   "h": 900,
+   "q": "Rhine river Germany"
+  }
  ]
 }

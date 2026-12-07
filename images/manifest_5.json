@@ -2710,5 +2710,35 @@
    "h": 589,
    "q": "Nikolai Vasilyevich Repnin"
   }
+ ],
+ "pr_dzerzhinsky": [
+  {
+   "file": "images/pr_dzerzhinsky/0.jpg",
+   "title": "File:Portrait of Felix Dzerzhinsky 2.jpg",
+   "w": 1836,
+   "h": 3264,
+   "q": "Felix Dzerzhinsky portrait"
+  },
+  {
+   "file": "images/pr_dzerzhinsky/1.jpg",
+   "title": "File:Portrait of Felix Dzerzhinsky.jpg",
+   "w": 1836,
+   "h": 3264,
+   "q": "Felix Dzerzhinsky portrait"
+  },
+  {
+   "file": "images/pr_dzerzhinsky/2.jpg",
+   "title": "File:Ehem. Wachregiment Feliks Dzierzynski 1.JPG",
+   "w": 3866,
+   "h": 2969,
+   "q": "Feliks Dzier\u017cy\u0144ski"
+  },
+  {
+   "file": "images/pr_dzerzhinsky/3.jpg",
+   "title": "File:Ehem. Wachregiment Feliks Dzierzynski 2.JPG",
+   "w": 3903,
+   "h": 2981,
+   "q": "Feliks Dzier\u017cy\u0144ski"
+  }
  ]
 }

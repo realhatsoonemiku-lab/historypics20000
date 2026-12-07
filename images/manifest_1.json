@@ -3068,5 +3068,35 @@
    "h": 1079,
    "q": "Smolensk fortress wall"
   }
+ ],
+ "pr_pulaski": [
+  {
+   "file": "images/pr_pulaski/0.jpg",
+   "title": "File:Kazimierz Pu\u0142aski.PNG",
+   "w": 258,
+   "h": 331,
+   "q": "Kazimierz Pu\u0142aski portrait"
+  },
+  {
+   "file": "images/pr_pulaski/1.jpg",
+   "title": "File:Kazimierz Pu\u0142aski (cropped).PNG",
+   "w": 126,
+   "h": 168,
+   "q": "Kazimierz Pu\u0142aski portrait"
+  },
+  {
+   "file": "images/pr_pulaski/2.jpg",
+   "title": "File:(Kazimierz) Casimir Pulaski (2949326294).jpg",
+   "w": 933,
+   "h": 1158,
+   "q": "Casimir Pulaski Bar Confederation"
+  },
+  {
+   "file": "images/pr_pulaski/3.jpg",
+   "title": "File:Pu\u0142aski at Bar by Korneli Szlegel.PNG",
+   "w": 4000,
+   "h": 3000,
+   "q": "Casimir Pulaski Bar Confederation"
+  }
  ]
 }

@@ -3038,5 +3038,35 @@
    "h": 1208,
    "q": "\u015awiatowid Zbruch idol"
   }
+ ],
+ "pr_smolensk_1611": [
+  {
+   "file": "images/pr_smolensk_1611/0.jpg",
+   "title": "File:Siege of Smolensk 1609-1611.PNG",
+   "w": 698,
+   "h": 500,
+   "q": "Siege of Smolensk 1609 1611"
+  },
+  {
+   "file": "images/pr_smolensk_1611/1.jpg",
+   "title": "File:Chorikov The Siege of Smolensk by the Poles.jpg",
+   "w": 681,
+   "h": 751,
+   "q": "Siege of Smolensk 1609 1611"
+  },
+  {
+   "file": "images/pr_smolensk_1611/2.jpg",
+   "title": "File:Smolensk by Ginsburg - 00036. Smolensk fortress wall.jpg",
+   "w": 1658,
+   "h": 1044,
+   "q": "Smolensk fortress wall"
+  },
+  {
+   "file": "images/pr_smolensk_1611/3.jpg",
+   "title": "File:Smolensk by Ginsburg - 00018. Fortress wall.jpg",
+   "w": 1674,
+   "h": 1079,
+   "q": "Smolensk fortress wall"
+  }
  ]
 }

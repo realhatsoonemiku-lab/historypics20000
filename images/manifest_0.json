@@ -2986,5 +2986,35 @@
    "h": 1663,
    "q": "Tarcza Wsch\u00f3d"
   }
+ ],
+ "pl_biskupin": [
+  {
+   "file": "images/pl_biskupin/0.jpg",
+   "title": "File:Biskupin - gate and wall.jpg",
+   "w": 2032,
+   "h": 1524,
+   "q": "Biskupin"
+  },
+  {
+   "file": "images/pl_biskupin/1.jpg",
+   "title": "File:Wroclaw-Biskupin-ulKotsisa.jpg",
+   "w": 1200,
+   "h": 890,
+   "q": "Biskupin"
+  },
+  {
+   "file": "images/pl_biskupin/2.jpg",
+   "title": "File:Stanowisko archeologiczne w Biskupinie, 20210907 1402 2437.jpg",
+   "w": 2871,
+   "h": 3376,
+   "q": "Biskupin reconstruction"
+  },
+  {
+   "file": "images/pl_biskupin/3.jpg",
+   "title": "File:Biskupin - Gate.jpg",
+   "w": 1594,
+   "h": 896,
+   "q": "Biskupin reconstruction"
+  }
  ]
 }

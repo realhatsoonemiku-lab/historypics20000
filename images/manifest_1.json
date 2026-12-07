@@ -2403,5 +2403,35 @@
    "h": 3191,
    "q": "Matejko Astronomer Copernicus"
   }
+ ],
+ "pl_henry_valois": [
+  {
+   "file": "images/pl_henry_valois/0.jpg",
+   "title": "File:Artur Grottger - Henry de Valois Fleeing from Poland - 35754 MNW - National Museum in Warsaw.jpg",
+   "w": 2500,
+   "h": 1668,
+   "q": "Henry of Valois Poland"
+  },
+  {
+   "file": "images/pl_henry_valois/1.jpg",
+   "title": "File:Grottger Escape of Henry of Valois.jpg",
+   "w": 1016,
+   "h": 637,
+   "q": "Henry of Valois Poland"
+  },
+  {
+   "file": "images/pl_henry_valois/2.jpg",
+   "title": "File:Henryk Walezy frank 1578 Poitiers.jpg",
+   "w": 3973,
+   "h": 1967,
+   "q": "Henryk Walezy"
+  },
+  {
+   "file": "images/pl_henry_valois/3.jpg",
+   "title": "File:Henryk III Walezy (275241).jpg",
+   "w": 2666,
+   "h": 3458,
+   "q": "Henryk Walezy"
+  }
  ]
 }

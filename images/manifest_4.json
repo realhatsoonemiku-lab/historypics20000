@@ -2213,5 +2213,35 @@
    "h": 1024,
    "q": "Somosierra charge"
   }
+ ],
+ "pl_great_emigration": [
+  {
+   "file": "images/pl_great_emigration/0.jpg",
+   "title": "File:Cimeti\u00e8re de Montmartre, division 8 - Grave of Poles during Great Emigration -05.jpg",
+   "w": 2334,
+   "h": 4653,
+   "q": "Great Emigration Poland 1831"
+  },
+  {
+   "file": "images/pl_great_emigration/1.jpg",
+   "title": "File:Cimeti\u00e8re de Montmartre, division 8 - Grave of Poles during Great Emigration -03.jpg",
+   "w": 2752,
+   "h": 3377,
+   "q": "Great Emigration Poland 1831"
+  },
+  {
+   "file": "images/pl_great_emigration/2.jpg",
+   "title": "File:Kopia Demokraci.JPG",
+   "w": 192,
+   "h": 237,
+   "q": "Wielka Emigracja"
+  },
+  {
+   "file": "images/pl_great_emigration/3.jpg",
+   "title": "File:MWP 1830 Le r\u00e9fugi\u00e9 polonais.jpg",
+   "w": 1472,
+   "h": 1788,
+   "q": "Wielka Emigracja"
+  }
  ]
 }

@@ -3381,5 +3381,28 @@
    "h": 3554,
    "q": "Wartburg castle"
   }
+ ],
+ "de_gustavus": [
+  {
+   "file": "images/de_gustavus/0.jpg",
+   "title": "File:Gustavus Adolphus Behne - Portrait of General George M. Keim - 1913.17.10 - Reading Public Museum.jpg",
+   "w": 987,
+   "h": 1200,
+   "q": "Gustavus Adolphus portrait"
+  },
+  {
+   "file": "images/de_gustavus/1.jpg",
+   "title": "File:Attributed to Jacob Hoefnagel - Gustavus Adolphus, King of Sweden 1611-1632 - Google Art Project.jpg",
+   "w": 1848,
+   "h": 2520,
+   "q": "Gustavus Adolphus portrait"
+  },
+  {
+   "file": "images/de_gustavus/2.jpg",
+   "title": "File:King Gustav II Adolf of Sweden at Stuhm (Carl Wahlbom) - Nationalmuseum - 18244.tif",
+   "w": 3145,
+   "h": 2648,
+   "q": "Gustav II Adolf"
+  }
  ]
 }

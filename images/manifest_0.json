@@ -3471,5 +3471,35 @@
    "h": 1095,
    "q": "Kaiserproklamation Versailles 1871"
   }
+ ],
+ "de_basf": [
+  {
+   "file": "images/de_basf/0.jpg",
+   "title": "File:BASF Ludwigshafen panorama 2023-1.jpg",
+   "w": 46879,
+   "h": 4508,
+   "q": "BASF Ludwigshafen"
+  },
+  {
+   "file": "images/de_basf/1.jpg",
+   "title": "File:BASF Ludwigshafen at sunrise with MS Sardius in the foreground - 01.jpg",
+   "w": 42853,
+   "h": 5701,
+   "q": "BASF Ludwigshafen"
+  },
+  {
+   "file": "images/de_basf/2.jpg",
+   "title": "File:BASF 2Gasometer.jpg",
+   "w": 1872,
+   "h": 1392,
+   "q": "BASF Ludwigshafen aerial"
+  },
+  {
+   "file": "images/de_basf/3.jpg",
+   "title": "File:LudwigshafenBASFsteamcracker2-2020-09-22-17-07-33.jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "BASF Ludwigshafen aerial"
+  }
  ]
 }

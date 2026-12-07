@@ -2536,5 +2536,49 @@
    "h": 465,
    "q": "John III Sobieski"
   }
+ ],
+ "pl_partition_cartoon": [
+  {
+   "file": "images/pl_partition_cartoon/0.jpg",
+   "title": "File:The Troelfth Cake - German.png",
+   "w": 511,
+   "h": 415,
+   "q": "The Troelfth Cake"
+  },
+  {
+   "file": "images/pl_partition_cartoon/1.jpg",
+   "title": "File:The troelfth cake Le gateau des rois (BM J,4.178).jpg",
+   "w": 1722,
+   "h": 2500,
+   "q": "The Troelfth Cake"
+  },
+  {
+   "file": "images/pl_partition_cartoon/2.jpg",
+   "title": "File:Allegory of the 1st partition of Poland crop.jpg",
+   "w": 2250,
+   "h": 1494,
+   "q": "Partition of Poland 1772 allegory"
+  },
+  {
+   "file": "images/pl_partition_cartoon/3.jpg",
+   "title": "File:Picture of Europe for July 1772.PNG",
+   "w": 1284,
+   "h": 810,
+   "q": "Partition of Poland 1772 allegory"
+  },
+  {
+   "file": "images/pl_partition_cartoon/4.jpg",
+   "title": "File:Greuze-g\u00e2teau des rois.JPG",
+   "w": 2105,
+   "h": 1653,
+   "q": "Le G\u00e2teau des Rois"
+  },
+  {
+   "file": "images/pl_partition_cartoon/5.jpg",
+   "title": "File:Jean-Baptiste Greuze - Epiphany (Le g\u00e2teau des rois) - WGA10663.jpg",
+   "w": 1414,
+   "h": 1100,
+   "q": "Le G\u00e2teau des Rois"
+  }
  ]
 }

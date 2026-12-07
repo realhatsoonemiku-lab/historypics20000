@@ -2351,5 +2351,21 @@
    "h": 1000,
    "q": "J\u00f3zef Poniatowski portrait"
   }
+ ],
+ "pl_chopin_house": [
+  {
+   "file": "images/pl_chopin_house/0.jpg",
+   "title": "File:\u017belazowa Wola 2023 28 Chopin Memorial.jpg",
+   "w": 2330,
+   "h": 3111,
+   "q": "\u017belazowa Wola Chopin birthplace"
+  },
+  {
+   "file": "images/pl_chopin_house/1.jpg",
+   "title": "File:\u017belazowa Wola 2023 30 Chopin Memorial.jpg",
+   "w": 2770,
+   "h": 4151,
+   "q": "\u017belazowa Wola Chopin birthplace"
+  }
  ]
 }

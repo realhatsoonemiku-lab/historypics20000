@@ -3280,5 +3280,49 @@
    "h": 2341,
    "q": "Reichsbanknote 1923 Milliarden"
   }
+ ],
+ "de_berlin_1945": [
+  {
+   "file": "images/de_berlin_1945/0.jpg",
+   "title": "File:Ruins of the Reichstag in Berlin, 3 June 1945. BU8573.jpg",
+   "w": 1772,
+   "h": 1853,
+   "q": "Berlin 1945 ruins"
+  },
+  {
+   "file": "images/de_berlin_1945/1.jpg",
+   "title": "File:Winston Churchill in Berlin, July 1945 BU8962.jpg",
+   "w": 757,
+   "h": 800,
+   "q": "Berlin 1945 ruins"
+  },
+  {
+   "file": "images/de_berlin_1945/2.jpg",
+   "title": "File:Nicola Pisano - The Elevation of the Soul of Saint Martin - c. 1280 - marble.jpg",
+   "w": 1024,
+   "h": 768,
+   "q": "Berlin destroyed 1945"
+  },
+  {
+   "file": "images/de_berlin_1945/3.jpg",
+   "title": "File:Jean-Antoine Houdon - Jean-Jacques Rousseau - 1778 - plaster.jpg",
+   "w": 615,
+   "h": 768,
+   "q": "Berlin destroyed 1945"
+  },
+  {
+   "file": "images/de_berlin_1945/4.jpg",
+   "title": "File:Bundesarchiv Bild 183-J31347, Berlin, Ruinen und zerst\u00f6rte Autos.jpg",
+   "w": 800,
+   "h": 544,
+   "q": "Ruinen Berlin 1945"
+  },
+  {
+   "file": "images/de_berlin_1945/5.jpg",
+   "title": "File:Fotothek df ps 0000856 Kriege ^ Kriegsfolgen ^ Zerst\u00f6rungen - Tr\u00fcmmer - Ruinen ^.jpg",
+   "w": 529,
+   "h": 820,
+   "q": "Ruinen Berlin 1945"
+  }
  ]
 }

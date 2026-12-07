@@ -3629,5 +3629,28 @@
    "h": 3648,
    "q": "Bundeskanzleramt"
   }
+ ],
+ "de_trade_fair": [
+  {
+   "file": "images/de_trade_fair/0.jpg",
+   "title": "File:20230320 Bahnhof Hannover Messe Laatzen.jpg",
+   "w": 5598,
+   "h": 3737,
+   "q": "Hannover Messe"
+  },
+  {
+   "file": "images/de_trade_fair/1.jpg",
+   "title": "File:2019-04-04 Hannover Messe 2019 7078.jpg",
+   "w": 5184,
+   "h": 3456,
+   "q": "Hannover Messe"
+  },
+  {
+   "file": "images/de_trade_fair/2.jpg",
+   "title": "File:Hannover-Messe 2012 by-RaBoe 049.jpg",
+   "w": 1111,
+   "h": 738,
+   "q": "Hanover fair"
+  }
  ]
 }

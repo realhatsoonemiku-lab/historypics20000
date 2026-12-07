@@ -3259,5 +3259,21 @@
    "h": 2736,
    "q": "Soviet war memorial Poland"
   }
+ ],
+ "pr_katyn_cross": [
+  {
+   "file": "images/pr_katyn_cross/0.jpg",
+   "title": "File:Sady \u017boliborskie, Warszawa, Poland - panoramio - Roman Eugeniusz (1).jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Katyn memorial Powazki cemetery"
+  },
+  {
+   "file": "images/pr_katyn_cross/1.jpg",
+   "title": "File:Military Cemetery in Warsaw - Katy\u0144 memorial (2023).jpg",
+   "w": 4128,
+   "h": 3096,
+   "q": "Katyn memorial Powazki cemetery"
+  }
  ]
 }

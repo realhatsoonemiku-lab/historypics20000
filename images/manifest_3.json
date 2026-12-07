@@ -3195,5 +3195,49 @@
    "h": 1515,
    "q": "Frankfurter Nationalversammlung 1848"
   }
+ ],
+ "de_krupp": [
+  {
+   "file": "images/de_krupp/0.jpg",
+   "title": "File:Krupp works.JPG",
+   "w": 549,
+   "h": 339,
+   "q": "Krupp works Essen 19th century"
+  },
+  {
+   "file": "images/de_krupp/1.jpg",
+   "title": "File:Friedrich Alfred Krupp, painted by Ludwig Noster, 1897.png",
+   "w": 564,
+   "h": 731,
+   "q": "Krupp works Essen 19th century"
+  },
+  {
+   "file": "images/de_krupp/2.jpg",
+   "title": "File:Essen (Ruhr), Nordrhein-Westfalen - Kruppsche Gu\u00dfstahlfabrik, Martinwerk (back) (Zeno Ansichtskarten).jpg",
+   "w": 2205,
+   "h": 1434,
+   "q": "Kruppsche Gussstahlfabrik"
+  },
+  {
+   "file": "images/de_krupp/3.jpg",
+   "title": "File:Essen (Ruhr), Nordrhein-Westfalen - Villa H\u00fcgel; Kruppsche Gu\u00dfstahlfabrik (Zeno Ansichtskarten).jpg",
+   "w": 2163,
+   "h": 1377,
+   "q": "Kruppsche Gussstahlfabrik"
+  },
+  {
+   "file": "images/de_krupp/4.jpg",
+   "title": "File:Alfred Krupp Geburtshaus.jpg",
+   "w": 1024,
+   "h": 768,
+   "q": "Krupp Essen 1880"
+  },
+  {
+   "file": "images/de_krupp/5.jpg",
+   "title": "File:Krupp factory 1880.jpg",
+   "w": 1292,
+   "h": 446,
+   "q": "Krupp Essen 1880"
+  }
  ]
 }

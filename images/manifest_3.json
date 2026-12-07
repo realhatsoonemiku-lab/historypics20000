@@ -2785,5 +2785,35 @@
    "h": 1000,
    "q": "A Life for the Tsar Glinka"
   }
+ ],
+ "pr_pushkin": [
+  {
+   "file": "images/pr_pushkin/0.jpg",
+   "title": "File:Portrait of Alexander Pushkin (Orest Kiprensky, 1827).PNG",
+   "w": 1263,
+   "h": 1472,
+   "q": "Alexander Pushkin portrait Kiprensky"
+  },
+  {
+   "file": "images/pr_pushkin/1.jpg",
+   "title": "File:Kiprensky Pushkin.jpg",
+   "w": 1759,
+   "h": 2048,
+   "q": "Alexander Pushkin portrait Kiprensky"
+  },
+  {
+   "file": "images/pr_pushkin/2.jpg",
+   "title": "File:(Brighter)Vasili-andreevich-tropinin-portrait-of-alexander-pushkin-1799-1837.jpg",
+   "w": 329,
+   "h": 389,
+   "q": "Pushkin portrait Tropinin"
+  },
+  {
+   "file": "images/pr_pushkin/3.jpg",
+   "title": "File:AleksandrPushkin.jpg",
+   "w": 890,
+   "h": 1080,
+   "q": "Pushkin portrait Tropinin"
+  }
  ]
 }

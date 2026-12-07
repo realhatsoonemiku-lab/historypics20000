@@ -1998,5 +1998,21 @@
    "length": 52.84571428571429,
    "q": "German national anthem"
   }
+ ],
+ "brahms_academic": [
+  {
+   "file": "music/brahms_academic_0.ogg",
+   "title": "File:Johannes Brahms - academic festival overture, op. 80.ogg",
+   "size": 11558612,
+   "length": 623.256,
+   "q": "Academic Festival Overture"
+  },
+  {
+   "file": "music/brahms_academic_1.mp3",
+   "title": "File:Inleiding Budapest Festival Orchestra (audio) 4209.mp3",
+   "size": 12247759,
+   "length": 765.2958125,
+   "q": "Academic Festival Overture"
+  }
  ]
 }

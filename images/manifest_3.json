@@ -2393,5 +2393,28 @@
    "h": 2275,
    "q": "Napoleon in Warsaw"
   }
+ ],
+ "pl_mickiewicz": [
+  {
+   "file": "images/pl_mickiewicz/0.jpg",
+   "title": "File:Adam Mickiewicz Portrait detail.jpg",
+   "w": 2000,
+   "h": 2662,
+   "q": "Adam Mickiewicz portrait"
+  },
+  {
+   "file": "images/pl_mickiewicz/1.jpg",
+   "title": "File:Walenty Wa\u0144kowicz - Portrait of Adam Mickiewicz on the rock of Judah - MP 309 - National Museum in Warsaw.jpg",
+   "w": 660,
+   "h": 800,
+   "q": "Adam Mickiewicz portrait"
+  },
+  {
+   "file": "images/pl_mickiewicz/2.jpg",
+   "title": "File:Mevaraka12-03.jpg",
+   "w": 409,
+   "h": 270,
+   "q": "Mickiewicz Ruszczyc"
+  }
  ]
 }

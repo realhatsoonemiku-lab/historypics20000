@@ -2575,5 +2575,35 @@
    "h": 3520,
    "q": "Zniszczona Warszawa 1945"
   }
+ ],
+ "pl_jp2_1979": [
+  {
+   "file": "images/pl_jp2_1979/0.jpg",
+   "title": "File:The remains of the burned down at April 3rd 2026 historic cross under which John Paul II prayed in 1979.jpg",
+   "w": 3000,
+   "h": 4000,
+   "q": "John Paul II Warsaw 1979"
+  },
+  {
+   "file": "images/pl_jp2_1979/1.jpg",
+   "title": "File:St. John Paul II's 40th anniversary of the visit to Poland.jpg",
+   "w": 1200,
+   "h": 800,
+   "q": "John Paul II Warsaw 1979"
+  },
+  {
+   "file": "images/pl_jp2_1979/2.jpg",
+   "title": "File:Papie\u017c Jan Pawe\u0142 II i kardyna\u0142 Stefan kardyna\u0142 Wyszy\u0144ski w drodze na plac Zwyci\u0119stwa w dniu 2 czerwca 1979.jpg",
+   "w": 1054,
+   "h": 757,
+   "q": "Jan Pawe\u0142 II Plac Zwyci\u0119stwa 1979"
+  },
+  {
+   "file": "images/pl_jp2_1979/3.jpg",
+   "title": "File:Pope John Paul II plaque Okno Papieskie Franciszka\u0144ska 3 31-004 Krak\u00f3w Poland.jpg",
+   "w": 3000,
+   "h": 4000,
+   "q": "John Paul II Poland 1979"
+  }
  ]
 }

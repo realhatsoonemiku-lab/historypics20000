@@ -2385,5 +2385,21 @@
    "h": 1463,
    "q": "Maria Sk\u0142odowska-Curie"
   }
+ ],
+ "pl_dmowski": [
+  {
+   "file": "images/pl_dmowski/0.jpg",
+   "title": "File:Roman Dmowski (1969).jpg",
+   "w": 232,
+   "h": 232,
+   "q": "Roman Dmowski"
+  },
+  {
+   "file": "images/pl_dmowski/1.jpg",
+   "title": "File:Roman Dmowski Cambridge.jpg",
+   "w": 680,
+   "h": 484,
+   "q": "Roman Dmowski"
+  }
  ]
 }

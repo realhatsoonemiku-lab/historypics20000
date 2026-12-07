@@ -3701,5 +3701,35 @@
    "h": 670,
    "q": "Deutsche Einheit 3 Oktober 1990"
   }
+ ],
+ "de_hartz": [
+  {
+   "file": "images/de_hartz/0.jpg",
+   "title": "File:2004-04-19-Leipziger-Montagsdemo-Aufruf-Contra-wider-die-Konter-Reformen.jpg",
+   "w": 6614,
+   "h": 4677,
+   "q": "Hartz IV protest"
+  },
+  {
+   "file": "images/de_hartz/1.jpg",
+   "title": "File:2007-09-10 Horst Koehler Montagsdemo Bremen.jpg",
+   "w": 1759,
+   "h": 1190,
+   "q": "Hartz IV protest"
+  },
+  {
+   "file": "images/de_hartz/2.jpg",
+   "title": "File:Agenda Wikim\u00e9dia France 2010.jpg",
+   "w": 828,
+   "h": 596,
+   "q": "Agenda 2010"
+  },
+  {
+   "file": "images/de_hartz/3.jpg",
+   "title": "File:Anti-Hartz-Demo.jpg",
+   "w": 1600,
+   "h": 1200,
+   "q": "Agenda 2010"
+  }
  ]
 }

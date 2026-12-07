@@ -2684,5 +2684,35 @@
    "h": 6944,
    "q": "Suwa\u0142ki Lithuania Poland border"
   }
+ ],
+ "pr_seven_years_war": [
+  {
+   "file": "images/pr_seven_years_war/0.jpg",
+   "title": "File:Alexander von Kotzebue - Battle of Kunersdorf on 1 August 1759.jpg",
+   "w": 1919,
+   "h": 1205,
+   "q": "Battle of Kunersdorf 1759 painting"
+  },
+  {
+   "file": "images/pr_seven_years_war/1.jpg",
+   "title": "File:Schlacht bei kunersdorf 1759.jpg",
+   "w": 800,
+   "h": 507,
+   "q": "Battle of Kunersdorf 1759 painting"
+  },
+  {
+   "file": "images/pr_seven_years_war/2.jpg",
+   "title": "File:Cossacks plunder the dead Ewald von Kleist.jpg",
+   "w": 896,
+   "h": 460,
+   "q": "Russian army Seven Years War Kunersdorf"
+  },
+  {
+   "file": "images/pr_seven_years_war/3.jpg",
+   "title": "File:Uniform of Friedrich II.jpg",
+   "w": 1656,
+   "h": 2881,
+   "q": "Russian army Seven Years War Kunersdorf"
+  }
  ]
 }

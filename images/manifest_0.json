@@ -2393,5 +2393,35 @@
    "h": 3520,
    "q": "Casimir III the Great"
   }
+ ],
+ "pl_grunwald_monument": [
+  {
+   "file": "images/pl_grunwald_monument/0.jpg",
+   "title": "File:Grunwald Monument.jpg",
+   "w": 3072,
+   "h": 3200,
+   "q": "Grunwald Monument Krak\u00f3w"
+  },
+  {
+   "file": "images/pl_grunwald_monument/1.jpg",
+   "title": "File:Krak\u00f3w - Pomnik Grunwaldzki 20240813-01.jpg",
+   "w": 3296,
+   "h": 4944,
+   "q": "Grunwald Monument Krak\u00f3w"
+  },
+  {
+   "file": "images/pl_grunwald_monument/2.jpg",
+   "title": "File:Pomnik grunwaldzki-Krakow 04.jpg",
+   "w": 767,
+   "h": 1024,
+   "q": "Pomnik Grunwaldzki"
+  },
+  {
+   "file": "images/pl_grunwald_monument/3.jpg",
+   "title": "File:Krak\u00f3w - Pomnik Grunwaldzki 20240813-02.jpg",
+   "w": 2833,
+   "h": 4249,
+   "q": "Pomnik Grunwaldzki"
+  }
  ]
 }

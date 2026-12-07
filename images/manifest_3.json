@@ -2116,5 +2116,49 @@
    "h": 4232,
    "q": "Malbork Castle"
   }
+ ],
+ "pl_jadwiga": [
+  {
+   "file": "images/pl_jadwiga/0.jpg",
+   "title": "File:Jadwiga Jan Matejko (Poczet).jpg",
+   "w": 450,
+   "h": 600,
+   "q": "Jadwiga of Poland Matejko"
+  },
+  {
+   "file": "images/pl_jadwiga/1.jpg",
+   "title": "File:Jan Matejko - Queen Jadwiga and Dymitr of Goraj - 128930 MNW - National Museum in Warsaw.jpg",
+   "w": 1829,
+   "h": 2500,
+   "q": "Jadwiga of Poland Matejko"
+  },
+  {
+   "file": "images/pl_jadwiga/2.jpg",
+   "title": "File:Tricius Queen Jadwiga.jpg",
+   "w": 1728,
+   "h": 3231,
+   "q": "Queen Jadwiga portrait"
+  },
+  {
+   "file": "images/pl_jadwiga/3.jpg",
+   "title": "File:Portrait of Jadwiga.jpg",
+   "w": 276,
+   "h": 408,
+   "q": "Queen Jadwiga portrait"
+  },
+  {
+   "file": "images/pl_jadwiga/4.jpg",
+   "title": "File:Jadwiga, swieta krolowa na polskim tronie 1910 (101614567).jpg",
+   "w": 3357,
+   "h": 4568,
+   "q": "\u015awi\u0119ta Jadwiga Kr\u00f3lowa"
+  },
+  {
+   "file": "images/pl_jadwiga/5.jpg",
+   "title": "File:Jadwiga, swieta krolowa na polskim tronie 1910 (101615606).jpg",
+   "w": 4599,
+   "h": 3377,
+   "q": "\u015awi\u0119ta Jadwiga Kr\u00f3lowa"
+  }
  ]
 }

@@ -2492,5 +2492,28 @@
    "h": 2386,
    "q": "Polish Army Day parade"
   }
+ ],
+ "pl_nawrocki": [
+  {
+   "file": "images/pl_nawrocki/0.jpg",
+   "title": "File:02 Karol Nawrocki.jpg",
+   "w": 729,
+   "h": 308,
+   "q": "Karol Nawrocki"
+  },
+  {
+   "file": "images/pl_nawrocki/1.jpg",
+   "title": "File:01 Karol Nawrocki.jpg",
+   "w": 4111,
+   "h": 5286,
+   "q": "Karol Nawrocki"
+  },
+  {
+   "file": "images/pl_nawrocki/2.jpg",
+   "title": "File:Karol Nawrocki (2025) (cropped).jpg",
+   "w": 513,
+   "h": 674,
+   "q": "Karol Nawrocki 2025"
+  }
  ]
 }

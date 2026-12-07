@@ -3186,5 +3186,28 @@
    "h": 1500,
    "q": "Frederick the Great potato"
   }
+ ],
+ "de_list": [
+  {
+   "file": "images/de_list/0.jpg",
+   "title": "File:Friedrich List 1845 crop.jpg",
+   "w": 831,
+   "h": 905,
+   "q": "Friedrich List economist"
+  },
+  {
+   "file": "images/de_list/1.jpg",
+   "title": "File:Friedrich List 1845.jpg",
+   "w": 862,
+   "h": 1005,
+   "q": "Friedrich List economist"
+  },
+  {
+   "file": "images/de_list/2.jpg",
+   "title": "File:Kriehuber Portrait Friedrich List 1845.jpg",
+   "w": 1978,
+   "h": 2625,
+   "q": "Friedrich List portrait"
+  }
  ]
 }

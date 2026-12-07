@@ -3144,5 +3144,35 @@
    "h": 1666,
    "q": "Friedrich Wilhelm I Soldatenk\u00f6nig"
   }
+ ],
+ "de_humboldt_uni": [
+  {
+   "file": "images/de_humboldt_uni/0.jpg",
+   "title": "File:Berlin-Mitte Humboldt-Uni 05-2014.jpg",
+   "w": 5080,
+   "h": 2540,
+   "q": "Humboldt University Berlin main building"
+  },
+  {
+   "file": "images/de_humboldt_uni/1.jpg",
+   "title": "File:Frontansicht des Hauptgeb\u00e4udes der Humboldt-Universit\u00e4t in Berlin.jpg",
+   "w": 15783,
+   "h": 6829,
+   "q": "Humboldt University Berlin main building"
+  },
+  {
+   "file": "images/de_humboldt_uni/2.jpg",
+   "title": "File:Hauptgeb\u00e4ude der Humboldt-Universit\u00e4t mit Alexander von Humboldt Denkmal - Berlin.jpg",
+   "w": 10293,
+   "h": 5180,
+   "q": "Humboldt-Universit\u00e4t Unter den Linden"
+  },
+  {
+   "file": "images/de_humboldt_uni/3.jpg",
+   "title": "File:150418 Alexander von Humboldt Denkmal Berlin Unter den Linden.jpg",
+   "w": 3648,
+   "h": 5472,
+   "q": "Humboldt-Universit\u00e4t Unter den Linden"
+  }
  ]
 }

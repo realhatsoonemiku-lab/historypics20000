@@ -2243,5 +2243,35 @@
    "h": 1788,
    "q": "Wielka Emigracja"
   }
+ ],
+ "pl_nevsky_warsaw": [
+  {
+   "file": "images/pl_nevsky_warsaw/0.jpg",
+   "title": "File:Mazowiecka Street with a view of the Alexander Nevsky Cathedral, Warsaw.jpg",
+   "w": 6000,
+   "h": 3448,
+   "q": "Alexander Nevsky Cathedral Warsaw"
+  },
+  {
+   "file": "images/pl_nevsky_warsaw/1.jpg",
+   "title": "File:Alexander Nevsky Cathedral Warsaw anrc 12328a.jpg",
+   "w": 5144,
+   "h": 6160,
+   "q": "Alexander Nevsky Cathedral Warsaw"
+  },
+  {
+   "file": "images/pl_nevsky_warsaw/2.jpg",
+   "title": "File:Alexander Nevsky Cathedral, Sofia (by Pudelek).JPG",
+   "w": 2908,
+   "h": 1883,
+   "q": "Sob\u00f3r Aleksandra Newskiego w Warszawie"
+  },
+  {
+   "file": "images/pl_nevsky_warsaw/3.jpg",
+   "title": "File:Sob\u00f3r \u015bw. Aleksandra Newskiego w Warszawie przed 1916b.jpg",
+   "w": 3217,
+   "h": 2043,
+   "q": "Sob\u00f3r Aleksandra Newskiego w Warszawie"
+  }
  ]
 }

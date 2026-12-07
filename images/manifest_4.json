@@ -1934,5 +1934,35 @@
    "h": 3648,
    "q": "Rynek G\u0142\u00f3wny Krak\u00f3w"
   }
+ ],
+ "pl_teutonic": [
+  {
+   "file": "images/pl_teutonic/0.jpg",
+   "title": "File:Soviet Propaganda Poster Teutonic Order (1941).jpg",
+   "w": 800,
+   "h": 526,
+   "q": "Teutonic Knights"
+  },
+  {
+   "file": "images/pl_teutonic/1.jpg",
+   "title": "File:Soviet Propaganda Poster Teutonic Order (1941) - 1242-1942.jpg",
+   "w": 800,
+   "h": 1221,
+   "q": "Teutonic Knights"
+  },
+  {
+   "file": "images/pl_teutonic/2.jpg",
+   "title": "File:Andlau Abbatiale067.JPG",
+   "w": 3952,
+   "h": 2997,
+   "q": "Teutonic Order knights painting"
+  },
+  {
+   "file": "images/pl_teutonic/3.jpg",
+   "title": "File:Clemens August of Bavaria as Grand Master of Teutonic Knights.PNG",
+   "w": 1837,
+   "h": 2473,
+   "q": "Teutonic Order knights painting"
+  }
  ]
 }

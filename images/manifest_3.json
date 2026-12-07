@@ -2287,5 +2287,35 @@
    "h": 1200,
    "q": "Our Lady of Cz\u0119stochowa icon"
   }
+ ],
+ "pl_wilanow": [
+  {
+   "file": "images/pl_wilanow/0.jpg",
+   "title": "File:Warsaw 2023 268 Wilanow Palace Gate.jpg",
+   "w": 4512,
+   "h": 3000,
+   "q": "Wilan\u00f3w Palace"
+  },
+  {
+   "file": "images/pl_wilanow/1.jpg",
+   "title": "File:Warsaw 2023 270 Wilanow Palace Gate View.jpg",
+   "w": 2915,
+   "h": 4384,
+   "q": "Wilan\u00f3w Palace"
+  },
+  {
+   "file": "images/pl_wilanow/2.jpg",
+   "title": "File:Wilan\u00f3w Palace.jpg",
+   "w": 4000,
+   "h": 1500,
+   "q": "Pa\u0142ac w Wilanowie"
+  },
+  {
+   "file": "images/pl_wilanow/3.jpg",
+   "title": "File:Pa\u0142ac w Wilanowie 2022 4.jpg",
+   "w": 8000,
+   "h": 6000,
+   "q": "Pa\u0142ac w Wilanowie"
+  }
  ]
 }

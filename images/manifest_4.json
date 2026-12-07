@@ -2296,5 +2296,28 @@
    "h": 1487,
    "q": "Paderewski photograph"
   }
+ ],
+ "pl_riga_1921": [
+  {
+   "file": "images/pl_riga_1921/0.jpg",
+   "title": "File:Edward Lechowicz.jpg",
+   "w": 628,
+   "h": 837,
+   "q": "Peace of Riga 1921"
+  },
+  {
+   "file": "images/pl_riga_1921/1.jpg",
+   "title": "File:Peace treaty of Riga 1921.png",
+   "w": 992,
+   "h": 1478,
+   "q": "Peace of Riga 1921"
+  },
+  {
+   "file": "images/pl_riga_1921/2.jpg",
+   "title": "File:Traktat ryski 1921.jpg",
+   "w": 800,
+   "h": 576,
+   "q": "Traktat ryski"
+  }
  ]
 }

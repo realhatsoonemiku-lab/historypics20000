@@ -3501,5 +3501,35 @@
    "h": 3648,
    "q": "BASF Ludwigshafen aerial"
   }
+ ],
+ "de_ww1_trench": [
+  {
+   "file": "images/de_ww1_trench/0.jpg",
+   "title": "File:Cheshire Regiment trench Somme 1916.jpg",
+   "w": 1400,
+   "h": 1069,
+   "q": "German soldiers trench 1916"
+  },
+  {
+   "file": "images/de_ww1_trench/1.jpg",
+   "title": "File:Trench art of a German soldier from World War I; Battle of the Somme; Ashtray for cigars made from a German grenade shell; Made in 1916;.jpg",
+   "w": 18898,
+   "h": 11339,
+   "q": "German soldiers trench 1916"
+  },
+  {
+   "file": "images/de_ww1_trench/2.jpg",
+   "title": "File:A World War I German infantry field piece, Bus-les-Artois, France (21452706960).jpg",
+   "w": 5092,
+   "h": 3748,
+   "q": "German infantry World War I"
+  },
+  {
+   "file": "images/de_ww1_trench/3.jpg",
+   "title": "File:Germany infantry uniform August 1914 worn by soldier in 118th Infantry Regiment - National World War I Museum - Kansas City, MO - DSC07453.JPG",
+   "w": 3240,
+   "h": 4320,
+   "q": "German infantry World War I"
+  }
  ]
 }

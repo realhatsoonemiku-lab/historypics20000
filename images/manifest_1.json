@@ -3114,5 +3114,21 @@
    "h": 520,
    "q": "Tuchola internment camp"
   }
+ ],
+ "pr_gomulka": [
+  {
+   "file": "images/pr_gomulka/0.jpg",
+   "title": "File:W\u0142adys\u0142aw Gomu\u0142ka speech during the eighth central Committee of the Polish United Communust Party October 1956.jpg",
+   "w": 778,
+   "h": 1048,
+   "q": "W\u0142adys\u0142aw Gomu\u0142ka 1956 speech"
+  },
+  {
+   "file": "images/pr_gomulka/1.jpg",
+   "title": "File:Gomulka speech.jpg",
+   "w": 640,
+   "h": 430,
+   "q": "W\u0142adys\u0142aw Gomu\u0142ka 1956 speech"
+  }
  ]
 }

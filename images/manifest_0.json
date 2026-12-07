@@ -2956,5 +2956,35 @@
    "h": 1125,
    "q": "Polish Abrams tanks"
   }
+ ],
+ "pl_east_shield": [
+  {
+   "file": "images/pl_east_shield/0.jpg",
+   "title": "File:Visit of Raffaele Fitto, to Poland (P-067188-00-02).jpg",
+   "w": 5572,
+   "h": 3777,
+   "q": "East Shield Poland"
+  },
+  {
+   "file": "images/pl_east_shield/1.jpg",
+   "title": "File:Visit of Raffaele Fitto, to Poland (P-067188-00-01).jpg",
+   "w": 5668,
+   "h": 3965,
+   "q": "East Shield Poland"
+  },
+  {
+   "file": "images/pl_east_shield/2.jpg",
+   "title": "File:Genera\u0142 Wies\u0142aw Kuku\u0142a podczas konferencji Tarcza Wsch\u00f3d, 2025r.(1).jpg",
+   "w": 2500,
+   "h": 1663,
+   "q": "Tarcza Wsch\u00f3d"
+  },
+  {
+   "file": "images/pl_east_shield/3.jpg",
+   "title": "File:Genera\u0142 Wies\u0142aw Kuku\u0142a podczas konferencji Tarcza Wsch\u00f3d, 2025r.(2).jpg",
+   "w": 2500,
+   "h": 1663,
+   "q": "Tarcza Wsch\u00f3d"
+  }
  ]
 }

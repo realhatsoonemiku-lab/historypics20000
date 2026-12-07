@@ -2560,5 +2560,42 @@
    "h": 4941,
    "q": "Stanis\u0142aw August portrait"
   }
+ ],
+ "pl_raclawice": [
+  {
+   "file": "images/pl_raclawice/0.jpg",
+   "title": "File:4362viki Panorama Rac\u0142awicka. Foto Barbara Maliszewska.jpg",
+   "w": 2000,
+   "h": 1339,
+   "q": "Rac\u0142awice Panorama"
+  },
+  {
+   "file": "images/pl_raclawice/1.jpg",
+   "title": "File:M\u00e4lestustahvel Panorama Rac\u0142awicka.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "Rac\u0142awice Panorama"
+  },
+  {
+   "file": "images/pl_raclawice/2.jpg",
+   "title": "File:Wroc\u0142aw. Panorama Rac\u0142awicka (1).jpg",
+   "w": 4912,
+   "h": 1080,
+   "q": "Panorama Rac\u0142awicka"
+  },
+  {
+   "file": "images/pl_raclawice/3.jpg",
+   "title": "File:Jan Matejko - Ko\u015bciuszko at Rac\u0142awice - MNK II-a-151 - National Museum Krak\u00f3w.jpg",
+   "w": 4000,
+   "h": 2018,
+   "q": "Battle of Rac\u0142awice"
+  },
+  {
+   "file": "images/pl_raclawice/4.jpg",
+   "title": "File:Kosciuszko pod Raclawicami-1.jpg",
+   "w": 620,
+   "h": 506,
+   "q": "Battle of Rac\u0142awice"
+  }
  ]
 }

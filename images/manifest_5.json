@@ -2203,5 +2203,35 @@
    "h": 2800,
    "q": "Danzig crane"
   }
+ ],
+ "pl_czarniecki": [
+  {
+   "file": "images/pl_czarniecki/0.jpg",
+   "title": "File:Leon Kapli\u0144ski - Hetman Stefan Czarniecki - MNK II-a-1067 - National Museum Krak\u00f3w.jpg",
+   "w": 3005,
+   "h": 4000,
+   "q": "Stefan Czarniecki"
+  },
+  {
+   "file": "images/pl_czarniecki/1.jpg",
+   "title": "File:Stefan Czarniecki 1.PNG",
+   "w": 759,
+   "h": 1077,
+   "q": "Stefan Czarniecki"
+  },
+  {
+   "file": "images/pl_czarniecki/2.jpg",
+   "title": "File:J\u00f3zef Brandt, Czarniecki pod Koldyng\u0105.jpg",
+   "w": 2500,
+   "h": 1164,
+   "q": "Czarniecki pod Koldyng\u0105"
+  },
+  {
+   "file": "images/pl_czarniecki/3.jpg",
+   "title": "File:J\u00f3zef Brandt - Czarniecki pod Koldyng\u0105.jpg",
+   "w": 1509,
+   "h": 650,
+   "q": "Czarniecki pod Koldyng\u0105"
+  }
  ]
 }

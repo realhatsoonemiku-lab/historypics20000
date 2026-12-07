@@ -2610,5 +2610,35 @@
    "h": 2172,
    "q": "Przysi\u0119ga Ko\u015bciuszki"
   }
+ ],
+ "pl_partitions_map": [
+  {
+   "file": "images/pl_partitions_map/0.jpg",
+   "title": "File:Partitioned Poland in 1821.png",
+   "w": 2350,
+   "h": 2345,
+   "q": "Partitions of Poland map"
+  },
+  {
+   "file": "images/pl_partitions_map/1.jpg",
+   "title": "File:Map Austria and the partitions of Poland 1928-1940 - Touring Club Italiano CART-TRC-60.jpg",
+   "w": 6290,
+   "h": 6846,
+   "q": "Partitions of Poland map"
+  },
+  {
+   "file": "images/pl_partitions_map/2.jpg",
+   "title": "File:Rzeczpospolita Rozbiory 4a.png",
+   "w": 2000,
+   "h": 1568,
+   "q": "Rozbiory Polski mapa"
+  },
+  {
+   "file": "images/pl_partitions_map/3.jpg",
+   "title": "File:Rzeczpospolita Rozbiory 4.png",
+   "w": 2000,
+   "h": 1568,
+   "q": "Rozbiory Polski mapa"
+  }
  ]
 }

@@ -3156,5 +3156,35 @@
    "h": 591,
    "q": "Westf\u00e4lischer Friede"
   }
+ ],
+ "de_frederick_potato": [
+  {
+   "file": "images/de_frederick_potato/0.jpg",
+   "title": "File:Robert Warthm\u00fcller - Der K\u00f6nig \u00fcberall (1886).jpg",
+   "w": 12686,
+   "h": 7314,
+   "q": "Der K\u00f6nig \u00fcberall Warthm\u00fcller"
+  },
+  {
+   "file": "images/de_frederick_potato/1.jpg",
+   "title": "File:Der K\u00f6nig \u00fcberall2.JPG",
+   "w": 3138,
+   "h": 1921,
+   "q": "Der K\u00f6nig \u00fcberall Warthm\u00fcller"
+  },
+  {
+   "file": "images/de_frederick_potato/2.jpg",
+   "title": "File:Christian Bernhardt Rode (25.7.1725 - 24.6.1797) - Frederick the Great before the Battle of Torgau - 1911 - Bode-Museum.jpg",
+   "w": 2311,
+   "h": 1861,
+   "q": "Frederick the Great potato"
+  },
+  {
+   "file": "images/de_frederick_potato/3.jpg",
+   "title": "File:Christian Bernhardt Rode (25.7.1725 - 24.6.1797) - Frederick the Great before the Battle of Torgau - 1911 - Gem\u00e4ldegalerie.jpg",
+   "w": 1909,
+   "h": 1500,
+   "q": "Frederick the Great potato"
+  }
  ]
 }

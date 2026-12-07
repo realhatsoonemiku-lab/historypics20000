@@ -2665,5 +2665,35 @@
    "h": 3671,
    "q": "Medyka border crossing 2022"
   }
+ ],
+ "pl_tusk": [
+  {
+   "file": "images/pl_tusk/0.jpg",
+   "title": "File:Donald Tusk, Denys Shmyhal (2024).jpg",
+   "w": 1920,
+   "h": 1280,
+   "q": "Donald Tusk 2024"
+  },
+  {
+   "file": "images/pl_tusk/1.jpg",
+   "title": "File:Donald Tusk, Denys Shmyhal - consultations (2024).jpg",
+   "w": 1920,
+   "h": 1280,
+   "q": "Donald Tusk 2024"
+  },
+  {
+   "file": "images/pl_tusk/2.jpg",
+   "title": "File:Donald Tusk (6165309851).jpg",
+   "w": 1772,
+   "h": 1181,
+   "q": "Donald Tusk"
+  },
+  {
+   "file": "images/pl_tusk/3.jpg",
+   "title": "File:Donald Tusk EPP Summit 2023.png",
+   "w": 2096,
+   "h": 2880,
+   "q": "Donald Tusk"
+  }
  ]
 }

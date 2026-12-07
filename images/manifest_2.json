@@ -3315,5 +3315,35 @@
    "h": 576,
    "q": "Great Depression Germany unemployment"
   }
+ ],
+ "de_nuremberg_trials": [
+  {
+   "file": "images/de_nuremberg_trials/0.jpg",
+   "title": "File:Defendants in the dock at nuremberg trials.jpg",
+   "w": 1523,
+   "h": 1200,
+   "q": "Nuremberg trials defendants"
+  },
+  {
+   "file": "images/de_nuremberg_trials/1.jpg",
+   "title": "File:Nuremberg Trials defendants in the dock 1945.jpeg",
+   "w": 1024,
+   "h": 816,
+   "q": "Nuremberg trials defendants"
+  },
+  {
+   "file": "images/de_nuremberg_trials/2.jpg",
+   "title": "File:Nuremberg Trials. Looking down on defendants dock, circa 1945-1946. - NARA - 540127.jpg",
+   "w": 2951,
+   "h": 2404,
+   "q": "Nuremberg trials 1946"
+  },
+  {
+   "file": "images/de_nuremberg_trials/3.jpg",
+   "title": "File:Randolph Newman, subsequent Nuremberg Trials prosecutor.jpg",
+   "w": 2415,
+   "h": 2991,
+   "q": "Nuremberg trials 1946"
+  }
  ]
 }

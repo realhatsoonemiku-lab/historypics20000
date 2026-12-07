@@ -2363,5 +2363,35 @@
    "h": 3297,
    "q": "Krak\u00f3w trumpeter St Mary's tower"
   }
+ ],
+ "pl_casimir_great": [
+  {
+   "file": "images/pl_casimir_great/0.jpg",
+   "title": "File:Jan Matejko p0271 - Z Portret\u00f3w ksi\u0105\u017c\u0105t i kr\u00f3l\u00f3w polskich. Kazimierz Wielki.png",
+   "w": 1130,
+   "h": 1554,
+   "q": "Kazimierz Wielki Matejko"
+  },
+  {
+   "file": "images/pl_casimir_great/1.jpg",
+   "title": "File:Kazimierz III Wielki (275138).jpg",
+   "w": 2537,
+   "h": 3368,
+   "q": "Kazimierz Wielki Matejko"
+  },
+  {
+   "file": "images/pl_casimir_great/2.jpg",
+   "title": "File:Monument to Casimir III the Great, view from Trybunalska street, Bydgoszcz, Poland.jpg",
+   "w": 3800,
+   "h": 2138,
+   "q": "Casimir III the Great"
+  },
+  {
+   "file": "images/pl_casimir_great/3.jpg",
+   "title": "File:Pomnik Kazimierza Wielkiego w U\u015bciu Solnym, 20220703 0958 7641.jpg",
+   "w": 2619,
+   "h": 3520,
+   "q": "Casimir III the Great"
+  }
  ]
 }

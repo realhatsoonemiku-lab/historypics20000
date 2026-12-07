@@ -1920,5 +1920,21 @@
    "length": 47.9027664399093,
    "q": "Polish national anthem"
   }
+ ],
+ "noskowski": [
+  {
+   "file": "music/noskowski_0.ogg",
+   "title": "File:W polu Akordy.ogg",
+   "size": 479138,
+   "length": 30.000453514739228,
+   "q": "Noskowski"
+  },
+  {
+   "file": "music/noskowski_1.ogg",
+   "title": "File:Z\u0142a zima Akordy.ogg",
+   "size": 511358,
+   "length": 32.00045351473923,
+   "q": "Noskowski"
+  }
  ]
 }

@@ -3156,5 +3156,35 @@
    "h": 553,
    "q": "Constantine Pavlovich of Russia"
   }
+ ],
+ "pr_herzen": [
+  {
+   "file": "images/pr_herzen/0.jpg",
+   "title": "File:Herzen ge.jpg",
+   "w": 867,
+   "h": 1111,
+   "q": "Alexander Herzen portrait"
+  },
+  {
+   "file": "images/pr_herzen/1.jpg",
+   "title": "File:Herzen ge.png",
+   "w": 861,
+   "h": 1101,
+   "q": "Alexander Herzen portrait"
+  },
+  {
+   "file": "images/pr_herzen/2.jpg",
+   "title": "File:French Kolokol N1.jpg",
+   "w": 2289,
+   "h": 3315,
+   "q": "Kolokol Herzen newspaper"
+  },
+  {
+   "file": "images/pr_herzen/3.jpg",
+   "title": "File:KolokolMiscellanea.jpg",
+   "w": 795,
+   "h": 1022,
+   "q": "Kolokol Herzen newspaper"
+  }
  ]
 }

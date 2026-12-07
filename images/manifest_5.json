@@ -3257,5 +3257,28 @@
    "h": 8904,
    "q": "Zeche Zollverein Essen"
   }
+ ],
+ "de_banknote_1923": [
+  {
+   "file": "images/de_banknote_1923/0.jpg",
+   "title": "File:GER-116-Reichsbanknote-10 Billion Mark (1923).jpg",
+   "w": 5687,
+   "h": 2996,
+   "q": "1923 German banknote billion mark"
+  },
+  {
+   "file": "images/de_banknote_1923/1.jpg",
+   "title": "File:GER-113-Reichsbanknote-1 Billion Mark (1923).jpg",
+   "w": 4750,
+   "h": 6048,
+   "q": "1923 German banknote billion mark"
+  },
+  {
+   "file": "images/de_banknote_1923/2.jpg",
+   "title": "File:GER-127a-Reichsbanknote-500 Billion Mark (1923).jpg",
+   "w": 4739,
+   "h": 2341,
+   "q": "Reichsbanknote 1923 Milliarden"
+  }
  ]
 }

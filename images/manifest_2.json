@@ -3453,5 +3453,28 @@
    "h": 537,
    "q": "Treuhandanstalt"
   }
+ ],
+ "de_merkel": [
+  {
+   "file": "images/de_merkel/0.jpg",
+   "title": "File:Angela Merkel (2008).jpg",
+   "w": 2666,
+   "h": 2000,
+   "q": "Angela Merkel"
+  },
+  {
+   "file": "images/de_merkel/1.jpg",
+   "title": "File:Angela Merkel IMG 4162 edit.jpg",
+   "w": 1975,
+   "h": 3253,
+   "q": "Angela Merkel"
+  },
+  {
+   "file": "images/de_merkel/2.jpg",
+   "title": "File:Angela Merkel. Tallinn Digital Summit.jpg",
+   "w": 480,
+   "h": 663,
+   "q": "Angela Merkel portrait"
+  }
  ]
 }

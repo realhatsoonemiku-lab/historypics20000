@@ -2342,5 +2342,35 @@
    "h": 517,
    "q": "Guderian Krivoshein Brest"
   }
+ ],
+ "pl_303": [
+  {
+   "file": "images/pl_303/0.jpg",
+   "title": "File:Va-303-attack-squadron-patch.webp",
+   "w": 175,
+   "h": 195,
+   "q": "303 Squadron"
+  },
+  {
+   "file": "images/pl_303/1.jpg",
+   "title": "File:HMLAT-303 Squadron Patch.jpg",
+   "w": 2250,
+   "h": 2252,
+   "q": "303 Squadron"
+  },
+  {
+   "file": "images/pl_303/2.jpg",
+   "title": "File:303 Polish Fighter Squadron Badge.jpg",
+   "w": 250,
+   "h": 255,
+   "q": "Dywizjon 303"
+  },
+  {
+   "file": "images/pl_303/3.jpg",
+   "title": "File:Flying Officer Boles\u0142aw Henryk Drobi\u0144ski of No. 303 Polish Fighter Squadron in the cockpit of his Spitfire.png",
+   "w": 2480,
+   "h": 1693,
+   "q": "Dywizjon 303"
+  }
  ]
 }

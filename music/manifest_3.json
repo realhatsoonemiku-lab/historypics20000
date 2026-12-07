@@ -1905,5 +1905,21 @@
    "length": 47.410589569161,
    "q": "Ogi\u0144ski Polonaise"
   }
+ ],
+ "pierwsza_brygada": [
+  {
+   "file": "music/pierwsza_brygada_0.ogg",
+   "title": "File:Stanis\u0142aw Ratold - My pierwsza brygada.ogg",
+   "size": 8226278,
+   "length": 186.5665306122449,
+   "q": "My, Pierwsza Brygada"
+  },
+  {
+   "file": "music/pierwsza_brygada_1.ogg",
+   "title": "File:Eugeniusz Mossakowski, Ch\u00f3r Waclawa Lechmana - My Pierwsza Brygada.ogg",
+   "size": 4485698,
+   "length": 185.68666666666667,
+   "q": "My, Pierwsza Brygada"
+  }
  ]
 }

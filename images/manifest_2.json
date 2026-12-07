@@ -2190,5 +2190,28 @@
    "h": 2113,
    "q": "Ho\u0142d pruski"
   }
+ ],
+ "pl_batory": [
+  {
+   "file": "images/pl_batory/0.jpg",
+   "title": "File:Stephen B\u00e1thory at Pskov by Jan Matejko (1872).png",
+   "w": 1274,
+   "h": 746,
+   "q": "Batory at Pskov Matejko"
+  },
+  {
+   "file": "images/pl_batory/1.jpg",
+   "title": "File:Jan Matejko-Batory pod Pskowem.jpg",
+   "w": 1110,
+   "h": 648,
+   "q": "Batory at Pskov Matejko"
+  },
+  {
+   "file": "images/pl_batory/2.jpg",
+   "title": "File:Stefan Batory pod Pskowem 1581 r.jpg",
+   "w": 4901,
+   "h": 2813,
+   "q": "Stefan Batory pod Pskowem"
+  }
  ]
 }

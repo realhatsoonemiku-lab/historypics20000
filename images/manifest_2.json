@@ -3624,5 +3624,42 @@
    "h": 2822,
    "q": "German cars China"
   }
+ ],
+ "de_june_1953": [
+  {
+   "file": "images/de_june_1953/0.jpg",
+   "title": "File:East German uprising of 1953 collage.jpg",
+   "w": 1292,
+   "h": 1009,
+   "q": "Uprising of 17 June 1953 Berlin"
+  },
+  {
+   "file": "images/de_june_1953/1.jpg",
+   "title": "File:Berlin - Platz des Volksaufstandes von 1953 (1953 People's Uprising Square) - geo.hlipp.de - 38225.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "Uprising of 17 June 1953 Berlin"
+  },
+  {
+   "file": "images/de_june_1953/2.jpg",
+   "title": "File:KAS-17. Juni 1953-Bild-11831-1.jpg",
+   "w": 785,
+   "h": 556,
+   "q": "17. Juni 1953 Panzer"
+  },
+  {
+   "file": "images/de_june_1953/3.jpg",
+   "title": "File:KAS-17. Juni 1953-Bild-11929-1.jpg",
+   "w": 793,
+   "h": 559,
+   "q": "17. Juni 1953 Panzer"
+  },
+  {
+   "file": "images/de_june_1953/4.jpg",
+   "title": "File:Square of East German uprising of 1953, Platz der Volksaufstand vom 1953 at the Federal Ministry of Finance Building in Berlin, Germany (Ank Kumar, Infosys Limited) 01.jpg",
+   "w": 5422,
+   "h": 3614,
+   "q": "East German uprising 1953"
+  }
  ]
 }

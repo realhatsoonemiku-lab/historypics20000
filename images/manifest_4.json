@@ -1964,5 +1964,35 @@
    "h": 2473,
    "q": "Teutonic Order knights painting"
   }
+ ],
+ "pl_jagiello": [
+  {
+   "file": "images/pl_jagiello/0.jpg",
+   "title": "File:Grunwald W\u0142adys\u0142aw II Jagie\u0142\u0142o.jpg",
+   "w": 1992,
+   "h": 1565,
+   "q": "W\u0142adys\u0142aw II Jagie\u0142\u0142o Matejko"
+  },
+  {
+   "file": "images/pl_jagiello/1.jpg",
+   "title": "File:Jan Matejko - W\u0142adys\u0142aw Jagie\u0142\u0142o and Vytautas praying before the battle of Grunwald - MP 1218 MNW - National Museum in Warsaw.jpg",
+   "w": 1929,
+   "h": 2500,
+   "q": "W\u0142adys\u0142aw II Jagie\u0142\u0142o Matejko"
+  },
+  {
+   "file": "images/pl_jagiello/2.jpg",
+   "title": "File:Portrait coins of Jogaila with double cross and Pahonia (1386-1392).jpg",
+   "w": 709,
+   "h": 188,
+   "q": "Jogaila portrait"
+  },
+  {
+   "file": "images/pl_jagiello/3.jpg",
+   "title": "File:Portrait denarius of Jogaila with lion and knot (1386-1387).jpg",
+   "w": 926,
+   "h": 417,
+   "q": "Jogaila portrait"
+  }
  ]
 }

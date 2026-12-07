@@ -1,36 +1,229 @@
 {
  "commons": {
-  "chopin_heroic": ["Chopin Polonaise Op. 53", "Chopin Polonaise A-flat major Heroic"],
-  "chopin_revolutionary": ["Chopin Etude Op. 10 No. 12", "Chopin Revolutionary Etude"],
-  "chopin_funeral": ["Chopin Funeral March", "Chopin Sonata No. 2 Marche funebre"],
-  "chopin_military": ["Chopin Polonaise Op. 40 No. 1", "Chopin Military Polonaise"],
-  "chopin_ballade1": ["Chopin Ballade No. 1", "Chopin Ballade G minor Op. 23"],
-  "chopin_nocturne": ["Chopin Nocturne C-sharp minor", "Chopin Nocturne Op. 9 No. 2", "Chopin Nocturne Op. 48"],
-  "chopin_prelude_e": ["Chopin Prelude Op. 28 No. 4", "Chopin Prelude E minor"],
-  "chopin_concerto1": ["Chopin Piano Concerto No. 1", "Chopin Concerto E minor Op. 11"],
-  "chopin_scherzo2": ["Chopin Scherzo No. 2", "Chopin Scherzo B-flat minor"],
-  "chopin_fantaisie": ["Chopin Fantaisie-Impromptu", "Chopin Fantaisie in F minor"],
-  "bogurodzica": ["Bogurodzica"],
-  "gaude_mater": ["Gaude Mater Polonia"],
-  "mazurek": ["Mazurek Dąbrowskiego", "Polish national anthem", "Poland anthem"],
-  "rota": ["Rota Nowowiejski", "Rota pieśń"],
-  "moniuszko": ["Moniuszko Halka", "Moniuszko Straszny dwór mazur", "Moniuszko"],
-  "oginski": ["Ogiński Polonaise", "Pożegnanie Ojczyzny"],
-  "warszawianka": ["Warszawianka 1831", "Warszawianka"],
-  "paderewski": ["Paderewski Minuet", "Paderewski piano"],
-  "noskowski": ["Noskowski", "Noskowski Step"],
-  "karlowicz": ["Karłowicz", "Mieczysław Karłowicz"],
-  "wieniawski": ["Wieniawski Violin Concerto", "Wieniawski"],
-  "pierwsza_brygada": ["My, Pierwsza Brygada", "Pierwsza Brygada"],
-  "czerwone_maki": ["Czerwone maki na Monte Cassino"],
-  "beethoven_eroica_funeral": ["Beethoven Symphony 3 Funeral March", "Eroica Marcia funebre"],
-  "elgar_nimrod": ["Elgar Nimrod", "Enigma Variations Nimrod"],
-  "dvorak_new_world4": ["Dvorak Symphony 9 4th movement", "New World Symphony Allegro con fuoco"]
+  "chopin_heroic": [
+   "Chopin Polonaise Op. 53",
+   "Chopin Polonaise A-flat major Heroic"
+  ],
+  "chopin_revolutionary": [
+   "Chopin Etude Op. 10 No. 12",
+   "Chopin Revolutionary Etude"
+  ],
+  "chopin_funeral": [
+   "Chopin Funeral March",
+   "Chopin Sonata No. 2 Marche funebre"
+  ],
+  "chopin_military": [
+   "Chopin Polonaise Op. 40 No. 1",
+   "Chopin Military Polonaise"
+  ],
+  "chopin_ballade1": [
+   "Chopin Ballade No. 1",
+   "Chopin Ballade G minor Op. 23"
+  ],
+  "chopin_nocturne": [
+   "Chopin Nocturne C-sharp minor",
+   "Chopin Nocturne Op. 9 No. 2",
+   "Chopin Nocturne Op. 48"
+  ],
+  "chopin_prelude_e": [
+   "Chopin Prelude Op. 28 No. 4",
+   "Chopin Prelude E minor"
+  ],
+  "chopin_concerto1": [
+   "Chopin Piano Concerto No. 1",
+   "Chopin Concerto E minor Op. 11"
+  ],
+  "chopin_scherzo2": [
+   "Chopin Scherzo No. 2",
+   "Chopin Scherzo B-flat minor"
+  ],
+  "chopin_fantaisie": [
+   "Chopin Fantaisie-Impromptu",
+   "Chopin Fantaisie in F minor"
+  ],
+  "bogurodzica": [
+   "Bogurodzica"
+  ],
+  "gaude_mater": [
+   "Gaude Mater Polonia"
+  ],
+  "mazurek": [
+   "Mazurek Dąbrowskiego",
+   "Polish national anthem",
+   "Poland anthem"
+  ],
+  "rota": [
+   "Rota Nowowiejski",
+   "Rota pieśń"
+  ],
+  "moniuszko": [
+   "Moniuszko Halka",
+   "Moniuszko Straszny dwór mazur",
+   "Moniuszko"
+  ],
+  "oginski": [
+   "Ogiński Polonaise",
+   "Pożegnanie Ojczyzny"
+  ],
+  "warszawianka": [
+   "Warszawianka 1831",
+   "Warszawianka"
+  ],
+  "paderewski": [
+   "Paderewski Minuet",
+   "Paderewski piano"
+  ],
+  "noskowski": [
+   "Noskowski",
+   "Noskowski Step"
+  ],
+  "karlowicz": [
+   "Karłowicz",
+   "Mieczysław Karłowicz"
+  ],
+  "wieniawski": [
+   "Wieniawski Violin Concerto",
+   "Wieniawski"
+  ],
+  "pierwsza_brygada": [
+   "My, Pierwsza Brygada",
+   "Pierwsza Brygada"
+  ],
+  "czerwone_maki": [
+   "Czerwone maki na Monte Cassino"
+  ],
+  "beethoven_eroica_funeral": [
+   "Beethoven Symphony 3 Funeral March",
+   "Eroica Marcia funebre"
+  ],
+  "elgar_nimrod": [
+   "Elgar Nimrod",
+   "Enigma Variations Nimrod"
+  ],
+  "dvorak_new_world4": [
+   "Dvorak Symphony 9 4th movement",
+   "New World Symphony Allegro con fuoco"
+  ],
+  "beethoven5": [
+   "Beethoven Symphony No. 5",
+   "Beethoven 5th Symphony first movement"
+  ],
+  "beethoven9": [
+   "Beethoven Symphony No. 9 Ode to Joy",
+   "Beethoven Symphony 9 finale",
+   "Ode to Joy"
+  ],
+  "beethoven7": [
+   "Beethoven Symphony No. 7 Allegretto",
+   "Beethoven Symphony 7 second movement"
+  ],
+  "beethoven_egmont": [
+   "Beethoven Egmont Overture",
+   "Egmont Overture"
+  ],
+  "beethoven_moonlight": [
+   "Beethoven Moonlight Sonata",
+   "Moonlight Sonata first movement"
+  ],
+  "bach_toccata": [
+   "Bach Toccata and Fugue in D minor",
+   "BWV 565"
+  ],
+  "bach_brandenburg": [
+   "Brandenburg Concerto No. 3",
+   "Bach Brandenburg Concerto"
+  ],
+  "bach_air": [
+   "Bach Air on the G String",
+   "Bach Orchestral Suite No. 3 Air"
+  ],
+  "ein_feste_burg": [
+   "Ein feste Burg ist unser Gott",
+   "A Mighty Fortress Is Our God"
+  ],
+  "haydn_kaiser": [
+   "Haydn Emperor Quartet",
+   "Haydn Kaiserquartett",
+   "Gott erhalte Franz den Kaiser"
+  ],
+  "deutschlandlied": [
+   "Deutschlandlied",
+   "German national anthem",
+   "Lied der Deutschen"
+  ],
+  "wagner_meistersinger": [
+   "Meistersinger Prelude",
+   "Wagner Die Meistersinger Vorspiel"
+  ],
+  "wagner_siegfried": [
+   "Siegfried Funeral March",
+   "Siegfrieds Trauermarsch"
+  ],
+  "wagner_valkyries": [
+   "Ride of the Valkyries",
+   "Walkürenritt"
+  ],
+  "brahms_requiem": [
+   "Brahms German Requiem",
+   "Ein deutsches Requiem"
+  ],
+  "brahms1": [
+   "Brahms Symphony No. 1",
+   "Brahms Symphony 1 finale"
+  ],
+  "brahms_academic": [
+   "Academic Festival Overture",
+   "Brahms Akademische Festouvertüre"
+  ],
+  "schumann_rhenish": [
+   "Schumann Rhenish Symphony",
+   "Schumann Symphony No. 3"
+  ],
+  "mendelssohn_hebrides": [
+   "Mendelssohn Hebrides Overture",
+   "Fingal's Cave"
+  ],
+  "mendelssohn_reformation": [
+   "Mendelssohn Reformation Symphony",
+   "Mendelssohn Symphony No. 5"
+  ],
+  "handel_water": [
+   "Handel Water Music",
+   "Water Music Hornpipe"
+  ],
+  "handel_fireworks": [
+   "Music for the Royal Fireworks",
+   "Handel Royal Fireworks"
+  ],
+  "strauss_zarathustra": [
+   "Also sprach Zarathustra",
+   "Strauss Zarathustra"
+  ],
+  "pachelbel": [
+   "Pachelbel Canon",
+   "Canon in D"
+  ]
  },
  "incompetech": [
-  "Volatile Reaction", "Unholy Knight", "Thunderbird", "Ever Mindful", "Lord of the Land",
-  "Sneaky Snitch", "Heroic Age", "Dark Times", "Tragic Story", "Long Road Ahead B",
-  "Faceoff", "Prelude and Action", "Rising Game", "Grim Idol", "Strength of the Titans",
-  "Black Vortex", "Killers", "Midnight Tale", "Oppressive Gloom", "Hall of the Mountain King"
+  "Volatile Reaction",
+  "Unholy Knight",
+  "Thunderbird",
+  "Ever Mindful",
+  "Lord of the Land",
+  "Sneaky Snitch",
+  "Heroic Age",
+  "Dark Times",
+  "Tragic Story",
+  "Long Road Ahead B",
+  "Faceoff",
+  "Prelude and Action",
+  "Rising Game",
+  "Grim Idol",
+  "Strength of the Titans",
+  "Black Vortex",
+  "Killers",
+  "Midnight Tale",
+  "Oppressive Gloom",
+  "Hall of the Mountain King"
  ]
 }

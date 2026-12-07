@@ -884,5 +884,560 @@
  "pr_babel": [
   "Isaac Babel",
   "Isaak Babel portrait"
+ ],
+ "de_bundesrat": [
+  "Bundesrat plenary hall Berlin",
+  "Bundesrat Plenarsaal",
+  "Bundesrat Germany session"
+ ],
+ "de_karlsruhe_court": [
+  "Bundesverfassungsgericht Karlsruhe building",
+  "Federal Constitutional Court Germany judges",
+  "Bundesverfassungsgericht"
+ ],
+ "de_frankfurt_skyline": [
+  "Frankfurt am Main skyline",
+  "Frankfurt skyline Main river"
+ ],
+ "de_charlemagne": [
+  "Charlemagne Dürer",
+  "Emperor Charlemagne Albrecht Dürer painting"
+ ],
+ "de_aachen_cathedral": [
+  "Aachen Cathedral Palatine Chapel interior",
+  "Aachener Dom Pfalzkapelle"
+ ],
+ "de_otto_great": [
+  "Otto the Great emperor",
+  "Otto I Holy Roman Emperor",
+  "Otto der Große"
+ ],
+ "de_imperial_crown": [
+  "Imperial Crown of the Holy Roman Empire",
+  "Reichskrone Wien"
+ ],
+ "de_golden_bull": [
+  "Golden Bull 1356",
+  "Goldene Bulle"
+ ],
+ "de_electors": [
+  "Codex Balduini electors",
+  "prince electors Holy Roman Empire",
+  "Kurfürsten Codex Balduini Trevirensis"
+ ],
+ "de_lubeck": [
+  "Holstentor Lübeck",
+  "Lübeck old town"
+ ],
+ "de_hanse_cog": [
+  "Bremen cog Hanseatic",
+  "Hanseatic cog ship",
+  "Hansekogge"
+ ],
+ "de_nuremberg_old": [
+  "Nuremberg Kaiserburg old town",
+  "Nürnberg Altstadt"
+ ],
+ "de_fugger": [
+  "Jakob Fugger Dürer",
+  "Jakob Fugger portrait"
+ ],
+ "de_gutenberg": [
+  "Johannes Gutenberg portrait",
+  "Gutenberg engraving"
+ ],
+ "de_gutenberg_bible": [
+  "Gutenberg Bible",
+  "Gutenberg Bible page"
+ ],
+ "de_luther": [
+  "Martin Luther Cranach 1529",
+  "Martin Luther Lucas Cranach portrait"
+ ],
+ "de_wittenberg": [
+  "Schlosskirche Wittenberg thesis door",
+  "All Saints Church Wittenberg",
+  "Wittenberg Thesentür"
+ ],
+ "de_worms": [
+  "Luther at the Diet of Worms",
+  "Luther vor dem Reichstag zu Worms Anton von Werner",
+  "Luther Worms 1521"
+ ],
+ "de_wartburg": [
+  "Wartburg castle",
+  "Wartburg Eisenach"
+ ],
+ "de_peasants_war": [
+  "German Peasants War 1525",
+  "Bauernkrieg 1525",
+  "Peasants War woodcut"
+ ],
+ "de_defenestration": [
+  "Defenestration of Prague 1618",
+  "Prager Fenstersturz 1618"
+ ],
+ "de_magdeburg_1631": [
+  "Sack of Magdeburg 1631",
+  "Magdeburg 1631 Zerstörung",
+  "Magdeburger Hochzeit"
+ ],
+ "de_callot": [
+  "Jacques Callot Hanging miseries of war",
+  "Callot Les Grandes Misères de la guerre"
+ ],
+ "de_wallenstein": [
+  "Albrecht von Wallenstein portrait",
+  "Wallenstein van Dyck"
+ ],
+ "de_gustavus": [
+  "Gustavus Adolphus portrait",
+  "Gustav II Adolf"
+ ],
+ "de_westphalia": [
+  "Ratification of the Treaty of Münster ter Borch",
+  "Peace of Westphalia 1648",
+  "Westfälischer Friede"
+ ],
+ "de_munster_rathaus": [
+  "Münster Rathaus Friedenssaal",
+  "Historic City Hall Münster"
+ ],
+ "de_great_elector": [
+  "Frederick William Great Elector",
+  "Friedrich Wilhelm Großer Kurfürst"
+ ],
+ "de_soldier_king": [
+  "Frederick William I of Prussia portrait",
+  "Friedrich Wilhelm I Soldatenkönig"
+ ],
+ "de_potsdam_giants": [
+  "Potsdam Giants",
+  "Lange Kerls",
+  "Potsdam Grenadiers"
+ ],
+ "de_sanssouci": [
+  "Sanssouci palace Potsdam",
+  "Schloss Sanssouci"
+ ],
+ "de_frederick_potato": [
+  "Der König überall Warthmüller",
+  "Frederick the Great potato",
+  "Kartoffelbefehl"
+ ],
+ "de_napoleon_berlin": [
+  "Napoleon entering Berlin 1806",
+  "Napoleon Brandenburg Gate 1806 Meynier"
+ ],
+ "de_humboldt": [
+  "Wilhelm von Humboldt portrait",
+  "Wilhelm von Humboldt"
+ ],
+ "de_humboldt_uni": [
+  "Humboldt University Berlin main building",
+  "Humboldt-Universität Unter den Linden"
+ ],
+ "de_leipzig_1813": [
+  "Battle of Leipzig 1813",
+  "Völkerschlacht bei Leipzig"
+ ],
+ "de_adler_train": [
+  "Adler locomotive 1835",
+  "Adler Nürnberg Fürth railway",
+  "first German railway 1835"
+ ],
+ "de_list": [
+  "Friedrich List economist",
+  "Friedrich List portrait"
+ ],
+ "de_paulskirche": [
+  "Frankfurt Parliament Paulskirche 1848",
+  "Frankfurter Nationalversammlung 1848"
+ ],
+ "de_berlin_1848": [
+  "Berlin March Revolution 1848 barricade",
+  "Märzrevolution Berlin 1848"
+ ],
+ "de_bismarck": [
+  "Otto von Bismarck photograph",
+  "Bismarck portrait Lenbach",
+  "Otto von Bismarck"
+ ],
+ "de_versailles_1871": [
+  "Proclamation of the German Empire Anton von Werner",
+  "Kaiserproklamation Versailles 1871"
+ ],
+ "de_koniggratz": [
+  "Battle of Königgrätz",
+  "Battle of Sadowa 1866"
+ ],
+ "de_bismarck_reichstag": [
+  "Bismarck Reichstag speech",
+  "Reichstag 1889 Bismarck"
+ ],
+ "de_krupp": [
+  "Krupp works Essen 19th century",
+  "Kruppsche Gussstahlfabrik",
+  "Krupp Essen 1880"
+ ],
+ "de_krupp_alfred": [
+  "Alfred Krupp portrait",
+  "Alfred Krupp"
+ ],
+ "de_siemens": [
+  "Werner von Siemens portrait",
+  "Werner Siemens"
+ ],
+ "de_basf": [
+  "BASF Ludwigshafen",
+  "BASF Ludwigshafen aerial"
+ ],
+ "de_benz": [
+  "Benz Patent-Motorwagen",
+  "Benz Patent Motorwagen 1886"
+ ],
+ "de_bosch": [
+  "Robert Bosch portrait",
+  "Robert Bosch"
+ ],
+ "de_wilhelm_ii": [
+  "Wilhelm II German Emperor photograph",
+  "Kaiser Wilhelm II"
+ ],
+ "de_iron_rolling": [
+  "Adolph Menzel Iron Rolling Mill",
+  "Das Eisenwalzwerk Menzel"
+ ],
+ "de_zollverein": [
+  "Zeche Zollverein Essen",
+  "Zollverein Coal Mine Industrial Complex"
+ ],
+ "de_ww1_trench": [
+  "German soldiers trench 1916",
+  "German infantry World War I"
+ ],
+ "de_versailles_1919": [
+  "Signing of Peace in the Hall of Mirrors Orpen",
+  "Treaty of Versailles signing 1919"
+ ],
+ "de_ebert": [
+  "Friedrich Ebert portrait",
+  "Friedrich Ebert Reichspräsident"
+ ],
+ "de_weimar_assembly": [
+  "Weimar National Assembly 1919",
+  "Nationalversammlung Weimar 1919 Nationaltheater"
+ ],
+ "de_hyperinflation": [
+  "German hyperinflation 1923 children banknotes",
+  "hyperinflation 1923 Germany money",
+  "Inflation 1923 Geldscheine"
+ ],
+ "de_banknote_1923": [
+  "1923 German banknote billion mark",
+  "Reichsbanknote 1923 Milliarden"
+ ],
+ "de_ruhr_1923": [
+  "Occupation of the Ruhr 1923",
+  "Ruhrbesetzung 1923"
+ ],
+ "de_stresemann": [
+  "Gustav Stresemann",
+  "Gustav Stresemann portrait"
+ ],
+ "de_unemployed_1930": [
+  "unemployed Germany 1930s queue",
+  "Arbeitslose 1932",
+  "Great Depression Germany unemployment"
+ ],
+ "de_hitler_1933": [
+  "Hitler Hindenburg 1933",
+  "Day of Potsdam 1933"
+ ],
+ "de_reichstag_fire": [
+  "Reichstag fire 1933",
+  "Reichstagsbrand"
+ ],
+ "de_berlin_1945": [
+  "Berlin 1945 ruins",
+  "Berlin destroyed 1945",
+  "Ruinen Berlin 1945"
+ ],
+ "de_dresden_1945": [
+  "Dresden 1945 destruction",
+  "Dresden ruins 1945"
+ ],
+ "de_truemmerfrauen": [
+  "Trümmerfrauen",
+  "rubble women Berlin 1945"
+ ],
+ "de_nuremberg_trials": [
+  "Nuremberg trials defendants",
+  "Nuremberg trials 1946"
+ ],
+ "de_potsdam_conf": [
+  "Potsdam Conference 1945",
+  "Potsdam Conference Churchill Truman Stalin"
+ ],
+ "de_airlift": [
+  "Berlin Airlift Tempelhof",
+  "Berlin Airlift 1948 children"
+ ],
+ "de_parl_council": [
+  "Parlamentarischer Rat 1948",
+  "Parliamentary Council Bonn 1949",
+  "Parlamentarischer Rat Bonn Museum Koenig"
+ ],
+ "de_basic_law": [
+  "Grundgesetz 1949 original",
+  "Basic Law Germany 1949 signing",
+  "Unterzeichnung Grundgesetz 23 Mai 1949"
+ ],
+ "de_adenauer": [
+  "Konrad Adenauer",
+  "Konrad Adenauer portrait 1950s"
+ ],
+ "de_bonn": [
+  "Bundeshaus Bonn",
+  "Palais Schaumburg Bonn",
+  "Bonn Bundestag"
+ ],
+ "de_erhard": [
+  "Ludwig Erhard",
+  "Ludwig Erhard cigar"
+ ],
+ "de_dmark_1948": [
+  "Currency reform 1948 Germany",
+  "Währungsreform 1948",
+  "Deutsche Mark 1948"
+ ],
+ "de_beetle_line": [
+  "Volkswagen Beetle production 1950s Wolfsburg",
+  "Volkswagen plant Wolfsburg 1950s",
+  "VW Käfer Produktion"
+ ],
+ "de_beetle": [
+  "Volkswagen Beetle",
+  "VW Käfer"
+ ],
+ "de_gastarbeiter": [
+  "Armando Rodrigues de Sá",
+  "Gastarbeiter 1964 moped",
+  "guest workers Germany 1960s"
+ ],
+ "de_ig_metall": [
+  "IG Metall strike",
+  "IG Metall Warnstreik",
+  "IG Metall"
+ ],
+ "de_bundesbank": [
+  "Deutsche Bundesbank Frankfurt headquarters",
+  "Bundesbank Zentrale Frankfurt"
+ ],
+ "de_dmark_coin": [
+  "Deutsche Mark coin",
+  "D-Mark Münzen",
+  "Deutsche Mark banknotes"
+ ],
+ "de_elysee": [
+  "Elysée Treaty 1963 Adenauer de Gaulle",
+  "Adenauer de Gaulle 1963"
+ ],
+ "de_reims_1962": [
+  "Adenauer de Gaulle Reims 1962",
+  "Charles de Gaulle Konrad Adenauer"
+ ],
+ "de_rome_1957": [
+  "Treaty of Rome 1957 signing",
+  "Römische Verträge 1957"
+ ],
+ "de_kennedy_berlin": [
+  "Kennedy Berlin 1963 Ich bin ein Berliner",
+  "John F. Kennedy Rathaus Schöneberg"
+ ],
+ "de_brandt": [
+  "Willy Brandt",
+  "Willy Brandt portrait"
+ ],
+ "de_kniefall": [
+  "Willy Brandt Kniefall Warsaw",
+  "Warschauer Kniefall"
+ ],
+ "de_pipeline_1970": [
+  "Erdgas-Röhren-Geschäft 1970",
+  "Soviet gas pipeline 1970s",
+  "Urengoy Pomary Uzhgorod pipeline"
+ ],
+ "de_schmidt": [
+  "Helmut Schmidt chancellor",
+  "Helmut Schmidt"
+ ],
+ "de_kohl_mitterrand": [
+  "Kohl Mitterrand Verdun 1984",
+  "Helmut Kohl François Mitterrand"
+ ],
+ "de_kohl": [
+  "Helmut Kohl",
+  "Helmut Kohl portrait"
+ ],
+ "de_wall_1989": [
+  "Fall of the Berlin Wall 1989",
+  "Berlin Wall 1989 crowd Brandenburg Gate",
+  "Mauerfall 1989"
+ ],
+ "de_trabant": [
+  "Trabant 601",
+  "Trabant car GDR"
+ ],
+ "de_honecker": [
+  "Erich Honecker",
+  "Honecker Brezhnev"
+ ],
+ "de_leipzig_1989": [
+  "Monday demonstrations Leipzig 1989",
+  "Montagsdemonstration Leipzig"
+ ],
+ "de_reunification": [
+  "German reunification 3 October 1990 Reichstag",
+  "Deutsche Einheit 3 Oktober 1990"
+ ],
+ "de_treuhand": [
+  "Treuhandanstalt",
+  "Treuhand Berlin Detlev Rohwedder Haus"
+ ],
+ "de_two_plus_four": [
+  "Two Plus Four Agreement signing",
+  "Zwei-plus-Vier-Vertrag"
+ ],
+ "de_euro_sign": [
+  "Euro sculpture Frankfurt",
+  "Euro-Skulptur Frankfurt"
+ ],
+ "de_ecb": [
+  "European Central Bank Frankfurt building",
+  "EZB Frankfurt Ostend"
+ ],
+ "de_schroder": [
+  "Gerhard Schröder",
+  "Gerhard Schröder chancellor"
+ ],
+ "de_hartz": [
+  "Hartz IV protest",
+  "Montagsdemonstration Hartz IV 2004",
+  "Agenda 2010"
+ ],
+ "de_merkel": [
+  "Angela Merkel",
+  "Angela Merkel portrait"
+ ],
+ "de_nord_stream": [
+  "Nord Stream Lubmin",
+  "Nord Stream pipeline Lubmin landfall",
+  "Nord Stream pipe"
+ ],
+ "de_nord_stream_leak": [
+  "Nord Stream gas leak 2022",
+  "Nord Stream leak Bornholm"
+ ],
+ "de_schroder_putin": [
+  "Gerhard Schröder Vladimir Putin",
+  "Schröder Putin"
+ ],
+ "de_athens_2011": [
+  "Athens protests austerity 2011",
+  "Greek debt crisis protest Syntagma"
+ ],
+ "de_refugees_2015": [
+  "refugees Munich Hauptbahnhof 2015",
+  "Refugees welcome Munich 2015",
+  "refugees Germany 2015"
+ ],
+ "de_wind": [
+  "wind turbines Germany",
+  "Windpark Deutschland",
+  "wind farm Germany"
+ ],
+ "de_isar_nuclear": [
+  "Isar Nuclear Power Plant",
+  "Kernkraftwerk Isar"
+ ],
+ "de_scholz": [
+  "Olaf Scholz",
+  "Olaf Scholz Bundestag 2022"
+ ],
+ "de_bundestag": [
+  "Bundestag plenary hall",
+  "Plenarsaal Bundestag Reichstag",
+  "German Bundestag session"
+ ],
+ "de_lng": [
+  "LNG terminal Wilhelmshaven",
+  "Höegh Esperanza Wilhelmshaven",
+  "Wilhelmshaven LNG"
+ ],
+ "de_vw_wolfsburg": [
+  "Volkswagen factory Wolfsburg",
+  "Volkswagen Werk Wolfsburg"
+ ],
+ "de_merz": [
+  "Friedrich Merz",
+  "Friedrich Merz 2025"
+ ],
+ "de_magdeburg_landtag": [
+  "Landtag Sachsen-Anhalt Magdeburg",
+  "Landtag of Saxony-Anhalt"
+ ],
+ "de_afd": [
+  "AfD Wahlkampf",
+  "Alternative für Deutschland rally",
+  "AfD party conference"
+ ],
+ "de_brandenburg_gate": [
+  "Brandenburg Gate",
+  "Brandenburger Tor night"
+ ],
+ "de_reichstag_dome": [
+  "Reichstag dome",
+  "Reichstag building Berlin",
+  "Reichstagskuppel"
+ ],
+ "de_leopard": [
+  "Leopard 2 tank Bundeswehr",
+  "Leopard 2A7"
+ ],
+ "de_autobahn": [
+  "Autobahn Germany traffic",
+  "Autobahn"
+ ],
+ "de_chancellery": [
+  "German Chancellery Berlin",
+  "Bundeskanzleramt"
+ ],
+ "de_von_der_leyen": [
+  "Ursula von der Leyen",
+  "Ursula von der Leyen European Commission"
+ ],
+ "de_merz_macron": [
+  "Merz Macron",
+  "Friedrich Merz Emmanuel Macron"
+ ],
+ "de_rhine": [
+  "Rhine Valley castle",
+  "Middle Rhine Valley",
+  "Rhine river Germany"
+ ],
+ "de_ruhr": [
+  "Ruhr area industry",
+  "Ruhrgebiet",
+  "Duisburg steel works"
+ ],
+ "de_china_vw": [
+  "Volkswagen China",
+  "Volkswagen Shanghai",
+  "German cars China"
+ ],
+ "de_trade_fair": [
+  "Hannover Messe",
+  "Hanover fair"
  ]
 }

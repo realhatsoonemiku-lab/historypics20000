@@ -2423,5 +2423,28 @@
    "h": 4249,
    "q": "Pomnik Grunwaldzki"
   }
+ ],
+ "pl_warsaw_confederation": [
+  {
+   "file": "images/pl_warsaw_confederation/0.jpg",
+   "title": "File:Akt Konfederacji Warszawskiej.jpg",
+   "w": 700,
+   "h": 417,
+   "q": "Warsaw Confederation 1573"
+  },
+  {
+   "file": "images/pl_warsaw_confederation/1.jpg",
+   "title": "File:Livland (105417975).jpg",
+   "w": 5759,
+   "h": 5219,
+   "q": "Warsaw Confederation 1573"
+  },
+  {
+   "file": "images/pl_warsaw_confederation/2.jpg",
+   "title": "File:Konfederacja Warszawska.jpg",
+   "w": 11393,
+   "h": 7772,
+   "q": "Konfederacja warszawska akt"
+  }
  ]
 }

@@ -2257,5 +2257,35 @@
    "h": 373,
    "q": "elekcja Wola"
   }
+ ],
+ "pl_black_madonna": [
+  {
+   "file": "images/pl_black_madonna/0.jpg",
+   "title": "File:Black Madonna from Wroc\u0142aw (Breslau) - bg.jpg",
+   "w": 3373,
+   "h": 2458,
+   "q": "Black Madonna of Cz\u0119stochowa"
+  },
+  {
+   "file": "images/pl_black_madonna/1.jpg",
+   "title": "File:Coat of arms with the Polish Eagle, Lithuanian Vytis (Waykimas), Ruthenian Angel, and Black Madonna of Cz\u0119stochowa, 1801-1900.jpg",
+   "w": 5095,
+   "h": 7288,
+   "q": "Black Madonna of Cz\u0119stochowa"
+  },
+  {
+   "file": "images/pl_black_madonna/2.jpg",
+   "title": "File:Cz\u0119stochowa cerkiew Cz\u0119stochowskiej Ikony Matki Bo\u017cej 28.04.2012 p2.jpg",
+   "w": 2101,
+   "h": 2490,
+   "q": "Our Lady of Cz\u0119stochowa icon"
+  },
+  {
+   "file": "images/pl_black_madonna/3.jpg",
+   "title": "File:Icon of Our Lady of Czestochowa.jpg",
+   "w": 781,
+   "h": 1200,
+   "q": "Our Lady of Cz\u0119stochowa icon"
+  }
  ]
 }

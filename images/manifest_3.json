@@ -2923,5 +2923,21 @@
    "h": 2966,
    "q": "medal partition of Poland 1793 Catherine"
   }
+ ],
+ "pr_lodz_1905": [
+  {
+   "file": "images/pr_lodz_1905/0.jpg",
+   "title": "File:Internacjonal lodz.jpg",
+   "w": 378,
+   "h": 270,
+   "q": "\u0141\u00f3d\u017a insurrection 1905"
+  },
+  {
+   "file": "images/pr_lodz_1905/1.jpg",
+   "title": "File:Plaque to Revolution 1905, \u0141\u00f3d\u017a 104 Piotrkowska Street.jpg",
+   "w": 3872,
+   "h": 2592,
+   "q": "\u0141\u00f3d\u017a insurrection 1905"
+  }
  ]
 }

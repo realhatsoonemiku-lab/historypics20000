@@ -3229,5 +3229,35 @@
    "h": 3000,
    "q": "Demonstration Red Square 25 August 1968"
   }
+ ],
+ "pr_soviet_monument": [
+  {
+   "file": "images/pr_soviet_monument/0.jpg",
+   "title": "File:Legnica, plac S\u0142owia\u0144ski, pomnik Wdzi\u0119czno\u015bci dla Armii Czerwonej Zwi\u0105zku Radzieckiego (1).jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Pomnik Wdzi\u0119czno\u015bci Armii Czerwonej"
+  },
+  {
+   "file": "images/pr_soviet_monument/1.jpg",
+   "title": "File:Legnica, plac S\u0142owia\u0144ski, pomnik Wdzi\u0119czno\u015bci dla Armii Czerwonej Zwi\u0105zku Radzieckiego (3).jpg",
+   "w": 2448,
+   "h": 3264,
+   "q": "Pomnik Wdzi\u0119czno\u015bci Armii Czerwonej"
+  },
+  {
+   "file": "images/pr_soviet_monument/2.jpg",
+   "title": "File:020211101 152730 Soviet War Memorial Sanok.jpg",
+   "w": 2560,
+   "h": 3380,
+   "q": "Soviet war memorial Poland"
+  },
+  {
+   "file": "images/pr_soviet_monument/3.jpg",
+   "title": "File:Hola, Soviet prisoners of war memorial - panoramio.jpg",
+   "w": 3648,
+   "h": 2736,
+   "q": "Soviet war memorial Poland"
+  }
  ]
 }

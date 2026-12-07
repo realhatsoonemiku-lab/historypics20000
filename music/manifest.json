@@ -1587,5 +1587,90 @@
    "q": "Kalinnikov Symphony No. 1"
   }
  ],
- "glinka_tsar": []
+ "glinka_tsar": [],
+ "km_unholy_knight": [
+  {
+   "file": "music/km_unholy_knight.mp3",
+   "title": "Unholy Knight",
+   "size": 4941701
+  }
+ ],
+ "km_thunderbird": [
+  {
+   "file": "music/km_thunderbird.mp3",
+   "title": "Thunderbird",
+   "size": 11573856
+  }
+ ],
+ "km_ever_mindful": [
+  {
+   "file": "music/km_ever_mindful.mp3",
+   "title": "Ever Mindful",
+   "size": 51172130
+  }
+ ],
+ "km_sneaky_snitch": [
+  {
+   "file": "music/km_sneaky_snitch.mp3",
+   "title": "Sneaky Snitch",
+   "size": 5466943
+  }
+ ],
+ "km_tragic_story": [],
+ "km_faceoff": [
+  {
+   "file": "music/km_faceoff.mp3",
+   "title": "Faceoff",
+   "size": 2927085
+  }
+ ],
+ "km_rising_game": [
+  {
+   "file": "music/km_rising_game.mp3",
+   "title": "Rising Game",
+   "size": 4590444
+  }
+ ],
+ "km_grim_idol": [
+  {
+   "file": "music/km_grim_idol.mp3",
+   "title": "Grim Idol",
+   "size": 7197840
+  }
+ ],
+ "km_strength_of_the_titans": [
+  {
+   "file": "music/km_strength_of_the_titans.mp3",
+   "title": "Strength of the Titans",
+   "size": 2612191
+  }
+ ],
+ "km_black_vortex": [
+  {
+   "file": "music/km_black_vortex.mp3",
+   "title": "Black Vortex",
+   "size": 6790920
+  }
+ ],
+ "km_killers": [
+  {
+   "file": "music/km_killers.mp3",
+   "title": "Killers",
+   "size": 9769089
+  }
+ ],
+ "km_midnight_tale": [
+  {
+   "file": "music/km_midnight_tale.mp3",
+   "title": "Midnight Tale",
+   "size": 6466790
+  }
+ ],
+ "km_hall_of_the_mountain_king": [
+  {
+   "file": "music/km_hall_of_the_mountain_king.mp3",
+   "title": "Hall of the Mountain King",
+   "size": 6123136
+  }
+ ]
 }

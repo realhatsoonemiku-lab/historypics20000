@@ -2545,5 +2545,21 @@
    "h": 1874,
    "q": "Auschwitz Birkenau railway"
   }
+ ],
+ "pl_soviets_vistula": [
+  {
+   "file": "images/pl_soviets_vistula/0.jpg",
+   "title": "File:Pilica - 2.jpg",
+   "w": 890,
+   "h": 1418,
+   "q": "Soviet army Vistula 1944"
+  },
+  {
+   "file": "images/pl_soviets_vistula/1.jpg",
+   "title": "File:Pilica - 3.jpg",
+   "w": 1250,
+   "h": 924,
+   "q": "Soviet army Vistula 1944"
+  }
  ]
 }

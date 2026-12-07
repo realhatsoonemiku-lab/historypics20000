@@ -2233,5 +2233,21 @@
    "h": 650,
    "q": "Czarniecki pod Koldyng\u0105"
   }
+ ],
+ "pl_rejtan": [
+  {
+   "file": "images/pl_rejtan/0.jpg",
+   "title": "File:Rejtan Upadek Polski Matejko.jpg",
+   "w": 2546,
+   "h": 1447,
+   "q": "Matejko Rejtan"
+  },
+  {
+   "file": "images/pl_rejtan/1.jpg",
+   "title": "File:Jan Matejko - Rejtan. Upadek Polski.jpg",
+   "w": 9711,
+   "h": 5650,
+   "q": "Matejko Rejtan"
+  }
  ]
 }

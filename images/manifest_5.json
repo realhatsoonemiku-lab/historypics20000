@@ -2265,5 +2265,21 @@
    "h": 1297,
    "q": "Tadeusz Ko\u015bciuszko portrait"
   }
+ ],
+ "pl_targowica": [
+  {
+   "file": "images/pl_targowica/0.jpg",
+   "title": "File:Taler of Targowica Confederation 1793.PNG",
+   "w": 2485,
+   "h": 2470,
+   "q": "Targowica Confederation"
+  },
+  {
+   "file": "images/pl_targowica/1.jpg",
+   "title": "File:Norblin - wieszanie zdrajcow.jpg",
+   "w": 838,
+   "h": 614,
+   "q": "Targowica Confederation"
+  }
  ]
 }

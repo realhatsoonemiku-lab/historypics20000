@@ -3262,5 +3262,35 @@
    "h": 1776,
    "q": "Robert Bosch"
   }
+ ],
+ "de_ebert": [
+  {
+   "file": "images/de_ebert/0.jpg",
+   "title": "File:Corinth Ebert.png",
+   "w": 2562,
+   "h": 3666,
+   "q": "Friedrich Ebert portrait"
+  },
+  {
+   "file": "images/de_ebert/1.jpg",
+   "title": "File:Friedrich Ebert, photo by Frank G Carpenter.jpg",
+   "w": 1577,
+   "h": 1856,
+   "q": "Friedrich Ebert portrait"
+  },
+  {
+   "file": "images/de_ebert/2.jpg",
+   "title": "File:Duisburg-Friedrich-Ebert-Br\u00fccke.jpg",
+   "w": 5000,
+   "h": 1208,
+   "q": "Friedrich Ebert Reichspr\u00e4sident"
+  },
+  {
+   "file": "images/de_ebert/3.jpg",
+   "title": "File:Bundesarchiv Bild 102-00015, Friedrich Ebert.jpg",
+   "w": 543,
+   "h": 800,
+   "q": "Friedrich Ebert Reichspr\u00e4sident"
+  }
  ]
 }

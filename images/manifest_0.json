@@ -3238,5 +3238,21 @@
    "h": 2402,
    "q": "Nuremberg trial 1946"
   }
+ ],
+ "pr_babel": [
+  {
+   "file": "images/pr_babel/0.jpg",
+   "title": "File:Isaac Babel.jpg",
+   "w": 556,
+   "h": 827,
+   "q": "Isaac Babel"
+  },
+  {
+   "file": "images/pr_babel/1.jpg",
+   "title": "File:Isaac Babel 1908.jpg",
+   "w": 200,
+   "h": 285,
+   "q": "Isaac Babel"
+  }
  ]
 }

@@ -3375,5 +3375,35 @@
    "h": 2582,
    "q": "Palais Schaumburg Bonn"
   }
+ ],
+ "de_ig_metall": [
+  {
+   "file": "images/de_ig_metall/0.jpg",
+   "title": "File:Witten - IG Metall Warnstreik 2012 49 ies.JPG",
+   "w": 5616,
+   "h": 3744,
+   "q": "IG Metall strike"
+  },
+  {
+   "file": "images/de_ig_metall/1.jpg",
+   "title": "File:Witten - IG Metall Warnstreik 2012 07 ies.JPG",
+   "w": 5616,
+   "h": 3744,
+   "q": "IG Metall strike"
+  },
+  {
+   "file": "images/de_ig_metall/2.jpg",
+   "title": "File:IGM - Industriegewerkschaft Metall building - Frankfurt Main - Germany.jpg",
+   "w": 5539,
+   "h": 4073,
+   "q": "IG Metall"
+  },
+  {
+   "file": "images/de_ig_metall/3.jpg",
+   "title": "File:Tesla IG Metall building.jpg",
+   "w": 1280,
+   "h": 960,
+   "q": "IG Metall"
+  }
  ]
 }

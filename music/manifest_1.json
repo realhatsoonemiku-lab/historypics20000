@@ -1929,5 +1929,28 @@
    "length": 702.888,
    "q": "New World Symphony Allegro con fuoco"
   }
+ ],
+ "bach_toccata": [
+  {
+   "file": "music/bach_toccata_0.mp3",
+   "title": "File:Toccata and Fugue in D Minor (ISRC USUAN1100350).mp3",
+   "size": 20999527,
+   "length": 521.11675,
+   "q": "Bach Toccata and Fugue in D minor"
+  },
+  {
+   "file": "music/bach_toccata_1.ogg",
+   "title": "File:Illinois Brass Band - 02 - Bach Toccata and Fugue in D Minor.ogg",
+   "size": 4955155,
+   "length": 254.3049433106576,
+   "q": "Bach Toccata and Fugue in D minor"
+  },
+  {
+   "file": "music/bach_toccata_2.ogg",
+   "title": "File:BWV-565-intro.ogg",
+   "size": 821244,
+   "length": 37.62893424036281,
+   "q": "BWV 565"
+  }
  ]
 }

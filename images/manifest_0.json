@@ -3727,5 +3727,28 @@
    "h": 2120,
    "q": "Montagsdemonstration Leipzig"
   }
+ ],
+ "de_schroder": [
+  {
+   "file": "images/de_schroder/0.jpg",
+   "title": "File:Gerhard Schr\u00f6der 20160112 03 (cropped).jpg",
+   "w": 435,
+   "h": 553,
+   "q": "Gerhard Schr\u00f6der"
+  },
+  {
+   "file": "images/de_schroder/1.jpg",
+   "title": "File:Gerhard Schr\u00f6der Deutscher Oligarch.jpg",
+   "w": 1500,
+   "h": 986,
+   "q": "Gerhard Schr\u00f6der"
+  },
+  {
+   "file": "images/de_schroder/2.jpg",
+   "title": "File:Gerhard Schr\u00f6der & Jacques Chirac - 2002.jpg",
+   "w": 1312,
+   "h": 2000,
+   "q": "Gerhard Schr\u00f6der chancellor"
+  }
  ]
 }

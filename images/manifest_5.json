@@ -2318,5 +2318,49 @@
    "h": 1344,
    "q": "Belweder 1830"
   }
+ ],
+ "pl_siberia_exile": [
+  {
+   "file": "images/pl_siberia_exile/0.jpg",
+   "title": "File:Smierc na etapie.jpg",
+   "w": 833,
+   "h": 433,
+   "q": "Malczewski Na etapie"
+  },
+  {
+   "file": "images/pl_siberia_exile/1.jpg",
+   "title": "File:Jacek Malczewski - Na etapie (Aresztanci).jpg",
+   "w": 2500,
+   "h": 2000,
+   "q": "Malczewski Na etapie"
+  },
+  {
+   "file": "images/pl_siberia_exile/2.jpg",
+   "title": "File:Malczewski wigilia na syberii.jpg",
+   "w": 4000,
+   "h": 2486,
+   "q": "Malczewski Siberia"
+  },
+  {
+   "file": "images/pl_siberia_exile/3.jpg",
+   "title": "File:Malczewski Jacek Wigilia na Syberii.jpg",
+   "w": 1000,
+   "h": 563,
+   "q": "Malczewski Siberia"
+  },
+  {
+   "file": "images/pl_siberia_exile/4.jpg",
+   "title": "File:A Tartar Horseman - Study for Polish Exiles on their way to Siberia - Sir William Allan - ABDAG003379.jpg",
+   "w": 500,
+   "h": 338,
+   "q": "Polish exiles Siberia"
+  },
+  {
+   "file": "images/pl_siberia_exile/5.jpg",
+   "title": "File:Siberia and the exile system (1891) (14596314387).jpg",
+   "w": 980,
+   "h": 688,
+   "q": "Polish exiles Siberia"
+  }
  ]
 }

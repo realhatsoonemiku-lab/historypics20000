@@ -1965,5 +1965,28 @@
    "length": 532.8180498866213,
    "q": "Beethoven 5th Symphony first movement"
   }
+ ],
+ "bach_brandenburg": [
+  {
+   "file": "music/bach_brandenburg_0.ogg",
+   "title": "File:Bach - Brandenburg Concerto No. 3 - 3. Allegro.ogg",
+   "size": 8028973,
+   "length": 273.61333333333334,
+   "q": "Brandenburg Concerto No. 3"
+  },
+  {
+   "file": "music/bach_brandenburg_1.ogg",
+   "title": "File:Bach - Brandenburg Concerto No. 3 - 1. Allegro.ogg",
+   "size": 9900685,
+   "length": 319.16408163265305,
+   "q": "Brandenburg Concerto No. 3"
+  },
+  {
+   "file": "music/bach_brandenburg_2.ogg",
+   "title": "File:Bach - Brandenburg Concerto No. 3 - 2. Adagio.ogg",
+   "size": 765715,
+   "length": 23.613333333333333,
+   "q": "Bach Brandenburg Concerto"
+  }
  ]
 }

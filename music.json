@@ -1,32 +1,36 @@
 {
  "commons": {
-  "glazunov": [
-   "Glazunov Symphony",
-   "Glazunov The Seasons"
-  ],
-  "mussorgsky_gate": [
-   "Great Gate of Kiev orchestra Ravel",
-   "Pictures at an Exhibition Ravel Great Gate"
-  ]
+  "chopin_heroic": ["Chopin Polonaise Op. 53", "Chopin Polonaise A-flat major Heroic"],
+  "chopin_revolutionary": ["Chopin Etude Op. 10 No. 12", "Chopin Revolutionary Etude"],
+  "chopin_funeral": ["Chopin Funeral March", "Chopin Sonata No. 2 Marche funebre"],
+  "chopin_military": ["Chopin Polonaise Op. 40 No. 1", "Chopin Military Polonaise"],
+  "chopin_ballade1": ["Chopin Ballade No. 1", "Chopin Ballade G minor Op. 23"],
+  "chopin_nocturne": ["Chopin Nocturne C-sharp minor", "Chopin Nocturne Op. 9 No. 2", "Chopin Nocturne Op. 48"],
+  "chopin_prelude_e": ["Chopin Prelude Op. 28 No. 4", "Chopin Prelude E minor"],
+  "chopin_concerto1": ["Chopin Piano Concerto No. 1", "Chopin Concerto E minor Op. 11"],
+  "chopin_scherzo2": ["Chopin Scherzo No. 2", "Chopin Scherzo B-flat minor"],
+  "chopin_fantaisie": ["Chopin Fantaisie-Impromptu", "Chopin Fantaisie in F minor"],
+  "bogurodzica": ["Bogurodzica"],
+  "gaude_mater": ["Gaude Mater Polonia"],
+  "mazurek": ["Mazurek Dąbrowskiego", "Polish national anthem", "Poland anthem"],
+  "rota": ["Rota Nowowiejski", "Rota pieśń"],
+  "moniuszko": ["Moniuszko Halka", "Moniuszko Straszny dwór mazur", "Moniuszko"],
+  "oginski": ["Ogiński Polonaise", "Pożegnanie Ojczyzny"],
+  "warszawianka": ["Warszawianka 1831", "Warszawianka"],
+  "paderewski": ["Paderewski Minuet", "Paderewski piano"],
+  "noskowski": ["Noskowski", "Noskowski Step"],
+  "karlowicz": ["Karłowicz", "Mieczysław Karłowicz"],
+  "wieniawski": ["Wieniawski Violin Concerto", "Wieniawski"],
+  "pierwsza_brygada": ["My, Pierwsza Brygada", "Pierwsza Brygada"],
+  "czerwone_maki": ["Czerwone maki na Monte Cassino"],
+  "beethoven_eroica_funeral": ["Beethoven Symphony 3 Funeral March", "Eroica Marcia funebre"],
+  "elgar_nimrod": ["Elgar Nimrod", "Enigma Variations Nimrod"],
+  "dvorak_new_world4": ["Dvorak Symphony 9 4th movement", "New World Symphony Allegro con fuoco"]
  },
  "incompetech": [
-  "Unanswered Questions",
-  "Cryptic Sorrow",
-  "Reawakening",
-  "Ascending the Vale",
-  "Rite of Passage",
-  "Promises to Keep",
-  "Myst on the Moor",
-  "Peaceful Desolation",
-  "Clean Soul",
-  "Aftermath",
-  "Dark Fog",
-  "Hero Down",
-  "Healing",
-  "Floating Cities",
-  "Long Note One",
-  "Long Note Two",
-  "Long Note Three",
-  "Darkness Speaks"
+  "Volatile Reaction", "Unholy Knight", "Thunderbird", "Ever Mindful", "Lord of the Land",
+  "Sneaky Snitch", "Heroic Age", "Dark Times", "Tragic Story", "Long Road Ahead B",
+  "Faceoff", "Prelude and Action", "Rising Game", "Grim Idol", "Strength of the Titans",
+  "Black Vortex", "Killers", "Midnight Tale", "Oppressive Gloom", "Hall of the Mountain King"
  ]
 }

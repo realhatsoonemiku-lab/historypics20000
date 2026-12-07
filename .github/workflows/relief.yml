@@ -1,0 +1,33 @@
+name: relief
+on:
+  push:
+    paths: ['.github/workflows/relief.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  relief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: '.github' }
+      - run: |
+          git config user.name "fetch-bot"
+          git config user.email "fetch-bot@users.noreply.github.com"
+          pip install pillow
+          curl -sSfL --retry 5 -o r.zip https://naciscdn.org/naturalearth/10m/raster/NE1_HR_LC_SR_W_DR.zip
+          unzip -o r.zip
+          python3 - <<'PY'
+          from PIL import Image
+          Image.MAX_IMAGE_PIXELS=None
+          import glob
+          f=[x for x in glob.glob('**/*.tif',recursive=True)][0]
+          im=Image.open(f); W,H=im.size; print(W,H)
+          ppd=W/360
+          # lon -12..62, lat 72..33
+          box=(int((180-12)*ppd),int((90-72)*ppd),int((180+62)*ppd),int((90-33)*ppd))
+          c=im.crop(box).convert('RGB'); c.save('relief_europe.jpg',quality=92); print(c.size)
+          PY
+          mkdir -p maps && mv relief_europe.jpg maps/
+          git add maps && git commit -qm relief && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 3; done

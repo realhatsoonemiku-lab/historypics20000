@@ -3269,5 +3269,35 @@
    "h": 7269,
    "q": "Kaiser Wilhelm II"
   }
+ ],
+ "de_weimar_assembly": [
+  {
+   "file": "images/de_weimar_assembly/0.jpg",
+   "title": "File:Foreign reporters covering the German National Convention at Weimar, February 1919.jpg",
+   "w": 3437,
+   "h": 2283,
+   "q": "Weimar National Assembly 1919"
+  },
+  {
+   "file": "images/de_weimar_assembly/1.jpg",
+   "title": "File:Ballot cards Weimar National Assembly 1919.jpg",
+   "w": 2835,
+   "h": 1892,
+   "q": "Weimar National Assembly 1919"
+  },
+  {
+   "file": "images/de_weimar_assembly/2.jpg",
+   "title": "File:Gedenktafel zur Weimarer Nationalversammlung.JPG",
+   "w": 3264,
+   "h": 2448,
+   "q": "Nationalversammlung Weimar 1919 Nationaltheater"
+  },
+  {
+   "file": "images/de_weimar_assembly/3.jpg",
+   "title": "File:Tafel-Weimarer r.jpg",
+   "w": 2579,
+   "h": 1718,
+   "q": "Nationalversammlung Weimar 1919 Nationaltheater"
+  }
  ]
 }

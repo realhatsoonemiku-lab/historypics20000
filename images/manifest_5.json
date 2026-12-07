@@ -3445,5 +3445,35 @@
    "h": 381,
    "q": "Honecker Brezhnev"
   }
+ ],
+ "de_ecb": [
+  {
+   "file": "images/de_ecb/0.jpg",
+   "title": "File:Seat of the European Central Bank and Frankfurt Skyline at dawn 20150422 1.jpg",
+   "w": 6803,
+   "h": 3570,
+   "q": "European Central Bank Frankfurt building"
+  },
+  {
+   "file": "images/de_ecb/1.jpg",
+   "title": "File:European Central Bank - building under construction - Frankfurt - Germany - 13.jpg",
+   "w": 3622,
+   "h": 6000,
+   "q": "European Central Bank Frankfurt building"
+  },
+  {
+   "file": "images/de_ecb/2.jpg",
+   "title": "File:Weseler Werft Frankfurt Gro\u00dfmarkthalle EZB 2.jpg",
+   "w": 3024,
+   "h": 4032,
+   "q": "EZB Frankfurt Ostend"
+  },
+  {
+   "file": "images/de_ecb/3.jpg",
+   "title": "File:EZB-Neubau-2014-Ffm-Ostend-765.jpg",
+   "w": 4146,
+   "h": 3327,
+   "q": "EZB Frankfurt Ostend"
+  }
  ]
 }

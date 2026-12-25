@@ -4052,5 +4052,35 @@
    "q": "Jean-Luc Melenchon"
   }
  ],
- "fr_school2": []
+ "fr_school2": [],
+ "fr_vc2": [
+  {
+   "file": "images/fr_vc2/0.jpg",
+   "title": "File:2012--DSC 0248-enceinte-fortifi\u00e9e-du-Ch\u00e2teau-de-No\u00fce-\u00e0-Villers-Cotterets.jpg",
+   "w": 4429,
+   "h": 2890,
+   "q": "Villers-Cotter\u00eats ch\u00e2teau"
+  },
+  {
+   "file": "images/fr_vc2/1.jpg",
+   "title": "File:Ch\u00e2teau de Villers-Cotter\u00eats.JPG",
+   "w": 4408,
+   "h": 2862,
+   "q": "Villers-Cotter\u00eats ch\u00e2teau"
+  },
+  {
+   "file": "images/fr_vc2/2.jpg",
+   "title": "File:Ordonnance de Villers-Cotterets (Titre).png",
+   "w": 1026,
+   "h": 1601,
+   "q": "Ordonnance de Villers-Cotter\u00eats 1539"
+  },
+  {
+   "file": "images/fr_vc2/3.jpg",
+   "title": "File:Ordonnance de Villers-Cotterets, privil\u00e8ges du roi.png",
+   "w": 1000,
+   "h": 1600,
+   "q": "Ordonnance de Villers-Cotter\u00eats 1539"
+  }
+ ]
 }

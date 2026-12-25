@@ -2071,5 +2071,21 @@
    "q": "Chant du d\u00e9part"
   }
  ],
- "fr_faune": []
+ "fr_faune": [],
+ "fr_widor": [
+  {
+   "file": "music/fr_widor_0.mp3",
+   "title": "File:Widor, Orgelsinfonie Nr. 5 f-moll, Toccata, Norbert Schenk.mp3",
+   "size": 4721982,
+   "length": 313.3211887808214,
+   "q": "Widor Toccata organ"
+  },
+  {
+   "file": "music/fr_widor_1.ogg",
+   "title": "File:Hoerprobe Goll Orgel St. Martin (Memmingen).ogg",
+   "size": 2094152,
+   "length": 119.0119375,
+   "q": "Widor Toccata organ"
+  }
+ ]
 }

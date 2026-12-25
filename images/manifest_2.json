@@ -3855,5 +3855,21 @@
  ],
  "fr_1940_paris": [],
  "fr_dien_bien_phu": [],
- "fr_charles_de_gaulle_carrier": []
+ "fr_charles_de_gaulle_carrier": [],
+ "fr_ena": [
+  {
+   "file": "images/fr_ena/0.jpg",
+   "title": "File:Strasbourg-RemiLeblond-ENA-MAMC2.jpg",
+   "w": 1600,
+   "h": 1065,
+   "q": "ENA Strasbourg"
+  },
+  {
+   "file": "images/fr_ena/1.jpg",
+   "title": "File:Strasbourg-RemiLeblond-ENA-MAMC.jpg",
+   "w": 624,
+   "h": 394,
+   "q": "ENA Strasbourg"
+  }
+ ]
 }

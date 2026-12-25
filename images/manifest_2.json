@@ -3763,5 +3763,21 @@
    "h": 1973,
    "q": "Napol\u00e9on III"
   }
+ ],
+ "fr_jules_ferry": [
+  {
+   "file": "images/fr_jules_ferry/0.jpg",
+   "title": "File:JulesFerryBonnat.jpg",
+   "w": 3885,
+   "h": 4912,
+   "q": "Jules Ferry portrait"
+  },
+  {
+   "file": "images/fr_jules_ferry/1.jpg",
+   "title": "File:(Moloch) Portrait of Jules Ferry (1832-1893) French politician.jpg",
+   "w": 691,
+   "h": 1000,
+   "q": "Jules Ferry portrait"
+  }
  ]
 }

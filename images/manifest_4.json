@@ -3554,5 +3554,28 @@
   }
  ],
  "fr_prefecture": [],
- "fr_opera_garnier": []
+ "fr_opera_garnier": [],
+ "fr_dreyfus": [
+  {
+   "file": "images/fr_dreyfus/0.jpg",
+   "title": "File:Degradation alfred dreyfus.jpg",
+   "w": 2841,
+   "h": 3225,
+   "q": "Alfred Dreyfus"
+  },
+  {
+   "file": "images/fr_dreyfus/1.jpg",
+   "title": "File:Alfred Dreyfus (1859-1935).jpg",
+   "w": 2436,
+   "h": 3200,
+   "q": "Alfred Dreyfus"
+  },
+  {
+   "file": "images/fr_dreyfus/2.jpg",
+   "title": "File:D\u00e9gradation d'A. Dreyfus (Le Journal, 1895-01-06).jpg",
+   "w": 2096,
+   "h": 2480,
+   "q": "Dreyfus affair degradation"
+  }
+ ]
 }

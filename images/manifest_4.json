@@ -3711,5 +3711,20 @@
   }
  ],
  "fr_louvre": [],
- "fr_eiffel": []
+ "fr_eiffel": [
+  {
+   "file": "images/fr_eiffel/0.jpg",
+   "title": "File:Tour Eiffel Wikimedia Commons.jpg",
+   "w": 2900,
+   "h": 5367,
+   "q": "Eiffel Tower"
+  },
+  {
+   "file": "images/fr_eiffel/1.jpg",
+   "title": "File:Paris - The Eiffel Tower in spring - 2307.jpg",
+   "w": 4368,
+   "h": 2912,
+   "q": "Eiffel Tower"
+  }
+ ]
 }

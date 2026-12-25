@@ -3828,5 +3828,21 @@
    "h": 3701,
    "q": "Gilets jaunes Paris"
   }
+ ],
+ "fr_sedan": [
+  {
+   "file": "images/fr_sedan/0.jpg",
+   "title": "File:Karte zur Schlacht bei Sedan (01.09.1870).jpg",
+   "w": 749,
+   "h": 596,
+   "q": "Battle of Sedan 1870"
+  },
+  {
+   "file": "images/fr_sedan/1.jpg",
+   "title": "File:Moncelle01091870.jpg",
+   "w": 1459,
+   "h": 859,
+   "q": "Battle of Sedan 1870"
+  }
  ]
 }

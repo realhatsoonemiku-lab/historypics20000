@@ -4117,5 +4117,21 @@
    "h": 1000,
    "q": "Paris Commune 1871"
   }
+ ],
+ "fr_verdun": [
+  {
+   "file": "images/fr_verdun/0.jpg",
+   "title": "File:Verdun and Vincinity - Map.jpg",
+   "w": 1242,
+   "h": 961,
+   "q": "Battle of Verdun 1916"
+  },
+  {
+   "file": "images/fr_verdun/1.jpg",
+   "title": "File:Barrage fire on Verdun from Barancourt (February 22, 1916).png",
+   "w": 1882,
+   "h": 1249,
+   "q": "Battle of Verdun 1916"
+  }
  ]
 }

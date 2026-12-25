@@ -4226,7 +4226,36 @@
    "q": "de Gaulle press conference"
   }
  ],
- "fr_flamanville": [],
+ "fr_flamanville": [
+  {
+   "file": "images/fr_flamanville/0.jpg",
+   "title": "File:Groupe turbo-alternateur EPR de Flamanville (FLA3) - 2023.png",
+   "w": 3200,
+   "h": 1800,
+   "q": "Flamanville EPR"
+  },
+  {
+   "file": "images/fr_flamanville/1.jpg",
+   "title": "File:Centrale nucl\u00e9aire de Flamanville en 2023 (cropped).jpg",
+   "w": 640,
+   "h": 360,
+   "q": "Flamanville EPR"
+  },
+  {
+   "file": "images/fr_flamanville/2.jpg",
+   "title": "File:Flamanville Nuclear Plant 2023.jpg",
+   "w": 6400,
+   "h": 3600,
+   "q": "Flamanville Nuclear Power Plant"
+  },
+  {
+   "file": "images/fr_flamanville/3.jpg",
+   "title": "File:Centrale nucl\u00e9aire de Flamanville en 2023.png",
+   "w": 6400,
+   "h": 3600,
+   "q": "Flamanville Nuclear Power Plant"
+  }
+ ],
  "fr_bataclan": [
   {
    "file": "images/fr_bataclan/0.jpg",

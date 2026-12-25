@@ -4450,5 +4450,21 @@
    "h": 2450,
    "q": "Encyclop\u00e9die frontispiece"
   }
+ ],
+ "fr_pompadour": [
+  {
+   "file": "images/fr_pompadour/0.jpg",
+   "title": "File:Fran\u00e7ois Boucher 019 (Madame de Pompadour).jpg",
+   "w": 1576,
+   "h": 1267,
+   "q": "Madame de Pompadour"
+  },
+  {
+   "file": "images/fr_pompadour/1.jpg",
+   "title": "File:Fran\u00e7ois Boucher - Madame de Pompadour, 1759.jpg",
+   "w": 1576,
+   "h": 2091,
+   "q": "Madame de Pompadour"
+  }
  ]
 }

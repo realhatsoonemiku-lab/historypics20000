@@ -3840,5 +3840,21 @@
    "h": 480,
    "q": "Libert\u00e9 \u00c9galit\u00e9 Fraternit\u00e9 fronton"
   }
+ ],
+ "fr_de_gaulle3": [
+  {
+   "file": "images/fr_de_gaulle3/0.jpg",
+   "title": "File:General Charles de Gaulle in 1945.jpg",
+   "w": 750,
+   "h": 996,
+   "q": "Charles de Gaulle speech 1959"
+  },
+  {
+   "file": "images/fr_de_gaulle3/1.jpg",
+   "title": "File:Dalle pour l'Europe (Strasbourg)-Charles de Gaulle.jpg",
+   "w": 2970,
+   "h": 2970,
+   "q": "Charles de Gaulle speech 1959"
+  }
  ]
 }

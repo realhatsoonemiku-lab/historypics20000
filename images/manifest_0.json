@@ -4349,7 +4349,22 @@
    "q": "Vercingetorix statue Alise-Sainte-Reine"
   }
  ],
- "fr_airbus2": [],
+ "fr_airbus2": [
+  {
+   "file": "images/fr_airbus2/0.jpg",
+   "title": "File:Tramway Servanty-Airbus - rame en station.jpg",
+   "w": 3968,
+   "h": 2976,
+   "q": "Airbus Blagnac"
+  },
+  {
+   "file": "images/fr_airbus2/1.jpg",
+   "title": "File:Tramway Servanty-Airbus.jpg",
+   "w": 3968,
+   "h": 2976,
+   "q": "Airbus Blagnac"
+  }
+ ],
  "fr_sedan2": [],
  "fr_clemenceau2": [
   {

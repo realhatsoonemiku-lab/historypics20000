@@ -2246,5 +2246,32 @@
  "fr_pompadour": [
   "Madame de Pompadour",
   "Madame de Pompadour Boucher"
+ ],
+ "fr_avignon": [
+  "Palais des Papes Avignon",
+  "Palace of the Popes Avignon"
+ ],
+ "fr_philip_fair": [
+  "Philip IV of France",
+  "Philippe le Bel",
+  "Jacques de Molay burned"
+ ],
+ "fr_ballet_nuit": [
+  "Louis XIV Ballet de la Nuit",
+  "Ballet royal de la nuit Apollo costume",
+  "Louis XIV as Apollo"
+ ],
+ "fr_rude": [
+  "La Marseillaise Rude Arc de Triomphe",
+  "Départ des volontaires de 1792 Rude"
+ ],
+ "fr_jean_moulin": [
+  "Jean Moulin",
+  "Jean Moulin portrait scarf"
+ ],
+ "fr_tourists": [
+  "Louvre Pyramid crowd",
+  "Eiffel Tower tourists",
+  "Champs de Mars Eiffel Tower crowd"
  ]
 }

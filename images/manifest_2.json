@@ -3678,7 +3678,22 @@
    "q": "Clovis I baptism Remi"
   }
  ],
- "fr_sorbonne": [],
+ "fr_sorbonne": [
+  {
+   "file": "images/fr_sorbonne/0.jpg",
+   "title": "File:Fa\u00e7ade de la chapelle Sainte-Ursule, Sorbonne, Paris.jpg",
+   "w": 2001,
+   "h": 3167,
+   "q": "Sorbonne Paris"
+  },
+  {
+   "file": "images/fr_sorbonne/1.jpg",
+   "title": "File:Paris Chapelle Sorbonne D\u00f4me&partie fa\u00e7ade 2014.jpg",
+   "w": 2861,
+   "h": 4514,
+   "q": "Sorbonne Paris"
+  }
+ ],
  "fr_francis_i": [],
  "fr_elysee": [],
  "fr_versailles": [],

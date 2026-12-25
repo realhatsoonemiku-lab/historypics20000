@@ -3918,5 +3918,49 @@
    "h": 2717,
    "q": "Temple Angkor Vincennes 1931"
   }
+ ],
+ "fr_canal2": [
+  {
+   "file": "images/fr_canal2/0.jpg",
+   "title": "File:Canal du Midi, Vias 2018 (05).jpg",
+   "w": 7360,
+   "h": 4912,
+   "q": "Canal du Midi"
+  },
+  {
+   "file": "images/fr_canal2/1.jpg",
+   "title": "File:Pont de Caylus.jpg",
+   "w": 7207,
+   "h": 4054,
+   "q": "Canal du Midi"
+  },
+  {
+   "file": "images/fr_canal2/2.jpg",
+   "title": "File:Sick Platanus \u00d7hispanica trees, Canal du Midi, Agde.jpg",
+   "w": 5878,
+   "h": 3924,
+   "q": "Canal du Midi plane trees"
+  },
+  {
+   "file": "images/fr_canal2/3.jpg",
+   "title": "File:Hedera helix clinging on Platanus x hispanica, Agde, H\u00e9rault.jpg",
+   "w": 4280,
+   "h": 2675,
+   "q": "Canal du Midi plane trees"
+  },
+  {
+   "file": "images/fr_canal2/4.jpg",
+   "title": "File:Canal du Midi (B\u00e9ziers) cf02.jpg",
+   "w": 6704,
+   "h": 3771,
+   "q": "Canal du Midi lock"
+  },
+  {
+   "file": "images/fr_canal2/5.jpg",
+   "title": "File:Canal du Midi (B\u00e9ziers) cf03.jpg",
+   "w": 7247,
+   "h": 4869,
+   "q": "Canal du Midi lock"
+  }
  ]
 }

@@ -3967,5 +3967,21 @@
    "q": "De Gaulle 1940"
   }
  ],
- "fr_lecornu2": []
+ "fr_lecornu2": [],
+ "fr_garnier2": [
+  {
+   "file": "images/fr_garnier2/0.jpg",
+   "title": "File:Opera Garnier Grand Escalier.jpg",
+   "w": 2000,
+   "h": 1596,
+   "q": "Op\u00e9ra Garnier Paris"
+  },
+  {
+   "file": "images/fr_garnier2/1.jpg",
+   "title": "File:A panoramic view of the auditorium of Opera Garnier in Paris, 6 July 2015.jpg",
+   "w": 9037,
+   "h": 3474,
+   "q": "Op\u00e9ra Garnier Paris"
+  }
+ ]
 }

@@ -4035,5 +4035,21 @@
    "h": 600,
    "q": "German soldiers Arc de Triomphe 1940"
   }
+ ],
+ "fr_melenchon2": [
+  {
+   "file": "images/fr_melenchon2/0.jpg",
+   "title": "File:Melenchon, 6\u00e8me R\u00e9publique - MG 6513.jpg",
+   "w": 2592,
+   "h": 1728,
+   "q": "Jean-Luc Melenchon"
+  },
+  {
+   "file": "images/fr_melenchon2/1.jpg",
+   "title": "File:Melenchon, 6\u00e8me R\u00e9publique - MG 6549.jpg",
+   "w": 2592,
+   "h": 1728,
+   "q": "Jean-Luc Melenchon"
+  }
  ]
 }

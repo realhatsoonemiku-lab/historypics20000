@@ -4061,7 +4061,29 @@
    "q": "Front populaire 1936"
   }
  ],
- "fr_wolfe": [],
+ "fr_wolfe": [
+  {
+   "file": "images/fr_wolfe/0.jpg",
+   "title": "File:Benjamin West (1738-1820) - The Death of General James Wolfe (1727\u20131759) - 851783 - National Trust.jpg",
+   "w": 1200,
+   "h": 863,
+   "q": "The Death of General Wolfe Benjamin West"
+  },
+  {
+   "file": "images/fr_wolfe/1.jpg",
+   "title": "File:Benjamin West 005.jpg",
+   "w": 3456,
+   "h": 2304,
+   "q": "The Death of General Wolfe Benjamin West"
+  },
+  {
+   "file": "images/fr_wolfe/2.jpg",
+   "title": "File:The Death of General Wolfe B.West,1770.jpg",
+   "w": 3456,
+   "h": 2304,
+   "q": "Death of General Wolfe"
+  }
+ ],
  "fr_nuclear_test": [],
  "fr_versailles2": [],
  "fr_1940b": [

@@ -3889,5 +3889,35 @@
   }
  ],
  "fr_matignon": [],
- "fr_strasbourg_ep": []
+ "fr_strasbourg_ep": [],
+ "fr_blum": [
+  {
+   "file": "images/fr_blum/0.jpg",
+   "title": "File:L\u00e9on Blum Meurisse b 1927.jpg",
+   "w": 2277,
+   "h": 2948,
+   "q": "L\u00e9on Blum"
+  },
+  {
+   "file": "images/fr_blum/1.jpg",
+   "title": "File:19360216 L'agression de L\u00e9on Blum dans Paris-Soir.jpg",
+   "w": 869,
+   "h": 1619,
+   "q": "L\u00e9on Blum"
+  },
+  {
+   "file": "images/fr_blum/2.jpg",
+   "title": "File:Le-Populaire-4-mai-1936.jpg",
+   "w": 1020,
+   "h": 729,
+   "q": "Front populaire 1936"
+  },
+  {
+   "file": "images/fr_blum/3.jpg",
+   "title": "File:Un militant du Front populaire offre une \u00e9glantine rouge \u00e0 Marianne - L'Humanit\u00e9, 1er mai 1936.jpg",
+   "w": 795,
+   "h": 600,
+   "q": "Front populaire 1936"
+  }
+ ]
 }

@@ -4100,7 +4100,22 @@
    "q": "French nuclear test Mururoa"
   }
  ],
- "fr_versailles2": [],
+ "fr_versailles2": [
+  {
+   "file": "images/fr_versailles2/0.jpg",
+   "title": "File:RUS-2016-Aerial-SPB-Peterhof Palace.jpg",
+   "w": 4207,
+   "h": 2804,
+   "q": "Versailles Palace aerial"
+  },
+  {
+   "file": "images/fr_versailles2/1.jpg",
+   "title": "File:Vue a\u00e9rienne du domaine de Versailles le 20 ao\u00fbt 2014 par ToucanWings - Creative Commons By Sa 3.0 - 28.jpg",
+   "w": 4564,
+   "h": 2972,
+   "q": "Versailles Palace aerial"
+  }
+ ],
  "fr_1940b": [
   {
    "file": "images/fr_1940b/0.jpg",

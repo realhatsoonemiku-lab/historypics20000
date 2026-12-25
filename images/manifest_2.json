@@ -3871,5 +3871,21 @@
    "h": 394,
    "q": "ENA Strasbourg"
   }
+ ],
+ "fr_macron_louvre": [
+  {
+   "file": "images/fr_macron_louvre/0.jpg",
+   "title": "File:French Election- Celebrations for Macron's victory at The Louvre (33716773753).jpg",
+   "w": 4487,
+   "h": 2991,
+   "q": "Macron Louvre 2017 victory"
+  },
+  {
+   "file": "images/fr_macron_louvre/1.jpg",
+   "title": "File:French Election-Celebrations at The Louvre 9.jpg",
+   "w": 4148,
+   "h": 2765,
+   "q": "Macron Louvre 2017 victory"
+  }
  ]
 }

@@ -3555,7 +3555,22 @@
    "q": "Colbert portrait"
   }
  ],
- "fr_voltaire": [],
+ "fr_voltaire": [
+  {
+   "file": "images/fr_voltaire/0.jpg",
+   "title": "File:Portrait of Voltaire (Maurice Quentin de La Tour) - Nationalmuseum - 25891.tif",
+   "w": 2705,
+   "h": 3954,
+   "q": "Voltaire portrait"
+  },
+  {
+   "file": "images/fr_voltaire/1.jpg",
+   "title": "File:Maurice Quentin de La Tour, portrait de Voltaire (1735) avec agrandissement.jpg",
+   "w": 421,
+   "h": 546,
+   "q": "Voltaire portrait"
+  }
+ ],
  "fr_marie_antoinette": [
   {
    "file": "images/fr_marie_antoinette/0.jpg",

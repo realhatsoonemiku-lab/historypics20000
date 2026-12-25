@@ -4000,5 +4000,21 @@
    "h": 600,
    "q": "Ex\u00e9cution de Louis XVI"
   }
+ ],
+ "fr_napoleon_study": [
+  {
+   "file": "images/fr_napoleon_study/0.jpg",
+   "title": "File:Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg",
+   "w": 3079,
+   "h": 5135,
+   "q": "Napoleon in his study David"
+  },
+  {
+   "file": "images/fr_napoleon_study/1.jpg",
+   "title": "File:The Emperor Napoleon in His Study at the Tuileries, by Jacques-Louis David (1812) - National Gallery of Art (Samuel H. Kress Foundation).jpg",
+   "w": 16304,
+   "h": 26731,
+   "q": "Napoleon in his study David"
+  }
  ]
 }

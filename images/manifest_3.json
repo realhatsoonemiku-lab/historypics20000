@@ -3738,7 +3738,22 @@
    "q": "Chambord castle"
   }
  ],
- "fr_assemblee": [],
+ "fr_assemblee": [
+  {
+   "file": "images/fr_assemblee/0.jpg",
+   "title": "File:Grand National Assembly of Turkey MPs in June 2015.jpg",
+   "w": 1024,
+   "h": 505,
+   "q": "French National Assembly chamber"
+  },
+  {
+   "file": "images/fr_assemblee/1.jpg",
+   "title": "File:Panorama de l'h\u00e9micycle de l'assembl\u00e9e nationale.jpg",
+   "w": 2790,
+   "h": 1311,
+   "q": "French National Assembly chamber"
+  }
+ ],
  "fr_hall_mirrors": [
   {
    "file": "images/fr_hall_mirrors/0.jpg",

@@ -4324,5 +4324,21 @@
    "h": 5192,
    "q": "Citadelle de Besan\u00e7on"
   }
+ ],
+ "fr_verdun2": [
+  {
+   "file": "images/fr_verdun2/0.jpg",
+   "title": "File:Fort de Douaumont - Vue g\u00e9n\u00e9rale.JPG",
+   "w": 2048,
+   "h": 1536,
+   "q": "Fort Douaumont"
+  },
+  {
+   "file": "images/fr_verdun2/1.jpg",
+   "title": "File:Main communication passage, Fort Douaumont.jpg",
+   "w": 2056,
+   "h": 3088,
+   "q": "Fort Douaumont"
+  }
  ]
 }

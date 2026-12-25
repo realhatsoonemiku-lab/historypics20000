@@ -4286,7 +4286,22 @@
    "q": "Paris attacks November 2015 tribute"
   }
  ],
- "fr_melenchon": [],
+ "fr_melenchon": [
+  {
+   "file": "images/fr_melenchon/0.jpg",
+   "title": "File:Meeting M\u00e9lenchon Toulouse - 2017-04-16 - Jean-Luc M\u00e9lenchon - 41.jpg",
+   "w": 2154,
+   "h": 3226,
+   "q": "Jean-Luc M\u00e9lenchon meeting"
+  },
+  {
+   "file": "images/fr_melenchon/1.jpg",
+   "title": "File:Meeting M\u00e9lenchon Toulouse - 2017-04-16 - Jean-Luc M\u00e9lenchon - 41 (cropped 2).jpg",
+   "w": 581,
+   "h": 827,
+   "q": "Jean-Luc M\u00e9lenchon meeting"
+  }
+ ],
  "fr_rafale": [],
  "fr_alesia": [
   {

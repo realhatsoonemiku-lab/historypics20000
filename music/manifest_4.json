@@ -1958,7 +1958,22 @@
    "q": "Debussy La Mer"
   }
  ],
- "berlioz_fantastique": [],
+ "berlioz_fantastique": [
+  {
+   "file": "music/berlioz_fantastique_0.mp3",
+   "title": "File:Hector Berlioz Symphonie fantastique 2nd movement excerpt.mp3",
+   "size": 2919313,
+   "length": 182.4570625,
+   "q": "Berlioz Symphonie fantastique"
+  },
+  {
+   "file": "music/berlioz_fantastique_1.wav",
+   "title": "File:Berlioz Symphonie Fantastique finale, bars 1-4 01.wav",
+   "size": 3555372,
+   "length": 20.154920634920636,
+   "q": "Berlioz Symphonie fantastique"
+  }
+ ],
  "mouret_rondeau": [
   {
    "file": "music/mouret_rondeau_0.mp3",

@@ -4372,5 +4372,21 @@
    "h": 4986,
    "q": "J'accuse Zola 1898"
   }
+ ],
+ "fr_chirac2": [
+  {
+   "file": "images/fr_chirac2/0.jpg",
+   "title": "File:Jacques Chirac (1997) (cropped).jpg",
+   "w": 1225,
+   "h": 1715,
+   "q": "Jacques Chirac"
+  },
+  {
+   "file": "images/fr_chirac2/1.jpg",
+   "title": "File:Jacques Chirac 2008.jpg",
+   "w": 2464,
+   "h": 1632,
+   "q": "Jacques Chirac"
+  }
  ]
 }

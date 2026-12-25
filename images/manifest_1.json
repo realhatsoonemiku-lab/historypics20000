@@ -3949,7 +3949,22 @@
    "q": "Cath\u00e9drale de Chartres stained glass"
   }
  ],
- "fr_louis_xi": [],
+ "fr_louis_xi": [
+  {
+   "file": "images/fr_louis_xi/0.jpg",
+   "title": "File:Louis XI (1423-1483).jpg",
+   "w": 1575,
+   "h": 2582,
+   "q": "Louis XI portrait"
+  },
+  {
+   "file": "images/fr_louis_xi/1.jpg",
+   "title": "File:Louis XI of France.jpg",
+   "w": 634,
+   "h": 932,
+   "q": "Louis XI portrait"
+  }
+ ],
  "fr_paris_aerial": [
   {
    "file": "images/fr_paris_aerial/0.jpg",

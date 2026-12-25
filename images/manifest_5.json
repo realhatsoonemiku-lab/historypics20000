@@ -3931,5 +3931,14 @@
    "q": "Fran\u00e7ois Hollande portrait"
   }
  ],
- "fr_bardella": []
+ "fr_bardella": [],
+ "fr_airbus_toulouse": [
+  {
+   "file": "images/fr_airbus_toulouse/0.jpg",
+   "title": "File:Airbus Factory Toulouse.jpg",
+   "w": 683,
+   "h": 1024,
+   "q": "Airbus final assembly line Toulouse"
+  }
+ ]
 }

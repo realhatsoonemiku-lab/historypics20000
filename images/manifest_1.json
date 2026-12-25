@@ -3952,5 +3952,28 @@
    "h": 2304,
    "q": "Saint-Gobain glass factory"
   }
+ ],
+ "fr_salon": [
+  {
+   "file": "images/fr_salon/0.jpg",
+   "title": "File:Anicet-Charles-Gabriel Lemonnier - In the Salon of Madame Geoffrin in 1755 - WGA12652.jpg",
+   "w": 1400,
+   "h": 904,
+   "q": "Salon de Madame Geoffrin"
+  },
+  {
+   "file": "images/fr_salon/1.jpg",
+   "title": "File:Salon de Madame Geoffrin.jpg",
+   "w": 1179,
+   "h": 776,
+   "q": "Salon de Madame Geoffrin"
+  },
+  {
+   "file": "images/fr_salon/2.jpg",
+   "title": "File:Explication de Lemonnier sur Lecture de la trag\u00e9die de L'Orphelin de la Chine de Voltaire dans le salon de Madame Geoffrin.jpg",
+   "w": 975,
+   "h": 1566,
+   "q": "Lecture de la trag\u00e9die de Voltaire salon Geoffrin"
+  }
  ]
 }

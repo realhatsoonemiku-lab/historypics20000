@@ -4130,7 +4130,22 @@
    "q": "Liberty Leading the People"
   }
  ],
- "fr_eiffel_1889": [],
+ "fr_eiffel_1889": [
+  {
+   "file": "images/fr_eiffel_1889/0.jpg",
+   "title": "File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+   "w": 3277,
+   "h": 4169,
+   "q": "Eiffel Tower 1889 Exposition Universelle"
+  },
+  {
+   "file": "images/fr_eiffel_1889/1.jpg",
+   "title": "File:L'Exposition universelle de Paris, 1889.jpg",
+   "w": 20114,
+   "h": 13345,
+   "q": "Eiffel Tower 1889 Exposition Universelle"
+  }
+ ],
  "fr_clemenceau": [],
  "fr_algeria": [
   {

@@ -3668,5 +3668,21 @@
    "h": 2704,
    "q": "Hitlerputsch 1923 Munich"
   }
+ ],
+ "fr_notre_dame": [
+  {
+   "file": "images/fr_notre_dame/0.jpg",
+   "title": "File:Notre Dame Paris front facade lower.jpg",
+   "w": 3880,
+   "h": 2097,
+   "q": "Notre-Dame de Paris facade"
+  },
+  {
+   "file": "images/fr_notre_dame/1.jpg",
+   "title": "File:Paris, Notre Dame -- 2014 -- 1458-65.jpg",
+   "w": 19300,
+   "h": 3252,
+   "q": "Notre-Dame de Paris facade"
+  }
  ]
 }

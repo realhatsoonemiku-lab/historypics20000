@@ -3965,7 +3965,29 @@
    "q": "Paris skyline Eiffel Tower"
   }
  ],
- "fr_louis_xiv": [],
+ "fr_louis_xiv": [
+  {
+   "file": "images/fr_louis_xiv/0.jpg",
+   "title": "File:Louis XIV Rigaud Cond\u00e9 Chantilly.jpg",
+   "w": 2085,
+   "h": 2704,
+   "q": "Louis XIV Rigaud"
+  },
+  {
+   "file": "images/fr_louis_xiv/1.jpg",
+   "title": "File:Louis le Grand; Rigaud Hyacinthe.jpg",
+   "w": 1000,
+   "h": 1589,
+   "q": "Louis XIV Rigaud"
+  },
+  {
+   "file": "images/fr_louis_xiv/2.jpg",
+   "title": "File:Hyacinthe Rigaud - Louis de France, Dauphin (1661-1711), dit le Grand Dauphin - Google Art Project.jpg",
+   "w": 2478,
+   "h": 3228,
+   "q": "Louis XIV portrait Hyacinthe Rigaud"
+  }
+ ],
  "fr_saint_gobain": [
   {
    "file": "images/fr_saint_gobain/0.jpg",

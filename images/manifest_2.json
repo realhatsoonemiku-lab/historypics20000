@@ -4218,5 +4218,35 @@
    "h": 2736,
    "q": "Palace of the Popes Avignon"
   }
+ ],
+ "fr_monnet3": [
+  {
+   "file": "images/fr_monnet3/0.jpg",
+   "title": "File:Franz Etzel and Jean Monnet (1952).jpg",
+   "w": 2832,
+   "h": 2296,
+   "q": "Jean Monnet ECSC"
+  },
+  {
+   "file": "images/fr_monnet3/1.jpg",
+   "title": "File:Hotel Grand Chef 2008 Plaque Jean Monnet.jpg",
+   "w": 1228,
+   "h": 1000,
+   "q": "Jean Monnet 1952 Luxembourg"
+  },
+  {
+   "file": "images/fr_monnet3/2.jpg",
+   "title": "File:Jean Monnet.jpg",
+   "w": 1478,
+   "h": 2048,
+   "q": "Jean Omer Marie Gabriel Monnet"
+  },
+  {
+   "file": "images/fr_monnet3/3.jpg",
+   "title": "File:Jean Monnet (cropped).jpg",
+   "w": 166,
+   "h": 250,
+   "q": "Jean Omer Marie Gabriel Monnet"
+  }
  ]
 }

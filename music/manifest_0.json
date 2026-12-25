@@ -2039,5 +2039,21 @@
   }
  ],
  "bizet_carmen": [],
- "faure_requiem": []
+ "faure_requiem": [],
+ "marseillaise": [
+  {
+   "file": "music/marseillaise_0.ogg",
+   "title": "File:La Marseillaise Georges THILL Musique de la Garde R\u00e9publicaine.ogg",
+   "size": 2226842,
+   "length": 196.54530612244898,
+   "q": "La Marseillaise"
+  },
+  {
+   "file": "music/marseillaise_1.wav",
+   "title": "File:La Marsellesa Cantada por Miguel en Frances - Restaurado.wav",
+   "size": 25515008,
+   "length": 132.884625,
+   "q": "La Marseillaise"
+  }
+ ]
 }

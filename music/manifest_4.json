@@ -1942,38 +1942,8 @@
    "q": "Water Music Hornpipe"
   }
  ],
- "debussy_mer": [
-  {
-   "file": "music/debussy_mer_0.mp3",
-   "title": "File:La mer - I. De l'aube \u00e0 midi sur la mer - Concert Band - United States Air Force Band.mp3",
-   "size": 22916992,
-   "length": 559.5883,
-   "q": "Debussy La Mer"
-  },
-  {
-   "file": "music/debussy_mer_1.mp3",
-   "title": "File:La mer - III. Dialogue du vent et de la mer - Concert Band - United States Air Force Band.mp3",
-   "size": 20145174,
-   "length": 490.2928,
-   "q": "Debussy La Mer"
-  }
- ],
- "berlioz_fantastique": [
-  {
-   "file": "music/berlioz_fantastique_0.mp3",
-   "title": "File:Hector Berlioz Symphonie fantastique 2nd movement excerpt.mp3",
-   "size": 2919313,
-   "length": 182.4570625,
-   "q": "Berlioz Symphonie fantastique"
-  },
-  {
-   "file": "music/berlioz_fantastique_1.wav",
-   "title": "File:Berlioz Symphonie Fantastique finale, bars 1-4 01.wav",
-   "size": 3555372,
-   "length": 20.154920634920636,
-   "q": "Berlioz Symphonie fantastique"
-  }
- ],
+ "debussy_mer": [],
+ "berlioz_fantastique": [],
  "mouret_rondeau": [
   {
    "file": "music/mouret_rondeau_0.mp3",

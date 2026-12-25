@@ -3928,7 +3928,29 @@
   }
  ],
  "fr_may68": [],
- "fr_chirac": [],
+ "fr_chirac": [
+  {
+   "file": "images/fr_chirac/0.jpg",
+   "title": "File:Jacques Chirac (1997) (cropped).jpg",
+   "w": 1225,
+   "h": 1715,
+   "q": "Jacques Chirac"
+  },
+  {
+   "file": "images/fr_chirac/1.jpg",
+   "title": "File:Jacques Chirac 2008.jpg",
+   "w": 2464,
+   "h": 1632,
+   "q": "Jacques Chirac"
+  },
+  {
+   "file": "images/fr_chirac/2.jpg",
+   "title": "File:Jacques Chirac 2.jpg",
+   "w": 1321,
+   "h": 1822,
+   "q": "Jacques Chirac portrait"
+  }
+ ],
  "fr_lecornu": [],
  "fr_bercy": [],
  "fr_mont_st_michel": [

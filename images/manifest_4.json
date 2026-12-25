@@ -3484,7 +3484,29 @@
    "q": "Hugh Capet"
   }
  ],
- "fr_crecy": [],
+ "fr_crecy": [
+  {
+   "file": "images/fr_crecy/0.jpg",
+   "title": "File:Battle of crecy froissart.jpg",
+   "w": 1998,
+   "h": 1755,
+   "q": "Battle of Cr\u00e9cy"
+  },
+  {
+   "file": "images/fr_crecy/1.jpg",
+   "title": "File:Arcieri inglesi battaglia di Cr\u00e9cy.jpg",
+   "w": 289,
+   "h": 282,
+   "q": "Battle of Cr\u00e9cy"
+  },
+  {
+   "file": "images/fr_crecy/2.jpg",
+   "title": "File:Bataille de Cr\u00e9cy (1346) - Fran\u00e7ais 2663.jpg",
+   "w": 1194,
+   "h": 1286,
+   "q": "Bataille de Cr\u00e9cy Froissart"
+  }
+ ],
  "fr_villers_cotterets": [],
  "fr_tgv": [],
  "fr_colbert": [

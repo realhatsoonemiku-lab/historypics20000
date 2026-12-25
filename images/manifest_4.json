@@ -3471,5 +3471,21 @@
  "fr_hugh_capet": [],
  "fr_crecy": [],
  "fr_villers_cotterets": [],
- "fr_tgv": []
+ "fr_tgv": [],
+ "fr_colbert": [
+  {
+   "file": "images/fr_colbert/0.jpg",
+   "title": "File:Claude Lefebvre - Portrait of Jean-Baptiste Colbert - WGA12628.jpg",
+   "w": 830,
+   "h": 949,
+   "q": "Colbert portrait"
+  },
+  {
+   "file": "images/fr_colbert/1.jpg",
+   "title": "File:Colbert-5.jpg",
+   "w": 1530,
+   "h": 2000,
+   "q": "Colbert portrait"
+  }
+ ]
 }

@@ -2045,6 +2045,21 @@
    "q": "Saint-Sa\u00ebns Symphony No. 3"
   }
  ],
- "lully_turcs": [],
+ "lully_turcs": [
+  {
+   "file": "music/lully_turcs_0.ogg",
+   "title": "File:Lully Le Bourgeois Gentilhomme - 11. Marche pour la Ceremonie des Turcs.ogg",
+   "size": 4252295,
+   "length": 130.07160997732427,
+   "q": "Lully Marche pour la c\u00e9r\u00e9monie des Turcs"
+  },
+  {
+   "file": "music/lully_turcs_1.ogg",
+   "title": "File:Le Bourgeois Gentilhomme - Marche pour la Ceremonie des Turcs.ogg",
+   "size": 1703363,
+   "length": 30.0,
+   "q": "Lully Marche pour la c\u00e9r\u00e9monie des Turcs"
+  }
+ ],
  "dukas_sorcerer": []
 }

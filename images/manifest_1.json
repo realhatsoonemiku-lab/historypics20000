@@ -4114,7 +4114,22 @@
    "q": "Battle of Waterloo"
   }
  ],
- "fr_liberty_leading": [],
+ "fr_liberty_leading": [
+  {
+   "file": "images/fr_liberty_leading/0.jpg",
+   "title": "File:La Libert\u00e9 guidant le peuple - Eug\u00e8ne Delacroix - Mus\u00e9e du Louvre Peintures RF 129 - apr\u00e8s restauration 2024.jpg",
+   "w": 10128,
+   "h": 8103,
+   "q": "Liberty Leading the People"
+  },
+  {
+   "file": "images/fr_liberty_leading/1.jpg",
+   "title": "File:Eug\u00e8ne Delacroix - La libert\u00e9 guidant le peuple.jpg",
+   "w": 3133,
+   "h": 2480,
+   "q": "Liberty Leading the People"
+  }
+ ],
  "fr_eiffel_1889": [],
  "fr_clemenceau": [],
  "fr_algeria": [

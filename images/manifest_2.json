@@ -3928,7 +3928,29 @@
    "q": "German troops Paris 1940"
   }
  ],
- "fr_dien_bien_phu": [],
+ "fr_dien_bien_phu": [
+  {
+   "file": "images/fr_dien_bien_phu/0.jpg",
+   "title": "File:Dien Bien Phu map.png",
+   "w": 712,
+   "h": 1048,
+   "q": "Dien Bien Phu 1954"
+  },
+  {
+   "file": "images/fr_dien_bien_phu/1.jpg",
+   "title": "File:Dien Bien Phu 1954 French prisoners.jpg",
+   "w": 1180,
+   "h": 787,
+   "q": "Dien Bien Phu 1954"
+  },
+  {
+   "file": "images/fr_dien_bien_phu/2.jpg",
+   "title": "File:Battle of Dien Bien Phu map.png",
+   "w": 200,
+   "h": 333,
+   "q": "Battle of Dien Bien Phu"
+  }
+ ],
  "fr_charles_de_gaulle_carrier": [
   {
    "file": "images/fr_charles_de_gaulle_carrier/0.jpg",

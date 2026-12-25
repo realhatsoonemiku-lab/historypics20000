@@ -3507,7 +3507,22 @@
    "q": "Bataille de Cr\u00e9cy Froissart"
   }
  ],
- "fr_villers_cotterets": [],
+ "fr_villers_cotterets": [
+  {
+   "file": "images/fr_villers_cotterets/0.jpg",
+   "title": "File:Ordonnance de Villers-Cotterets (Titre).png",
+   "w": 1026,
+   "h": 1601,
+   "q": "Ordonnance de Villers-Cotter\u00eats"
+  },
+  {
+   "file": "images/fr_villers_cotterets/1.jpg",
+   "title": "File:Ordonnance de Villers-Cotterets, privil\u00e8ges du roi.png",
+   "w": 1000,
+   "h": 1600,
+   "q": "Ordonnance de Villers-Cotter\u00eats"
+  }
+ ],
  "fr_tgv": [
   {
    "file": "images/fr_tgv/0.jpg",

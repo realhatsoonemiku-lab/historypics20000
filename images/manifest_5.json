@@ -3791,7 +3791,22 @@
    "q": "Cardinal de Richelieu portrait"
   }
  ],
- "fr_gobelins": [],
+ "fr_gobelins": [
+  {
+   "file": "images/fr_gobelins/0.jpg",
+   "title": "File:Loom basse lisse DSC08828.jpg",
+   "w": 2588,
+   "h": 1584,
+   "q": "Gobelins Manufactory"
+  },
+  {
+   "file": "images/fr_gobelins/1.jpg",
+   "title": "File:The Gobelins Manufactory - The Surrender of Marsal - Google Art Project.jpg",
+   "w": 3079,
+   "h": 1537,
+   "q": "Gobelins Manufactory"
+  }
+ ],
  "fr_montesquieu": [],
  "fr_lafayette": [
   {

@@ -1943,5 +1943,14 @@
   }
  ],
  "debussy_mer": [],
- "berlioz_fantastique": []
+ "berlioz_fantastique": [],
+ "mouret_rondeau": [
+  {
+   "file": "music/mouret_rondeau_0.mp3",
+   "title": "File:Inleiding Le Concert Spirituel olv. Herv\u00e9 Niquet (audio).mp3",
+   "size": 24249244,
+   "length": 1515.41075,
+   "q": "Mouret Fanfare"
+  }
+ ]
 }

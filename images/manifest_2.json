@@ -3818,7 +3818,36 @@
    "q": "Serment du Jeu de paume"
   }
  ],
- "fr_robespierre": [],
+ "fr_robespierre": [
+  {
+   "file": "images/fr_robespierre/0.jpg",
+   "title": "File:Lille PBA Boilly robespierre.jpg",
+   "w": 1250,
+   "h": 1577,
+   "q": "Robespierre portrait"
+  },
+  {
+   "file": "images/fr_robespierre/1.jpg",
+   "title": "File:Louis Boilly Robespierre.jpg",
+   "w": 804,
+   "h": 1024,
+   "q": "Robespierre portrait"
+  },
+  {
+   "file": "images/fr_robespierre/2.jpg",
+   "title": "File:L'execution de Maximilien de Robespierre a la guillotine.jpg",
+   "w": 3080,
+   "h": 4312,
+   "q": "Maximilien Robespierre"
+  },
+  {
+   "file": "images/fr_robespierre/3.jpg",
+   "title": "File:Maison de Maximilien de Robespierre \u00e0 Arras.jpg",
+   "w": 3224,
+   "h": 5862,
+   "q": "Maximilien Robespierre"
+  }
+ ],
  "fr_polytechnique": [
   {
    "file": "images/fr_polytechnique/0.jpg",

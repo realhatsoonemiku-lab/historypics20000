@@ -3848,7 +3848,22 @@
    "q": "Banque de France headquarters"
   }
  ],
- "fr_invalides": [],
+ "fr_invalides": [
+  {
+   "file": "images/fr_invalides/0.jpg",
+   "title": "File:H\u00f4tel des Invalides - 20150801 16h09 (10630).jpg",
+   "w": 3561,
+   "h": 2374,
+   "q": "Les Invalides dome"
+  },
+  {
+   "file": "images/fr_invalides/1.jpg",
+   "title": "File:The Dome Church at Les Invalides - July 2006-3.jpg",
+   "w": 4292,
+   "h": 3768,
+   "q": "Les Invalides dome"
+  }
+ ],
  "fr_haussmann": [],
  "fr_school_1900": [],
  "fr_de_gaulle_london": [],

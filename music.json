@@ -202,6 +202,94 @@
   "pachelbel": [
    "Pachelbel Canon",
    "Canon in D"
+  ],
+  "ravel_bolero": [
+   "Ravel Boléro",
+   "Boléro Ravel"
+  ],
+  "debussy_clair": [
+   "Clair de lune Debussy",
+   "Debussy Suite bergamasque Clair de lune"
+  ],
+  "debussy_mer": [
+   "Debussy La Mer",
+   "La Mer Debussy"
+  ],
+  "debussy_faune": [
+   "Prélude à l'après-midi d'un faune",
+   "Debussy Faune"
+  ],
+  "bizet_carmen": [
+   "Carmen Prelude Bizet",
+   "Bizet Carmen Overture"
+  ],
+  "bizet_farandole": [
+   "Bizet L'Arlésienne Farandole",
+   "L'Arlésienne Suite"
+  ],
+  "saint_saens_organ": [
+   "Saint-Saëns Organ Symphony",
+   "Saint-Saëns Symphony No. 3"
+  ],
+  "saint_saens_danse": [
+   "Danse macabre Saint-Saëns",
+   "Danse macabre"
+  ],
+  "berlioz_fantastique": [
+   "Symphonie fantastique March to the Scaffold",
+   "Berlioz Symphonie fantastique"
+  ],
+  "faure_pavane": [
+   "Fauré Pavane",
+   "Pavane Op. 50"
+  ],
+  "faure_requiem": [
+   "Fauré Requiem",
+   "Requiem Fauré Pie Jesu"
+  ],
+  "satie_gymnopedie": [
+   "Satie Gymnopédie No. 1",
+   "Gymnopédie"
+  ],
+  "lully_turcs": [
+   "Lully Marche pour la cérémonie des Turcs",
+   "Lully March"
+  ],
+  "charpentier_te_deum": [
+   "Charpentier Te Deum Prelude",
+   "Te Deum Charpentier"
+  ],
+  "mouret_rondeau": [
+   "Mouret Rondeau",
+   "Mouret Fanfare"
+  ],
+  "rameau": [
+   "Rameau Les Indes galantes",
+   "Rameau"
+  ],
+  "marseillaise": [
+   "La Marseillaise",
+   "French national anthem"
+  ],
+  "offenbach_cancan": [
+   "Offenbach Galop infernal",
+   "Can-can Offenbach"
+  ],
+  "dukas_sorcerer": [
+   "Dukas The Sorcerer's Apprentice",
+   "L'Apprenti sorcier"
+  ],
+  "widor_toccata": [
+   "Widor Toccata",
+   "Widor Symphony No. 5 Toccata"
+  ],
+  "massenet_meditation": [
+   "Méditation from Thaïs",
+   "Massenet Thaïs Meditation"
+  ],
+  "chant_du_depart": [
+   "Le Chant du départ",
+   "Chant du départ"
   ]
  },
  "incompetech": [

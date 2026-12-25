@@ -1475,5 +1475,503 @@
   "Airbus A380",
   "Airbus A320 Toulouse",
   "Airbus Hamburg Finkenwerder"
+ ],
+ "fr_notre_dame": [
+  "Notre-Dame de Paris",
+  "Notre-Dame de Paris facade"
+ ],
+ "fr_notre_dame_reopen": [
+  "Notre-Dame de Paris reopening December 2024",
+  "Notre-Dame de Paris interior restored 2024"
+ ],
+ "fr_notre_dame_fire": [
+  "Notre-Dame fire 2019",
+  "Notre-Dame de Paris fire spire"
+ ],
+ "fr_clovis": [
+  "Baptism of Clovis",
+  "Baptême de Clovis",
+  "Clovis I baptism Remi"
+ ],
+ "fr_reims": [
+  "Reims Cathedral",
+  "Cathédrale Notre-Dame de Reims"
+ ],
+ "fr_hugh_capet": [
+  "Hugh Capet",
+  "Hugues Capet"
+ ],
+ "fr_philip_augustus": [
+  "Philip II Augustus",
+  "Philippe Auguste",
+  "Battle of Bouvines"
+ ],
+ "fr_bouvines": [
+  "Battle of Bouvines 1214",
+  "Bataille de Bouvines"
+ ],
+ "fr_chartres": [
+  "Chartres Cathedral",
+  "Cathédrale de Chartres stained glass"
+ ],
+ "fr_sorbonne": [
+  "Sorbonne Paris",
+  "La Sorbonne chapel"
+ ],
+ "fr_saint_louis": [
+  "Louis IX of France",
+  "Saint Louis king"
+ ],
+ "fr_crecy": [
+  "Battle of Crécy",
+  "Bataille de Crécy Froissart"
+ ],
+ "fr_joan": [
+  "Joan of Arc",
+  "Jeanne d'Arc Ingres",
+  "Joan of Arc at the coronation of Charles VII"
+ ],
+ "fr_joan_orleans": [
+  "Joan of Arc Orleans siege",
+  "Jeanne d'Arc Orléans 1429"
+ ],
+ "fr_louis_xi": [
+  "Louis XI of France",
+  "Louis XI portrait"
+ ],
+ "fr_francis_i": [
+  "Francis I of France Clouet",
+  "François Ier Clouet"
+ ],
+ "fr_chambord": [
+  "Château de Chambord",
+  "Chambord castle"
+ ],
+ "fr_villers_cotterets": [
+  "Ordinance of Villers-Cotterêts",
+  "Château de Villers-Cotterêts",
+  "Ordonnance de Villers-Cotterêts"
+ ],
+ "fr_st_bartholomew": [
+  "St. Bartholomew's Day massacre",
+  "Massacre de la Saint-Barthélemy Dubois"
+ ],
+ "fr_henry_iv": [
+  "Henry IV of France",
+  "Henri IV portrait"
+ ],
+ "fr_paris_aerial": [
+  "Paris aerial view",
+  "Paris skyline Eiffel Tower"
+ ],
+ "fr_elysee": [
+  "Élysée Palace",
+  "Palais de l'Élysée"
+ ],
+ "fr_assemblee": [
+  "Assemblée nationale hemicycle",
+  "French National Assembly chamber"
+ ],
+ "fr_tgv": [
+  "TGV train",
+  "TGV Paris Gare de Lyon"
+ ],
+ "fr_richelieu": [
+  "Cardinal Richelieu Champaigne",
+  "Cardinal de Richelieu portrait"
+ ],
+ "fr_academie": [
+  "Académie française",
+  "Institut de France"
+ ],
+ "fr_louis_xiv": [
+  "Louis XIV Rigaud",
+  "Louis XIV portrait Hyacinthe Rigaud"
+ ],
+ "fr_versailles": [
+  "Palace of Versailles",
+  "Château de Versailles"
+ ],
+ "fr_hall_mirrors": [
+  "Hall of Mirrors Versailles",
+  "Galerie des Glaces"
+ ],
+ "fr_colbert": [
+  "Jean-Baptiste Colbert",
+  "Colbert portrait"
+ ],
+ "fr_gobelins": [
+  "Gobelins Manufactory",
+  "Manufacture des Gobelins Louis XIV visit"
+ ],
+ "fr_canal_midi": [
+  "Canal du Midi",
+  "Canal du Midi Toulouse"
+ ],
+ "fr_saint_gobain": [
+  "Saint-Gobain",
+  "Saint-Gobain glass factory"
+ ],
+ "fr_vauban": [
+  "Neuf-Brisach",
+  "Vauban fortifications",
+  "Citadel of Lille Vauban"
+ ],
+ "fr_huguenots": [
+  "Revocation of the Edict of Nantes",
+  "Dragonnades",
+  "Huguenots fleeing France"
+ ],
+ "fr_voltaire": [
+  "Voltaire portrait",
+  "Voltaire Largillière"
+ ],
+ "fr_montesquieu": [
+  "Montesquieu portrait",
+  "Montesquieu"
+ ],
+ "fr_encyclopedie": [
+  "Encyclopédie Diderot frontispiece",
+  "Encyclopédie Diderot d'Alembert"
+ ],
+ "fr_salon": [
+  "Salon de Madame Geoffrin",
+  "Lecture de la tragédie de Voltaire salon Geoffrin"
+ ],
+ "fr_quebec_1759": [
+  "Battle of the Plains of Abraham",
+  "Death of General Wolfe"
+ ],
+ "fr_louis_xvi": [
+  "Louis XVI portrait",
+  "Louis XVI Duplessis"
+ ],
+ "fr_marie_antoinette": [
+  "Marie Antoinette Vigée Le Brun",
+  "Marie Antoinette portrait"
+ ],
+ "fr_lafayette": [
+  "Lafayette portrait",
+  "Marquis de Lafayette"
+ ],
+ "fr_lvmh": [
+  "Champs-Élysées Louis Vuitton",
+  "Louis Vuitton store Paris",
+  "Avenue Montaigne"
+ ],
+ "fr_estates_general": [
+  "Estates General 1789",
+  "Opening of the Estates-General 1789 Couder"
+ ],
+ "fr_tennis_court": [
+  "Tennis Court Oath David",
+  "Serment du Jeu de paume"
+ ],
+ "fr_bastille": [
+  "Storming of the Bastille",
+  "Prise de la Bastille Houël"
+ ],
+ "fr_rights_of_man": [
+  "Declaration of the Rights of Man and of the Citizen",
+  "Déclaration des droits de l'homme et du citoyen Le Barbier"
+ ],
+ "fr_departments_map": [
+  "departments of France 1790 map",
+  "Carte de France divisée en départements 1790"
+ ],
+ "fr_metre": [
+  "Mètre étalon Paris",
+  "metre standard Paris rue de Vaugirard"
+ ],
+ "fr_guillotine": [
+  "execution of Louis XVI",
+  "Exécution de Louis XVI"
+ ],
+ "fr_robespierre": [
+  "Robespierre portrait",
+  "Maximilien Robespierre"
+ ],
+ "fr_napoleon_bridge": [
+  "Bonaparte at the Pont d'Arcole",
+  "Napoleon Bonaparte Arcole Gros"
+ ],
+ "fr_napoleon_crossing": [
+  "Napoleon Crossing the Alps David",
+  "Bonaparte franchissant le Grand-Saint-Bernard"
+ ],
+ "fr_coronation": [
+  "Coronation of Napoleon David",
+  "Le Sacre de Napoléon"
+ ],
+ "fr_code_civil": [
+  "Napoleonic Code 1804",
+  "Code civil des Français 1804"
+ ],
+ "fr_napoleon_study": [
+  "Napoleon in his study David",
+  "The Emperor Napoleon in His Study at the Tuileries"
+ ],
+ "fr_polytechnique": [
+  "École polytechnique",
+  "École polytechnique Palaiseau"
+ ],
+ "fr_banque_france": [
+  "Banque de France Paris",
+  "Banque de France headquarters"
+ ],
+ "fr_legion_honneur": [
+  "Légion d'honneur",
+  "Legion of Honour medal"
+ ],
+ "fr_austerlitz": [
+  "Battle of Austerlitz Gérard",
+  "Bataille d'Austerlitz"
+ ],
+ "fr_retreat_1812": [
+  "Napoleon retreat from Moscow",
+  "Retreat from Russia 1812"
+ ],
+ "fr_waterloo": [
+  "Battle of Waterloo",
+  "Battle of Waterloo painting"
+ ],
+ "fr_arc_triomphe": [
+  "Arc de Triomphe Paris",
+  "Arc de Triomphe de l'Étoile"
+ ],
+ "fr_invalides": [
+  "Napoleon tomb Invalides",
+  "Les Invalides dome"
+ ],
+ "fr_prefecture": [
+  "Préfecture de police Paris",
+  "préfecture building France"
+ ],
+ "fr_gilets_jaunes": [
+  "Gilets jaunes Paris",
+  "yellow vests protest Paris 2018"
+ ],
+ "fr_pension_protest": [
+  "pension reform protest Paris 2023",
+  "manifestation retraites 2023"
+ ],
+ "fr_liberty_leading": [
+  "Liberty Leading the People",
+  "La Liberté guidant le peuple"
+ ],
+ "fr_napoleon_iii": [
+  "Napoleon III portrait",
+  "Napoléon III"
+ ],
+ "fr_haussmann": [
+  "Haussmann boulevard Paris",
+  "Boulevard Haussmann",
+  "Paris Haussmann building"
+ ],
+ "fr_opera_garnier": [
+  "Palais Garnier",
+  "Opéra Garnier"
+ ],
+ "fr_sedan": [
+  "Napoleon III Bismarck Sedan",
+  "Battle of Sedan 1870"
+ ],
+ "fr_commune": [
+  "Paris Commune 1871",
+  "Commune de Paris barricade 1871"
+ ],
+ "fr_eiffel_1889": [
+  "Eiffel Tower 1889 Exposition Universelle",
+  "Eiffel Tower construction"
+ ],
+ "fr_jules_ferry": [
+  "Jules Ferry",
+  "Jules Ferry portrait"
+ ],
+ "fr_school_1900": [
+  "French school classroom 1900",
+  "école communale 1900"
+ ],
+ "fr_dreyfus": [
+  "Alfred Dreyfus",
+  "Dreyfus affair degradation"
+ ],
+ "fr_jaccuse": [
+  "J'accuse Zola L'Aurore",
+  "J'Accuse...!"
+ ],
+ "fr_verdun": [
+  "Battle of Verdun 1916",
+  "Verdun 1916 French soldiers"
+ ],
+ "fr_clemenceau": [
+  "Georges Clemenceau",
+  "Clemenceau portrait"
+ ],
+ "fr_1940_paris": [
+  "German troops Paris 1940",
+  "Wehrmacht Champs-Élysées 1940"
+ ],
+ "fr_de_gaulle_london": [
+  "de Gaulle BBC 1940",
+  "Charles de Gaulle 1940 London",
+  "Appel du 18 juin"
+ ],
+ "fr_liberation": [
+  "Liberation of Paris 1944",
+  "de Gaulle Champs-Élysées 26 August 1944"
+ ],
+ "fr_monnet": [
+  "Jean Monnet",
+  "Jean Monnet portrait"
+ ],
+ "fr_schuman": [
+  "Robert Schuman",
+  "Schuman declaration 1950"
+ ],
+ "fr_algeria": [
+  "Algerian War",
+  "Guerre d'Algérie"
+ ],
+ "fr_dien_bien_phu": [
+  "Dien Bien Phu 1954",
+  "Battle of Dien Bien Phu"
+ ],
+ "fr_laicite": [
+  "Liberté Égalité Fraternité mairie",
+  "Liberté Égalité Fraternité",
+  "Mairie France fronton"
+ ],
+ "fr_marianne": [
+  "Marianne statue Place de la République",
+  "Place de la République Paris"
+ ],
+ "fr_de_gaulle": [
+  "Charles de Gaulle 1958",
+  "Charles de Gaulle portrait"
+ ],
+ "fr_de_gaulle_press": [
+  "de Gaulle press conference",
+  "Charles de Gaulle 1960s"
+ ],
+ "fr_gerboise": [
+  "Gerboise Bleue",
+  "French nuclear test Algeria 1960",
+  "Mururoa nuclear test"
+ ],
+ "fr_charles_de_gaulle_carrier": [
+  "Charles de Gaulle aircraft carrier",
+  "Porte-avions Charles de Gaulle"
+ ],
+ "fr_may68": [
+  "May 1968 Paris",
+  "Mai 68 Paris barricades",
+  "May 68 protest"
+ ],
+ "fr_concorde": [
+  "Concorde Air France",
+  "Concorde aircraft"
+ ],
+ "fr_nuclear_plant": [
+  "Nuclear power plant France",
+  "Centrale nucléaire de Cattenom",
+  "Centrale nucléaire du Bugey"
+ ],
+ "fr_flamanville": [
+  "Flamanville EPR",
+  "Flamanville Nuclear Power Plant"
+ ],
+ "fr_mitterrand": [
+  "François Mitterrand",
+  "François Mitterrand portrait"
+ ],
+ "fr_ena": [
+  "École nationale d'administration Strasbourg",
+  "ENA Strasbourg"
+ ],
+ "fr_chirac": [
+  "Jacques Chirac",
+  "Jacques Chirac portrait"
+ ],
+ "fr_sarkozy": [
+  "Nicolas Sarkozy",
+  "Nicolas Sarkozy portrait"
+ ],
+ "fr_hollande": [
+  "François Hollande",
+  "François Hollande portrait"
+ ],
+ "fr_bataclan": [
+  "Bataclan memorial 2015",
+  "Paris attacks November 2015 tribute",
+  "Je suis Charlie"
+ ],
+ "fr_macron": [
+  "Emmanuel Macron",
+  "Emmanuel Macron portrait"
+ ],
+ "fr_macron_louvre": [
+  "Macron Louvre 2017 victory",
+  "Emmanuel Macron Louvre pyramid"
+ ],
+ "fr_lecornu": [
+  "Sébastien Lecornu",
+  "Sébastien Lecornu 2025"
+ ],
+ "fr_le_pen": [
+  "Marine Le Pen",
+  "Marine Le Pen portrait"
+ ],
+ "fr_bardella": [
+  "Jordan Bardella",
+  "Jordan Bardella 2024"
+ ],
+ "fr_melenchon": [
+  "Jean-Luc Mélenchon",
+  "Jean-Luc Mélenchon meeting"
+ ],
+ "fr_barnier": [
+  "Michel Barnier",
+  "Michel Barnier 2024"
+ ],
+ "fr_matignon": [
+  "Hôtel Matignon",
+  "Matignon Paris"
+ ],
+ "fr_bercy": [
+  "Ministry of Economy Bercy",
+  "Bercy ministère des Finances"
+ ],
+ "fr_louvre": [
+  "Louvre Pyramid",
+  "Louvre Museum"
+ ],
+ "fr_airbus_toulouse": [
+  "Airbus Toulouse",
+  "Airbus final assembly line Toulouse"
+ ],
+ "fr_rafale": [
+  "Dassault Rafale",
+  "Rafale fighter"
+ ],
+ "fr_sahel": [
+  "Opération Barkhane",
+  "French troops Mali Barkhane"
+ ],
+ "fr_strasbourg_ep": [
+  "European Parliament Strasbourg",
+  "Louise Weiss building Strasbourg"
+ ],
+ "fr_mont_st_michel": [
+  "Mont-Saint-Michel",
+  "Mont Saint-Michel aerial"
+ ],
+ "fr_eiffel": [
+  "Eiffel Tower",
+  "Tour Eiffel night"
+ ],
+ "fr_dover": [
+  "White Cliffs of Dover",
+  "Channel Tunnel"
  ]
 }

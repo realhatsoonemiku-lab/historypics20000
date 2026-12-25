@@ -2076,5 +2076,27 @@
    "q": "Lully March"
   }
  ],
- "dukas_sorcerer": []
+ "dukas_sorcerer": [
+  {
+   "file": "music/dukas_sorcerer_0.ogg",
+   "title": "File:Apprentice.ogg",
+   "size": 773655,
+   "length": 47.56897959183674,
+   "q": "Dukas The Sorcerer's Apprentice"
+  },
+  {
+   "file": "music/dukas_sorcerer_1.ogg",
+   "title": "File:LibriVox - Goethe Der Zauberlehrling.ogg",
+   "size": 2037769,
+   "length": 249.36596371882086,
+   "q": "L'Apprenti sorcier"
+  },
+  {
+   "file": "music/dukas_sorcerer_2.ogg",
+   "title": "File:De-DerZauberlehrling-wikisource.ogg",
+   "size": 1959576,
+   "length": 217.28072562358275,
+   "q": "L'Apprenti sorcier"
+  }
+ ]
 }

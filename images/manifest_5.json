@@ -3716,5 +3716,21 @@
    "h": 1714,
    "q": "Massacre de la Saint-Barth\u00e9lemy Dubois"
   }
+ ],
+ "fr_richelieu": [
+  {
+   "file": "images/fr_richelieu/0.jpg",
+   "title": "File:Triple Portrait of Cardinal de Richelieu probably 1642, Philippe de Champaigne.jpg",
+   "w": 5274,
+   "h": 4225,
+   "q": "Cardinal de Richelieu portrait"
+  },
+  {
+   "file": "images/fr_richelieu/1.jpg",
+   "title": "File:Cardinal de Richelieu.jpg",
+   "w": 2483,
+   "h": 3696,
+   "q": "Cardinal de Richelieu portrait"
+  }
  ]
 }

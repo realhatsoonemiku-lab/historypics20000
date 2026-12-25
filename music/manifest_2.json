@@ -2137,5 +2137,21 @@
    "length": 64.65265306122448,
    "q": "Rameau Tambourin"
   }
+ ],
+ "fr_gymnopedie": [
+  {
+   "file": "music/fr_gymnopedie_0.wav",
+   "title": "File:Debussy Gymnopedie 1, arrangement of Satie\u2019s Gymnopedie 3.wav",
+   "size": 5357612,
+   "length": 30.37170068027211,
+   "q": "Gymnopedie 1 Satie"
+  },
+  {
+   "file": "music/fr_gymnopedie_1.wav",
+   "title": "File:Satie Gymnopedie No. 3 for piano solo 01.wav",
+   "size": 5357612,
+   "length": 30.37170068027211,
+   "q": "Gymnopedie 1 Satie"
+  }
  ]
 }

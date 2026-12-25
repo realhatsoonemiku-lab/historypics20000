@@ -3488,5 +3488,21 @@
    "q": "Colbert portrait"
   }
  ],
- "fr_voltaire": []
+ "fr_voltaire": [],
+ "fr_marie_antoinette": [
+  {
+   "file": "images/fr_marie_antoinette/0.jpg",
+   "title": "File:Marie-Antoinette, 1775 - Mus\u00e9e Antoine L\u00e9cuyer.jpg",
+   "w": 1498,
+   "h": 1961,
+   "q": "Marie Antoinette portrait"
+  },
+  {
+   "file": "images/fr_marie_antoinette/1.jpg",
+   "title": "File:Louise Elisabeth Vig\u00e9e-Lebrun - Marie-Antoinette de Lorraine-Habsbourg, reine de France et ses enfants - Google Art Project.jpg",
+   "w": 23427,
+   "h": 30000,
+   "q": "Marie Antoinette portrait"
+  }
+ ]
 }

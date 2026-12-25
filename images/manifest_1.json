@@ -3917,7 +3917,22 @@
    "q": "Marshallplan"
   }
  ],
- "fr_notre_dame_fire": [],
+ "fr_notre_dame_fire": [
+  {
+   "file": "images/fr_notre_dame_fire/0.jpg",
+   "title": "File:Fl\u00e8che en feu - Spire on Fire.jpeg",
+   "w": 3712,
+   "h": 5208,
+   "q": "Notre-Dame de Paris fire spire"
+  },
+  {
+   "file": "images/fr_notre_dame_fire/1.jpg",
+   "title": "File:Paris, Notre Dame -- 2014 -- 1491.jpg",
+   "w": 3527,
+   "h": 5290,
+   "q": "Notre-Dame de Paris fire spire"
+  }
+ ],
  "fr_chartres": [
   {
    "file": "images/fr_chartres/0.jpg",

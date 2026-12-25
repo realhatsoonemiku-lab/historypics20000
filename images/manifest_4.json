@@ -3824,5 +3824,21 @@
    "h": 6991,
    "q": "Louis XV portrait"
   }
+ ],
+ "fr_fronton": [
+  {
+   "file": "images/fr_fronton/0.jpg",
+   "title": "File:Libert\u00e9 Egalit\u00e9 Fraternit\u00e9 - Paris 2010.jpg",
+   "w": 1000,
+   "h": 215,
+   "q": "Libert\u00e9 \u00c9galit\u00e9 Fraternit\u00e9 fronton"
+  },
+  {
+   "file": "images/fr_fronton/1.jpg",
+   "title": "File:Fronton basilique Argenteuil.JPG",
+   "w": 640,
+   "h": 480,
+   "q": "Libert\u00e9 \u00c9galit\u00e9 Fraternit\u00e9 fronton"
+  }
  ]
 }

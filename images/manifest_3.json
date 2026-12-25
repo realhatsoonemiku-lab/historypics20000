@@ -3800,29 +3800,7 @@
    "q": "Dragonnades"
   }
  ],
- "fr_louis_xvi": [
-  {
-   "file": "images/fr_louis_xvi/0.jpg",
-   "title": "File:Antoine-Fran\u00e7ois Callet - Louis XVI, roi de France et de Navarre (1754-1793), rev\u00eatu du grand costume royal en 1779 - Google Art Project.jpg",
-   "w": 3592,
-   "h": 5062,
-   "q": "Louis XVI portrait"
-  },
-  {
-   "file": "images/fr_louis_xvi/1.jpg",
-   "title": "File:Mus\u00e9e Ingres-Bourdelle - Portrait de Louis XVI - Joseph-Siffred Duplessis - Joconde06070000102.jpg",
-   "w": 4006,
-   "h": 5948,
-   "q": "Louis XVI portrait"
-  },
-  {
-   "file": "images/fr_louis_xvi/2.jpg",
-   "title": "File:Duplessis, Joseph-Siffrein. Louis XVI, roi de France (1754-1793).jpg",
-   "w": 4269,
-   "h": 5284,
-   "q": "Louis XVI Duplessis"
-  }
- ],
+ "fr_louis_xvi": [],
  "fr_bastille": [
   {
    "file": "images/fr_bastille/0.jpg",
@@ -3931,52 +3909,8 @@
    "q": "Boulevard Haussmann"
   }
  ],
- "fr_school_1900": [
-  {
-   "file": "images/fr_school_1900/0.jpg",
-   "title": "File:Classroom National School of Water Resources and Forestry, France, ca 1900.jpg",
-   "w": 980,
-   "h": 735,
-   "q": "French school classroom 1900"
-  },
-  {
-   "file": "images/fr_school_1900/1.jpg",
-   "title": "File:Sewing lesson in a girl class in Hellemmes around 1900.jpg",
-   "w": 699,
-   "h": 487,
-   "q": "French school classroom 1900"
-  },
-  {
-   "file": "images/fr_school_1900/2.jpg",
-   "title": "File:Salle de classe ancienne \u00e9cole communale - Montrol-S\u00e9nard.JPG",
-   "w": 2816,
-   "h": 2112,
-   "q": "\u00e9cole communale 1900"
-  },
-  {
-   "file": "images/fr_school_1900/3.jpg",
-   "title": "File:Pipriac Ecole communale des filles Gaude.jpg",
-   "w": 2467,
-   "h": 1567,
-   "q": "\u00e9cole communale 1900"
-  }
- ],
- "fr_de_gaulle_london": [
-  {
-   "file": "images/fr_de_gaulle_london/0.jpg",
-   "title": "File:Charles De Gaulle - 4 Carlton Gardens St James's London SW1Y 5AA.jpg",
-   "w": 1500,
-   "h": 2000,
-   "q": "Charles de Gaulle 1940 London"
-  },
-  {
-   "file": "images/fr_de_gaulle_london/1.jpg",
-   "title": "File:Charles de Gaulle et son \u00e9pouse \u00e0 Londres.jpg",
-   "w": 881,
-   "h": 1200,
-   "q": "Charles de Gaulle 1940 London"
-  }
- ],
+ "fr_school_1900": [],
+ "fr_de_gaulle_london": [],
  "fr_laicite": [
   {
    "file": "images/fr_laicite/0.jpg",
@@ -4014,5 +3948,6 @@
   }
  ],
  "fr_haiti": [],
- "fr_estates2": []
+ "fr_estates2": [],
+ "fr_de_gaulle2": []
 }

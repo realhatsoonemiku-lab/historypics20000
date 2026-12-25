@@ -3672,5 +3672,21 @@
  "fr_reims": [],
  "fr_saint_louis": [],
  "fr_chambord": [],
- "fr_assemblee": []
+ "fr_assemblee": [],
+ "fr_hall_mirrors": [
+  {
+   "file": "images/fr_hall_mirrors/0.jpg",
+   "title": "File:Chateau Versailles Galerie des Glaces.jpg",
+   "w": 3892,
+   "h": 2584,
+   "q": "Galerie des Glaces"
+  },
+  {
+   "file": "images/fr_hall_mirrors/1.jpg",
+   "title": "File:Ch\u00e2teau de Versailles, galerie des glaces, fen\u00eatre et vue sur le jardin.jpg",
+   "w": 3408,
+   "h": 5134,
+   "q": "Galerie des Glaces"
+  }
+ ]
 }

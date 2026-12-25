@@ -4080,5 +4080,21 @@
    "h": 537,
    "q": "\u00c9tats g\u00e9n\u00e9raux de 1789"
   }
+ ],
+ "fr_de_gaulle2": [
+  {
+   "file": "images/fr_de_gaulle2/0.jpg",
+   "title": "File:De Gaulle-OWI (cropped)-(c).jpg",
+   "w": 1984,
+   "h": 2987,
+   "q": "Charles de Gaulle portrait 1942"
+  },
+  {
+   "file": "images/fr_de_gaulle2/1.jpg",
+   "title": "File:De Gaulle-OWI (cropped)-(d).jpg",
+   "w": 1984,
+   "h": 3049,
+   "q": "Charles de Gaulle portrait 1942"
+  }
  ]
 }

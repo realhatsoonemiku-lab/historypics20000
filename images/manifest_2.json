@@ -3661,5 +3661,21 @@
    "h": 3614,
    "q": "East German uprising 1953"
   }
+ ],
+ "fr_clovis": [
+  {
+   "file": "images/fr_clovis/0.jpg",
+   "title": "File:Remi Clovis Reims.jpg",
+   "w": 2048,
+   "h": 1536,
+   "q": "Clovis I baptism Remi"
+  },
+  {
+   "file": "images/fr_clovis/1.jpg",
+   "title": "File:Remi Clovis Reims (2).jpg",
+   "w": 1536,
+   "h": 1308,
+   "q": "Clovis I baptism Remi"
+  }
  ]
 }

@@ -2029,5 +2029,21 @@
    "length": 236.229,
    "q": "Clair de lune Debussy"
   }
+ ],
+ "saint_saens_danse": [
+  {
+   "file": "music/saint_saens_danse_0.ogg",
+   "title": "File:Saint-Saens, Camille - Danse macabre Opus 40 - Computer generated, transcribed by MacLeod.ogg",
+   "size": 10378102,
+   "length": 406.2040816326531,
+   "q": "Danse macabre Saint-Sa\u00ebns"
+  },
+  {
+   "file": "music/saint_saens_danse_1.flac",
+   "title": "File:Saint-Sa\u00ebns - Danse macabre (Fourestier, 1953).flac",
+   "size": 16785088,
+   "length": 439.0429024943311,
+   "q": "Danse macabre Saint-Sa\u00ebns"
+  }
  ]
 }

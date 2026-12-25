@@ -3914,5 +3914,21 @@
    "h": 1600,
    "q": "Centrale nucl\u00e9aire de Cattenom"
   }
+ ],
+ "fr_hollande": [
+  {
+   "file": "images/fr_hollande/0.jpg",
+   "title": "File:Fran\u00e7ois Hollande par Claude Truong-Ngoc 26 avril 2015.jpg",
+   "w": 996,
+   "h": 1494,
+   "q": "Fran\u00e7ois Hollande portrait"
+  },
+  {
+   "file": "images/fr_hollande/1.jpg",
+   "title": "File:Fran\u00e7ois G\u00e9rard - Hortense de Beauharnais, reine de Hollande - Versailles MV 4876.jpg",
+   "w": 1351,
+   "h": 1817,
+   "q": "Fran\u00e7ois Hollande portrait"
+  }
  ]
 }

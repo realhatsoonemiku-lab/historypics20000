@@ -3694,7 +3694,22 @@
    "q": "Sorbonne Paris"
   }
  ],
- "fr_francis_i": [],
+ "fr_francis_i": [
+  {
+   "file": "images/fr_francis_i/0.jpg",
+   "title": "File:Fran\u00e7ois Ier Louvre.jpg",
+   "w": 2048,
+   "h": 2648,
+   "q": "Francis I of France Clouet"
+  },
+  {
+   "file": "images/fr_francis_i/1.jpg",
+   "title": "File:Jean Clouet - Portrait of Fran\u00e7ois I, King of France - WGA5081.jpg",
+   "w": 805,
+   "h": 1026,
+   "q": "Francis I of France Clouet"
+  }
+ ],
  "fr_elysee": [
   {
    "file": "images/fr_elysee/0.jpg",

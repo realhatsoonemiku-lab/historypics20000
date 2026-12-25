@@ -2040,5 +2040,20 @@
  "debussy_faune": [],
  "faure_pavane": [],
  "rameau": [],
- "chant_du_depart": []
+ "chant_du_depart": [
+  {
+   "file": "music/chant_du_depart_0.ogg",
+   "title": "File:Le Chant du d\u00e9part (official instrumental).ogg",
+   "size": 678669,
+   "length": 70.945,
+   "q": "Chant du d\u00e9part"
+  },
+  {
+   "file": "music/chant_du_depart_1.ogg",
+   "title": "File:Le Chant du D\u00e9part Chant patriotique Georges THILL Musique de la Garde R\u00e9publicaine.ogg",
+   "size": 2290807,
+   "length": 201.76979591836735,
+   "q": "Chant du d\u00e9part"
+  }
+ ]
 }

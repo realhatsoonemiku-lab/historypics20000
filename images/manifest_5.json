@@ -3898,5 +3898,21 @@
  ],
  "fr_jaccuse": [],
  "fr_monnet": [],
- "fr_de_gaulle": []
+ "fr_de_gaulle": [],
+ "fr_nuclear_plant": [
+  {
+   "file": "images/fr_nuclear_plant/0.jpg",
+   "title": "File:Centrale nucl\u00e9aire de Cattenom - panoramio.jpg",
+   "w": 2048,
+   "h": 1536,
+   "q": "Centrale nucl\u00e9aire de Cattenom"
+  },
+  {
+   "file": "images/fr_nuclear_plant/1.jpg",
+   "title": "File:Centrale nucl\u00e9aire de Cattenom, near Thionville, Moselle - panoramio.jpg",
+   "w": 1202,
+   "h": 1600,
+   "q": "Centrale nucl\u00e9aire de Cattenom"
+  }
+ ]
 }

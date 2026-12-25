@@ -4078,5 +4078,28 @@
    "h": 8103,
    "q": "La Libert\u00e9 guidant le peuple Delacroix"
   }
+ ],
+ "fr_may68b": [
+  {
+   "file": "images/fr_may68b/0.jpg",
+   "title": "File:Situationist.jpg",
+   "w": 800,
+   "h": 600,
+   "q": "Mai 68"
+  },
+  {
+   "file": "images/fr_may68b/1.jpg",
+   "title": "File:Esprit de Mai 68.jpg",
+   "w": 500,
+   "h": 333,
+   "q": "Mai 68"
+  },
+  {
+   "file": "images/fr_may68b/2.jpg",
+   "title": "File:Paris July 1968.jpg",
+   "w": 1191,
+   "h": 1618,
+   "q": "May 1968 France"
+  }
  ]
 }

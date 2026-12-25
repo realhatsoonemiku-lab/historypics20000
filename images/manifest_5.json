@@ -4110,5 +4110,21 @@
    "q": "Mai 68"
   }
  ],
- "fr_dbp2": []
+ "fr_dbp2": [],
+ "fr_philip2": [
+  {
+   "file": "images/fr_philip2/0.jpg",
+   "title": "File:Statue de Philippe II Auguste - J.L.Jaley.jpg",
+   "w": 3000,
+   "h": 4000,
+   "q": "Philippe II Auguste statue"
+  },
+  {
+   "file": "images/fr_philip2/1.jpg",
+   "title": "File:Ingres - MI.867.4204, Statue de Philippe Auguste.jpg",
+   "w": 350,
+   "h": 500,
+   "q": "Philippe II Auguste statue"
+  }
+ ]
 }

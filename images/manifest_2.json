@@ -3731,5 +3731,21 @@
    "h": 572,
    "q": "\u00c9cole polytechnique"
   }
+ ],
+ "fr_arc_triomphe": [
+  {
+   "file": "images/fr_arc_triomphe/0.jpg",
+   "title": "File:Arc de Triomphe de l'\u00c9toile at night vertical fix.jpg",
+   "w": 6784,
+   "h": 4863,
+   "q": "Arc de Triomphe Paris"
+  },
+  {
+   "file": "images/fr_arc_triomphe/1.jpg",
+   "title": "File:Arc de triomphe du carrousel in Paris France.jpg",
+   "w": 3918,
+   "h": 2612,
+   "q": "Arc de Triomphe Paris"
+  }
  ]
 }

@@ -3747,5 +3747,21 @@
    "h": 2612,
    "q": "Arc de Triomphe Paris"
   }
+ ],
+ "fr_napoleon_iii": [
+  {
+   "file": "images/fr_napoleon_iii/0.jpg",
+   "title": "File:Napoleon III by Mayer & Pierson c1860 (cropped).png",
+   "w": 902,
+   "h": 1315,
+   "q": "Napol\u00e9on III"
+  },
+  {
+   "file": "images/fr_napoleon_iii/1.jpg",
+   "title": "File:Napol\u00e9on III par Jean Hippolyte Flandrin.jpg",
+   "w": 1359,
+   "h": 1973,
+   "q": "Napol\u00e9on III"
+  }
  ]
 }

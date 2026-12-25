@@ -3686,36 +3686,7 @@
   }
  ],
  "fr_philip_augustus": [],
- "fr_joan": [
-  {
-   "file": "images/fr_joan/0.jpg",
-   "title": "File:Dante Gabriel Rossetti - Joan of Arc (1882).jpg",
-   "w": 2303,
-   "h": 2623,
-   "q": "Joan of Arc"
-  },
-  {
-   "file": "images/fr_joan/1.jpg",
-   "title": "File:Jeanne d'Arc Joan of Arc at San Francisco's Palace of the Legion of Honor and crepuscular rays.jpg",
-   "w": 2777,
-   "h": 1698,
-   "q": "Joan of Arc"
-  },
-  {
-   "file": "images/fr_joan/2.jpg",
-   "title": "File:Ingres coronation charles vii.jpg",
-   "w": 3840,
-   "h": 5176,
-   "q": "Joan of Arc at the coronation of Charles VII"
-  },
-  {
-   "file": "images/fr_joan/3.jpg",
-   "title": "File:Ingres - Jeanne d'Arc au sacre de Charles VII (autoportrait).jpg",
-   "w": 209,
-   "h": 437,
-   "q": "Joan of Arc at the coronation of Charles VII"
-  }
- ],
+ "fr_joan": [],
  "fr_st_bartholomew": [
   {
    "file": "images/fr_st_bartholomew/0.jpg",
@@ -3763,29 +3734,7 @@
   }
  ],
  "fr_gobelins": [],
- "fr_montesquieu": [
-  {
-   "file": "images/fr_montesquieu/0.jpg",
-   "title": "File:Montesquieu - Versailles MV 2976.png",
-   "w": 1234,
-   "h": 1480,
-   "q": "Montesquieu portrait"
-  },
-  {
-   "file": "images/fr_montesquieu/1.jpg",
-   "title": "File:Montesquieu 1.png",
-   "w": 1177,
-   "h": 1447,
-   "q": "Montesquieu portrait"
-  },
-  {
-   "file": "images/fr_montesquieu/2.jpg",
-   "title": "File:Montesquieu (5).jpg",
-   "w": 4708,
-   "h": 3032,
-   "q": "Montesquieu"
-  }
- ],
+ "fr_montesquieu": [],
  "fr_lafayette": [
   {
    "file": "images/fr_lafayette/0.jpg",
@@ -3915,31 +3864,5 @@
    "q": "Centrale nucl\u00e9aire de Cattenom"
   }
  ],
- "fr_hollande": [
-  {
-   "file": "images/fr_hollande/0.jpg",
-   "title": "File:Fran\u00e7ois Hollande par Claude Truong-Ngoc 26 avril 2015.jpg",
-   "w": 996,
-   "h": 1494,
-   "q": "Fran\u00e7ois Hollande portrait"
-  },
-  {
-   "file": "images/fr_hollande/1.jpg",
-   "title": "File:Fran\u00e7ois G\u00e9rard - Hortense de Beauharnais, reine de Hollande - Versailles MV 4876.jpg",
-   "w": 1351,
-   "h": 1817,
-   "q": "Fran\u00e7ois Hollande portrait"
-  }
- ],
- "fr_bardella": [],
- "fr_airbus_toulouse": [
-  {
-   "file": "images/fr_airbus_toulouse/0.jpg",
-   "title": "File:Airbus Factory Toulouse.jpg",
-   "w": 683,
-   "h": 1024,
-   "q": "Airbus final assembly line Toulouse"
-  }
- ],
- "fr_dover": []
+ "fr_hollande": []
 }

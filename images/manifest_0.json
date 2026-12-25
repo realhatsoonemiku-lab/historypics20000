@@ -3959,5 +3959,35 @@
    "h": 3672,
    "q": "Bataille de Bouvines"
   }
+ ],
+ "fr_joan_orleans": [
+  {
+   "file": "images/fr_joan_orleans/0.jpg",
+   "title": "File:L.-M. Boutet de Monvel - Joan of Arc during the siege of Tournelles, 7 May 1429.png",
+   "w": 2247,
+   "h": 1745,
+   "q": "Joan of Arc Orleans siege"
+  },
+  {
+   "file": "images/fr_joan_orleans/1.jpg",
+   "title": "File:Louis-Maurice Boutet de Monvel - Joan of Arc after the siege of Troyes.png",
+   "w": 2221,
+   "h": 1740,
+   "q": "Joan of Arc Orleans siege"
+  },
+  {
+   "file": "images/fr_joan_orleans/2.jpg",
+   "title": "File:Henry Scheffer - Entr\u00e9e de Jeanne d'Arc \u00e0 Orl\u00e9ans, 8 mai 1429.jpg",
+   "w": 683,
+   "h": 598,
+   "q": "Jeanne d'Arc Orl\u00e9ans 1429"
+  },
+  {
+   "file": "images/fr_joan_orleans/3.jpg",
+   "title": "File:H. Grobet - Entr\u00e9e de Jeanne d'Arc \u00e0 Orl\u00e9ans (1429).jpg",
+   "w": 2334,
+   "h": 1529,
+   "q": "Jeanne d'Arc Orl\u00e9ans 1429"
+  }
  ]
 }

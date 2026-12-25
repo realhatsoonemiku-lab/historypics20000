@@ -3770,7 +3770,36 @@
    "q": "Galerie des Glaces"
   }
  ],
- "fr_huguenots": [],
+ "fr_huguenots": [
+  {
+   "file": "images/fr_huguenots/0.jpg",
+   "title": "File:Revocation of the Edict of Nantes.jpg",
+   "w": 588,
+   "h": 791,
+   "q": "Revocation of the Edict of Nantes"
+  },
+  {
+   "file": "images/fr_huguenots/1.jpg",
+   "title": "File:R\u00e9vocation edit de nantes.jpg",
+   "w": 664,
+   "h": 974,
+   "q": "Revocation of the Edict of Nantes"
+  },
+  {
+   "file": "images/fr_huguenots/2.jpg",
+   "title": "File:Le Dragon missionnaire.jpg",
+   "w": 1260,
+   "h": 1079,
+   "q": "Dragonnades"
+  },
+  {
+   "file": "images/fr_huguenots/3.jpg",
+   "title": "File:Les Dragonnides (F. Philippoteaux).png",
+   "w": 1382,
+   "h": 1037,
+   "q": "Dragonnades"
+  }
+ ],
  "fr_louis_xvi": [],
  "fr_bastille": [
   {

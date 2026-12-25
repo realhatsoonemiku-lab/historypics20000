@@ -3950,5 +3950,21 @@
  "fr_haiti": [],
  "fr_estates2": [],
  "fr_de_gaulle2": [],
- "fr_voltaire2": []
+ "fr_voltaire2": [],
+ "fr_dg_london2": [
+  {
+   "file": "images/fr_dg_london2/0.jpg",
+   "title": "File:De Gaulle - \u00e0 tous les Fran\u00e7ais.jpg",
+   "w": 1180,
+   "h": 1572,
+   "q": "De Gaulle 1940"
+  },
+  {
+   "file": "images/fr_dg_london2/1.jpg",
+   "title": "File:\u00c9claireurs fran\u00e7ais en Grande-Bretagne, mouvement scout de la France libre. & de Gaulle 1940.jpg",
+   "w": 482,
+   "h": 349,
+   "q": "De Gaulle 1940"
+  }
+ ]
 }

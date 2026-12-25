@@ -3914,7 +3914,22 @@
  ],
  "fr_1940_paris": [],
  "fr_dien_bien_phu": [],
- "fr_charles_de_gaulle_carrier": [],
+ "fr_charles_de_gaulle_carrier": [
+  {
+   "file": "images/fr_charles_de_gaulle_carrier/0.jpg",
+   "title": "File:Charles De Gaulle (R91) underway 2009.jpg",
+   "w": 790,
+   "h": 570,
+   "q": "Porte-avions Charles de Gaulle"
+  },
+  {
+   "file": "images/fr_charles_de_gaulle_carrier/1.jpg",
+   "title": "File:Porte-avions Charles de Gaulle \uff08R91\uff09\uff06JS Setogiri\uff08DD-156\uff09.jpg",
+   "w": 2000,
+   "h": 1333,
+   "q": "Porte-avions Charles de Gaulle"
+  }
+ ],
  "fr_ena": [
   {
    "file": "images/fr_ena/0.jpg",

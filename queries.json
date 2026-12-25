@@ -1973,5 +1973,27 @@
  "fr_dover": [
   "White Cliffs of Dover",
   "Channel Tunnel"
+ ],
+ "fr_alesia": [
+  "Vercingetorix throws down his arms at the feet of Julius Caesar",
+  "Vercingetorix Lionel Royer",
+  "Vercingetorix statue Alise-Sainte-Reine"
+ ],
+ "fr_colonial_expo": [
+  "Paris Colonial Exposition 1931",
+  "Exposition coloniale 1931 Angkor"
+ ],
+ "fr_blum": [
+  "Léon Blum",
+  "Léon Blum 1936",
+  "Front populaire 1936"
+ ],
+ "fr_haiti": [
+  "Toussaint Louverture",
+  "Toussaint Louverture portrait"
+ ],
+ "fr_louis_xv": [
+  "Louis XV portrait",
+  "Louis XV Van Loo"
  ]
 }

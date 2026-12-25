@@ -3712,5 +3712,21 @@
  "fr_invalides": [],
  "fr_haussmann": [],
  "fr_school_1900": [],
- "fr_de_gaulle_london": []
+ "fr_de_gaulle_london": [],
+ "fr_laicite": [
+  {
+   "file": "images/fr_laicite/0.jpg",
+   "title": "File:Henri-L\u00e9opold L\u00e9vy - Esquisse pour la mairie du 6\u00e8me , Egalit\u00e9. Libert\u00e9. Fraternit\u00e9. - PPP4090 - Mus\u00e9e des Beaux-Arts de la ville de Paris.jpg",
+   "w": 5834,
+   "h": 2307,
+   "q": "Libert\u00e9 \u00c9galit\u00e9 Fraternit\u00e9 mairie"
+  },
+  {
+   "file": "images/fr_laicite/1.jpg",
+   "title": "File:Urbain Bourgeois - Esquisse pour la mairie du 6\u00e8me arrondissement de Paris. Libert\u00e9. Egalit\u00e9. Fraternit\u00e9 - PPP3904 - Mus\u00e9e des Beaux-Arts de la ville de Paris.jpg",
+   "w": 7087,
+   "h": 2103,
+   "q": "Libert\u00e9 \u00c9galit\u00e9 Fraternit\u00e9 mairie"
+  }
+ ]
 }

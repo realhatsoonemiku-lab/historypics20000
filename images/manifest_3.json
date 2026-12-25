@@ -4258,5 +4258,21 @@
    "h": 965,
    "q": "Jacques de Molay burned"
   }
+ ],
+ "fr_moulin2": [
+  {
+   "file": "images/fr_moulin2/0.jpg",
+   "title": "File:Moulin Harcourt 1937.jpg",
+   "w": 467,
+   "h": 650,
+   "q": "Jean Moulin r\u00e9sistant"
+  },
+  {
+   "file": "images/fr_moulin2/1.jpg",
+   "title": "File:Resistance.jpg",
+   "w": 513,
+   "h": 372,
+   "q": "Jean Moulin r\u00e9sistant"
+  }
  ]
 }

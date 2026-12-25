@@ -3873,7 +3873,22 @@
    "q": "Maximilien de Robespierre"
   }
  ],
- "fr_carrier2": [],
+ "fr_carrier2": [
+  {
+   "file": "images/fr_carrier2/0.jpg",
+   "title": "File:French aircraft carrier Charles de Gaulle (R91) underway on 24 April 2019 (190424-M-BP588-1005).jpg",
+   "w": 1660,
+   "h": 935,
+   "q": "French aircraft carrier Charles de Gaulle"
+  },
+  {
+   "file": "images/fr_carrier2/1.jpg",
+   "title": "File:HMS Northumberland with French Aircraft Carrier Charles de Gaulle MOD 45154575.jpg",
+   "w": 2709,
+   "h": 1806,
+   "q": "French aircraft carrier Charles de Gaulle"
+  }
+ ],
  "fr_monnet2": [],
  "fr_colonial2": [
   {

@@ -2078,5 +2078,21 @@
    "length": 1919.6124375,
    "q": "Pavane Faure"
   }
+ ],
+ "fr_meditation": [
+  {
+   "file": "music/fr_meditation_0.opus",
+   "title": "File:Meditation from Thais - Bomsori Kim.opus",
+   "size": 5556902,
+   "length": 286.1535,
+   "q": "M\u00e9ditation Tha\u00efs violin"
+  },
+  {
+   "file": "music/fr_meditation_1.ogg",
+   "title": "File:Elman 74341 NR.ogg",
+   "size": 1605195,
+   "length": 267.4426984126984,
+   "q": "M\u00e9ditation Tha\u00efs violin"
+  }
  ]
 }

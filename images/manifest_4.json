@@ -4014,5 +4014,28 @@
    "h": 2077,
    "q": "M\u00e8tre des Archives"
   }
+ ],
+ "fr_ballet_nuit": [
+  {
+   "file": "images/fr_ballet_nuit/0.jpg",
+   "title": "File:Ballet de la nuit 1653.jpg",
+   "w": 1020,
+   "h": 1566,
+   "q": "Louis XIV Ballet de la Nuit"
+  },
+  {
+   "file": "images/fr_ballet_nuit/1.jpg",
+   "title": "File:Louis XIV en soleil (ballet de la nuit).jpeg",
+   "w": 1020,
+   "h": 1566,
+   "q": "Louis XIV Ballet de la Nuit"
+  },
+  {
+   "file": "images/fr_ballet_nuit/2.jpg",
+   "title": "File:Triumphal arch with sculpture of Louis XIV as Apollo and fireworks in the background MET DP855554.jpg",
+   "w": 2399,
+   "h": 3631,
+   "q": "Louis XIV as Apollo"
+  }
  ]
 }

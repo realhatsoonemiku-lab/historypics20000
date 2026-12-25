@@ -2094,5 +2094,21 @@
    "length": 267.4426984126984,
    "q": "M\u00e9ditation Tha\u00efs violin"
   }
+ ],
+ "fr_saint_saens_swan": [
+  {
+   "file": "music/fr_saint_saens_swan_0.ogg",
+   "title": "File:The Dying Swan - black angel JMC Han.ogg",
+   "size": 1972442,
+   "length": 176.35156462585033,
+   "q": "The Swan Saint-Sa\u00ebns"
+  },
+  {
+   "file": "music/fr_saint_saens_swan_1.ogg",
+   "title": "File:Growth of Swan in eyes of the little girl - Wenxi, Zhang.ogg",
+   "size": 2889732,
+   "length": 209.00571428571428,
+   "q": "The Swan Saint-Sa\u00ebns"
+  }
  ]
 }

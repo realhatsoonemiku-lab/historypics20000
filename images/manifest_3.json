@@ -4128,7 +4128,22 @@
    "q": "Voltaire"
   }
  ],
- "fr_dg_london2": [],
+ "fr_dg_london2": [
+  {
+   "file": "images/fr_dg_london2/0.jpg",
+   "title": "File:Charles de Gaulle micro BBC Londres.jpg",
+   "w": 1200,
+   "h": 1024,
+   "q": "Charles de Gaulle BBC"
+  },
+  {
+   "file": "images/fr_dg_london2/1.jpg",
+   "title": "File:Charles de Gaulle micro BBC.jpg",
+   "w": 600,
+   "h": 443,
+   "q": "Charles de Gaulle BBC"
+  }
+ ],
  "fr_lecornu2": [
   {
    "file": "images/fr_lecornu2/0.jpg",

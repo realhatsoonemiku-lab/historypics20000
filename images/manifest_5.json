@@ -3750,5 +3750,35 @@
    "h": 1700,
    "q": "Marquis de Lafayette"
   }
+ ],
+ "fr_departments_map": [
+  {
+   "file": "images/fr_departments_map/0.jpg",
+   "title": "File:1799 Clement Cruttwell Map of France in Departments - Geographicus - FranceDepartments-cruttwell-1799.jpg",
+   "w": 3500,
+   "h": 3054,
+   "q": "departments of France 1790 map"
+  },
+  {
+   "file": "images/fr_departments_map/1.jpg",
+   "title": "File:Blank Map of Var Department, France, with Communes (1790-1860).png",
+   "w": 907,
+   "h": 774,
+   "q": "departments of France 1790 map"
+  },
+  {
+   "file": "images/fr_departments_map/2.jpg",
+   "title": "File:Carte de la France divis\u00e9e en ses 83 D\u00e9partemens - 1790 - btv1b8493178s.jpg",
+   "w": 10143,
+   "h": 8044,
+   "q": "Carte de France divis\u00e9e en d\u00e9partements 1790"
+  },
+  {
+   "file": "images/fr_departments_map/3.jpg",
+   "title": "File:Carte g\u00e9n\u00e9rale de la France divis\u00e9e en ses 83 D\u00e9partemens - 1790 - btv1b8493131c.jpg",
+   "w": 9137,
+   "h": 8075,
+   "q": "Carte de France divis\u00e9e en d\u00e9partements 1790"
+  }
  ]
 }

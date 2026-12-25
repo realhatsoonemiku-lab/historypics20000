@@ -4160,5 +4160,21 @@
    "q": "Paris Opera"
   }
  ],
- "fr_alesia2": []
+ "fr_alesia2": [],
+ "fr_bercy2": [
+  {
+   "file": "images/fr_bercy2/0.jpg",
+   "title": "File:Pont de Bercy, Paris 23 December 2021.jpg",
+   "w": 4300,
+   "h": 2419,
+   "q": "Bercy Paris"
+  },
+  {
+   "file": "images/fr_bercy2/1.jpg",
+   "title": "File:Palais Omnisports de Paris-Bercy 2007.jpg",
+   "w": 3008,
+   "h": 2000,
+   "q": "Bercy Paris"
+  }
+ ]
 }

@@ -3715,5 +3715,21 @@
    "q": "Serment du Jeu de paume"
   }
  ],
- "fr_robespierre": []
+ "fr_robespierre": [],
+ "fr_polytechnique": [
+  {
+   "file": "images/fr_polytechnique/0.jpg",
+   "title": "File:Ecole Polytechnique France seen from lake DSC03389.JPG",
+   "w": 2592,
+   "h": 1944,
+   "q": "\u00c9cole polytechnique"
+  },
+  {
+   "file": "images/fr_polytechnique/1.jpg",
+   "title": "File:Paris, \u00c9cole polytechnique, Salle d'Honneur (J David, 1904).jpg",
+   "w": 900,
+   "h": 572,
+   "q": "\u00c9cole polytechnique"
+  }
+ ]
 }

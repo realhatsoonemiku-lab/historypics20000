@@ -1925,5 +1925,21 @@
    "length": 563.4666666666667,
    "q": "Brahms German Requiem"
   }
+ ],
+ "handel_water": [
+  {
+   "file": "music/handel_water_0.wav",
+   "title": "File:Handel Hornpipe from Water Music.wav",
+   "size": 4374572,
+   "length": 24.79891156462585,
+   "q": "Water Music Hornpipe"
+  },
+  {
+   "file": "music/handel_water_1.ogg",
+   "title": "File:7-George Frideric Handel - Water Music Suite in F major (Bourre-Hornpipe) HWV348.ogg",
+   "size": 943865,
+   "length": 87.51020408163265,
+   "q": "Water Music Hornpipe"
+  }
  ]
 }

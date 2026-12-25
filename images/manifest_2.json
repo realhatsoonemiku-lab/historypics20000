@@ -4187,5 +4187,21 @@
    "h": 5948,
    "q": "Louis XVI roi"
   }
+ ],
+ "fr_avignon": [
+  {
+   "file": "images/fr_avignon/0.jpg",
+   "title": "File:Thomas Hartley Cromek - The Cathedral and Palace of the Popes, Avignon - B1975.4.819 - Yale Center for British Art.jpg",
+   "w": 1920,
+   "h": 1185,
+   "q": "Palace of the Popes Avignon"
+  },
+  {
+   "file": "images/fr_avignon/1.jpg",
+   "title": "File:Palace of the Popes @ Avignon (8259813340).jpg",
+   "w": 3648,
+   "h": 2736,
+   "q": "Palace of the Popes Avignon"
+  }
  ]
 }

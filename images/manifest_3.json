@@ -3800,7 +3800,29 @@
    "q": "Dragonnades"
   }
  ],
- "fr_louis_xvi": [],
+ "fr_louis_xvi": [
+  {
+   "file": "images/fr_louis_xvi/0.jpg",
+   "title": "File:Antoine-Fran\u00e7ois Callet - Louis XVI, roi de France et de Navarre (1754-1793), rev\u00eatu du grand costume royal en 1779 - Google Art Project.jpg",
+   "w": 3592,
+   "h": 5062,
+   "q": "Louis XVI portrait"
+  },
+  {
+   "file": "images/fr_louis_xvi/1.jpg",
+   "title": "File:Mus\u00e9e Ingres-Bourdelle - Portrait de Louis XVI - Joseph-Siffred Duplessis - Joconde06070000102.jpg",
+   "w": 4006,
+   "h": 5948,
+   "q": "Louis XVI portrait"
+  },
+  {
+   "file": "images/fr_louis_xvi/2.jpg",
+   "title": "File:Duplessis, Joseph-Siffrein. Louis XVI, roi de France (1754-1793).jpg",
+   "w": 4269,
+   "h": 5284,
+   "q": "Louis XVI Duplessis"
+  }
+ ],
  "fr_bastille": [
   {
    "file": "images/fr_bastille/0.jpg",

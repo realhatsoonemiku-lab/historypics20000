@@ -3504,5 +3504,21 @@
    "h": 30000,
    "q": "Marie Antoinette portrait"
   }
+ ],
+ "fr_rights_of_man": [
+  {
+   "file": "images/fr_rights_of_man/0.jpg",
+   "title": "File:Jean-Jacques Le Barbier - D\u00e9claration des droits de l'homme et du citoyen - P708 - Mus\u00e9e Carnavalet.jpg",
+   "w": 3806,
+   "h": 4825,
+   "q": "D\u00e9claration des droits de l'homme et du citoyen Le Barbier"
+  },
+  {
+   "file": "images/fr_rights_of_man/1.jpg",
+   "title": "File:Jean-Jacques-Fran\u00e7ois (dit l'A\u00een\u00e9) Le Barbier - D\u00e9claration des droits de l'homme et du citoyen - P809 - Mus\u00e9e Carnavalet.jpg",
+   "w": 4252,
+   "h": 5178,
+   "q": "D\u00e9claration des droits de l'homme et du citoyen Le Barbier"
+  }
  ]
 }

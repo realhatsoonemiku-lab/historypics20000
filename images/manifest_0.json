@@ -4365,7 +4365,22 @@
    "q": "Airbus Blagnac"
   }
  ],
- "fr_sedan2": [],
+ "fr_sedan2": [
+  {
+   "file": "images/fr_sedan2/0.jpg",
+   "title": "File:Napoleon III and Bismarck in front of the weaver's cottage near Donchery after the battle of Sedan - Anton von Werner.jpg",
+   "w": 480,
+   "h": 353,
+   "q": "Napoleon III Bismarck Donchery"
+  },
+  {
+   "file": "images/fr_sedan2/1.jpg",
+   "title": "File:NapoleoneIII e Bismarck a Donch\u00e9ry.jpg",
+   "w": 743,
+   "h": 531,
+   "q": "Napoleon III Bismarck Donchery"
+  }
+ ],
  "fr_clemenceau2": [
   {
    "file": "images/fr_clemenceau2/0.jpg",

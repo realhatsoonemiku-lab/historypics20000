@@ -4356,5 +4356,21 @@
    "h": 5367,
    "q": "Eiffel Tower 1889"
   }
+ ],
+ "fr_jaccuse2": [
+  {
+   "file": "images/fr_jaccuse2/0.jpg",
+   "title": "File:J\u2019accuse.jpg",
+   "w": 1655,
+   "h": 2197,
+   "q": "J'accuse Zola 1898"
+  },
+  {
+   "file": "images/fr_jaccuse2/1.jpg",
+   "title": "File:J'accuse.jpg",
+   "w": 7170,
+   "h": 4986,
+   "q": "J'accuse Zola 1898"
+  }
  ]
 }

@@ -4005,5 +4005,21 @@
    "h": 650,
    "q": "Henri IV portrait"
   }
+ ],
+ "fr_academie": [
+  {
+   "file": "images/fr_academie/0.jpg",
+   "title": "File:Entr\u00e9e Institut de France 23 quai de Conti.jpg",
+   "w": 3024,
+   "h": 2007,
+   "q": "Institut de France"
+  },
+  {
+   "file": "images/fr_academie/1.jpg",
+   "title": "File:Institut de France Chapelle.jpg",
+   "w": 2009,
+   "h": 3000,
+   "q": "Institut de France"
+  }
  ]
 }

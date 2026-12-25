@@ -3864,7 +3864,22 @@
    "q": "Les Invalides dome"
   }
  ],
- "fr_haussmann": [],
+ "fr_haussmann": [
+  {
+   "file": "images/fr_haussmann/0.jpg",
+   "title": "File:Galerie Lafayette Haussmann Dome.jpg",
+   "w": 5678,
+   "h": 7044,
+   "q": "Boulevard Haussmann"
+  },
+  {
+   "file": "images/fr_haussmann/1.jpg",
+   "title": "File:102 Boulevard Haussmann Sep 2017.jpg",
+   "w": 3744,
+   "h": 5616,
+   "q": "Boulevard Haussmann"
+  }
+ ],
  "fr_school_1900": [],
  "fr_de_gaulle_london": [],
  "fr_laicite": [

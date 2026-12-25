@@ -1962,7 +1962,22 @@
    "q": "Wagner Die Meistersinger Vorspiel"
   }
  ],
- "schumann_rhenish": [],
+ "schumann_rhenish": [
+  {
+   "file": "music/schumann_rhenish_0.mp3",
+   "title": "File:Inleiding Swedish Radio Symphony Orchestra olv. Daniel Harding (audio).mp3",
+   "size": 12608824,
+   "length": 2100.228,
+   "q": "Schumann Symphony No. 3"
+  },
+  {
+   "file": "music/schumann_rhenish_1.mp3",
+   "title": "File:Inleiding London Symphony Orchestra olv. Sir John Eliot Gardiner (audio).mp3",
+   "size": 10279021,
+   "length": 1712.0758333333333,
+   "q": "Schumann Symphony No. 3"
+  }
+ ],
  "pachelbel": [
   {
    "file": "music/pachelbel_0.ogg",

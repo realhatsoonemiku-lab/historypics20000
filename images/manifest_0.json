@@ -4101,5 +4101,21 @@
    "h": 3000,
    "q": "manifestation retraites 2023"
   }
+ ],
+ "fr_commune": [
+  {
+   "file": "images/fr_commune/0.jpg",
+   "title": "File:H\u00f4tel Ville Paris burnt Commune 1871.jpg",
+   "w": 5412,
+   "h": 3152,
+   "q": "Paris Commune 1871"
+  },
+  {
+   "file": "images/fr_commune/1.jpg",
+   "title": "File:Commune de Paris, Comit\u00e9 Central, \u00c9lections \u00e0 la Commune, 25 mars 1871.jpg",
+   "w": 690,
+   "h": 1000,
+   "q": "Paris Commune 1871"
+  }
  ]
 }

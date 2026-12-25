@@ -4164,5 +4164,28 @@
    "h": 1425,
    "q": "Emmanuel Macron"
   }
+ ],
+ "fr_barnier": [
+  {
+   "file": "images/fr_barnier/0.jpg",
+   "title": "File:Barnier, Michel-9568.jpg",
+   "w": 2088,
+   "h": 3137,
+   "q": "Michel Barnier"
+  },
+  {
+   "file": "images/fr_barnier/1.jpg",
+   "title": "File:Michel Barnier 2020.jpg",
+   "w": 789,
+   "h": 1052,
+   "q": "Michel Barnier"
+  },
+  {
+   "file": "images/fr_barnier/2.jpg",
+   "title": "File:Barnier Portrait.jpg",
+   "w": 774,
+   "h": 1160,
+   "q": "Michel Barnier 2024"
+  }
  ]
 }

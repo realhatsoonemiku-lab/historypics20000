@@ -3984,5 +3984,21 @@
    "h": 331,
    "q": "Opening of the Estates-General 1789 Couder"
   }
+ ],
+ "fr_guillotine": [
+  {
+   "file": "images/fr_guillotine/0.jpg",
+   "title": "File:Execution of Louis XVI.jpg",
+   "w": 5043,
+   "h": 3016,
+   "q": "Ex\u00e9cution de Louis XVI"
+  },
+  {
+   "file": "images/fr_guillotine/1.jpg",
+   "title": "File:Ex\u00e9cution de Louis XVI Carnavalet.jpg",
+   "w": 900,
+   "h": 600,
+   "q": "Ex\u00e9cution de Louis XVI"
+  }
  ]
 }

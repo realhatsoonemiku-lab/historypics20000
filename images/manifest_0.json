@@ -4023,5 +4023,21 @@
   }
  ],
  "fr_canal_midi": [],
- "fr_encyclopedie": []
+ "fr_encyclopedie": [],
+ "fr_lvmh": [
+  {
+   "file": "images/fr_lvmh/0.jpg",
+   "title": "File:Louis Vuitton store on Champs under renovation, Paris May 2004.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "Louis Vuitton store Paris"
+  },
+  {
+   "file": "images/fr_lvmh/1.jpg",
+   "title": "File:Tienda Louis Vuitton Par\u00eds.jpg",
+   "w": 1200,
+   "h": 1600,
+   "q": "Louis Vuitton store Paris"
+  }
+ ]
 }

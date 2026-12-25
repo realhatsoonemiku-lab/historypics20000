@@ -3726,7 +3726,36 @@
   }
  ],
  "fr_versailles": [],
- "fr_vauban": [],
+ "fr_vauban": [
+  {
+   "file": "images/fr_vauban/0.jpg",
+   "title": "File:Anno 1692. Menno van Couhoorn leads Vauban around the fortifications of Namur.jpg",
+   "w": 1252,
+   "h": 1500,
+   "q": "Vauban fortifications"
+  },
+  {
+   "file": "images/fr_vauban/1.jpg",
+   "title": "File:Fortifications de Vauban (ouest).png",
+   "w": 394,
+   "h": 415,
+   "q": "Vauban fortifications"
+  },
+  {
+   "file": "images/fr_vauban/2.jpg",
+   "title": "File:Citadelle Vauban Lille Highland cattle 2016a 01.jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Citadel of Lille Vauban"
+  },
+  {
+   "file": "images/fr_vauban/3.jpg",
+   "title": "File:Citadelle Vauban Lille Highland cattle 2016a 03.jpg",
+   "w": 6000,
+   "h": 3089,
+   "q": "Citadel of Lille Vauban"
+  }
+ ],
  "fr_quebec_1759": [
   {
    "file": "images/fr_quebec_1759/0.jpg",

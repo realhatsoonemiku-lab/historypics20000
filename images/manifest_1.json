@@ -4404,5 +4404,21 @@
    "h": 4608,
    "q": "Marianne bust"
   }
+ ],
+ "fr_francis2": [
+  {
+   "file": "images/fr_francis2/0.jpg",
+   "title": "File:Fran\u00e7ois Ier Louvre.jpg",
+   "w": 2048,
+   "h": 2648,
+   "q": "Francis I of France"
+  },
+  {
+   "file": "images/fr_francis2/1.jpg",
+   "title": "File:King Francis I of France receiving the Emperor Charles V at Aigues-Mortes, 1538.png",
+   "w": 1458,
+   "h": 889,
+   "q": "Francis I of France"
+  }
  ]
 }

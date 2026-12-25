@@ -3984,7 +3984,22 @@
    "q": "Jordan Bardella 2024"
   }
  ],
- "fr_airbus_toulouse": [],
+ "fr_airbus_toulouse": [
+  {
+   "file": "images/fr_airbus_toulouse/0.jpg",
+   "title": "File:Tramway Servanty-Airbus - rame en station.jpg",
+   "w": 3968,
+   "h": 2976,
+   "q": "Airbus Toulouse"
+  },
+  {
+   "file": "images/fr_airbus_toulouse/1.jpg",
+   "title": "File:Tramway Servanty-Airbus.jpg",
+   "w": 3968,
+   "h": 2976,
+   "q": "Airbus Toulouse"
+  }
+ ],
  "fr_dover": [
   {
    "file": "images/fr_dover/0.jpg",

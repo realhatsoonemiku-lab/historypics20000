@@ -2098,5 +2098,21 @@
    "length": 217.28072562358275,
    "q": "L'Apprenti sorcier"
   }
+ ],
+ "fr_marseillaise": [
+  {
+   "file": "music/fr_marseillaise_0.ogg",
+   "title": "File:La Marseillaise - Banda do Batalh\u00e3o da Guarda Presidencial, 2024.ogg",
+   "size": 817490,
+   "length": 65.79374149659864,
+   "q": "Marseillaise band"
+  },
+  {
+   "file": "music/fr_marseillaise_1.ogg",
+   "title": "File:La Marseillaise Rouget de Lisle Musique de la Garde R\u00e9publicaine.ogg",
+   "size": 5811122,
+   "length": 141.36886621315193,
+   "q": "Marseillaise band"
+  }
  ]
 }

@@ -4096,5 +4096,21 @@
    "h": 3049,
    "q": "Charles de Gaulle portrait 1942"
   }
+ ],
+ "fr_voltaire2": [
+  {
+   "file": "images/fr_voltaire2/0.jpg",
+   "title": "File:Nicolas de Largilli\u00e8re - Portrait de Voltaire (1694-1778) en 1718 - P208 - Mus\u00e9e Carnavalet - 2.jpg",
+   "w": 4000,
+   "h": 6000,
+   "q": "Voltaire"
+  },
+  {
+   "file": "images/fr_voltaire2/1.jpg",
+   "title": "File:Jean-Antoine Houdon, voltaire, 1781.JPG",
+   "w": 1348,
+   "h": 2156,
+   "q": "Voltaire"
+  }
  ]
 }

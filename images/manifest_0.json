@@ -4071,5 +4071,35 @@
    "h": 711,
    "q": "Retreat from Russia 1812"
   }
+ ],
+ "fr_pension_protest": [
+  {
+   "file": "images/fr_pension_protest/0.jpg",
+   "title": "File:Passage du T\u00e9l\u00e9graphe, Paris 20e, r\u00e9forme des retraites 2023-2.jpg",
+   "w": 3024,
+   "h": 4032,
+   "q": "pension reform protest Paris 2023"
+  },
+  {
+   "file": "images/fr_pension_protest/1.jpg",
+   "title": "File:Passage du T\u00e9l\u00e9graphe, Paris 20e, r\u00e9forme des retraites 2023-1.jpg",
+   "w": 3010,
+   "h": 4014,
+   "q": "pension reform protest Paris 2023"
+  },
+  {
+   "file": "images/fr_pension_protest/2.jpg",
+   "title": "File:Manifestation contre la r\u00e9forme des retraites (Colmar) (2).jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "manifestation retraites 2023"
+  },
+  {
+   "file": "images/fr_pension_protest/3.jpg",
+   "title": "File:Manifestation Retraites 2023.jpg",
+   "w": 4000,
+   "h": 3000,
+   "q": "manifestation retraites 2023"
+  }
  ]
 }

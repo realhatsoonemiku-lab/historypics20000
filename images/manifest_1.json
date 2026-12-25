@@ -4420,5 +4420,35 @@
    "h": 889,
    "q": "Francis I of France"
   }
+ ],
+ "fr_encyclo2": [
+  {
+   "file": "images/fr_encyclo2/0.jpg",
+   "title": "File:Encyclopedie de D'Alembert et Diderot - Premiere Page - ENC 1-NA5.jpg",
+   "w": 3133,
+   "h": 5120,
+   "q": "Encyclopedie Diderot"
+  },
+  {
+   "file": "images/fr_encyclo2/1.jpg",
+   "title": "File:Diderot - Encyclopedie 1ere edition tome 2 - BATIMENT.jpg",
+   "w": 323,
+   "h": 291,
+   "q": "Encyclopedie Diderot"
+  },
+  {
+   "file": "images/fr_encyclo2/2.jpg",
+   "title": "File:Encyclopedie frontispice full.jpg",
+   "w": 1510,
+   "h": 2380,
+   "q": "Encyclop\u00e9die frontispiece"
+  },
+  {
+   "file": "images/fr_encyclo2/3.jpg",
+   "title": "File:Encyclopedie frontispice section 256px.jpg",
+   "w": 1768,
+   "h": 2450,
+   "q": "Encyclop\u00e9die frontispiece"
+  }
  ]
 }

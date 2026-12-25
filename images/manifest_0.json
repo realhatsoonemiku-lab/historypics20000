@@ -4166,5 +4166,35 @@
    "q": "de Gaulle press conference"
   }
  ],
- "fr_flamanville": []
+ "fr_flamanville": [],
+ "fr_bataclan": [
+  {
+   "file": "images/fr_bataclan/0.jpg",
+   "title": "File:2015 - Paris - Bataclan memorial (22531774484).jpg",
+   "w": 1836,
+   "h": 3264,
+   "q": "Bataclan memorial 2015"
+  },
+  {
+   "file": "images/fr_bataclan/1.jpg",
+   "title": "File:Bataclan 2016.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Bataclan memorial 2015"
+  },
+  {
+   "file": "images/fr_bataclan/2.jpg",
+   "title": "File:Brazilian Memorial to November 2015 Paris attack in Paris (2).jpg",
+   "w": 2592,
+   "h": 1728,
+   "q": "Paris attacks November 2015 tribute"
+  },
+  {
+   "file": "images/fr_bataclan/3.jpg",
+   "title": "File:Events November 2015 Paris attacks 2.jpg",
+   "w": 1600,
+   "h": 1060,
+   "q": "Paris attacks November 2015 tribute"
+  }
+ ]
 }

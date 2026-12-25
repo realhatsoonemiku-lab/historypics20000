@@ -3694,7 +3694,22 @@
    "q": "Nicolas Sarkozy portrait"
   }
  ],
- "fr_le_pen": [],
+ "fr_le_pen": [
+  {
+   "file": "images/fr_le_pen/0.jpg",
+   "title": "File:Marine Le Pen 2011.jpg",
+   "w": 3726,
+   "h": 2534,
+   "q": "Marine Le Pen"
+  },
+  {
+   "file": "images/fr_le_pen/1.jpg",
+   "title": "File:Marine Le Pen (2017-03-24) 01 cropped.jpg",
+   "w": 1366,
+   "h": 1822,
+   "q": "Marine Le Pen"
+  }
+ ],
  "fr_louvre": [],
  "fr_eiffel": []
 }

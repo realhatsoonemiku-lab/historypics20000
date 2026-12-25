@@ -4198,5 +4198,21 @@
   }
  ],
  "fr_melenchon": [],
- "fr_rafale": []
+ "fr_rafale": [],
+ "fr_alesia": [
+  {
+   "file": "images/fr_alesia/0.jpg",
+   "title": "File:Alise-Sainte-Reine statue Vercingetorix par Millet large.jpg",
+   "w": 4224,
+   "h": 2816,
+   "q": "Vercingetorix statue Alise-Sainte-Reine"
+  },
+  {
+   "file": "images/fr_alesia/1.jpg",
+   "title": "File:Alise-Sainte-Reine statue Vercingetorix par Millet 2.jpg",
+   "w": 2816,
+   "h": 4224,
+   "q": "Vercingetorix statue Alise-Sainte-Reine"
+  }
+ ]
 }

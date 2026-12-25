@@ -3605,7 +3605,22 @@
    "q": "L\u00e9gion d'honneur"
   }
  ],
- "fr_prefecture": [],
+ "fr_prefecture": [
+  {
+   "file": "images/fr_prefecture/0.jpg",
+   "title": "File:Pr\u00e9fecture de police de Paris - Service Photographique, Ancien H\u00f4tel-Dieu de Paris.jpg",
+   "w": 5833,
+   "h": 4022,
+   "q": "Pr\u00e9fecture de police Paris"
+  },
+  {
+   "file": "images/fr_prefecture/1.jpg",
+   "title": "File:Citro\u00ebn C5 Mk1 Phase 2 Police Paris grise.jpg",
+   "w": 3697,
+   "h": 2004,
+   "q": "Pr\u00e9fecture de police Paris"
+  }
+ ],
  "fr_opera_garnier": [],
  "fr_dreyfus": [
   {

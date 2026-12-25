@@ -3912,7 +3912,22 @@
    "q": "Jules Ferry portrait"
   }
  ],
- "fr_1940_paris": [],
+ "fr_1940_paris": [
+  {
+   "file": "images/fr_1940_paris/0.jpg",
+   "title": "File:French troops barricades3 paris 1940.png",
+   "w": 720,
+   "h": 480,
+   "q": "German troops Paris 1940"
+  },
+  {
+   "file": "images/fr_1940_paris/1.jpg",
+   "title": "File:French troops barricades paris 1940.png",
+   "w": 720,
+   "h": 480,
+   "q": "German troops Paris 1940"
+  }
+ ],
  "fr_dien_bien_phu": [],
  "fr_charles_de_gaulle_carrier": [
   {

@@ -1983,5 +1983,27 @@
    "q": "Mouret Fanfare"
   }
  ],
- "massenet_meditation": []
+ "massenet_meditation": [
+  {
+   "file": "music/massenet_meditation_0.opus",
+   "title": "File:Meditation from Thais - Bomsori Kim.opus",
+   "size": 5556902,
+   "length": 286.1535,
+   "q": "M\u00e9ditation from Tha\u00efs"
+  },
+  {
+   "file": "music/massenet_meditation_1.ogg",
+   "title": "File:Jules Massenet - Meditation from Thais - David Hernando Vitores - Kayoko Morimoto (Wasei Duo).ogg",
+   "size": 11459053,
+   "length": 240.56052154195012,
+   "q": "M\u00e9ditation from Tha\u00efs"
+  },
+  {
+   "file": "music/massenet_meditation_2.ogg",
+   "title": "File:Elman 74341 NR.ogg",
+   "size": 1605195,
+   "length": 267.4426984126984,
+   "q": "Massenet Tha\u00efs Meditation"
+  }
+ ]
 }

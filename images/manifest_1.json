@@ -4340,5 +4340,21 @@
    "h": 3088,
    "q": "Fort Douaumont"
   }
+ ],
+ "fr_eiffel2": [
+  {
+   "file": "images/fr_eiffel2/0.jpg",
+   "title": "File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+   "w": 3277,
+   "h": 4169,
+   "q": "Eiffel Tower 1889"
+  },
+  {
+   "file": "images/fr_eiffel2/1.jpg",
+   "title": "File:Tour Eiffel Wikimedia Commons.jpg",
+   "w": 2900,
+   "h": 5367,
+   "q": "Eiffel Tower 1889"
+  }
  ]
 }

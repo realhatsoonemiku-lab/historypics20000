@@ -3777,7 +3777,22 @@
    "q": "Marine Le Pen"
   }
  ],
- "fr_louvre": [],
+ "fr_louvre": [
+  {
+   "file": "images/fr_louvre/0.jpg",
+   "title": "File:Cour Napol\u00e9on at night - Louvre.jpg",
+   "w": 3048,
+   "h": 1209,
+   "q": "Louvre Museum"
+  },
+  {
+   "file": "images/fr_louvre/1.jpg",
+   "title": "File:Louvre Courtyard, Looking West.jpg",
+   "w": 15359,
+   "h": 5730,
+   "q": "Louvre Museum"
+  }
+ ],
  "fr_eiffel": [
   {
    "file": "images/fr_eiffel/0.jpg",

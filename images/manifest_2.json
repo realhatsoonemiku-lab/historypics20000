@@ -3682,5 +3682,21 @@
  "fr_francis_i": [],
  "fr_elysee": [],
  "fr_versailles": [],
- "fr_vauban": []
+ "fr_vauban": [],
+ "fr_quebec_1759": [
+  {
+   "file": "images/fr_quebec_1759/0.jpg",
+   "title": "File:Image from page 246 of \"The siege of Quebec and the battle of the Plains of Abraham\" (1901).jpg",
+   "w": 1722,
+   "h": 2404,
+   "q": "Battle of the Plains of Abraham"
+  },
+  {
+   "file": "images/fr_quebec_1759/1.jpg",
+   "title": "File:The siege of Quebec - and the battle of the Plains of Abraham (1901) (14778242722).jpg",
+   "w": 2944,
+   "h": 1762,
+   "q": "Battle of the Plains of Abraham"
+  }
+ ]
 }

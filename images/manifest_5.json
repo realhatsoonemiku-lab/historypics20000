@@ -3734,5 +3734,21 @@
   }
  ],
  "fr_gobelins": [],
- "fr_montesquieu": []
+ "fr_montesquieu": [],
+ "fr_lafayette": [
+  {
+   "file": "images/fr_lafayette/0.jpg",
+   "title": "File:Marquis de Lafayette 2.jpg",
+   "w": 2252,
+   "h": 2840,
+   "q": "Marquis de Lafayette"
+  },
+  {
+   "file": "images/fr_lafayette/1.jpg",
+   "title": "File:Gilbert du Motier Marquis de Lafayette.jpg",
+   "w": 1206,
+   "h": 1700,
+   "q": "Marquis de Lafayette"
+  }
+ ]
 }

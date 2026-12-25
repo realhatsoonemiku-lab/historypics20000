@@ -3685,7 +3685,36 @@
    "q": "Cath\u00e9drale Notre-Dame de Reims"
   }
  ],
- "fr_saint_louis": [],
+ "fr_saint_louis": [
+  {
+   "file": "images/fr_saint_louis/0.jpg",
+   "title": "File:Picture of St. Louis of the French.jpg",
+   "w": 1561,
+   "h": 2581,
+   "q": "Louis IX of France"
+  },
+  {
+   "file": "images/fr_saint_louis/1.jpg",
+   "title": "File:Saintlouis.jpg",
+   "w": 1185,
+   "h": 1665,
+   "q": "Louis IX of France"
+  },
+  {
+   "file": "images/fr_saint_louis/2.jpg",
+   "title": "File:Saint Louis, roi de France, et un page.jpg",
+   "w": 3605,
+   "h": 4502,
+   "q": "Saint Louis king"
+  },
+  {
+   "file": "images/fr_saint_louis/3.jpg",
+   "title": "File:Basilica of Saint Louis, King of France in 2026.png",
+   "w": 3546,
+   "h": 5322,
+   "q": "Saint Louis king"
+  }
+ ],
  "fr_chambord": [],
  "fr_assemblee": [],
  "fr_hall_mirrors": [

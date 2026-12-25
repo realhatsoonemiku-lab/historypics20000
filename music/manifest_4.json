@@ -1909,5 +1909,21 @@
    "q": "Beethoven Symphony 7 second movement"
   }
  ],
- "ein_feste_burg": []
+ "ein_feste_burg": [],
+ "brahms_requiem": [
+  {
+   "file": "music/brahms_requiem_0.ogg",
+   "title": "File:Requiem tud\u00ebsch de Brahms cunta per Gherdeina.ogg",
+   "size": 7526910,
+   "length": 371.50615625,
+   "q": "Brahms German Requiem"
+  },
+  {
+   "file": "music/brahms_requiem_1.ogg",
+   "title": "File:Johannes Brahms - Op.45 Ein Deutsches Requiem - (01) Selig sind, die da Leid tragen.ogg",
+   "size": 9436213,
+   "length": 563.4666666666667,
+   "q": "Brahms German Requiem"
+  }
+ ]
 }

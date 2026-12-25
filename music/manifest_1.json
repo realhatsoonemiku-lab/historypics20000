@@ -2009,5 +2009,21 @@
    "length": 127.34693877551021,
    "q": "Bizet L'Arl\u00e9sienne Farandole"
   }
+ ],
+ "satie_gymnopedie": [
+  {
+   "file": "music/satie_gymnopedie_0.wav",
+   "title": "File:Debussy Gymnopedie 1, arrangement of Satie\u2019s Gymnopedie 3.wav",
+   "size": 5357612,
+   "length": 30.37170068027211,
+   "q": "Satie Gymnop\u00e9die No. 1"
+  },
+  {
+   "file": "music/satie_gymnopedie_1.wav",
+   "title": "File:Satie Gymnopedie No. 3 for piano solo 01.wav",
+   "size": 5357612,
+   "length": 30.37170068027211,
+   "q": "Satie Gymnop\u00e9die No. 1"
+  }
  ]
 }

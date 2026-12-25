@@ -3715,7 +3715,29 @@
    "q": "Saint Louis king"
   }
  ],
- "fr_chambord": [],
+ "fr_chambord": [
+  {
+   "file": "images/fr_chambord/0.jpg",
+   "title": "File:Chambord Castle Northwest facade.jpg",
+   "w": 15605,
+   "h": 6256,
+   "q": "Ch\u00e2teau de Chambord"
+  },
+  {
+   "file": "images/fr_chambord/1.jpg",
+   "title": "File:Royal carriage in Stables of Marshal, Ch\u00e2teau de Chambord, Loir-et-Cher..jpg",
+   "w": 3215,
+   "h": 3240,
+   "q": "Ch\u00e2teau de Chambord"
+  },
+  {
+   "file": "images/fr_chambord/2.jpg",
+   "title": "File:Chambord Castle 01.jpg",
+   "w": 3649,
+   "h": 7840,
+   "q": "Chambord castle"
+  }
+ ],
  "fr_assemblee": [],
  "fr_hall_mirrors": [
   {

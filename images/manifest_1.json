@@ -4146,7 +4146,22 @@
    "q": "Eiffel Tower 1889 Exposition Universelle"
   }
  ],
- "fr_clemenceau": [],
+ "fr_clemenceau": [
+  {
+   "file": "images/fr_clemenceau/0.jpg",
+   "title": "File:\u00c9douard Manet - Portrait of George Clemeceau.jpg",
+   "w": 1576,
+   "h": 2064,
+   "q": "Clemenceau portrait"
+  },
+  {
+   "file": "images/fr_clemenceau/1.jpg",
+   "title": "File:'Portrait of Georges Clemenceau', Kimbell Art Museum.jpg",
+   "w": 600,
+   "h": 796,
+   "q": "Clemenceau portrait"
+  }
+ ],
  "fr_algeria": [
   {
    "file": "images/fr_algeria/0.jpg",

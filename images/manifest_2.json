@@ -4141,7 +4141,22 @@
    "q": "Jean-Luc Melenchon"
   }
  ],
- "fr_school2": [],
+ "fr_school2": [
+  {
+   "file": "images/fr_school2/0.jpg",
+   "title": "File:Salle de classe ancienne \u00e9cole communale - Montrol-S\u00e9nard.JPG",
+   "w": 2816,
+   "h": 2112,
+   "q": "salle de classe ancienne"
+  },
+  {
+   "file": "images/fr_school2/1.jpg",
+   "title": "File:Ancienne salle de classe - Mus\u00e9e \u00e9clat\u00e9 (Cardaillac) - 02.jpg",
+   "w": 2400,
+   "h": 1600,
+   "q": "salle de classe ancienne"
+  }
+ ],
  "fr_vc2": [
   {
    "file": "images/fr_vc2/0.jpg",

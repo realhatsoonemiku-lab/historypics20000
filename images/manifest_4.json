@@ -3726,5 +3726,21 @@
    "h": 2912,
    "q": "Eiffel Tower"
   }
+ ],
+ "fr_louis_xv": [
+  {
+   "file": "images/fr_louis_xv/0.jpg",
+   "title": "File:Mus\u00e9e Ingres-Bourdelle - Portrait de Louis XV enfant - Hyacinthe Rigaud - Joconde06070000235.jpg",
+   "w": 4326,
+   "h": 5517,
+   "q": "Louis XV portrait"
+  },
+  {
+   "file": "images/fr_louis_xv/1.jpg",
+   "title": "File:(Agen) Portrait de Louis XV jeune - D'apr\u00e8s Jean-Baptiste van Loo - Mus\u00e9e des Beaux-Arts d'Agen.jpg",
+   "w": 5511,
+   "h": 6991,
+   "q": "Louis XV portrait"
+  }
  ]
 }

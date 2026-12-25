@@ -3520,5 +3520,21 @@
    "h": 5178,
    "q": "D\u00e9claration des droits de l'homme et du citoyen Le Barbier"
   }
+ ],
+ "fr_napoleon_crossing": [
+  {
+   "file": "images/fr_napoleon_crossing/0.jpg",
+   "title": "File:Jacques Louis David - Bonaparte franchissant le Grand Saint-Bernard, 20 mai 1800 - Google Art ProjectFXD.jpg",
+   "w": 3972,
+   "h": 4695,
+   "q": "Bonaparte franchissant le Grand-Saint-Bernard"
+  },
+  {
+   "file": "images/fr_napoleon_crossing/1.jpg",
+   "title": "File:Napoleon at the Great St. Bernard - Jacques-Louis David - Google Cultural Institute.jpg",
+   "w": 4897,
+   "h": 5850,
+   "q": "Bonaparte franchissant le Grand-Saint-Bernard"
+  }
  ]
 }

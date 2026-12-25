@@ -3690,5 +3690,21 @@
   }
  ],
  "fr_huguenots": [],
- "fr_louis_xvi": []
+ "fr_louis_xvi": [],
+ "fr_bastille": [
+  {
+   "file": "images/fr_bastille/0.jpg",
+   "title": "File:Prise de la Bastille clean.jpg",
+   "w": 8133,
+   "h": 6181,
+   "q": "Prise de la Bastille Hou\u00ebl"
+  },
+  {
+   "file": "images/fr_bastille/1.jpg",
+   "title": "File:Prise de la Bastille.jpg",
+   "w": 8133,
+   "h": 6181,
+   "q": "Prise de la Bastille Hou\u00ebl"
+  }
+ ]
 }

@@ -4086,5 +4086,35 @@
  ],
  "fr_liberty_leading": [],
  "fr_eiffel_1889": [],
- "fr_clemenceau": []
+ "fr_clemenceau": [],
+ "fr_algeria": [
+  {
+   "file": "images/fr_algeria/0.jpg",
+   "title": "File:Algerian war collage wikipedia.jpg",
+   "w": 960,
+   "h": 960,
+   "q": "Algerian War"
+  },
+  {
+   "file": "images/fr_algeria/1.jpg",
+   "title": "File:Women in Algerian War.jpg",
+   "w": 1000,
+   "h": 662,
+   "q": "Algerian War"
+  },
+  {
+   "file": "images/fr_algeria/2.jpg",
+   "title": "File:Monument aux morts de la Seconde Guerre mondiale et de la guerre d'Alg\u00e9rie (Ebersheim).jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "Guerre d'Alg\u00e9rie"
+  },
+  {
+   "file": "images/fr_algeria/3.jpg",
+   "title": "File:Rue Fin Guerre Alg\u00e9rie - Boissy-Saint-L\u00e9ger (FR94) - 2022-05-06 - 2.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Guerre d'Alg\u00e9rie"
+  }
+ ]
 }

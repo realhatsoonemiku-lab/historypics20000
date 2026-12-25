@@ -3695,7 +3695,36 @@
   }
  ],
  "fr_francis_i": [],
- "fr_elysee": [],
+ "fr_elysee": [
+  {
+   "file": "images/fr_elysee/0.jpg",
+   "title": "File:Secretary Pompeo Arrives to Meet with French Foreign Minister Le Drian in Paris (50610423656) (cropped).jpg",
+   "w": 8752,
+   "h": 4459,
+   "q": "\u00c9lys\u00e9e Palace"
+  },
+  {
+   "file": "images/fr_elysee/1.jpg",
+   "title": "File:Elys\u00e9e-Palace Paris 2012.jpg",
+   "w": 2769,
+   "h": 3800,
+   "q": "\u00c9lys\u00e9e Palace"
+  },
+  {
+   "file": "images/fr_elysee/2.jpg",
+   "title": "File:Palais de l'\u00c9lys\u00e9e Rue du Faubourg Saint-Honor\u00e9 Paris.jpg",
+   "w": 8197,
+   "h": 11894,
+   "q": "Palais de l'\u00c9lys\u00e9e"
+  },
+  {
+   "file": "images/fr_elysee/3.jpg",
+   "title": "File:Palais de l'\u00c9lys\u00e9e 2019.jpg",
+   "w": 4898,
+   "h": 3265,
+   "q": "Palais de l'\u00c9lys\u00e9e"
+  }
+ ],
  "fr_versailles": [],
  "fr_vauban": [],
  "fr_quebec_1759": [

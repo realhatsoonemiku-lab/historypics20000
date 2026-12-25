@@ -2042,5 +2042,21 @@
    "q": "Can-can Offenbach"
   }
  ],
- "fr_bolero": []
+ "fr_bolero": [],
+ "fr_lully": [
+  {
+   "file": "music/fr_lully_0.ogg",
+   "title": "File:Lully Le Bourgeois Gentilhomme - 08. Air des Espagnoles.ogg",
+   "size": 4331290,
+   "length": 144.33,
+   "q": "Lully"
+  },
+  {
+   "file": "music/fr_lully_1.oga",
+   "title": "File:Lully Le Bourgeois Gentilhomme - 04. Bourr\u00e9e.oga",
+   "size": 4488993,
+   "length": 131.59,
+   "q": "Lully"
+  }
+ ]
 }

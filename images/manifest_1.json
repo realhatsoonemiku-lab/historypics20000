@@ -3917,5 +3917,21 @@
    "q": "Marshallplan"
   }
  ],
- "fr_notre_dame_fire": []
+ "fr_notre_dame_fire": [],
+ "fr_chartres": [
+  {
+   "file": "images/fr_chartres/0.jpg",
+   "title": "File:Chartres stained window complete - The life of Jesus - retouched final version MK 10.jpg",
+   "w": 12605,
+   "h": 30236,
+   "q": "Cath\u00e9drale de Chartres stained glass"
+  },
+  {
+   "file": "images/fr_chartres/1.jpg",
+   "title": "File:Chartres - cath\u00e9drale - rosace nord.jpg",
+   "w": 2167,
+   "h": 3000,
+   "q": "Cath\u00e9drale de Chartres stained glass"
+  }
+ ]
 }

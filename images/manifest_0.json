@@ -4320,5 +4320,21 @@
   }
  ],
  "fr_airbus2": [],
- "fr_sedan2": []
+ "fr_sedan2": [],
+ "fr_clemenceau2": [
+  {
+   "file": "images/fr_clemenceau2/0.jpg",
+   "title": "File:Clemenceau visite le front.jpg",
+   "w": 1000,
+   "h": 992,
+   "q": "Clemenceau 1917"
+  },
+  {
+   "file": "images/fr_clemenceau2/1.jpg",
+   "title": "File:Georges Clemenceau 02.jpg",
+   "w": 678,
+   "h": 1108,
+   "q": "Clemenceau 1917"
+  }
+ ]
 }

@@ -1985,5 +1985,14 @@
    "length": 264.67269161853653,
    "q": "Canon in D"
   }
+ ],
+ "bizet_farandole": [
+  {
+   "file": "music/bizet_farandole_0.mp3",
+   "title": "File:Georges Bizet L'Arl\u00e9sienne Suite no. 1 1st movement excerpt.mp3",
+   "size": 4237440,
+   "length": 105.936,
+   "q": "L'Arl\u00e9sienne Suite"
+  }
  ]
 }

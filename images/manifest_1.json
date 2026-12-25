@@ -3935,7 +3935,36 @@
   }
  ],
  "fr_louis_xi": [],
- "fr_paris_aerial": [],
+ "fr_paris_aerial": [
+  {
+   "file": "images/fr_paris_aerial/0.jpg",
+   "title": "File:Paris, Eiffelturm, Teleskop -- 2014 -- 1272.jpg",
+   "w": 4356,
+   "h": 3513,
+   "q": "Paris aerial view"
+  },
+  {
+   "file": "images/fr_paris_aerial/1.jpg",
+   "title": "File:Paris aerial photograph.jpg",
+   "w": 2577,
+   "h": 2814,
+   "q": "Paris aerial view"
+  },
+  {
+   "file": "images/fr_paris_aerial/2.jpg",
+   "title": "File:Paris Night.jpg",
+   "w": 11528,
+   "h": 3639,
+   "q": "Paris skyline Eiffel Tower"
+  },
+  {
+   "file": "images/fr_paris_aerial/3.jpg",
+   "title": "File:La D\u00e9fense skyline from Eiffel Tower.jpg",
+   "w": 4128,
+   "h": 2322,
+   "q": "Paris skyline Eiffel Tower"
+  }
+ ],
  "fr_louis_xiv": [],
  "fr_saint_gobain": [
   {

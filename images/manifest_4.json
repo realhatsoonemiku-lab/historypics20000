@@ -3678,7 +3678,22 @@
    "q": "Concorde aircraft"
   }
  ],
- "fr_sarkozy": [],
+ "fr_sarkozy": [
+  {
+   "file": "images/fr_sarkozy/0.jpg",
+   "title": "File:Nicolas Sarkozy 1999.jpg",
+   "w": 1502,
+   "h": 2198,
+   "q": "Nicolas Sarkozy portrait"
+  },
+  {
+   "file": "images/fr_sarkozy/1.jpg",
+   "title": "File:Nicolas Sarkozy (September 1, 2011).jpg",
+   "w": 696,
+   "h": 986,
+   "q": "Nicolas Sarkozy portrait"
+  }
+ ],
  "fr_le_pen": [],
  "fr_louvre": [],
  "fr_eiffel": []

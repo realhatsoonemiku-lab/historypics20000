@@ -4041,5 +4041,35 @@
   }
  ],
  "fr_metre": [],
- "fr_code_civil": []
+ "fr_code_civil": [],
+ "fr_retreat_1812": [
+  {
+   "file": "images/fr_retreat_1812/0.jpg",
+   "title": "File:Napoleons retreat from Moscow by Adolph Northen.jpg",
+   "w": 1000,
+   "h": 762,
+   "q": "Napoleon retreat from Moscow"
+  },
+  {
+   "file": "images/fr_retreat_1812/1.jpg",
+   "title": "File:Napoleon's Retreat from Moscow 18 October through 5 December 1812.png",
+   "w": 1157,
+   "h": 901,
+   "q": "Napoleon retreat from Moscow"
+  },
+  {
+   "file": "images/fr_retreat_1812/2.jpg",
+   "title": "File:Ary Scheffer - The Retreat of Napoleon\u2019s Army from Russia in 1812 - 2011.136.1 - Yale University Art Gallery.jpg",
+   "w": 1920,
+   "h": 1505,
+   "q": "Retreat from Russia 1812"
+  },
+  {
+   "file": "images/fr_retreat_1812/3.jpg",
+   "title": "File:French retreat in 1812 by Pryanishnikov.jpg",
+   "w": 1200,
+   "h": 711,
+   "q": "Retreat from Russia 1812"
+  }
+ ]
 }

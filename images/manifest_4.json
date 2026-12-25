@@ -3713,7 +3713,22 @@
    "q": "de Gaulle Champs-\u00c9lys\u00e9es 26 August 1944"
   }
  ],
- "fr_marianne": [],
+ "fr_marianne": [
+  {
+   "file": "images/fr_marianne/0.jpg",
+   "title": "File:Place de la Republique and Statue of Marianne.jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Marianne statue Place de la R\u00e9publique"
+  },
+  {
+   "file": "images/fr_marianne/1.jpg",
+   "title": "File:P\u00e9zenas - Statue de Marianne place de la R\u00e9publique -265.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Marianne statue Place de la R\u00e9publique"
+  }
+ ],
  "fr_concorde": [
   {
    "file": "images/fr_concorde/0.jpg",

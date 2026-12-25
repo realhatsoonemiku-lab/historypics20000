@@ -3943,7 +3943,22 @@
    "q": "Potsdamer Platz 1920s"
   }
  ],
- "fr_notre_dame_reopen": [],
+ "fr_notre_dame_reopen": [
+  {
+   "file": "images/fr_notre_dame_reopen/0.jpg",
+   "title": "File:Chancel of Notre-Dame de Paris, 2024 (13).jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "Notre-Dame de Paris reopening December 2024"
+  },
+  {
+   "file": "images/fr_notre_dame_reopen/1.jpg",
+   "title": "File:Chancel of Notre-Dame de Paris, 2024 (15).jpg",
+   "w": 3648,
+   "h": 5472,
+   "q": "Notre-Dame de Paris reopening December 2024"
+  }
+ ],
  "fr_bouvines": [
   {
    "file": "images/fr_bouvines/0.jpg",

@@ -3780,5 +3780,21 @@
    "h": 8075,
    "q": "Carte de France divis\u00e9e en d\u00e9partements 1790"
   }
+ ],
+ "fr_coronation": [
+  {
+   "file": "images/fr_coronation/0.jpg",
+   "title": "File:Jacques-Louis David - The Coronation of Napoleon (1805-1807).jpg",
+   "w": 6000,
+   "h": 3773,
+   "q": "Coronation of Napoleon David"
+  },
+  {
+   "file": "images/fr_coronation/1.jpg",
+   "title": "File:Jacques-Louis David, The Coronation of Napoleon edit.jpg",
+   "w": 2200,
+   "h": 1375,
+   "q": "Coronation of Napoleon David"
+  }
  ]
 }

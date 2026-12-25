@@ -3978,7 +3978,22 @@
    "q": "H\u00f4tel Matignon"
   }
  ],
- "fr_strasbourg_ep": [],
+ "fr_strasbourg_ep": [
+  {
+   "file": "images/fr_strasbourg_ep/0.jpg",
+   "title": "File:European Parliament Strasbourg Hemicycle - Diliff.jpg",
+   "w": 6000,
+   "h": 3389,
+   "q": "Louise Weiss building Strasbourg"
+  },
+  {
+   "file": "images/fr_strasbourg_ep/1.jpg",
+   "title": "File:Louise Weiss building EP Strasbourg 09.jpg",
+   "w": 4640,
+   "h": 6960,
+   "q": "Louise Weiss building Strasbourg"
+  }
+ ],
  "fr_blum": [
   {
    "file": "images/fr_blum/0.jpg",

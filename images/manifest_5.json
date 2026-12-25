@@ -3686,5 +3686,35 @@
   }
  ],
  "fr_philip_augustus": [],
- "fr_joan": []
+ "fr_joan": [],
+ "fr_st_bartholomew": [
+  {
+   "file": "images/fr_st_bartholomew/0.jpg",
+   "title": "File:La masacre de San Bartolom\u00e9, por Fran\u00e7ois Dubois.jpg",
+   "w": 2304,
+   "h": 1398,
+   "q": "St. Bartholomew's Day massacre"
+  },
+  {
+   "file": "images/fr_st_bartholomew/1.jpg",
+   "title": "File:Gaspar Bouttats - Massacre de la Saint-Barth\u00e9lemy.jpg",
+   "w": 1024,
+   "h": 591,
+   "q": "St. Bartholomew's Day massacre"
+  },
+  {
+   "file": "images/fr_st_bartholomew/2.jpg",
+   "title": "File:Fran\u00e7ois Dubois - Le massacre de la Saint-Barth\u00e9lemy - 729 -DUBOIS num4000 nr.jpg",
+   "w": 4000,
+   "h": 2427,
+   "q": "Massacre de la Saint-Barth\u00e9lemy Dubois"
+  },
+  {
+   "file": "images/fr_st_bartholomew/3.jpg",
+   "title": "File:Fran\u00e7ois Dubois - Massacre de la Saint-Barth\u00e9lemy (d\u00e9tail).jpg",
+   "w": 1200,
+   "h": 1714,
+   "q": "Massacre de la Saint-Barth\u00e9lemy Dubois"
+  }
+ ]
 }

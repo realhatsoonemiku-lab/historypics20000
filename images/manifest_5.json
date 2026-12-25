@@ -3933,7 +3933,22 @@
    "q": "Battle of Sedan 1870"
   }
  ],
- "fr_jaccuse": [],
+ "fr_jaccuse": [
+  {
+   "file": "images/fr_jaccuse/0.jpg",
+   "title": "File:J\u2019accuse.jpg",
+   "w": 1655,
+   "h": 2197,
+   "q": "J'Accuse...!"
+  },
+  {
+   "file": "images/fr_jaccuse/1.jpg",
+   "title": "File:J'accuse.jpg",
+   "w": 7170,
+   "h": 4986,
+   "q": "J'Accuse...!"
+  }
+ ],
  "fr_monnet": [],
  "fr_de_gaulle": [],
  "fr_nuclear_plant": [

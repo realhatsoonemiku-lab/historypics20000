@@ -3902,5 +3902,20 @@
  "fr_chirac": [],
  "fr_lecornu": [],
  "fr_bercy": [],
- "fr_mont_st_michel": []
+ "fr_mont_st_michel": [
+  {
+   "file": "images/fr_mont_st_michel/0.jpg",
+   "title": "File:MSM sunset 02.JPG",
+   "w": 1944,
+   "h": 1282,
+   "q": "Mont-Saint-Michel"
+  },
+  {
+   "file": "images/fr_mont_st_michel/1.jpg",
+   "title": "File:Mont St Michel at sunrise.jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Mont-Saint-Michel"
+  }
+ ]
 }

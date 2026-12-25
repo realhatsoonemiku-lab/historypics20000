@@ -4388,5 +4388,21 @@
    "h": 1632,
    "q": "Jacques Chirac"
   }
+ ],
+ "fr_marianne2": [
+  {
+   "file": "images/fr_marianne2/0.jpg",
+   "title": "File:Monument \u00e0 Caussade (82) - 01.jpg",
+   "w": 4000,
+   "h": 6000,
+   "q": "Marianne bust"
+  },
+  {
+   "file": "images/fr_marianne2/1.jpg",
+   "title": "File:Bust of Marianne-2-ASI-Fort St.George-chennai-India.jpg",
+   "w": 3456,
+   "h": 4608,
+   "q": "Marianne bust"
+  }
  ]
 }

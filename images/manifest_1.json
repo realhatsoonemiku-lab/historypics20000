@@ -3936,5 +3936,21 @@
  ],
  "fr_louis_xi": [],
  "fr_paris_aerial": [],
- "fr_louis_xiv": []
+ "fr_louis_xiv": [],
+ "fr_saint_gobain": [
+  {
+   "file": "images/fr_saint_gobain/0.jpg",
+   "title": "File:Ancien site Saint-Gobain-V\u00e9trotex en 2014.JPG",
+   "w": 4076,
+   "h": 2962,
+   "q": "Saint-Gobain glass factory"
+  },
+  {
+   "file": "images/fr_saint_gobain/1.jpg",
+   "title": "File:D\u00e9molition Saint-Gobain-V\u00e9trotex 2013 (2).JPG",
+   "w": 3072,
+   "h": 2304,
+   "q": "Saint-Gobain glass factory"
+  }
+ ]
 }

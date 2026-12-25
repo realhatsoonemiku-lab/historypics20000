@@ -3962,7 +3962,22 @@
    "q": "Macron Louvre 2017 victory"
   }
  ],
- "fr_matignon": [],
+ "fr_matignon": [
+  {
+   "file": "images/fr_matignon/0.jpg",
+   "title": "File:Matignon gala.jpg",
+   "w": 2244,
+   "h": 1535,
+   "q": "H\u00f4tel Matignon"
+  },
+  {
+   "file": "images/fr_matignon/1.jpg",
+   "title": "File:H\u00f4tel Matignon - Bureau du Premier ministre 06.JPG",
+   "w": 4000,
+   "h": 3000,
+   "q": "H\u00f4tel Matignon"
+  }
+ ],
  "fr_strasbourg_ep": [],
  "fr_blum": [
   {

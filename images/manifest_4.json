@@ -3874,5 +3874,49 @@
   }
  ],
  "fr_carrier2": [],
- "fr_monnet2": []
+ "fr_monnet2": [],
+ "fr_colonial2": [
+  {
+   "file": "images/fr_colonial2/0.jpg",
+   "title": "File:Marcel Olivier, Exposition coloniale 1931.jpg",
+   "w": 164,
+   "h": 235,
+   "q": "Exposition coloniale 1931"
+  },
+  {
+   "file": "images/fr_colonial2/1.jpg",
+   "title": "File:Exposition coloniale 1931.jpg",
+   "w": 700,
+   "h": 423,
+   "q": "Exposition coloniale 1931"
+  },
+  {
+   "file": "images/fr_colonial2/2.jpg",
+   "title": "File:Exposition Coloniale Paris 1931.jpg",
+   "w": 336,
+   "h": 500,
+   "q": "Colonial Exposition 1931 Paris"
+  },
+  {
+   "file": "images/fr_colonial2/3.jpg",
+   "title": "File:Exposition internationale Paris 1931 Poster La N\u00e9zi\u00e8re.png",
+   "w": 601,
+   "h": 887,
+   "q": "Colonial Exposition 1931 Paris"
+  },
+  {
+   "file": "images/fr_colonial2/4.jpg",
+   "title": "File:Temple d'Angkor Vat. Exposition Coloniale internationale, bois de Vincennes, 12\u00e8me arrondissement, Paris, 1931. PH19410.jpg",
+   "w": 5856,
+   "h": 2717,
+   "q": "Temple Angkor Vincennes 1931"
+  },
+  {
+   "file": "images/fr_colonial2/5.jpg",
+   "title": "File:Temple d'Angkor Vat, Exposition Coloniale internationale, bois de Vincennes, 12\u00e8me arrondissement, Paris, 1931. PH19409.jpg",
+   "w": 5876,
+   "h": 2717,
+   "q": "Temple Angkor Vincennes 1931"
+  }
+ ]
 }

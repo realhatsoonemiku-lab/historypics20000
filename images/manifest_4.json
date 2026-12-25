@@ -3645,7 +3645,22 @@
    "q": "Dreyfus affair degradation"
   }
  ],
- "fr_liberation": [],
+ "fr_liberation": [
+  {
+   "file": "images/fr_liberation/0.jpg",
+   "title": "File:Crowds of French patriots line the Champs Elysees-edit2.jpg",
+   "w": 7210,
+   "h": 5663,
+   "q": "de Gaulle Champs-\u00c9lys\u00e9es 26 August 1944"
+  },
+  {
+   "file": "images/fr_liberation/1.jpg",
+   "title": "File:Crowds of French patriots line the Champs Elysees.jpg",
+   "w": 7282,
+   "h": 5704,
+   "q": "de Gaulle Champs-\u00c9lys\u00e9es 26 August 1944"
+  }
+ ],
  "fr_marianne": [],
  "fr_concorde": [
   {

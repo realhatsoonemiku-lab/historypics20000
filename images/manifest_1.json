@@ -4016,5 +4016,21 @@
    "h": 26731,
    "q": "Napoleon in his study David"
   }
+ ],
+ "fr_waterloo": [
+  {
+   "file": "images/fr_waterloo/0.jpg",
+   "title": "File:Bataille Waterloo 1815 reconstitution 2011 cuirassier.jpg",
+   "w": 2203,
+   "h": 1685,
+   "q": "Battle of Waterloo"
+  },
+  {
+   "file": "images/fr_waterloo/1.jpg",
+   "title": "File:Battle of Waterloo 1815.PNG",
+   "w": 1854,
+   "h": 846,
+   "q": "Battle of Waterloo"
+  }
  ]
 }

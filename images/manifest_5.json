@@ -3881,5 +3881,35 @@
    "q": "Jordan Bardella 2024"
   }
  ],
- "fr_airbus_toulouse": []
+ "fr_airbus_toulouse": [],
+ "fr_dover": [
+  {
+   "file": "images/fr_dover/0.jpg",
+   "title": "File:Dover White Cliffs 9.jpg",
+   "w": 5400,
+   "h": 3600,
+   "q": "White Cliffs of Dover"
+  },
+  {
+   "file": "images/fr_dover/1.jpg",
+   "title": "File:Dover White Cliffs 6.jpg",
+   "w": 5300,
+   "h": 3440,
+   "q": "White Cliffs of Dover"
+  },
+  {
+   "file": "images/fr_dover/2.jpg",
+   "title": "File:TGV TMST 3011-2 - Sortie Tunnel sous la Manche \u00e0 Coquelles.jpg",
+   "w": 4827,
+   "h": 3094,
+   "q": "Channel Tunnel"
+  },
+  {
+   "file": "images/fr_dover/3.jpg",
+   "title": "File:Channel Tunnel car train.jpg",
+   "w": 3264,
+   "h": 2448,
+   "q": "Channel Tunnel"
+  }
+ ]
 }

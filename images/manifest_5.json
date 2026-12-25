@@ -4143,5 +4143,21 @@
    "q": "Gobelins tapestry Louis XIV"
   }
  ],
- "fr_haiti2": []
+ "fr_haiti2": [],
+ "fr_rude": [
+  {
+   "file": "images/fr_rude/0.jpg",
+   "title": "File:Le D\u00e9part des Volontaires (La Marseillaise) par Rude, Arc de Triomphe Etoile Paris.jpg",
+   "w": 2594,
+   "h": 4160,
+   "q": "La Marseillaise Rude Arc de Triomphe"
+  },
+  {
+   "file": "images/fr_rude/1.jpg",
+   "title": "File:Arc de Triomphe. Protection de La Marseillaise de Fran\u00e7ois Rude, Paris. PH9769(1).jpg",
+   "w": 2235,
+   "h": 3000,
+   "q": "La Marseillaise Rude Arc de Triomphe"
+  }
+ ]
 }

@@ -290,6 +290,98 @@
   "chant_du_depart": [
    "Le Chant du départ",
    "Chant du départ"
+  ],
+  "fr_clair": [
+   "Clair de lune Debussy piano",
+   "Suite bergamasque Clair de lune",
+   "Debussy Clair de lune"
+  ],
+  "fr_bolero": [
+   "Bolero Ravel",
+   "Ravel Bolero orchestra",
+   "Boléro"
+  ],
+  "fr_marseillaise": [
+   "Marseillaise band",
+   "La Marseillaise instrumental",
+   "Marseillaise Navy Band",
+   "Hymne national français"
+  ],
+  "fr_pavane": [
+   "Pavane Faure",
+   "Fauré Pavane orchestra",
+   "Pavane in F-sharp minor"
+  ],
+  "fr_fantastique": [
+   "Symphonie fantastique",
+   "Berlioz fantastique march",
+   "Marche au supplice",
+   "Berlioz Symphonie"
+  ],
+  "fr_faune": [
+   "Afternoon of a Faun",
+   "Debussy Faune Prelude",
+   "Prélude à l après-midi"
+  ],
+  "fr_carmen": [
+   "Carmen Suite Bizet",
+   "Toreador Carmen orchestra",
+   "Carmen overture",
+   "Habanera Carmen"
+  ],
+  "fr_lully": [
+   "Lully",
+   "Jean-Baptiste Lully march",
+   "Lully Te Deum"
+  ],
+  "fr_rameau": [
+   "Jean-Philippe Rameau",
+   "Rameau Tambourin",
+   "Rameau suite"
+  ],
+  "fr_meditation": [
+   "Meditation Thais",
+   "Méditation Thaïs violin",
+   "Massenet"
+  ],
+  "fr_requiem": [
+   "Faure Requiem In Paradisum",
+   "Fauré Requiem",
+   "Requiem Op. 48"
+  ],
+  "fr_widor": [
+   "Widor Toccata organ",
+   "Toccata Widor",
+   "Widor Symphony 5"
+  ],
+  "fr_dukas": [
+   "Sorcerer Apprentice Dukas",
+   "Apprenti sorcier",
+   "Dukas"
+  ],
+  "fr_debussy_arab": [
+   "Debussy Arabesque",
+   "Arabesque No. 1 Debussy",
+   "Debussy piano"
+  ],
+  "fr_gymnopedie": [
+   "Gymnopedie 1 Satie",
+   "Satie Gymnopédie No. 1 piano",
+   "Satie piano"
+  ],
+  "fr_saint_saens_swan": [
+   "The Swan Saint-Saëns",
+   "Le Cygne Saint-Saens",
+   "Carnival of the Animals"
+  ],
+  "fr_chopin_nocturne": [
+   "Chopin Nocturne Op. 9 No. 2",
+   "Chopin Nocturne"
+  ],
+  "fr_debussy_mer": [
+   "La mer Debussy",
+   "Debussy La Mer orchestra",
+   "De l aube à midi sur la mer"
   ]
  },
  "incompetech": [

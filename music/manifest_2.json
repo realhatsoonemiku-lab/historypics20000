@@ -2028,7 +2028,22 @@
    "q": "Fingal's Cave"
   }
  ],
- "ravel_bolero": [],
+ "ravel_bolero": [
+  {
+   "file": "music/ravel_bolero_0.mp3",
+   "title": "File:Bol\u00e9ro de Ravel, Orchestre de l'Association des Concerts Lamoureux, 1935, 1.mp3",
+   "size": 10235520,
+   "length": 255.864,
+   "q": "Ravel Bol\u00e9ro"
+  },
+  {
+   "file": "music/ravel_bolero_1.mp3",
+   "title": "File:Bol\u00e9ro de Ravel, Orchestre de l'Association des Concerts Lamoureux, 1939, 3.mp3",
+   "size": 10064640,
+   "length": 251.592,
+   "q": "Ravel Bol\u00e9ro"
+  }
+ ],
  "saint_saens_organ": [
   {
    "file": "music/saint_saens_organ_0.wav",

@@ -3818,7 +3818,36 @@
    "q": "Napoleon Bonaparte Arcole Gros"
   }
  ],
- "fr_banque_france": [],
+ "fr_banque_france": [
+  {
+   "file": "images/fr_banque_france/0.jpg",
+   "title": "File:P1120261 Paris II rue de la Banque entr\u00e9e galerie Vivienne rwk.JPG",
+   "w": 1468,
+   "h": 1968,
+   "q": "Banque de France Paris"
+  },
+  {
+   "file": "images/fr_banque_france/1.jpg",
+   "title": "File:Gargouille style gothique Banque de France 17\u00e8me Paris.jpg",
+   "w": 3007,
+   "h": 2371,
+   "q": "Banque de France Paris"
+  },
+  {
+   "file": "images/fr_banque_france/2.jpg",
+   "title": "File:Si\u00e8ge de la Banque Ouest Africaine de D\u00e9veloppement (BOAD, Lom\u00e9 - Togo.jpg",
+   "w": 7360,
+   "h": 4912,
+   "q": "Banque de France headquarters"
+  },
+  {
+   "file": "images/fr_banque_france/3.jpg",
+   "title": "File:Banque cantonale vaudoise St-Fran\u00e7ois.jpg",
+   "w": 5359,
+   "h": 3553,
+   "q": "Banque de France headquarters"
+  }
+ ],
  "fr_invalides": [],
  "fr_haussmann": [],
  "fr_school_1900": [],

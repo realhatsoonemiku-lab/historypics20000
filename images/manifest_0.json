@@ -4445,7 +4445,22 @@
   }
  ],
  "fr_louis_xi2": [],
- "fr_huguenots2": [],
+ "fr_huguenots2": [
+  {
+   "file": "images/fr_huguenots2/0.jpg",
+   "title": "File:Croix Huguenote.jpg",
+   "w": 445,
+   "h": 595,
+   "q": "Huguenot refugees"
+  },
+  {
+   "file": "images/fr_huguenots2/1.jpg",
+   "title": "File:Massacre of the Hugenots by Melendez, 1565.jpg",
+   "w": 1593,
+   "h": 1609,
+   "q": "Huguenot refugees"
+  }
+ ],
  "fr_louis_xv2": [
   {
    "file": "images/fr_louis_xv2/0.jpg",

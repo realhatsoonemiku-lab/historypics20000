@@ -3508,7 +3508,22 @@
   }
  ],
  "fr_villers_cotterets": [],
- "fr_tgv": [],
+ "fr_tgv": [
+  {
+   "file": "images/fr_tgv/0.jpg",
+   "title": "File:SNCF TGV inOui Reseau Duplex at Paris Gare de Lyon.jpg",
+   "w": 5184,
+   "h": 3456,
+   "q": "TGV Paris Gare de Lyon"
+  },
+  {
+   "file": "images/fr_tgv/1.jpg",
+   "title": "File:TGV-Duplex-211-paris-gare-de-lyon-8-10-2012-fws.jpg",
+   "w": 2592,
+   "h": 1720,
+   "q": "TGV Paris Gare de Lyon"
+  }
+ ],
  "fr_colbert": [
   {
    "file": "images/fr_colbert/0.jpg",

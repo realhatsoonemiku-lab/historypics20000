@@ -4317,7 +4317,22 @@
    "q": "Jean-Luc M\u00e9lenchon meeting"
   }
  ],
- "fr_rafale": [],
+ "fr_rafale": [
+  {
+   "file": "images/fr_rafale/0.jpg",
+   "title": "File:Dassault Rafale A A01 Prototype, Farnborough UK, September 1988. (5589323401).jpg",
+   "w": 2858,
+   "h": 1795,
+   "q": "Rafale fighter"
+  },
+  {
+   "file": "images/fr_rafale/1.jpg",
+   "title": "File:President Droupadi Murmu standing in front of a Rafale fighter jet 2.jpg",
+   "w": 1600,
+   "h": 1066,
+   "q": "Rafale fighter"
+  }
+ ],
  "fr_alesia": [
   {
    "file": "images/fr_alesia/0.jpg",

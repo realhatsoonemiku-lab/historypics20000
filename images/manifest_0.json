@@ -4398,7 +4398,36 @@
   }
  ],
  "fr_code2": [],
- "fr_strasbourg2": [],
+ "fr_strasbourg2": [
+  {
+   "file": "images/fr_strasbourg2/0.jpg",
+   "title": "File:European Parliament Strasbourg Hemicycle - Diliff.jpg",
+   "w": 6000,
+   "h": 3389,
+   "q": "European Parliament Strasbourg"
+  },
+  {
+   "file": "images/fr_strasbourg2/1.jpg",
+   "title": "File:Exhibition at the European Parliament in Strasbourg 09.jpg",
+   "w": 3637,
+   "h": 2433,
+   "q": "European Parliament Strasbourg"
+  },
+  {
+   "file": "images/fr_strasbourg2/2.jpg",
+   "title": "File:Louise Weiss.jpg",
+   "w": 550,
+   "h": 400,
+   "q": "Louise Weiss"
+  },
+  {
+   "file": "images/fr_strasbourg2/3.jpg",
+   "title": "File:Louise Weiss 1980.jpg",
+   "w": 2411,
+   "h": 2034,
+   "q": "Louise Weiss"
+  }
+ ],
  "fr_flamanville2": [
   {
    "file": "images/fr_flamanville2/0.jpg",

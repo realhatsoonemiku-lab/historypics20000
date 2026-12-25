@@ -4084,7 +4084,22 @@
    "q": "Death of General Wolfe"
   }
  ],
- "fr_nuclear_test": [],
+ "fr_nuclear_test": [
+  {
+   "file": "images/fr_nuclear_test/0.jpg",
+   "title": "File:HMNZS OTAGO at the Mururoa Nuclear Test Zone in 1973. (27814155256).jpg",
+   "w": 1615,
+   "h": 2304,
+   "q": "French nuclear test Mururoa"
+  },
+  {
+   "file": "images/fr_nuclear_test/1.jpg",
+   "title": "File:Nuclear use locations world map.PNG",
+   "w": 1357,
+   "h": 622,
+   "q": "French nuclear test Mururoa"
+  }
+ ],
  "fr_versailles2": [],
  "fr_1940b": [
   {

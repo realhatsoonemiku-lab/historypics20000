@@ -4046,5 +4046,21 @@
    "h": 1804,
    "q": "Avenue de l'Op\u00e9ra Paris"
   }
+ ],
+ "fr_schuman2": [
+  {
+   "file": "images/fr_schuman2/0.jpg",
+   "title": "File:Robert Schuman 1958.jpg",
+   "w": 2151,
+   "h": 2870,
+   "q": "Robert Schuman portrait"
+  },
+  {
+   "file": "images/fr_schuman2/1.jpg",
+   "title": "File:Robert Schuman 1958 Portrait (3x4 cropped).jpg",
+   "w": 1606,
+   "h": 2142,
+   "q": "Robert Schuman portrait"
+  }
  ]
 }

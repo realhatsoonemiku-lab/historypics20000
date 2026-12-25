@@ -4018,7 +4018,22 @@
   }
  ],
  "fr_lecornu": [],
- "fr_bercy": [],
+ "fr_bercy": [
+  {
+   "file": "images/fr_bercy/0.jpg",
+   "title": "File:Pont de Bercy et Minist\u00e8re des Finances.jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Bercy minist\u00e8re des Finances"
+  },
+  {
+   "file": "images/fr_bercy/1.jpg",
+   "title": "File:Bercy - Minist\u00e8re de l'Economie et des Finances 4.JPG",
+   "w": 4320,
+   "h": 3240,
+   "q": "Bercy minist\u00e8re des Finances"
+  }
+ ],
  "fr_mont_st_michel": [
   {
    "file": "images/fr_mont_st_michel/0.jpg",

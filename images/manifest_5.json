@@ -3715,7 +3715,36 @@
    "q": "Battle of Bouvines"
   }
  ],
- "fr_joan": [],
+ "fr_joan": [
+  {
+   "file": "images/fr_joan/0.jpg",
+   "title": "File:Dante Gabriel Rossetti - Joan of Arc (1882).jpg",
+   "w": 2303,
+   "h": 2623,
+   "q": "Joan of Arc"
+  },
+  {
+   "file": "images/fr_joan/1.jpg",
+   "title": "File:Jeanne d'Arc Joan of Arc at San Francisco's Palace of the Legion of Honor and crepuscular rays.jpg",
+   "w": 2777,
+   "h": 1698,
+   "q": "Joan of Arc"
+  },
+  {
+   "file": "images/fr_joan/2.jpg",
+   "title": "File:Mus\u00e9e Ingres-Bourdelle - Jeanne d'Arc Pastoure, 1898 - Bronze - Antoine Bourdelle.jpg",
+   "w": 5162,
+   "h": 5617,
+   "q": "Jeanne d'Arc Ingres"
+  },
+  {
+   "file": "images/fr_joan/3.jpg",
+   "title": "File:(Orl\u00e9ans) Jeanne d'Arc au sacre du roi charles VII, Par Auguste Pichon d'apr\u00e8s Ingres, 1858.jpg",
+   "w": 7892,
+   "h": 9848,
+   "q": "Jeanne d'Arc Ingres"
+  }
+ ],
  "fr_st_bartholomew": [
   {
    "file": "images/fr_st_bartholomew/0.jpg",

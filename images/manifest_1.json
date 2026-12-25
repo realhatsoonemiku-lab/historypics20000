@@ -4187,5 +4187,35 @@
    "h": 1160,
    "q": "Michel Barnier 2024"
   }
+ ],
+ "fr_sahel": [
+  {
+   "file": "images/fr_sahel/0.jpg",
+   "title": "File:Op\u00e9ration Barkhane - engineers.png",
+   "w": 640,
+   "h": 360,
+   "q": "Op\u00e9ration Barkhane"
+  },
+  {
+   "file": "images/fr_sahel/1.jpg",
+   "title": "File:Op\u00e9ration Barkhane JTAC.png",
+   "w": 640,
+   "h": 360,
+   "q": "Op\u00e9ration Barkhane"
+  },
+  {
+   "file": "images/fr_sahel/2.jpg",
+   "title": "File:French troops.jpg",
+   "w": 4096,
+   "h": 2731,
+   "q": "French troops Mali Barkhane"
+  },
+  {
+   "file": "images/fr_sahel/3.jpg",
+   "title": "File:RAF C-17 Globemaster at Evreux Airbase in France.jpg",
+   "w": 3000,
+   "h": 1766,
+   "q": "French troops Mali Barkhane"
+  }
  ]
 }

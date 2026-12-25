@@ -2013,5 +2013,21 @@
    "length": 1028.9643310657596,
    "q": "Mendelssohn Symphony No. 5"
   }
+ ],
+ "debussy_clair": [
+  {
+   "file": "music/debussy_clair_0.ogg",
+   "title": "File:Clair de Lune WikiOrchestra backing track basses.ogg",
+   "size": 3822746,
+   "length": 236.229,
+   "q": "Clair de lune Debussy"
+  },
+  {
+   "file": "music/debussy_clair_1.ogg",
+   "title": "File:Clair de Lune WikiOrchestra backing track violins.ogg",
+   "size": 3822700,
+   "length": 236.229,
+   "q": "Clair de lune Debussy"
+  }
  ]
 }

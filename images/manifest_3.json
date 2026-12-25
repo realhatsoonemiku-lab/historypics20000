@@ -3788,7 +3788,36 @@
    "q": "Prise de la Bastille Hou\u00ebl"
   }
  ],
- "fr_napoleon_bridge": [],
+ "fr_napoleon_bridge": [
+  {
+   "file": "images/fr_napoleon_bridge/0.jpg",
+   "title": "File:Antoine-Jean Gros - Bonaparte au pont d'Arcole(1796).jpg",
+   "w": 3200,
+   "h": 3861,
+   "q": "Bonaparte at the Pont d'Arcole"
+  },
+  {
+   "file": "images/fr_napoleon_bridge/1.jpg",
+   "title": "File:1801 Antoine-Jean Gros - Bonaparte on the Bridge at Arcole.jpg",
+   "w": 1357,
+   "h": 1926,
+   "q": "Bonaparte at the Pont d'Arcole"
+  },
+  {
+   "file": "images/fr_napoleon_bridge/2.jpg",
+   "title": "File:Gros, Antoine-Jean, baron - Napoleon Bonaparte on the Bridge at Arcole.jpg",
+   "w": 3339,
+   "h": 4230,
+   "q": "Napoleon Bonaparte Arcole Gros"
+  },
+  {
+   "file": "images/fr_napoleon_bridge/3.jpg",
+   "title": "File:Gros Antoine-Jean - Napoleon Bonaparte on the Bridge at Arcole (cropped).jpg",
+   "w": 1011,
+   "h": 1523,
+   "q": "Napoleon Bonaparte Arcole Gros"
+  }
+ ],
  "fr_banque_france": [],
  "fr_invalides": [],
  "fr_haussmann": [],

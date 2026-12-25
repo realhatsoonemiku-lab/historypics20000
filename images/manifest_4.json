@@ -3468,7 +3468,22 @@
    "q": "Airbus Hamburg Finkenwerder"
   }
  ],
- "fr_hugh_capet": [],
+ "fr_hugh_capet": [
+  {
+   "file": "images/fr_hugh_capet/0.jpg",
+   "title": "File:Coronation of Hugues Capet 2.jpg",
+   "w": 1024,
+   "h": 1012,
+   "q": "Hugh Capet"
+  },
+  {
+   "file": "images/fr_hugh_capet/1.jpg",
+   "title": "File:King Hugh Capet.jpg",
+   "w": 509,
+   "h": 631,
+   "q": "Hugh Capet"
+  }
+ ],
  "fr_crecy": [],
  "fr_villers_cotterets": [],
  "fr_tgv": [],

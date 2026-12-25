@@ -3698,5 +3698,21 @@
    "h": 1762,
    "q": "Battle of the Plains of Abraham"
   }
+ ],
+ "fr_tennis_court": [
+  {
+   "file": "images/fr_tennis_court/0.jpg",
+   "title": "File:Serment jeu de Paume Tennis court oath 20 june 1789.jpg",
+   "w": 2596,
+   "h": 2091,
+   "q": "Serment du Jeu de paume"
+  },
+  {
+   "file": "images/fr_tennis_court/1.jpg",
+   "title": "File:Jacques Louis David - Le serment du Jeu de Paume - Google Art Project.jpg",
+   "w": 7319,
+   "h": 4000,
+   "q": "Serment du Jeu de paume"
+  }
  ]
 }

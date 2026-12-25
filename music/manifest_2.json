@@ -2028,5 +2028,21 @@
    "q": "Fingal's Cave"
   }
  ],
- "ravel_bolero": []
+ "ravel_bolero": [],
+ "saint_saens_organ": [
+  {
+   "file": "music/saint_saens_organ_0.wav",
+   "title": "File:Symphony No. 3 (Saint-Sa\u00ebns) - Transformed Theme.wav",
+   "size": 9846828,
+   "length": 51.285333333333334,
+   "q": "Saint-Sa\u00ebns Symphony No. 3"
+  },
+  {
+   "file": "music/saint_saens_organ_1.mp3",
+   "title": "File:Symphony No. 3 in C Minor - II. Maestoso - Stellar Brass - United States Air Force Academy Band.mp3",
+   "size": 7801849,
+   "length": 470.7665625,
+   "q": "Saint-Sa\u00ebns Symphony No. 3"
+  }
+ ]
 }

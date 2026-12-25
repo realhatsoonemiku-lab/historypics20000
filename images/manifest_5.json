@@ -4030,5 +4030,21 @@
    "h": 1056,
    "q": "Henry IV of France Pourbus"
   }
+ ],
+ "fr_boulevard": [
+  {
+   "file": "images/fr_boulevard/0.jpg",
+   "title": "File:Avenue de l'Op\u00e9ra Paris.jpg",
+   "w": 3018,
+   "h": 2008,
+   "q": "Avenue de l'Op\u00e9ra Paris"
+  },
+  {
+   "file": "images/fr_boulevard/1.jpg",
+   "title": "File:Avenue de l'Op\u00e9ra (Paris), 2006 (01).jpg",
+   "w": 2707,
+   "h": 1804,
+   "q": "Avenue de l'Op\u00e9ra Paris"
+  }
  ]
 }

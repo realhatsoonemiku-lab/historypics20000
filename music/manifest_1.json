@@ -1995,5 +1995,21 @@
    "q": "L'Arl\u00e9sienne Suite"
   }
  ],
- "satie_gymnopedie": []
+ "satie_gymnopedie": [],
+ "offenbach_cancan": [
+  {
+   "file": "music/offenbach_cancan_0.ogg",
+   "title": "File:Jacques Offenbach - Galop Infernal from Orpheus in the Underworld (Can Can) (1858).ogg",
+   "size": 3237795,
+   "length": 148.58739583333335,
+   "q": "Can-can Offenbach"
+  },
+  {
+   "file": "music/offenbach_cancan_1.ogg",
+   "title": "File:Offenbach - Orpheus in the Underworld - Overture, Can Can section.ogg",
+   "size": 1484326,
+   "length": 106.88210884353741,
+   "q": "Can-can Offenbach"
+  }
+ ]
 }

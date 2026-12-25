@@ -4038,7 +4038,22 @@
   }
  ],
  "fr_canal_midi": [],
- "fr_encyclopedie": [],
+ "fr_encyclopedie": [
+  {
+   "file": "images/fr_encyclopedie/0.jpg",
+   "title": "File:M. Diderot, Encyclopedie ou dictionnaire... Wellcome L0028992.jpg",
+   "w": 1188,
+   "h": 1796,
+   "q": "Encyclop\u00e9die Diderot frontispiece"
+  },
+  {
+   "file": "images/fr_encyclopedie/1.jpg",
+   "title": "File:Encyclopedie frontispice full.jpg",
+   "w": 1510,
+   "h": 2380,
+   "q": "Encyclop\u00e9die Diderot frontispiece"
+  }
+ ],
  "fr_lvmh": [
   {
    "file": "images/fr_lvmh/0.jpg",

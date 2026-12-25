@@ -4086,7 +4086,22 @@
    "q": "M\u00e8tre \u00e9talon Paris"
   }
  ],
- "fr_code_civil": [],
+ "fr_code_civil": [
+  {
+   "file": "images/fr_code_civil/0.jpg",
+   "title": "File:Code Civil 1804.png",
+   "w": 636,
+   "h": 762,
+   "q": "Napoleonic Code 1804"
+  },
+  {
+   "file": "images/fr_code_civil/1.jpg",
+   "title": "File:Speyer (DerHexer) 2010-12-19 051.jpg",
+   "w": 3508,
+   "h": 2232,
+   "q": "Napoleonic Code 1804"
+  }
+ ],
  "fr_retreat_1812": [
   {
    "file": "images/fr_retreat_1812/0.jpg",

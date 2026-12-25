@@ -3812,5 +3812,21 @@
    "h": 1983,
    "q": "Battle of Austerlitz G\u00e9rard"
   }
+ ],
+ "fr_gilets_jaunes": [
+  {
+   "file": "images/fr_gilets_jaunes/0.jpg",
+   "title": "File:20181208 Gilets jaunes acte 4 Paris.jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Gilets jaunes Paris"
+  },
+  {
+   "file": "images/fr_gilets_jaunes/1.jpg",
+   "title": "File:2018-12-08 Paris - Gilets jaunes, acte 4.jpg",
+   "w": 5551,
+   "h": 3701,
+   "q": "Gilets jaunes Paris"
+  }
  ]
 }

@@ -4467,5 +4467,34 @@
    "q": "Madame de Pompadour"
   }
  ],
- "fr_tourists": []
+ "fr_tourists": [
+  {
+   "file": "images/fr_tourists/0.jpg",
+   "title": "File:Wikimania 2026 \u2013 Andriah \u00e0 la Sortie photographique autour du Louvre, 1er arrondissement de Paris 02.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Louvre Pyramid crowd"
+  },
+  {
+   "file": "images/fr_tourists/1.jpg",
+   "title": "File:Wikimania 2026 \u2013 Andriah \u00e0 la Sortie photographique autour du Louvre, 1er arrondissement de Paris 01.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Louvre Pyramid crowd"
+  },
+  {
+   "file": "images/fr_tourists/2.jpg",
+   "title": "File:Central Dome and the Fountain Coutan seen through the base of the Eiffel Tower, with crowd on the Champ de Mars, Paris Exposition, 1889 LCCN92519768.tif",
+   "w": 4096,
+   "h": 3272,
+   "q": "Champs de Mars Eiffel Tower crowd"
+  },
+  {
+   "file": "images/fr_tourists/3.jpg",
+   "title": "File:Central Dome and the Fountain Coutan seen through the base of the Eiffel Tower, with crowd on the Champ de Mars, Paris Exposition, 1889 LCCN92519768.jpg",
+   "w": 4096,
+   "h": 3272,
+   "q": "Champs de Mars Eiffel Tower crowd"
+  }
+ ]
 }

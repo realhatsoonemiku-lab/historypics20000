@@ -2062,5 +2062,28 @@
   }
  ],
  "dukas_sorcerer": [],
- "fr_marseillaise": []
+ "fr_marseillaise": [],
+ "fr_rameau": [
+  {
+   "file": "music/fr_rameau_0.ogg",
+   "title": "File:Jean-Philippe Rameau - Les Sauvages.ogg",
+   "size": 9107237,
+   "length": 273.39482993197277,
+   "q": "Jean-Philippe Rameau"
+  },
+  {
+   "file": "music/fr_rameau_1.flac",
+   "title": "File:Jean-Philippe Rameau - Les Tourbillons (Marcelle Meyer, 1953).flac",
+   "size": 4342011,
+   "length": 128.220589569161,
+   "q": "Jean-Philippe Rameau"
+  },
+  {
+   "file": "music/fr_rameau_2.ogg",
+   "title": "File:Rameau - Musette de la Suite en Mi.ogg",
+   "size": 6838897,
+   "length": 152.69442176870749,
+   "q": "Rameau suite"
+  }
+ ]
 }

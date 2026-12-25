@@ -4116,5 +4116,21 @@
    "h": 3024,
    "q": "Guerre d'Alg\u00e9rie"
   }
+ ],
+ "fr_gerboise": [
+  {
+   "file": "images/fr_gerboise/0.jpg",
+   "title": "File:HMNZS OTAGO at the Mururoa Nuclear Test Zone in 1973. (27814155256).jpg",
+   "w": 1615,
+   "h": 2304,
+   "q": "Mururoa nuclear test"
+  },
+  {
+   "file": "images/fr_gerboise/1.jpg",
+   "title": "File:Freiburg im Breisgau- Demo gegen Frankreichs Nuklearwaffen-Tests auf dem Mururoa-Atoll - LABW - Staatsarchiv Freiburg W 140 Nr. 17014.jpeg",
+   "w": 941,
+   "h": 656,
+   "q": "Mururoa nuclear test"
+  }
  ]
 }

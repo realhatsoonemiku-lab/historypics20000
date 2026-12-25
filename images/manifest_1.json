@@ -4132,5 +4132,21 @@
    "h": 656,
    "q": "Mururoa nuclear test"
   }
+ ],
+ "fr_mitterrand": [
+  {
+   "file": "images/fr_mitterrand/0.jpg",
+   "title": "File:President Fran\u00e7ois Mitterrand in 1983.jpg",
+   "w": 2137,
+   "h": 2919,
+   "q": "Fran\u00e7ois Mitterrand"
+  },
+  {
+   "file": "images/fr_mitterrand/1.jpg",
+   "title": "File:Jarnac 16 Maison Mitterrand fa\u00e7ade 2014.jpg",
+   "w": 3664,
+   "h": 2816,
+   "q": "Fran\u00e7ois Mitterrand"
+  }
  ]
 }

@@ -2062,5 +2062,21 @@
    "q": "Te Deum Charpentier"
   }
  ],
- "widor_toccata": []
+ "widor_toccata": [],
+ "fr_pavane": [
+  {
+   "file": "music/fr_pavane_0.mp3",
+   "title": "File:Inleiding Chamber Orchestra of Europe olv. Antonio Pappano (audio).mp3",
+   "size": 40604972,
+   "length": 1691.7613333333334,
+   "q": "Pavane Faure"
+  },
+  {
+   "file": "music/fr_pavane_1.mp3",
+   "title": "File:Inleiding Jean-Philippe Collard (audio).mp3",
+   "size": 30716816,
+   "length": 1919.6124375,
+   "q": "Pavane Faure"
+  }
+ ]
 }

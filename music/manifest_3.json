@@ -2045,5 +2045,21 @@
    "length": 439.0429024943311,
    "q": "Danse macabre Saint-Sa\u00ebns"
   }
+ ],
+ "charpentier_te_deum": [
+  {
+   "file": "music/charpentier_te_deum_0.ogg",
+   "title": "File:Charpentier, Te Deum (Prelude).ogg",
+   "size": 4914185,
+   "length": 162.98430839002268,
+   "q": "Te Deum Charpentier"
+  },
+  {
+   "file": "music/charpentier_te_deum_1.ogg",
+   "title": "File:Marc-Antoine Charpentier - Te Deum H. 146 prelude.ogg",
+   "size": 2049892,
+   "length": 96.55165532879819,
+   "q": "Te Deum Charpentier"
+  }
  ]
 }

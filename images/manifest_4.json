@@ -3651,7 +3651,29 @@
    "q": "Pr\u00e9fecture de police Paris"
   }
  ],
- "fr_opera_garnier": [],
+ "fr_opera_garnier": [
+  {
+   "file": "images/fr_opera_garnier/0.jpg",
+   "title": "File:Opera Garnier Grand Escalier.jpg",
+   "w": 2000,
+   "h": 1596,
+   "q": "Palais Garnier"
+  },
+  {
+   "file": "images/fr_opera_garnier/1.jpg",
+   "title": "File:Palais Garnier - Salon de la lune - plafond 01.jpg",
+   "w": 5184,
+   "h": 3888,
+   "q": "Palais Garnier"
+  },
+  {
+   "file": "images/fr_opera_garnier/2.jpg",
+   "title": "File:Opera Garnier facade detail DSC 0792w.jpg",
+   "w": 5108,
+   "h": 3575,
+   "q": "Op\u00e9ra Garnier"
+  }
+ ],
  "fr_dreyfus": [
   {
    "file": "images/fr_dreyfus/0.jpg",

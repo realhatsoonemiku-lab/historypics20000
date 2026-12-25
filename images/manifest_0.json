@@ -4149,5 +4149,21 @@
    "h": 3799,
    "q": "Robert Schuman"
   }
+ ],
+ "fr_de_gaulle_press": [
+  {
+   "file": "images/fr_de_gaulle_press/0.jpg",
+   "title": "File:De-Gaulle-During-Press-Conference-1958.jpg",
+   "w": 399,
+   "h": 321,
+   "q": "de Gaulle press conference"
+  },
+  {
+   "file": "images/fr_de_gaulle_press/1.jpg",
+   "title": "File:De-Gaulle-During-Press-Conference-1958 (2).jpg",
+   "w": 480,
+   "h": 490,
+   "q": "de Gaulle press conference"
+  }
  ]
 }

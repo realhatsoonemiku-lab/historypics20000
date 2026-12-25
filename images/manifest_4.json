@@ -3856,5 +3856,21 @@
    "h": 2970,
    "q": "Charles de Gaulle speech 1959"
   }
+ ],
+ "fr_robespierre2": [
+  {
+   "file": "images/fr_robespierre2/0.jpg",
+   "title": "File:L'execution de Maximilien de Robespierre a la guillotine.jpg",
+   "w": 3080,
+   "h": 4312,
+   "q": "Maximilien de Robespierre"
+  },
+  {
+   "file": "images/fr_robespierre2/1.jpg",
+   "title": "File:Maison de Maximilien de Robespierre \u00e0 Arras.jpg",
+   "w": 3224,
+   "h": 5862,
+   "q": "Maximilien de Robespierre"
+  }
  ]
 }

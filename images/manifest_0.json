@@ -4037,7 +4037,22 @@
    "q": "Institut de France"
   }
  ],
- "fr_canal_midi": [],
+ "fr_canal_midi": [
+  {
+   "file": "images/fr_canal_midi/0.jpg",
+   "title": "File:Canal du Midi, Vias 2018 (05).jpg",
+   "w": 7360,
+   "h": 4912,
+   "q": "Canal du Midi"
+  },
+  {
+   "file": "images/fr_canal_midi/1.jpg",
+   "title": "File:Pont de Caylus.jpg",
+   "w": 7207,
+   "h": 4054,
+   "q": "Canal du Midi"
+  }
+ ],
  "fr_encyclopedie": [
   {
    "file": "images/fr_encyclopedie/0.jpg",

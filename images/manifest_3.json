@@ -3983,5 +3983,28 @@
    "h": 3474,
    "q": "Op\u00e9ra Garnier Paris"
   }
+ ],
+ "fr_alesia2": [
+  {
+   "file": "images/fr_alesia2/0.jpg",
+   "title": "File:Vercing\u00e9torix Al\u00e9sia.jpg",
+   "w": 1831,
+   "h": 2894,
+   "q": "Vercing\u00e9torix"
+  },
+  {
+   "file": "images/fr_alesia2/1.jpg",
+   "title": "File:The colossal statue of Vercingetorix, Alesia (13178002504).jpg",
+   "w": 3023,
+   "h": 4158,
+   "q": "Vercing\u00e9torix"
+  },
+  {
+   "file": "images/fr_alesia2/2.jpg",
+   "title": "File:Alise-Sainte-Reine statue Vercingetorix par Millet large.jpg",
+   "w": 4224,
+   "h": 2816,
+   "q": "Vercingetorix statue"
+  }
  ]
 }

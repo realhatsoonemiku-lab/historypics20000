@@ -3686,7 +3686,36 @@
   }
  ],
  "fr_philip_augustus": [],
- "fr_joan": [],
+ "fr_joan": [
+  {
+   "file": "images/fr_joan/0.jpg",
+   "title": "File:Dante Gabriel Rossetti - Joan of Arc (1882).jpg",
+   "w": 2303,
+   "h": 2623,
+   "q": "Joan of Arc"
+  },
+  {
+   "file": "images/fr_joan/1.jpg",
+   "title": "File:Jeanne d'Arc Joan of Arc at San Francisco's Palace of the Legion of Honor and crepuscular rays.jpg",
+   "w": 2777,
+   "h": 1698,
+   "q": "Joan of Arc"
+  },
+  {
+   "file": "images/fr_joan/2.jpg",
+   "title": "File:Ingres coronation charles vii.jpg",
+   "w": 3840,
+   "h": 5176,
+   "q": "Joan of Arc at the coronation of Charles VII"
+  },
+  {
+   "file": "images/fr_joan/3.jpg",
+   "title": "File:Ingres - Jeanne d'Arc au sacre de Charles VII (autoportrait).jpg",
+   "w": 209,
+   "h": 437,
+   "q": "Joan of Arc at the coronation of Charles VII"
+  }
+ ],
  "fr_st_bartholomew": [
   {
    "file": "images/fr_st_bartholomew/0.jpg",

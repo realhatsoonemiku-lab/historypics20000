@@ -4190,7 +4190,29 @@
    "q": "Paris Opera"
   }
  ],
- "fr_alesia2": [],
+ "fr_alesia2": [
+  {
+   "file": "images/fr_alesia2/0.jpg",
+   "title": "File:The colossal statue of Vercingetorix, Alesia (13178002504).jpg",
+   "w": 3023,
+   "h": 4158,
+   "q": "Vercingetorix statue"
+  },
+  {
+   "file": "images/fr_alesia2/1.jpg",
+   "title": "File:Alise-Sainte-Reine statue Vercingetorix par Millet large.jpg",
+   "w": 4224,
+   "h": 2816,
+   "q": "Vercingetorix statue"
+  },
+  {
+   "file": "images/fr_alesia2/2.jpg",
+   "title": "File:Lionel Royer - Vercingetorix Throwing down His Weapons at the feet of Julius Caesar.jpg",
+   "w": 2204,
+   "h": 1469,
+   "q": "Vercingetorix Royer"
+  }
+ ],
  "fr_bercy2": [
   {
    "file": "images/fr_bercy2/0.jpg",

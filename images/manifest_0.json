@@ -4338,5 +4338,21 @@
   }
  ],
  "fr_code2": [],
- "fr_strasbourg2": []
+ "fr_strasbourg2": [],
+ "fr_flamanville2": [
+  {
+   "file": "images/fr_flamanville2/0.jpg",
+   "title": "File:Groupe turbo-alternateur EPR de Flamanville (FLA3) - 2023.png",
+   "w": 3200,
+   "h": 1800,
+   "q": "Flamanville EPR"
+  },
+  {
+   "file": "images/fr_flamanville2/1.jpg",
+   "title": "File:Centrale nucl\u00e9aire de Flamanville en 2023 (cropped).jpg",
+   "w": 640,
+   "h": 360,
+   "q": "Flamanville EPR"
+  }
+ ]
 }

@@ -3536,5 +3536,21 @@
    "h": 5850,
    "q": "Bonaparte franchissant le Grand-Saint-Bernard"
   }
+ ],
+ "fr_legion_honneur": [
+  {
+   "file": "images/fr_legion_honneur/0.jpg",
+   "title": "File:Paris Palais L\u00e9gion d'Honneur portique 2014.jpg",
+   "w": 4857,
+   "h": 3220,
+   "q": "L\u00e9gion d'honneur"
+  },
+  {
+   "file": "images/fr_legion_honneur/1.jpg",
+   "title": "File:Paris Palais L\u00e9gion-d'Honneur Cour 2014 B.jpg",
+   "w": 4246,
+   "h": 2520,
+   "q": "L\u00e9gion d'honneur"
+  }
  ]
 }

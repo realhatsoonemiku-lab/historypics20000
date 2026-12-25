@@ -4117,5 +4117,35 @@
    "h": 2736,
    "q": "Battle of Dien Bien Phu French"
   }
+ ],
+ "fr_philip2": [
+  {
+   "file": "images/fr_philip2/0.jpg",
+   "title": "File:John of England battling Philip II of France.jpg",
+   "w": 1406,
+   "h": 952,
+   "q": "Philip II of France"
+  },
+  {
+   "file": "images/fr_philip2/1.jpg",
+   "title": "File:Frederick II receives the captured imperial eagle banner from King Philip of France, 1214.jpg",
+   "w": 1556,
+   "h": 1265,
+   "q": "Philip II of France"
+  },
+  {
+   "file": "images/fr_philip2/2.jpg",
+   "title": "File:Statue de Philippe II Auguste - J.L.Jaley.jpg",
+   "w": 3000,
+   "h": 4000,
+   "q": "Philippe II Auguste statue"
+  },
+  {
+   "file": "images/fr_philip2/3.jpg",
+   "title": "File:Ingres - MI.867.4204, Statue de Philippe Auguste.jpg",
+   "w": 350,
+   "h": 500,
+   "q": "Philippe II Auguste statue"
+  }
  ]
 }

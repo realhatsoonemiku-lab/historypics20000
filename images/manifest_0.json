@@ -4635,5 +4635,21 @@
    "h": 1341,
    "q": "William of Orange landing Torbay"
   }
+ ],
+ "uk_newton": [
+  {
+   "file": "images/uk_newton/0.jpg",
+   "title": "File:Sir Isaac Newton by Sir Godfrey Kneller, Bt.jpg",
+   "w": 2400,
+   "h": 2912,
+   "q": "Isaac Newton Kneller"
+  },
+  {
+   "file": "images/uk_newton/1.jpg",
+   "title": "File:Portrait of Sir Isaac Newton, 1689.jpg",
+   "w": 2218,
+   "h": 2671,
+   "q": "Isaac Newton Kneller"
+  }
  ]
 }

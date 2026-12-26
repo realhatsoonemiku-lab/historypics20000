@@ -4716,5 +4716,35 @@
    "h": 1772,
    "q": "VE Day London Churchill"
   }
+ ],
+ "uk_macmillan": [
+  {
+   "file": "images/uk_macmillan/0.jpg",
+   "title": "File:Harold Macmillan.jpg",
+   "w": 1173,
+   "h": 1536,
+   "q": "Harold Macmillan"
+  },
+  {
+   "file": "images/uk_macmillan/1.jpg",
+   "title": "File:Harold Macmillan in 1961.jpg",
+   "w": 991,
+   "h": 1342,
+   "q": "Harold Macmillan"
+  },
+  {
+   "file": "images/uk_macmillan/2.jpg",
+   "title": "File:Harold Macmillan (cropped).jpg",
+   "w": 315,
+   "h": 459,
+   "q": "Harold Macmillan 1959"
+  },
+  {
+   "file": "images/uk_macmillan/3.jpg",
+   "title": "File:Harold Macmillan (cropped2).jpg",
+   "w": 338,
+   "h": 514,
+   "q": "Harold Macmillan 1959"
+  }
  ]
 }

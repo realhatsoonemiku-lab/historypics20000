@@ -4397,7 +4397,22 @@
    "q": "Clemenceau 1917"
   }
  ],
- "fr_code2": [],
+ "fr_code2": [
+  {
+   "file": "images/fr_code2/0.jpg",
+   "title": "File:Code Civil 1804.png",
+   "w": 636,
+   "h": 762,
+   "q": "Code civil des Fran\u00e7ais"
+  },
+  {
+   "file": "images/fr_code2/1.jpg",
+   "title": "File:Code civil des Fran\u00e7ais (1804).jpg",
+   "w": 2751,
+   "h": 3714,
+   "q": "Code civil des Fran\u00e7ais"
+  }
+ ],
  "fr_strasbourg2": [
   {
    "file": "images/fr_strasbourg2/0.jpg",

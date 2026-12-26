@@ -2097,5 +2097,21 @@
    "length": 366.5037641723356,
    "q": "Dukas"
   }
+ ],
+ "uk_pomp": [
+  {
+   "file": "music/uk_pomp_0.mp3",
+   "title": "File:ELGAR Pomp and Circumstance in D, Opus 39, No. 1 - United States Marine Band.mp3",
+   "size": 8634556,
+   "length": 345.6171133118769,
+   "q": "Elgar Pomp and Circumstance"
+  },
+  {
+   "file": "music/uk_pomp_1.ogg",
+   "title": "File:Pomp and Circumstance.ogg",
+   "size": 1514239,
+   "length": 81.0,
+   "q": "Elgar Pomp and Circumstance"
+  }
  ]
 }

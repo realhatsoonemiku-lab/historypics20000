@@ -2154,7 +2154,22 @@
    "q": "Gymnopedie 1 Satie"
   }
  ],
- "uk_enigma": [],
+ "uk_enigma": [
+  {
+   "file": "music/uk_enigma_0.ogg",
+   "title": "File:Elgar; Enigma variations, Theme XIII. Romanza.ogg",
+   "size": 1157150,
+   "length": 131.99528344671202,
+   "q": "Elgar Enigma"
+  },
+  {
+   "file": "music/uk_enigma_1.ogg",
+   "title": "File:Elgar; Enigma variations, Theme XII. B.G.N.ogg",
+   "size": 1191173,
+   "length": 135.86285714285714,
+   "q": "Elgar Enigma"
+  }
+ ],
  "uk_messiah": [
   {
    "file": "music/uk_messiah_0.wav",

@@ -4229,7 +4229,22 @@
    "q": "Crystal Palace Great Exhibition 1851"
   }
  ],
- "uk_gladstone": [],
+ "uk_gladstone": [
+  {
+   "file": "images/uk_gladstone/0.jpg",
+   "title": "File:Portrait of Gladstone (4672756).jpg",
+   "w": 1200,
+   "h": 1920,
+   "q": "Gladstone portrait"
+  },
+  {
+   "file": "images/uk_gladstone/1.jpg",
+   "title": "File:Portrait of Herbert Gladstone (4670771).jpg",
+   "w": 1200,
+   "h": 1765,
+   "q": "Gladstone portrait"
+  }
+ ],
  "uk_suffragettes": [],
  "uk_blitz": [],
  "uk_suez_1956": [

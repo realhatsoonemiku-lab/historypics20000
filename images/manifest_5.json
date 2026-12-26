@@ -4270,5 +4270,21 @@
    "q": "La Marseillaise Rude Arc de Triomphe"
   }
  ],
- "uk_commons": []
+ "uk_commons": [],
+ "uk_coronation_2023": [
+  {
+   "file": "images/uk_coronation_2023/0.jpg",
+   "title": "File:Coronation of Charles III and Camilla - King's Procession (05).jpg",
+   "w": 4484,
+   "h": 2989,
+   "q": "King Charles III coronation 2023"
+  },
+  {
+   "file": "images/uk_coronation_2023/1.jpg",
+   "title": "File:Coronation 2023 - Boscombe Precinct before the Coronation of King Charles III - geograph.org.uk - 7473612.jpg",
+   "w": 1024,
+   "h": 689,
+   "q": "King Charles III coronation 2023"
+  }
+ ]
 }

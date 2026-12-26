@@ -4811,5 +4811,21 @@
    "q": "AUKUS"
   }
  ],
- "uk_great_wall": []
+ "uk_great_wall": [],
+ "uk_mary_i": [
+  {
+   "file": "images/uk_mary_i/0.jpg",
+   "title": "File:Maria Tudor1.jpg",
+   "w": 2305,
+   "h": 3051,
+   "q": "Mary I of England Antonis Mor"
+  },
+  {
+   "file": "images/uk_mary_i/1.jpg",
+   "title": "File:Anthonis Mor 001.jpg",
+   "w": 1426,
+   "h": 1894,
+   "q": "Mary I of England Antonis Mor"
+  }
+ ]
 }

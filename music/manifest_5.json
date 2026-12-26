@@ -2054,7 +2054,15 @@
   }
  ],
  "faure_pavane": [],
- "rameau": [],
+ "rameau": [
+  {
+   "file": "music/rameau_0.ogg",
+   "title": "File:Jean-Philippe Rameau - Les Sauvages.ogg",
+   "size": 9107237,
+   "length": 273.39482993197277,
+   "q": "Rameau Les Indes galantes"
+  }
+ ],
  "chant_du_depart": [
   {
    "file": "music/chant_du_depart_0.ogg",

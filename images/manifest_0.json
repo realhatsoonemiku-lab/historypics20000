@@ -4559,5 +4559,21 @@
    "h": 1958,
    "q": "English Civil War battle painting"
   }
+ ],
+ "uk_william_iii": [
+  {
+   "file": "images/uk_william_iii/0.jpg",
+   "title": "File:William Miller - The Prince of Orange Landing at Torbay - B1977.14.15059 - Yale Center for British Art.jpg",
+   "w": 1920,
+   "h": 1462,
+   "q": "William of Orange landing Torbay"
+  },
+  {
+   "file": "images/uk_william_iii/1.jpg",
+   "title": "File:William Miller - The Prince of Orange Landing at Torbay - B1977.14.13878 - Yale Center for British Art.jpg",
+   "w": 1920,
+   "h": 1341,
+   "q": "William of Orange landing Torbay"
+  }
  ]
 }

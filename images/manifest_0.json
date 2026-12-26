@@ -4746,5 +4746,21 @@
    "h": 514,
    "q": "Harold Macmillan 1959"
   }
+ ],
+ "uk_thatcher": [
+  {
+   "file": "images/uk_thatcher/0.jpg",
+   "title": "File:Thatcher-loc.jpg",
+   "w": 1606,
+   "h": 1913,
+   "q": "Margaret Thatcher"
+  },
+  {
+   "file": "images/uk_thatcher/1.jpg",
+   "title": "File:Margaret Thatcher stock portrait (cropped).jpg",
+   "w": 790,
+   "h": 1099,
+   "q": "Margaret Thatcher"
+  }
  ]
 }

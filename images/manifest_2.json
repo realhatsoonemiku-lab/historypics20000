@@ -4360,5 +4360,35 @@
    "h": 3741,
    "q": "Bank of England history"
   }
+ ],
+ "uk_pitt": [
+  {
+   "file": "images/uk_pitt/0.jpg",
+   "title": "File:George-Romney-xx-William-Pitt-the-Younger-xx-Tate-Britain.jpg",
+   "w": 2770,
+   "h": 3543,
+   "q": "William Pitt the Younger"
+  },
+  {
+   "file": "images/uk_pitt/1.jpg",
+   "title": "File:George-Romney-xx-William-Pitt-the-Younger-xx-Tate-Britain (cropped).jpg",
+   "w": 516,
+   "h": 685,
+   "q": "William Pitt the Younger"
+  },
+  {
+   "file": "images/uk_pitt/2.jpg",
+   "title": "File:William Pitt the Younger 2.jpg",
+   "w": 362,
+   "h": 450,
+   "q": "Pitt the Younger portrait"
+  },
+  {
+   "file": "images/uk_pitt/3.jpg",
+   "title": "File:William Pitt the Younger by Joseph Nollekens.jpg",
+   "w": 2176,
+   "h": 3154,
+   "q": "Pitt the Younger portrait"
+  }
  ]
 }

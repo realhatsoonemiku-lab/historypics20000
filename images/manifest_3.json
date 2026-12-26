@@ -4304,5 +4304,21 @@
    "h": 372,
    "q": "Jean Moulin r\u00e9sistant"
   }
+ ],
+ "uk_bank_england": [
+  {
+   "file": "images/uk_bank_england/0.jpg",
+   "title": "File:Bank of England Building, London, UK - Diliff.jpg",
+   "w": 10000,
+   "h": 5886,
+   "q": "Bank of England building"
+  },
+  {
+   "file": "images/uk_bank_england/1.jpg",
+   "title": "File:Bank of England - London.jpg",
+   "w": 3037,
+   "h": 4005,
+   "q": "Bank of England building"
+  }
  ]
 }

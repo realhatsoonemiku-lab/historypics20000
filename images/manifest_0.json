@@ -4668,5 +4668,35 @@
    "h": 1069,
    "q": "Cottonopolis Manchester"
   }
+ ],
+ "uk_empire_map": [
+  {
+   "file": "images/uk_empire_map/0.jpg",
+   "title": "File:British Empire map - The India and Colonial Exhibition, London (1886) - BL.jpg",
+   "w": 1680,
+   "h": 1346,
+   "q": "British Empire map 1886"
+  },
+  {
+   "file": "images/uk_empire_map/1.jpg",
+   "title": "File:British empire 1886.jpg",
+   "w": 1500,
+   "h": 1122,
+   "q": "British Empire map 1886"
+  },
+  {
+   "file": "images/uk_empire_map/2.jpg",
+   "title": "File:Imperial Federation Map of the World.jpg",
+   "w": 9500,
+   "h": 7025,
+   "q": "Imperial Federation map 1886"
+  },
+  {
+   "file": "images/uk_empire_map/3.jpg",
+   "title": "File:Imperial Federation, map of the world showing the extent of the British Empire in 1886.jpg",
+   "w": 1128,
+   "h": 848,
+   "q": "Imperial Federation map 1886"
+  }
  ]
 }

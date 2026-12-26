@@ -4498,7 +4498,22 @@
   }
  ],
  "uk_downing": [],
- "uk_burnham": [],
+ "uk_burnham": [
+  {
+   "file": "images/uk_burnham/0.jpg",
+   "title": "File:Andy Burnham, 2016 Labour Party Conference 2.jpg",
+   "w": 2167,
+   "h": 2889,
+   "q": "Andy Burnham"
+  },
+  {
+   "file": "images/uk_burnham/1.jpg",
+   "title": "File:Andy Burnham2.jpg",
+   "w": 1446,
+   "h": 2160,
+   "q": "Andy Burnham"
+  }
+ ],
  "uk_holyrood": [],
  "uk_alfred": [],
  "uk_runnymede": [],

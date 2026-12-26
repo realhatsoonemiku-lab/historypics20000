@@ -4401,5 +4401,21 @@
    "h": 1536,
    "q": "Oliver Cromwell portrait Walker"
   }
+ ],
+ "uk_union_1707": [
+  {
+   "file": "images/uk_union_1707/0.jpg",
+   "title": "File:Articles of Union between England and Scotland 28 Jan 1707.png",
+   "w": 1387,
+   "h": 1730,
+   "q": "Acts of Union 1707"
+  },
+  {
+   "file": "images/uk_union_1707/1.jpg",
+   "title": "File:Treaty of Union.jpg",
+   "w": 1562,
+   "h": 1225,
+   "q": "Acts of Union 1707"
+  }
  ]
 }

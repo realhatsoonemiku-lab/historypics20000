@@ -2129,7 +2129,22 @@
    "q": "Alla Hornpipe"
   }
  ],
- "uk_i_was_glad": [],
+ "uk_i_was_glad": [
+  {
+   "file": "music/uk_i_was_glad_0.oga",
+   "title": "File:Parry - I Was Glad (Elizabeth II).oga",
+   "size": 5553482,
+   "length": 429.336,
+   "q": "Parry I was glad"
+  },
+  {
+   "file": "music/uk_i_was_glad_1.oga",
+   "title": "File:Parry - I was Glad (No Vivats).oga",
+   "size": 3507557,
+   "length": 296.03120181405893,
+   "q": "Parry I was glad"
+  }
+ ],
  "uk_grenadiers": [
   {
    "file": "music/uk_grenadiers_0.ogg",

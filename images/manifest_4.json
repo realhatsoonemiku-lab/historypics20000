@@ -4217,5 +4217,35 @@
    "h": 865,
    "q": "Port Said 1956"
   }
+ ],
+ "uk_vulcan": [
+  {
+   "file": "images/uk_vulcan/0.jpg",
+   "title": "File:Vulcan 0302.JPG",
+   "w": 4000,
+   "h": 1500,
+   "q": "Avro Vulcan"
+  },
+  {
+   "file": "images/uk_vulcan/1.jpg",
+   "title": "File:Barksdale Global Power Museum September 2015 41 (Avro Vulcan B.2).jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Avro Vulcan"
+  },
+  {
+   "file": "images/uk_vulcan/2.jpg",
+   "title": "File:Vanguard at Faslane 02.jpg",
+   "w": 2547,
+   "h": 1921,
+   "q": "Vanguard-class submarine"
+  },
+  {
+   "file": "images/uk_vulcan/3.jpg",
+   "title": "File:Vanguard-class submarine off Cove Point on Clyde.jpg",
+   "w": 2272,
+   "h": 1278,
+   "q": "Vanguard-class submarine"
+  }
  ]
 }

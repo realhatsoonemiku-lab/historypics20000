@@ -4248,5 +4248,21 @@
    "q": "Vanguard-class submarine"
   }
  ],
- "uk_blair": []
+ "uk_blair": [],
+ "uk_brexit_vote": [
+  {
+   "file": "images/uk_brexit_vote/0.jpg",
+   "title": "File:At the Brexit referendum count (27821251922).jpg",
+   "w": 5814,
+   "h": 2936,
+   "q": "Brexit referendum"
+  },
+  {
+   "file": "images/uk_brexit_vote/1.jpg",
+   "title": "File:At the Brexit referendum count in Borehamwood (42646257594).jpg",
+   "w": 4681,
+   "h": 3103,
+   "q": "Brexit referendum"
+  }
+ ]
 }

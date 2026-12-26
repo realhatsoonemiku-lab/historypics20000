@@ -4509,5 +4509,21 @@
    "q": "House of Lords chamber"
   }
  ],
- "uk_king_charles": []
+ "uk_king_charles": [],
+ "uk_swinney": [
+  {
+   "file": "images/uk_swinney/0.jpg",
+   "title": "File:John Swinney - First Minister (53720492021) (cropped).jpg",
+   "w": 2382,
+   "h": 3076,
+   "q": "John Swinney"
+  },
+  {
+   "file": "images/uk_swinney/1.jpg",
+   "title": "File:John Swinney (2016).jpg",
+   "w": 4256,
+   "h": 2832,
+   "q": "John Swinney"
+  }
+ ]
 }

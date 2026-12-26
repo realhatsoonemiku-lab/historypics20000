@@ -4032,7 +4032,22 @@
    "q": "Jacques Chirac portrait"
   }
  ],
- "fr_lecornu": [],
+ "fr_lecornu": [
+  {
+   "file": "images/fr_lecornu/0.jpg",
+   "title": "File:Portrait S\u00e9bastien Lecornu.jpg",
+   "w": 2157,
+   "h": 2874,
+   "q": "S\u00e9bastien Lecornu"
+  },
+  {
+   "file": "images/fr_lecornu/1.jpg",
+   "title": "File:Portrait officiel de S\u00e9bastien Lecornu - Ministre des Arm\u00e9es.jpg",
+   "w": 3402,
+   "h": 4536,
+   "q": "S\u00e9bastien Lecornu"
+  }
+ ],
  "fr_bercy": [
   {
    "file": "images/fr_bercy/0.jpg",

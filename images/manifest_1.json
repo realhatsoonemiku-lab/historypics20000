@@ -4497,7 +4497,22 @@
    "q": "Champs de Mars Eiffel Tower crowd"
   }
  ],
- "uk_downing": [],
+ "uk_downing": [
+  {
+   "file": "images/uk_downing/0.jpg",
+   "title": "File:Opened door of Number 10 Downing Street.jpg",
+   "w": 960,
+   "h": 640,
+   "q": "Number 10 Downing Street door"
+  },
+  {
+   "file": "images/uk_downing/1.jpg",
+   "title": "File:Kathryn at Number 10 Downing Street (4457211495).jpg",
+   "w": 3648,
+   "h": 2736,
+   "q": "Number 10 Downing Street door"
+  }
+ ],
  "uk_burnham": [
   {
    "file": "images/uk_burnham/0.jpg",

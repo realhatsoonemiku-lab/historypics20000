@@ -4676,5 +4676,21 @@
    "q": "HMS Dreadnought"
   }
  ],
- "uk_blitz2": []
+ "uk_blitz2": [],
+ "uk_kennedy_macmillan2": [
+  {
+   "file": "images/uk_kennedy_macmillan2/0.jpg",
+   "title": "File:JFKWHP-ST-A22-1-61 President John F. Kennedy with Prime Minister Harold Macmillan of Great Britain in Bermuda.jpg",
+   "w": 6793,
+   "h": 6763,
+   "q": "Macmillan Kennedy Bermuda"
+  },
+  {
+   "file": "images/uk_kennedy_macmillan2/1.jpg",
+   "title": "File:KN-C19791. President John F. Kennedy Meets with Prime Minister Harold Macmillan of Great Britain in Bermuda.jpg",
+   "w": 1000,
+   "h": 982,
+   "q": "Macmillan Kennedy Bermuda"
+  }
+ ]
 }

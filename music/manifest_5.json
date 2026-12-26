@@ -2125,5 +2125,28 @@
    "length": 490.2928,
    "q": "La mer Debussy"
   }
+ ],
+ "uk_holst_jupiter": [
+  {
+   "file": "music/uk_holst_jupiter_0.ogg",
+   "title": "File:Gustav Holst - the planets, op. 32 - iv. jupiter, the bringer of jollity.ogg",
+   "size": 11459557,
+   "length": 508.4734693877551,
+   "q": "Holst Jupiter"
+  },
+  {
+   "file": "music/uk_holst_jupiter_1.ogg",
+   "title": "File:Gustav Holst - the planets, op. 32 - iv. jupiter, the bringer of jollity (excerpt).ogg",
+   "size": 788048,
+   "length": 32.92589569160998,
+   "q": "Holst Jupiter"
+  },
+  {
+   "file": "music/uk_holst_jupiter_2.opus",
+   "title": "File:The Planets Op.32 Jupiter The Bringer of Jollity Mix USAF and NYCP.opus",
+   "size": 11669660,
+   "length": 480.288,
+   "q": "The Planets Jupiter"
+  }
  ]
 }

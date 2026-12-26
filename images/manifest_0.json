@@ -4729,7 +4729,29 @@
    "q": "Imperial Federation map 1886"
   }
  ],
- "uk_dreadnought": [],
+ "uk_dreadnought": [
+  {
+   "file": "images/uk_dreadnought/0.jpg",
+   "title": "File:HMS Dreadnought 1906 H61017.jpg",
+   "w": 3001,
+   "h": 2258,
+   "q": "HMS Dreadnought 1906"
+  },
+  {
+   "file": "images/uk_dreadnought/1.jpg",
+   "title": "File:EB1911 Ship Fig. 63 - HMS 'Dreadnought'.png",
+   "w": 909,
+   "h": 505,
+   "q": "HMS Dreadnought 1906"
+  },
+  {
+   "file": "images/uk_dreadnought/2.jpg",
+   "title": "File:EB1911 Ship, H.M.S. Dreadnought.jpg",
+   "w": 705,
+   "h": 455,
+   "q": "HMS Dreadnought battleship"
+  }
+ ],
  "uk_general_strike": [],
  "uk_ve_day": [
   {

@@ -4440,5 +4440,35 @@
    "h": 3048,
    "q": "Battle of Trafalgar painting"
   }
+ ],
+ "uk_spinning": [
+  {
+   "file": "images/uk_spinning/0.jpg",
+   "title": "File:North Mill Museum - Hargreave's Spinning Jenny - geograph.org.uk - 356495.jpg",
+   "w": 635,
+   "h": 534,
+   "q": "Spinning jenny"
+  },
+  {
+   "file": "images/uk_spinning/1.jpg",
+   "title": "File:Spinning jenny.jpg",
+   "w": 705,
+   "h": 582,
+   "q": "Spinning jenny"
+  },
+  {
+   "file": "images/uk_spinning/2.jpg",
+   "title": "File:McConnel & Company mills, about 1820.jpg",
+   "w": 2268,
+   "h": 1258,
+   "q": "Cotton mill Manchester 19th century"
+  },
+  {
+   "file": "images/uk_spinning/3.jpg",
+   "title": "File:Newton Silk Mill - geograph.org.uk - 1185218.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "Cotton mill Manchester 19th century"
+  }
  ]
 }

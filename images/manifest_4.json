@@ -4123,14 +4123,14 @@
    "title": "File:Jubilee and Munin, Ravens, Tower of London 2016-04-30.jpg",
    "w": 2723,
    "h": 2723,
-   "q": "Tower of London"
+   "q": "White Tower Tower of London"
   },
   {
    "file": "images/uk_tower_london/1.jpg",
-   "title": "File:Tower of London viewed from the River Thames.jpg",
-   "w": 3948,
-   "h": 2479,
-   "q": "Tower of London"
+   "title": "File:LondonTower WeatherVane.jpg",
+   "w": 3049,
+   "h": 4469,
+   "q": "White Tower Tower of London"
   }
  ],
  "uk_henry_viii": [
@@ -4149,36 +4149,7 @@
    "q": "Portrait of Henry VIII Holbein"
   }
  ],
- "uk_james_i": [
-  {
-   "file": "images/uk_james_i/0.jpg",
-   "title": "File:John de Critz - James VI and I, 1566 - 1625. King of Scotland 1567 - 1625. King of England and Ireland 1603 - 1625 - PG 561 - National Galleries of Scotland.jpg",
-   "w": 5886,
-   "h": 7925,
-   "q": "James VI and I"
-  },
-  {
-   "file": "images/uk_james_i/1.jpg",
-   "title": "File:James I, III, V and VI, Kings of Scotland. Four medallions.jpg",
-   "w": 185,
-   "h": 905,
-   "q": "James VI and I"
-  },
-  {
-   "file": "images/uk_james_i/2.jpg",
-   "title": "File:Nicholas Hilliard 020.jpg",
-   "w": 776,
-   "h": 958,
-   "q": "James I of England portrait"
-  },
-  {
-   "file": "images/uk_james_i/3.jpg",
-   "title": "File:Portrait of James I of England Mauritshuis 105.jpg",
-   "w": 2039,
-   "h": 2473,
-   "q": "James I of England portrait"
-  }
- ],
+ "uk_james_i": [],
  "uk_great_fire": [
   {
    "file": "images/uk_great_fire/0.jpg",
@@ -4337,7 +4308,36 @@
    "q": "Vanguard-class submarine"
   }
  ],
- "uk_blair": [],
+ "uk_blair": [
+  {
+   "file": "images/uk_blair/0.jpg",
+   "title": "File:Tony Blair 2010 (cropped).jpg",
+   "w": 1650,
+   "h": 2428,
+   "q": "Tony Blair"
+  },
+  {
+   "file": "images/uk_blair/1.jpg",
+   "title": "File:Tony Blair, 2002.jpg",
+   "w": 3298,
+   "h": 2323,
+   "q": "Tony Blair"
+  },
+  {
+   "file": "images/uk_blair/2.jpg",
+   "title": "File:Tony Blair and Jean Chr\u00e9tien.jpg",
+   "w": 500,
+   "h": 334,
+   "q": "Tony Blair 2003"
+  },
+  {
+   "file": "images/uk_blair/3.jpg",
+   "title": "File:Tony Blair and Jacques Chirac.jpg",
+   "w": 500,
+   "h": 334,
+   "q": "Tony Blair 2003"
+  }
+ ],
  "uk_brexit_vote": [
   {
    "file": "images/uk_brexit_vote/0.jpg",

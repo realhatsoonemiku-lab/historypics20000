@@ -4320,5 +4320,21 @@
    "h": 4005,
    "q": "Bank of England building"
   }
+ ],
+ "uk_farage": [
+  {
+   "file": "images/uk_farage/0.jpg",
+   "title": "File:Nigel Farage addressing Reform UK rally at Trago Mills, Devon.png",
+   "w": 378,
+   "h": 599,
+   "q": "Nigel Farage Reform UK"
+  },
+  {
+   "file": "images/uk_farage/1.jpg",
+   "title": "File:Nigel Farage Trago Mills June 2024.jpg",
+   "w": 6960,
+   "h": 4640,
+   "q": "Nigel Farage Reform UK"
+  }
  ]
 }

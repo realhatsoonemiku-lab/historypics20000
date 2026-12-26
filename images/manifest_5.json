@@ -4698,5 +4698,35 @@
    "q": "General Post Office Dublin 1916"
   }
  ],
- "uk_winter_discontent2": []
+ "uk_winter_discontent2": [],
+ "uk_holyrood2": [
+  {
+   "file": "images/uk_holyrood2/0.jpg",
+   "title": "File:Edinburgh Scottish Parliament-20110902-RM-155721.jpg",
+   "w": 3828,
+   "h": 2806,
+   "q": "Scottish Parliament Building"
+  },
+  {
+   "file": "images/uk_holyrood2/1.jpg",
+   "title": "File:Scottish Parliament Debating Chamber 3.jpg",
+   "w": 4544,
+   "h": 3024,
+   "q": "Scottish Parliament Building"
+  },
+  {
+   "file": "images/uk_holyrood2/2.jpg",
+   "title": "File:Scottish Parliament building, Holyrood, Edinburgh (2024).jpg",
+   "w": 4080,
+   "h": 3060,
+   "q": "Holyrood Edinburgh parliament"
+  },
+  {
+   "file": "images/uk_holyrood2/3.jpg",
+   "title": "File:Scotland Parliament Holyrood.jpg",
+   "w": 1500,
+   "h": 1500,
+   "q": "Holyrood Edinburgh parliament"
+  }
+ ]
 }

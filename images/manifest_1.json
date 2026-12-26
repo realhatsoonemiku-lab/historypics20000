@@ -4712,5 +4712,21 @@
    "q": "Zelensky London"
   }
  ],
- "uk_royal_navy": []
+ "uk_royal_navy": [],
+ "uk_wilson": [
+  {
+   "file": "images/uk_wilson/0.jpg",
+   "title": "File:Harold Wilson plaque, Wirral Grammar School for Boys.jpg",
+   "w": 3650,
+   "h": 2698,
+   "q": "Harold Wilson prime minister"
+  },
+  {
+   "file": "images/uk_wilson/1.jpg",
+   "title": "File:Harold Wilson, Prime Minister UK.jpg",
+   "w": 1248,
+   "h": 773,
+   "q": "Harold Wilson prime minister"
+  }
+ ]
 }

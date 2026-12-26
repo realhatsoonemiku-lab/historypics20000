@@ -4652,5 +4652,21 @@
    "q": "Isaac Newton Kneller"
   }
  ],
- "uk_waterloo": []
+ "uk_waterloo": [],
+ "uk_manchester_1850": [
+  {
+   "file": "images/uk_manchester_1850/0.jpg",
+   "title": "File:Cottonopolis, Angel Meadow - geograph.org.uk - 5869630.jpg",
+   "w": 640,
+   "h": 800,
+   "q": "Cottonopolis Manchester"
+  },
+  {
+   "file": "images/uk_manchester_1850/1.jpg",
+   "title": "File:Cottonopolis - geograph.org.uk - 6007326.jpg",
+   "w": 1280,
+   "h": 1069,
+   "q": "Cottonopolis Manchester"
+  }
+ ]
 }

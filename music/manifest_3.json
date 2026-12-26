@@ -2160,5 +2160,21 @@
   }
  ],
  "uk_sullivan": [],
- "uk_byrd2": []
+ "uk_byrd2": [],
+ "uk_elgar2": [
+  {
+   "file": "music/uk_elgar2_0.ogg",
+   "title": "File:Edward Elgar - Salut d'amour, Op. 12 - Emanuel Salvador and Pau Casan (2011).ogg",
+   "size": 2123348,
+   "length": 164.41469387755103,
+   "q": "Edward Elgar"
+  },
+  {
+   "file": "music/uk_elgar2_1.ogg",
+   "title": "File:Elgar; Enigma variations, Theme IV. W.M.B.ogg",
+   "size": 248403,
+   "length": 28.081632653061224,
+   "q": "Edward Elgar"
+  }
+ ]
 }

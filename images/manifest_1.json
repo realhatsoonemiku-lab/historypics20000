@@ -4684,7 +4684,22 @@
   }
  ],
  "uk_wellington": [],
- "uk_peterloo": [],
+ "uk_peterloo": [
+  {
+   "file": "images/uk_peterloo/0.jpg",
+   "title": "File:Earthenware plaque (Peterloo massacre), 1819.jpg",
+   "w": 12000,
+   "h": 9000,
+   "q": "Peterloo 1819"
+  },
+  {
+   "file": "images/uk_peterloo/1.jpg",
+   "title": "File:Peterloo Massacre.png",
+   "w": 1280,
+   "h": 853,
+   "q": "Peterloo 1819"
+  }
+ ],
  "uk_india": [
   {
    "file": "images/uk_india/0.jpg",

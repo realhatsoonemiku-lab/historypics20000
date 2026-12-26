@@ -4635,5 +4635,35 @@
    "h": 1600,
    "q": "Downing Street door"
   }
+ ],
+ "uk_truss2": [
+  {
+   "file": "images/uk_truss2/0.jpg",
+   "title": "File:Liz Truss Official Photo (cropped).jpg",
+   "w": 2498,
+   "h": 3484,
+   "q": "Liz Truss"
+  },
+  {
+   "file": "images/uk_truss2/1.jpg",
+   "title": "File:Liz Truss Official Photo.jpg",
+   "w": 5401,
+   "h": 3602,
+   "q": "Liz Truss"
+  },
+  {
+   "file": "images/uk_truss2/2.jpg",
+   "title": "File:Official portrait of Elizabeth Truss crop 2.jpg",
+   "w": 1554,
+   "h": 2072,
+   "q": "Elizabeth Truss"
+  },
+  {
+   "file": "images/uk_truss2/3.jpg",
+   "title": "File:Elizabeth Truss 2016.jpg",
+   "w": 462,
+   "h": 632,
+   "q": "Elizabeth Truss"
+  }
  ]
 }

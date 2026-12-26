@@ -1909,7 +1909,22 @@
    "q": "Beethoven Symphony 7 second movement"
   }
  ],
- "ein_feste_burg": [],
+ "ein_feste_burg": [
+  {
+   "file": "music/ein_feste_burg_0.ogg",
+   "title": "File:Jim Owsley - A Mighty Fortress Is Our God.ogg",
+   "size": 4291760,
+   "length": 278.4130612244898,
+   "q": "A Mighty Fortress Is Our God"
+  },
+  {
+   "file": "music/ein_feste_burg_1.ogg",
+   "title": "File:A mighty fortress (Bass vocals).ogg",
+   "size": 405942,
+   "length": 40.56526077097506,
+   "q": "A Mighty Fortress Is Our God"
+  }
+ ],
  "brahms_requiem": [
   {
    "file": "music/brahms_requiem_0.ogg",

@@ -4625,7 +4625,22 @@
   }
  ],
  "uk_quebec": [],
- "uk_wellington": [],
+ "uk_wellington": [
+  {
+   "file": "images/uk_wellington/0.jpg",
+   "title": "File:Sir Arthur Wellesley, 1st Duke of Wellington.png",
+   "w": 2400,
+   "h": 3280,
+   "q": "Arthur Wellesley Duke of Wellington portrait"
+  },
+  {
+   "file": "images/uk_wellington/1.jpg",
+   "title": "File:Francisco Goya - Portrait of the Duke of Wellington.jpg",
+   "w": 3406,
+   "h": 4226,
+   "q": "Arthur Wellesley Duke of Wellington portrait"
+  }
+ ],
  "uk_peterloo": [],
  "uk_india": [
   {

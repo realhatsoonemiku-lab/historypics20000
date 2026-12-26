@@ -3889,7 +3889,22 @@
    "q": "French aircraft carrier Charles de Gaulle"
   }
  ],
- "fr_monnet2": [],
+ "fr_monnet2": [
+  {
+   "file": "images/fr_monnet2/0.jpg",
+   "title": "File:Jean Monnet.jpg",
+   "w": 1478,
+   "h": 2048,
+   "q": "Jean Monnet"
+  },
+  {
+   "file": "images/fr_monnet2/1.jpg",
+   "title": "File:Jean Monnet (cropped).jpg",
+   "w": 166,
+   "h": 250,
+   "q": "Jean Monnet"
+  }
+ ],
  "fr_colonial2": [
   {
    "file": "images/fr_colonial2/0.jpg",

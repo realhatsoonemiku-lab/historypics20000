@@ -4086,7 +4086,22 @@
    "q": "Kemi Badenoch"
   }
  ],
- "uk_stonehenge": [],
+ "uk_stonehenge": [
+  {
+   "file": "images/uk_stonehenge/0.jpg",
+   "title": "File:Stonehenge Heel Stone.jpg",
+   "w": 2936,
+   "h": 4777,
+   "q": "Stonehenge"
+  },
+  {
+   "file": "images/uk_stonehenge/1.jpg",
+   "title": "File:Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 09.JPG",
+   "w": 5406,
+   "h": 2379,
+   "q": "Stonehenge"
+  }
+ ],
  "uk_tower_london": [],
  "uk_henry_viii": [
   {

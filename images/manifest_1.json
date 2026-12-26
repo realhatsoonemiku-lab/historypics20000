@@ -4587,5 +4587,21 @@
    "h": 3120,
    "q": "Queen Elizabeth II coronation 1953"
   }
+ ],
+ "uk_falklands": [
+  {
+   "file": "images/uk_falklands/0.jpg",
+   "title": "File:My old Falklands land rover 95 ka 21.png",
+   "w": 3872,
+   "h": 2592,
+   "q": "Falklands War"
+  },
+  {
+   "file": "images/uk_falklands/1.jpg",
+   "title": "File:Falklands war montage.jpg",
+   "w": 681,
+   "h": 689,
+   "q": "Falklands War"
+  }
  ]
 }

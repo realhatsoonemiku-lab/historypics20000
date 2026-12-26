@@ -2113,5 +2113,21 @@
    "length": 81.0,
    "q": "Elgar Pomp and Circumstance"
   }
+ ],
+ "uk_zadok": [
+  {
+   "file": "music/uk_zadok_0.oga",
+   "title": "File:Handel - Zadok the Priest, HWV 258 (St Matthew's Concert Choir).oga",
+   "size": 4517829,
+   "length": 362.28,
+   "q": "Zadok the Priest"
+  },
+  {
+   "file": "music/uk_zadok_1.oga",
+   "title": "File:Handel - Zadok the Priest, HWV 258 (St Matthew's Concert Choir, Giromella).oga",
+   "size": 5219803,
+   "length": 362.2806349206349,
+   "q": "Zadok the Priest"
+  }
  ]
 }

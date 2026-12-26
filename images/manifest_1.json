@@ -4555,5 +4555,21 @@
    "q": "Charles Darwin"
   }
  ],
- "uk_churchill": []
+ "uk_churchill": [],
+ "uk_attlee": [
+  {
+   "file": "images/uk_attlee/0.jpg",
+   "title": "File:Clement Attlee.jpg",
+   "w": 1712,
+   "h": 2445,
+   "q": "Clement Attlee"
+  },
+  {
+   "file": "images/uk_attlee/1.jpg",
+   "title": "File:Clement Attlee by George Harcourt, 1946.jpg",
+   "w": 815,
+   "h": 1024,
+   "q": "Clement Attlee"
+  }
+ ]
 }

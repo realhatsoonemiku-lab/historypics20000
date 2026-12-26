@@ -4249,5 +4249,21 @@
    "q": "Jean Omer Marie Gabriel Monnet"
   }
  ],
- "uk_city": []
+ "uk_city": [],
+ "uk_starmer": [
+  {
+   "file": "images/uk_starmer/0.jpg",
+   "title": "File:Keir Starmer 2024.jpg",
+   "w": 749,
+   "h": 1033,
+   "q": "Keir Starmer 2024"
+  },
+  {
+   "file": "images/uk_starmer/1.jpg",
+   "title": "File:Jo Biden Keir Starmer twitter.png",
+   "w": 720,
+   "h": 1280,
+   "q": "Keir Starmer 2024"
+  }
+ ]
 }

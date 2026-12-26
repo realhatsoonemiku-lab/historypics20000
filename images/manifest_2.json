@@ -4438,5 +4438,21 @@
    "h": 2992,
    "q": "First Opium War"
   }
+ ],
+ "uk_suez_canal": [
+  {
+   "file": "images/uk_suez_canal/0.jpg",
+   "title": "File:Opening of the Suez Canal, Port Said, 1869.jpg",
+   "w": 1260,
+   "h": 1015,
+   "q": "Suez Canal opening"
+  },
+  {
+   "file": "images/uk_suez_canal/1.jpg",
+   "title": "File:Invitation card-opening-Suez Canal-Khedive Ismail.png",
+   "w": 1102,
+   "h": 716,
+   "q": "Suez Canal opening"
+  }
  ]
 }

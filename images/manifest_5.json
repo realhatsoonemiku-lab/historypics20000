@@ -4435,5 +4435,21 @@
    "q": "Anthony Eden"
   }
  ],
- "uk_kennedy_macmillan": []
+ "uk_kennedy_macmillan": [],
+ "uk_good_friday": [
+  {
+   "file": "images/uk_good_friday/0.jpg",
+   "title": "File:Ceremony on the 25th anniversary of the Good Friday Agreement (52779833388).jpg",
+   "w": 3000,
+   "h": 2000,
+   "q": "Good Friday Agreement"
+  },
+  {
+   "file": "images/uk_good_friday/1.jpg",
+   "title": "File:Ceremony on the 25th anniversary of the Good Friday Agreement (52778825717).jpg",
+   "w": 2588,
+   "h": 1725,
+   "q": "Good Friday Agreement"
+  }
+ ]
 }

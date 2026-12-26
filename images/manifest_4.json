@@ -4136,5 +4136,35 @@
    "h": 1492,
    "q": "Union Flag"
   }
+ ],
+ "uk_nelson": [
+  {
+   "file": "images/uk_nelson/0.jpg",
+   "title": "File:HoratioNelson1.jpg",
+   "w": 2074,
+   "h": 2500,
+   "q": "Horatio Nelson"
+  },
+  {
+   "file": "images/uk_nelson/1.jpg",
+   "title": "File:Horatio Nelson Plaque, Barbican.jpg",
+   "w": 3968,
+   "h": 2645,
+   "q": "Horatio Nelson"
+  },
+  {
+   "file": "images/uk_nelson/2.jpg",
+   "title": "File:TrafalgarSquareEvening.jpg",
+   "w": 3072,
+   "h": 1982,
+   "q": "Nelson's Column Trafalgar Square"
+  },
+  {
+   "file": "images/uk_nelson/3.jpg",
+   "title": "File:London, Trafalgar Square, Nelson's Column -- 2016 -- 4851.jpg",
+   "w": 2991,
+   "h": 4187,
+   "q": "Nelson's Column Trafalgar Square"
+  }
  ]
 }

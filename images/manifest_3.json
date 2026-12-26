@@ -4583,7 +4583,22 @@
   }
  ],
  "uk_indyref": [],
- "uk_truss": [],
+ "uk_truss": [
+  {
+   "file": "images/uk_truss/0.jpg",
+   "title": "File:Liz Truss Official Photo (cropped).jpg",
+   "w": 2498,
+   "h": 3484,
+   "q": "Liz Truss"
+  },
+  {
+   "file": "images/uk_truss/1.jpg",
+   "title": "File:Liz Truss Official Photo.jpg",
+   "w": 5401,
+   "h": 3602,
+   "q": "Liz Truss"
+  }
+ ],
  "uk_typhoon": [
   {
    "file": "images/uk_typhoon/0.jpg",

@@ -4353,5 +4353,35 @@
    "h": 285,
    "q": "Sir Robert Walpole portrait"
   }
+ ],
+ "uk_victory": [
+  {
+   "file": "images/uk_victory/0.jpg",
+   "title": "File:HMS Victory gun deck.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "HMS Victory"
+  },
+  {
+   "file": "images/uk_victory/1.jpg",
+   "title": "File:HMS Victory 21 Oct 1805, log entry, re death of Admiral Nelson at Battle of Trafalgar.jpg",
+   "w": 631,
+   "h": 519,
+   "q": "HMS Victory"
+  },
+  {
+   "file": "images/uk_victory/2.jpg",
+   "title": "File:Portsmouth MMB 80 Royal Naval Dockyard - HMS Victory.jpg",
+   "w": 4026,
+   "h": 2594,
+   "q": "HMS Victory Portsmouth"
+  },
+  {
+   "file": "images/uk_victory/3.jpg",
+   "title": "File:Charles Edward Dixon HMS Victory Portsmouth Harbour.jpg",
+   "w": 4555,
+   "h": 3365,
+   "q": "HMS Victory Portsmouth"
+  }
  ]
 }

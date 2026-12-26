@@ -4605,5 +4605,35 @@
    "h": 3800,
    "q": "Brookes slave ship plan"
   }
+ ],
+ "uk_downing2": [
+  {
+   "file": "images/uk_downing2/0.jpg",
+   "title": "File:10 Downing Street. MOD 45155532 (cropped).jpg",
+   "w": 1392,
+   "h": 1738,
+   "q": "10 Downing Street"
+  },
+  {
+   "file": "images/uk_downing2/1.jpg",
+   "title": "File:10 Downing Street 235.jpg",
+   "w": 4224,
+   "h": 2706,
+   "q": "10 Downing Street"
+  },
+  {
+   "file": "images/uk_downing2/2.jpg",
+   "title": "File:10 Downing Street Door 2020.jpg",
+   "w": 960,
+   "h": 640,
+   "q": "Downing Street door"
+  },
+  {
+   "file": "images/uk_downing2/3.jpg",
+   "title": "File:10 Downing Street - the famous front door, 1979 - geograph.org.uk - 6873810.jpg",
+   "w": 1067,
+   "h": 1600,
+   "q": "Downing Street door"
+  }
  ]
 }

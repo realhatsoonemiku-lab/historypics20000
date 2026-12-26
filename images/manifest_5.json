@@ -4665,5 +4665,21 @@
    "h": 632,
    "q": "Elizabeth Truss"
   }
+ ],
+ "uk_peterloo2": [
+  {
+   "file": "images/uk_peterloo2/0.jpg",
+   "title": "File:Peterloo Massacre.png",
+   "w": 1280,
+   "h": 853,
+   "q": "Peterloo"
+  },
+  {
+   "file": "images/uk_peterloo2/1.jpg",
+   "title": "File:Earthenware plaque (Peterloo massacre), 1819.jpg",
+   "w": 12000,
+   "h": 9000,
+   "q": "Peterloo"
+  }
  ]
 }

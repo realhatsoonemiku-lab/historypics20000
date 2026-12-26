@@ -2138,5 +2138,21 @@
    "length": 296.03120181405893,
    "q": "Jerusalem Parry"
   }
+ ],
+ "uk_dowland": [
+  {
+   "file": "music/uk_dowland_0.ogg",
+   "title": "File:John Dowland (1563-1626) - Mistress Nichols Almand \u00e05, Lachrimae, No.20 for Treble, Tenor & Bass Viols with Great Bass Violone in G.ogg",
+   "size": 2563860,
+   "length": 40.512208333333334,
+   "q": "John Dowland"
+  },
+  {
+   "file": "music/uk_dowland_1.opus",
+   "title": "File:John Dowland -- Fine knacks for ladies.opus",
+   "size": 2358851,
+   "length": 147.061,
+   "q": "John Dowland"
+  }
  ]
 }

@@ -4470,5 +4470,21 @@
    "h": 480,
    "q": "Cotton mill Manchester 19th century"
   }
+ ],
+ "uk_corn_laws": [
+  {
+   "file": "images/uk_corn_laws/0.jpg",
+   "title": "File:1846 - Anti-Corn Law League Meeting.jpg",
+   "w": 870,
+   "h": 711,
+   "q": "Anti-Corn Law League"
+  },
+  {
+   "file": "images/uk_corn_laws/1.jpg",
+   "title": "File:Anti-Corn-Law League plaque London.jpg",
+   "w": 1168,
+   "h": 1104,
+   "q": "Anti-Corn Law League"
+  }
  ]
 }

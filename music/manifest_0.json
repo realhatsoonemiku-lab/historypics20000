@@ -2073,6 +2073,21 @@
   }
  ],
  "fr_clair": [],
- "fr_carmen": [],
+ "fr_carmen": [
+  {
+   "file": "music/fr_carmen_0.ogg",
+   "title": "File:Toreador song cleaned.ogg",
+   "size": 1702187,
+   "length": 148.4756462585034,
+   "q": "Toreador Carmen orchestra"
+  },
+  {
+   "file": "music/fr_carmen_1.ogg",
+   "title": "File:Toreador song.ogg",
+   "size": 2127386,
+   "length": 148.63673469387754,
+   "q": "Toreador Carmen orchestra"
+  }
+ ],
  "fr_dukas": []
 }

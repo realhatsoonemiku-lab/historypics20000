@@ -4778,5 +4778,21 @@
    "h": 549,
    "q": "Stop the War march 2003"
   }
+ ],
+ "uk_johnson": [
+  {
+   "file": "images/uk_johnson/0.jpg",
+   "title": "File:Boris Johnson official portrait (cropped).jpg",
+   "w": 1122,
+   "h": 1578,
+   "q": "Boris Johnson"
+  },
+  {
+   "file": "images/uk_johnson/1.jpg",
+   "title": "File:Johnson signed Brexit Withdrawal Agreement.jpg",
+   "w": 4096,
+   "h": 2784,
+   "q": "Boris Johnson"
+  }
  ]
 }

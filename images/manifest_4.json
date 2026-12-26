@@ -4104,5 +4104,21 @@
    "q": "Portrait of Henry VIII Holbein"
   }
  ],
- "uk_james_i": []
+ "uk_james_i": [],
+ "uk_great_fire": [
+  {
+   "file": "images/uk_great_fire/0.jpg",
+   "title": "File:Great Fire London.jpg",
+   "w": 5477,
+   "h": 3189,
+   "q": "Great Fire of London 1666 painting"
+  },
+  {
+   "file": "images/uk_great_fire/1.jpg",
+   "title": "File:8 The Great Fire of London 1666.JPG",
+   "w": 2531,
+   "h": 2043,
+   "q": "Great Fire of London 1666 painting"
+  }
+ ]
 }

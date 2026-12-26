@@ -4486,5 +4486,21 @@
    "h": 1104,
    "q": "Anti-Corn Law League"
   }
+ ],
+ "uk_irish_famine": [
+  {
+   "file": "images/uk_irish_famine/0.jpg",
+   "title": "File:Great Famine Memorial Glasnevin Cemetery.jpg",
+   "w": 1512,
+   "h": 2688,
+   "q": "Great Famine Ireland memorial Dublin"
+  },
+  {
+   "file": "images/uk_irish_famine/1.jpg",
+   "title": "File:Dublin Great Famine Memorial 05.JPG",
+   "w": 3312,
+   "h": 5184,
+   "q": "Great Famine Ireland memorial Dublin"
+  }
  ]
 }

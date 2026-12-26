@@ -4418,5 +4418,21 @@
  ],
  "uk_disraeli": [],
  "uk_easter_rising": [],
- "uk_dday": []
+ "uk_dday": [],
+ "uk_eden": [
+  {
+   "file": "images/uk_eden/0.jpg",
+   "title": "File:Anthony Eden (retouched).jpg",
+   "w": 968,
+   "h": 1300,
+   "q": "Anthony Eden"
+  },
+  {
+   "file": "images/uk_eden/1.jpg",
+   "title": "File:Winston Churchill, Anthony Eden, Sillery, 1943.jpg",
+   "w": 1119,
+   "h": 1393,
+   "q": "Anthony Eden"
+  }
+ ]
 }

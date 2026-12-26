@@ -4700,5 +4700,21 @@
   }
  ],
  "uk_dreadnought": [],
- "uk_general_strike": []
+ "uk_general_strike": [],
+ "uk_ve_day": [
+  {
+   "file": "images/uk_ve_day/0.jpg",
+   "title": "File:Winston Churchill waves to crowds in Whitehall in London as they celebrate VE Day, 8 May 1945. H41849.jpg",
+   "w": 1782,
+   "h": 1772,
+   "q": "VE Day London Churchill"
+  },
+  {
+   "file": "images/uk_ve_day/1.jpg",
+   "title": "File:Winston Churchill at a BBC microphone about to broadcast to the nation on the afternoon of VE Day, 8 May 1945. H41843.jpg",
+   "w": 2418,
+   "h": 1772,
+   "q": "VE Day London Churchill"
+  }
+ ]
 }

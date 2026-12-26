@@ -4431,7 +4431,22 @@
    "q": "Queen Victoria"
   }
  ],
- "uk_disraeli": [],
+ "uk_disraeli": [
+  {
+   "file": "images/uk_disraeli/0.jpg",
+   "title": "File:Disraeli statue, St George's Hall.jpg",
+   "w": 3074,
+   "h": 4808,
+   "q": "Benjamin Disraeli"
+  },
+  {
+   "file": "images/uk_disraeli/1.jpg",
+   "title": "File:Benjamin Disraeli (1804\u20131881) cropped.png",
+   "w": 756,
+   "h": 1024,
+   "q": "Benjamin Disraeli"
+  }
+ ],
  "uk_easter_rising": [],
  "uk_dday": [],
  "uk_eden": [

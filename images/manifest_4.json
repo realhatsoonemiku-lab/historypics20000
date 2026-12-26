@@ -4069,5 +4069,21 @@
    "h": 3440,
    "q": "White Cliffs of Dover"
   }
+ ],
+ "uk_badenoch": [
+  {
+   "file": "images/uk_badenoch/0.jpg",
+   "title": "File:Official portrait of Kemi Badenoch MP crop 2, 2024.jpg",
+   "w": 1500,
+   "h": 2000,
+   "q": "Kemi Badenoch"
+  },
+  {
+   "file": "images/uk_badenoch/1.jpg",
+   "title": "File:Kemi Badenoch.png",
+   "w": 316,
+   "h": 350,
+   "q": "Kemi Badenoch"
+  }
  ]
 }

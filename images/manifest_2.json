@@ -4624,5 +4624,21 @@
    "h": 505,
    "q": "HMS Dreadnought 1906"
   }
+ ],
+ "uk_blitz2": [
+  {
+   "file": "images/uk_blitz2/0.jpg",
+   "title": "File:St Paul's Survives.jpg",
+   "w": 2626,
+   "h": 3219,
+   "q": "St Pauls Survives"
+  },
+  {
+   "file": "images/uk_blitz2/1.jpg",
+   "title": "File:London Burns, St.Paul's Survives - geograph.org.uk - 4777957.jpg",
+   "w": 3360,
+   "h": 2688,
+   "q": "St Pauls Survives"
+  }
  ]
 }

@@ -4732,7 +4732,29 @@
    "q": "Charles Darwin"
   }
  ],
- "uk_churchill": [],
+ "uk_churchill": [
+  {
+   "file": "images/uk_churchill/0.jpg",
+   "title": "File:Sir Winston Churchill - 19086236948.jpg",
+   "w": 3052,
+   "h": 3884,
+   "q": "Winston Churchill The Roaring Lion"
+  },
+  {
+   "file": "images/uk_churchill/1.jpg",
+   "title": "File:Winston Churchill - The Roaring Lion - colourised.jpg",
+   "w": 7861,
+   "h": 10004,
+   "q": "Winston Churchill The Roaring Lion"
+  },
+  {
+   "file": "images/uk_churchill/2.jpg",
+   "title": "File:Winston Churchill addressing merchant ships' crews and dockers at Liverpool, April 1941. H9155.jpg",
+   "w": 1825,
+   "h": 1772,
+   "q": "Winston Churchill 1941"
+  }
+ ],
  "uk_attlee": [
   {
    "file": "images/uk_attlee/0.jpg",

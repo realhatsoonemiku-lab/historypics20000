@@ -4385,5 +4385,21 @@
    "h": 640,
    "q": "Golden Hind replica"
   }
+ ],
+ "uk_cromwell": [
+  {
+   "file": "images/uk_cromwell/0.jpg",
+   "title": "File:Portrait of Oliver Cromwell in armour (by Robert Walker).jpg",
+   "w": 2400,
+   "h": 2981,
+   "q": "Oliver Cromwell portrait Walker"
+  },
+  {
+   "file": "images/uk_cromwell/1.jpg",
+   "title": "File:Robert Walker - Portrait of Oliver Cromwell (c. 1649).jpg",
+   "w": 1232,
+   "h": 1536,
+   "q": "Oliver Cromwell portrait Walker"
+  }
  ]
 }

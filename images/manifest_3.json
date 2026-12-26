@@ -4568,5 +4568,21 @@
   }
  ],
  "uk_indyref": [],
- "uk_truss": []
+ "uk_truss": [],
+ "uk_typhoon": [
+  {
+   "file": "images/uk_typhoon/0.jpg",
+   "title": "File:RAF Eurofighter Typhoon.jpg",
+   "w": 2500,
+   "h": 1708,
+   "q": "Eurofighter Typhoon RAF"
+  },
+  {
+   "file": "images/uk_typhoon/1.jpg",
+   "title": "File:RAF Typhoon inflight.jpg",
+   "w": 3600,
+   "h": 2400,
+   "q": "Eurofighter Typhoon RAF"
+  }
+ ]
 }

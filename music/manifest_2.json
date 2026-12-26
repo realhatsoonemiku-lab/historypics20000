@@ -2154,5 +2154,21 @@
    "q": "Gymnopedie 1 Satie"
   }
  ],
- "uk_enigma": []
+ "uk_enigma": [],
+ "uk_messiah": [
+  {
+   "file": "music/uk_messiah_0.wav",
+   "title": "File:Handel, Hallelujah Chorus closing bars 01.wav",
+   "size": 2883628,
+   "length": 16.34684807256236,
+   "q": "Hallelujah chorus Handel"
+  },
+  {
+   "file": "music/uk_messiah_1.wav",
+   "title": "File:Handel, Messiah, Hallelujah Chorus closing bars 01.wav",
+   "size": 2883628,
+   "length": 16.34684807256236,
+   "q": "Hallelujah chorus Handel"
+  }
+ ]
 }

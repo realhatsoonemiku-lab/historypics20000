@@ -2105,5 +2105,28 @@
    "length": 173.8187755102041,
    "q": "Nimrod Elgar"
   }
+ ],
+ "uk_water_music": [
+  {
+   "file": "music/uk_water_music_0.wav",
+   "title": "File:Handel Hornpipe from Water Music.wav",
+   "size": 4374572,
+   "length": 24.79891156462585,
+   "q": "Handel Water Music Hornpipe"
+  },
+  {
+   "file": "music/uk_water_music_1.ogg",
+   "title": "File:7-George Frideric Handel - Water Music Suite in F major (Bourre-Hornpipe) HWV348.ogg",
+   "size": 943865,
+   "length": 87.51020408163265,
+   "q": "Handel Water Music Hornpipe"
+  },
+  {
+   "file": "music/uk_water_music_2.opus",
+   "title": "File:Handel's Water Music - 12. Alla hornpipe - Chamber Orchestra - United States Marine Band.opus",
+   "size": 3911359,
+   "length": 228.661,
+   "q": "Alla Hornpipe"
+  }
  ]
 }

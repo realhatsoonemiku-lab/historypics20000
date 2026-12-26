@@ -4444,7 +4444,22 @@
    "q": "Flamanville EPR"
   }
  ],
- "fr_louis_xi2": [],
+ "fr_louis_xi2": [
+  {
+   "file": "images/fr_louis_xi2/0.jpg",
+   "title": "File:Louis XI (1423-1483).jpg",
+   "w": 1575,
+   "h": 2582,
+   "q": "Louis XI"
+  },
+  {
+   "file": "images/fr_louis_xi2/1.jpg",
+   "title": "File:Louis XI and the Herald, 1475.jpg",
+   "w": 1956,
+   "h": 1834,
+   "q": "Louis XI"
+  }
+ ],
  "fr_huguenots2": [
   {
    "file": "images/fr_huguenots2/0.jpg",

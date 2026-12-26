@@ -4538,5 +4538,21 @@
    "h": 5694,
    "q": "Victoria Memorial Kolkata"
   }
+ ],
+ "uk_darwin": [
+  {
+   "file": "images/uk_darwin/0.jpg",
+   "title": "File:Charles Darwin by Julia Margaret Cameron, c. 1868.jpg",
+   "w": 2348,
+   "h": 2916,
+   "q": "Charles Darwin"
+  },
+  {
+   "file": "images/uk_darwin/1.jpg",
+   "title": "File:Charles Robert Darwin by John Collier.jpg",
+   "w": 2400,
+   "h": 3124,
+   "q": "Charles Darwin"
+  }
  ]
 }

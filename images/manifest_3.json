@@ -4337,5 +4337,21 @@
    "q": "Nigel Farage Reform UK"
   }
  ],
- "uk_stormont": []
+ "uk_stormont": [],
+ "uk_bayeux": [
+  {
+   "file": "images/uk_bayeux/0.jpg",
+   "title": "File:Bayeux Tapestry scene57 Harold death.jpg",
+   "w": 2948,
+   "h": 2568,
+   "q": "Bayeux Tapestry Harold"
+  },
+  {
+   "file": "images/uk_bayeux/1.jpg",
+   "title": "File:Tapisserie de Bayeux, p1.jpg",
+   "w": 64000,
+   "h": 1464,
+   "q": "Bayeux Tapestry Harold"
+  }
+ ]
 }

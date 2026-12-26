@@ -4652,5 +4652,28 @@
    "h": 2479,
    "q": "Tower of London"
   }
+ ],
+ "uk_dreadnought2": [
+  {
+   "file": "images/uk_dreadnought2/0.jpg",
+   "title": "File:HMS Dreadnought 1906 H61017.jpg",
+   "w": 3001,
+   "h": 2258,
+   "q": "HMS Dreadnought 1906"
+  },
+  {
+   "file": "images/uk_dreadnought2/1.jpg",
+   "title": "File:EB1911 Ship Fig. 63 - HMS 'Dreadnought'.png",
+   "w": 909,
+   "h": 505,
+   "q": "HMS Dreadnought 1906"
+  },
+  {
+   "file": "images/uk_dreadnought2/2.jpg",
+   "title": "File:HMS Dreadnought (1706) (50904377063).jpg",
+   "w": 4555,
+   "h": 2997,
+   "q": "HMS Dreadnought"
+  }
  ]
 }

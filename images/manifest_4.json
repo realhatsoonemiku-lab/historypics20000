@@ -4244,7 +4244,22 @@
    "q": "Crystal Palace Great Exhibition 1851"
   }
  ],
- "uk_gladstone": [],
+ "uk_gladstone": [
+  {
+   "file": "images/uk_gladstone/0.jpg",
+   "title": "File:William Ewart Gladstone, 1892 (cropped).jpg",
+   "w": 2176,
+   "h": 2932,
+   "q": "William Ewart Gladstone"
+  },
+  {
+   "file": "images/uk_gladstone/1.jpg",
+   "title": "File:William-Ewart-Gladstone (cropped).jpg",
+   "w": 503,
+   "h": 747,
+   "q": "William Ewart Gladstone"
+  }
+ ],
  "uk_suffragettes": [],
  "uk_blitz": [],
  "uk_suez_1956": [

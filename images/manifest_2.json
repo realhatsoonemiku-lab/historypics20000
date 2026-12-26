@@ -4526,7 +4526,22 @@
    "q": "Heath signing Treaty of Accession 1972"
   }
  ],
- "uk_miners": [],
+ "uk_miners": [
+  {
+   "file": "images/uk_miners/0.jpg",
+   "title": "File:Miners strike rally London 1984.jpg",
+   "w": 800,
+   "h": 577,
+   "q": "Miners' strike 1984"
+  },
+  {
+   "file": "images/uk_miners/1.jpg",
+   "title": "File:Badge, UK miners' strike (1984\u201385) J2.jpg",
+   "w": 3350,
+   "h": 3313,
+   "q": "Miners' strike 1984"
+  }
+ ],
  "uk_cameron": [],
  "uk_covid": [
   {

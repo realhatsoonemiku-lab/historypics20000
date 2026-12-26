@@ -4653,7 +4653,36 @@
    "q": "Bill of Rights 1689 document"
   }
  ],
- "uk_quebec": [],
+ "uk_quebec": [
+  {
+   "file": "images/uk_quebec/0.jpg",
+   "title": "File:Benjamin West 005.jpg",
+   "w": 3456,
+   "h": 2304,
+   "q": "The Death of General Wolfe"
+  },
+  {
+   "file": "images/uk_quebec/1.jpg",
+   "title": "File:The Death of General Wolfe B.West,1770.jpg",
+   "w": 3456,
+   "h": 2304,
+   "q": "The Death of General Wolfe"
+  },
+  {
+   "file": "images/uk_quebec/2.jpg",
+   "title": "File:Battle of Quebec 1759 SLNSW FL3542480.jpg",
+   "w": 5376,
+   "h": 2242,
+   "q": "Battle of Quebec 1759"
+  },
+  {
+   "file": "images/uk_quebec/3.jpg",
+   "title": "File:A View of the taking of Quebec Sept 13th 1759.jpg",
+   "w": 540,
+   "h": 349,
+   "q": "Battle of Quebec 1759"
+  }
+ ],
  "uk_wellington": [],
  "uk_peterloo": [],
  "uk_india": [

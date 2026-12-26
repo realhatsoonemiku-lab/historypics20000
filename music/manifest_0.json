@@ -2038,7 +2038,15 @@
    "q": "Strauss Zarathustra"
   }
  ],
- "bizet_carmen": [],
+ "bizet_carmen": [
+  {
+   "file": "music/bizet_carmen_0.ogg",
+   "title": "File:Carmen - Prelude to Act 1.ogg",
+   "size": 1820266,
+   "length": 125.05195011337868,
+   "q": "Carmen Prelude Bizet"
+  }
+ ],
  "faure_requiem": [],
  "marseillaise": [
   {

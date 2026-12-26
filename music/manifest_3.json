@@ -2126,5 +2126,21 @@
    "length": 993.181,
    "q": "Elgar Cello Concerto"
   }
+ ],
+ "uk_purcell_abdelazer": [
+  {
+   "file": "music/uk_purcell_abdelazer_0.flac",
+   "title": "File:Purcell TheFairyQueen SecondMusic Rondeau Z629 Esmuc.flac",
+   "size": 7153445,
+   "length": 84.92922902494331,
+   "q": "Purcell Rondeau"
+  },
+  {
+   "file": "music/uk_purcell_abdelazer_1.ogg",
+   "title": "File:Purcell Henry - Abdelazer Suite.ogg",
+   "size": 25865093,
+   "length": 1023.0668480725624,
+   "q": "Purcell Rondeau"
+  }
  ]
 }

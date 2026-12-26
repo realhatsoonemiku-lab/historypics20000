@@ -4495,7 +4495,22 @@
    "q": "Anthony Eden"
   }
  ],
- "uk_kennedy_macmillan": [],
+ "uk_kennedy_macmillan": [
+  {
+   "file": "images/uk_kennedy_macmillan/0.jpg",
+   "title": "File:Winston Churchill with Franklin D. Roosevelt on board USS Augusta (CA-31) on 9 August 1941 (NH 67201).jpg",
+   "w": 5684,
+   "h": 4558,
+   "q": "Churchill Roosevelt Atlantic Charter"
+  },
+  {
+   "file": "images/uk_kennedy_macmillan/1.jpg",
+   "title": "File:Churchill joins FDR aboard USS Augusta for Atlantic Charter meeting, August 9, 1941.jpg",
+   "w": 2236,
+   "h": 2756,
+   "q": "Churchill Roosevelt Atlantic Charter"
+  }
+ ],
  "uk_good_friday": [
   {
    "file": "images/uk_good_friday/0.jpg",

@@ -4321,5 +4321,21 @@
    "h": 4252,
    "q": "Charles I Van Dyck"
   }
+ ],
+ "uk_st_pauls": [
+  {
+   "file": "images/uk_st_pauls/0.jpg",
+   "title": "File:St Paul's Cathedral Dome from One New Change - Square Crop.jpg",
+   "w": 7514,
+   "h": 7514,
+   "q": "St Paul's Cathedral dome"
+  },
+  {
+   "file": "images/uk_st_pauls/1.jpg",
+   "title": "File:St Paul's Cathedral Interior Dome 3, London, UK - Diliff.jpg",
+   "w": 6000,
+   "h": 6009,
+   "q": "St Paul's Cathedral dome"
+  }
  ]
 }

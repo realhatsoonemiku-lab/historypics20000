@@ -4584,5 +4584,21 @@
    "h": 2400,
    "q": "Eurofighter Typhoon RAF"
   }
+ ],
+ "uk_canterbury": [
+  {
+   "file": "images/uk_canterbury/0.jpg",
+   "title": "File:Canterbury Cathedral Tower Ceiling.jpg",
+   "w": 5634,
+   "h": 5628,
+   "q": "Canterbury Cathedral"
+  },
+  {
+   "file": "images/uk_canterbury/1.jpg",
+   "title": "File:Canterbury Cathedral Becket's Crown, Kent, UK - Diliff.jpg",
+   "w": 5362,
+   "h": 6899,
+   "q": "Canterbury Cathedral"
+  }
  ]
 }

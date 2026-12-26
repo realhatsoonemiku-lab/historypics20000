@@ -2072,7 +2072,22 @@
    "q": "La Marseillaise"
   }
  ],
- "fr_clair": [],
+ "fr_clair": [
+  {
+   "file": "music/fr_clair_0.ogg",
+   "title": "File:Clair de lune (Claude Debussy) Suite bergamasque.ogg",
+   "size": 15740765,
+   "length": 304.0885260770975,
+   "q": "Suite bergamasque Clair de lune"
+  },
+  {
+   "file": "music/fr_clair_1.opus",
+   "title": "File:Clair de Lune by Claude Debussy (1905, piano solo).opus",
+   "size": 5214866,
+   "length": 275.841,
+   "q": "Suite bergamasque Clair de lune"
+  }
+ ],
  "fr_carmen": [
   {
    "file": "music/fr_carmen_0.ogg",

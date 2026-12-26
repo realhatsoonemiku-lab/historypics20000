@@ -2079,5 +2079,14 @@
  ],
  "uk_purcell_mary": [],
  "uk_tallis": [],
- "uk_elgar_imperial": []
+ "uk_elgar_imperial": [],
+ "uk_tallis2": [
+  {
+   "file": "music/uk_tallis2_0.ogg",
+   "title": "File:Spem in alium.ogg",
+   "size": 2132629,
+   "length": 123.216,
+   "q": "Spem in alium"
+  }
+ ]
 }

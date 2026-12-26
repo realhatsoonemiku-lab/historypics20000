@@ -2061,7 +2061,22 @@
    "q": "Chopin Nocturne"
   }
  ],
- "uk_holst_mars": [],
+ "uk_holst_mars": [
+  {
+   "file": "music/uk_holst_mars_0.ogg",
+   "title": "File:Gustav Holst - the planets, op. 32 - i. mars, the bringer of war.ogg",
+   "size": 11020465,
+   "length": 498.2334693877551,
+   "q": "Holst Mars"
+  },
+  {
+   "file": "music/uk_holst_mars_1.ogg",
+   "title": "File:Holst, The Planets, Op. 32 - I. Mars, the Bringer of War.ogg",
+   "size": 1101750,
+   "length": 61.04616780045352,
+   "q": "Holst Mars"
+  }
+ ],
  "uk_purcell_mary": [],
  "uk_tallis": [],
  "uk_elgar_imperial": []

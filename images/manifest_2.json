@@ -4530,5 +4530,21 @@
    "h": 480,
    "q": "Boudica statue Westminster Bridge"
   }
+ ],
+ "uk_yorktown": [
+  {
+   "file": "images/uk_yorktown/0.jpg",
+   "title": "File:Surrender of Lord Cornwallis.jpg",
+   "w": 3000,
+   "h": 1978,
+   "q": "Surrender of Lord Cornwallis Trumbull"
+  },
+  {
+   "file": "images/uk_yorktown/1.jpg",
+   "title": "File:Surrender of Lord Cornwallis (cropped).jpg",
+   "w": 3000,
+   "h": 1685,
+   "q": "Surrender of Lord Cornwallis Trumbull"
+  }
  ]
 }

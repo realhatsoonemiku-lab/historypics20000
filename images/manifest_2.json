@@ -4312,5 +4312,21 @@
    "q": "Lindisfarne Priory"
   }
  ],
- "uk_de_montfort": []
+ "uk_de_montfort": [],
+ "uk_shakespeare": [
+  {
+   "file": "images/uk_shakespeare/0.jpg",
+   "title": "File:Shakespeare.jpg",
+   "w": 2400,
+   "h": 3059,
+   "q": "Shakespeare Chandos portrait"
+  },
+  {
+   "file": "images/uk_shakespeare/1.jpg",
+   "title": "File:William Shakespeare by John Taylor, edited.jpg",
+   "w": 2400,
+   "h": 3059,
+   "q": "Shakespeare Chandos portrait"
+  }
+ ]
 }

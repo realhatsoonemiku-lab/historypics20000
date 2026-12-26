@@ -3993,7 +3993,22 @@
    "q": "Libert\u00e9 \u00c9galit\u00e9 Fraternit\u00e9 mairie"
   }
  ],
- "fr_may68": [],
+ "fr_may68": [
+  {
+   "file": "images/fr_may68/0.jpg",
+   "title": "File:Paris July 1968.jpg",
+   "w": 1191,
+   "h": 1618,
+   "q": "May 1968 Paris"
+  },
+  {
+   "file": "images/fr_may68/1.jpg",
+   "title": "File:Situationist.jpg",
+   "w": 800,
+   "h": 600,
+   "q": "May 1968 Paris"
+  }
+ ],
  "fr_chirac": [
   {
    "file": "images/fr_chirac/0.jpg",

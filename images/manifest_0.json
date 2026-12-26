@@ -4525,5 +4525,21 @@
    "h": 2832,
    "q": "John Swinney"
   }
+ ],
+ "uk_sutton_hoo": [
+  {
+   "file": "images/uk_sutton_hoo/0.jpg",
+   "title": "File:Sutton Hoo helmet 2016.png",
+   "w": 1949,
+   "h": 2791,
+   "q": "Sutton Hoo helmet"
+  },
+  {
+   "file": "images/uk_sutton_hoo/1.jpg",
+   "title": "File:Sutton Hoo Helmet maquette.jpg",
+   "w": 517,
+   "h": 1044,
+   "q": "Sutton Hoo helmet"
+  }
  ]
 }

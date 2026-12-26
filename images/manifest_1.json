@@ -4522,5 +4522,21 @@
  ],
  "uk_quebec": [],
  "uk_wellington": [],
- "uk_peterloo": []
+ "uk_peterloo": [],
+ "uk_india": [
+  {
+   "file": "images/uk_india/0.jpg",
+   "title": "File:Victoria Memorial Kolkata at night.jpg",
+   "w": 6681,
+   "h": 4454,
+   "q": "Victoria Memorial Kolkata"
+  },
+  {
+   "file": "images/uk_india/1.jpg",
+   "title": "File:Victoria Memorial situated in Kolkata.jpg",
+   "w": 12725,
+   "h": 5694,
+   "q": "Victoria Memorial Kolkata"
+  }
+ ]
 }

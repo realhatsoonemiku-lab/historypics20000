@@ -4305,5 +4305,21 @@
    "h": 3374,
    "q": "Tintern Abbey ruins"
   }
+ ],
+ "uk_charles_i": [
+  {
+   "file": "images/uk_charles_i/0.jpg",
+   "title": "File:Anthonis van Dyck - Equestrian Portrait of Charles I - National Gallery, London.jpg",
+   "w": 3349,
+   "h": 4226,
+   "q": "Charles I Van Dyck"
+  },
+  {
+   "file": "images/uk_charles_i/1.jpg",
+   "title": "File:Sir Anthony Van Dyck - Charles I (1600-49) - Google Art Project.jpg",
+   "w": 5076,
+   "h": 4252,
+   "q": "Charles I Van Dyck"
+  }
  ]
 }

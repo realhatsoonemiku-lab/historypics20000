@@ -4327,7 +4327,22 @@
    "q": "Lindisfarne Priory"
   }
  ],
- "uk_de_montfort": [],
+ "uk_de_montfort": [
+  {
+   "file": "images/uk_de_montfort/0.jpg",
+   "title": "File:Toulouse - Plaque de Simon de Monfort.jpg",
+   "w": 3467,
+   "h": 2280,
+   "q": "Simon de Montfort"
+  },
+  {
+   "file": "images/uk_de_montfort/1.jpg",
+   "title": "File:Simon de Montfort bas-relief in the U.S. House of Representatives chamber.jpg",
+   "w": 321,
+   "h": 400,
+   "q": "Simon de Montfort"
+  }
+ ],
  "uk_shakespeare": [
   {
    "file": "images/uk_shakespeare/0.jpg",

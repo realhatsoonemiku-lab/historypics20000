@@ -3949,7 +3949,22 @@
    "q": "J'Accuse...!"
   }
  ],
- "fr_monnet": [],
+ "fr_monnet": [
+  {
+   "file": "images/fr_monnet/0.jpg",
+   "title": "File:Jean Monnet.jpg",
+   "w": 1478,
+   "h": 2048,
+   "q": "Jean Monnet"
+  },
+  {
+   "file": "images/fr_monnet/1.jpg",
+   "title": "File:Jean Monnet (cropped).jpg",
+   "w": 166,
+   "h": 250,
+   "q": "Jean Monnet"
+  }
+ ],
  "fr_de_gaulle": [
   {
    "file": "images/fr_de_gaulle/0.jpg",

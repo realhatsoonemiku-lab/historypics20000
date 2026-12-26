@@ -4544,5 +4544,21 @@
    "q": "Manchester skyline"
   }
  ],
- "uk_henry_ii": []
+ "uk_henry_ii": [],
+ "uk_slave_trade": [
+  {
+   "file": "images/uk_slave_trade/0.jpg",
+   "title": "File:'The slave ship Brooks' RMG F0872.tiff",
+   "w": 3800,
+   "h": 3000,
+   "q": "Brookes slave ship plan"
+  },
+  {
+   "file": "images/uk_slave_trade/1.jpg",
+   "title": "File:'The slave ship Brooks' RMG E0406.tiff",
+   "w": 3285,
+   "h": 3800,
+   "q": "Brookes slave ship plan"
+  }
+ ]
 }

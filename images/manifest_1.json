@@ -4532,7 +4532,36 @@
    "q": "Runnymede"
   }
  ],
- "uk_armada": [],
+ "uk_armada": [
+  {
+   "file": "images/uk_armada/0.jpg",
+   "title": "File:Monumento \u00e1 Armada Espa\u00f1ola.003 - San Cibrao (Cervo).jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Spanish Armada"
+  },
+  {
+   "file": "images/uk_armada/1.jpg",
+   "title": "File:Invincible Armada.jpg",
+   "w": 2500,
+   "h": 1956,
+   "q": "Spanish Armada"
+  },
+  {
+   "file": "images/uk_armada/2.jpg",
+   "title": "File:Defeat of the Spanish Armada, 8 August 1588 RMG BHC0264.tiff",
+   "w": 7200,
+   "h": 5539,
+   "q": "Defeat of the Spanish Armada Loutherbourg"
+  },
+  {
+   "file": "images/uk_armada/3.jpg",
+   "title": "File:Loutherbourg-Spanish Armada.jpg",
+   "w": 7200,
+   "h": 5539,
+   "q": "Defeat of the Spanish Armada Loutherbourg"
+  }
+ ],
  "uk_execution_1649": [],
  "uk_bill_rights": [
   {

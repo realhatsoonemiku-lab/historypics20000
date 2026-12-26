@@ -4543,5 +4543,21 @@
    "h": 1270,
    "q": "Armada Portrait Elizabeth I"
   }
+ ],
+ "uk_naseby": [
+  {
+   "file": "images/uk_naseby/0.jpg",
+   "title": "File:Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden.jpg",
+   "w": 9656,
+   "h": 7000,
+   "q": "English Civil War battle painting"
+  },
+  {
+   "file": "images/uk_naseby/1.jpg",
+   "title": "File:Civil War Battle Scene 1887 William T Trego.png",
+   "w": 3000,
+   "h": 1958,
+   "q": "English Civil War battle painting"
+  }
  ]
 }

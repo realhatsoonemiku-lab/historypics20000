@@ -2842,5 +2842,157 @@
  "uk_windrush": [
   "Empire Windrush ship",
   "HMT Empire Windrush"
+ ],
+ "uk_alfred2": [
+  "Alfred the Great",
+  "King Alfred statue"
+ ],
+ "uk_commons2": [
+  "House of Commons chamber",
+  "House of Commons of the United Kingdom"
+ ],
+ "uk_downing2": [
+  "10 Downing Street",
+  "Downing Street door"
+ ],
+ "uk_hadrians_wall2": [
+  "Hadrian's Wall",
+  "Hadrians Wall Northumberland"
+ ],
+ "uk_henry_ii2": [
+  "Henry II England",
+  "Henry II effigy Fontevraud"
+ ],
+ "uk_tower_london2": [
+  "Tower of London",
+  "White Tower London"
+ ],
+ "uk_james_i2": [
+  "James VI and I",
+  "James I of England portrait"
+ ],
+ "uk_royal_navy2": [
+  "Battle of the Nile",
+  "ship of the line painting"
+ ],
+ "uk_truss2": [
+  "Liz Truss",
+  "Elizabeth Truss"
+ ],
+ "uk_adam_smith2": [
+  "Adam Smith",
+  "Adam Smith statue Edinburgh"
+ ],
+ "uk_boer_war2": [
+  "Boer War",
+  "Battle of Spion Kop"
+ ],
+ "uk_dreadnought2": [
+  "HMS Dreadnought 1906",
+  "HMS Dreadnought"
+ ],
+ "uk_gladstone2": [
+  "William Ewart Gladstone",
+  "Gladstone portrait"
+ ],
+ "uk_ironbridge2": [
+  "Iron Bridge Shropshire",
+  "Ironbridge"
+ ],
+ "uk_peterloo2": [
+  "Peterloo Massacre",
+  "Peterloo"
+ ],
+ "uk_reform_1832b": [
+  "Palace of Westminster painting",
+  "Houses of Parliament Turner"
+ ],
+ "uk_watt2": [
+  "James Watt",
+  "James Watt portrait"
+ ],
+ "uk_blitz2": [
+  "St Pauls Survives",
+  "The Blitz London"
+ ],
+ "uk_churchill2": [
+  "Winston Churchill",
+  "Churchill 1941"
+ ],
+ "uk_dday2": [
+  "Normandy landings",
+  "Omaha Beach 1944"
+ ],
+ "uk_easter_rising2": [
+  "Easter Rising",
+  "General Post Office Dublin 1916"
+ ],
+ "uk_general_strike2": [
+  "General Strike 1926",
+  "1926 United Kingdom general strike"
+ ],
+ "uk_india_1947b": [
+  "Partition of India",
+  "Indian independence 1947"
+ ],
+ "uk_kennedy_macmillan2": [
+  "Kennedy Macmillan",
+  "Macmillan Kennedy Bermuda"
+ ],
+ "uk_suffragettes2": [
+  "Emmeline Pankhurst",
+  "Suffragette"
+ ],
+ "uk_windrush2": [
+  "Empire Windrush",
+  "Windrush"
+ ],
+ "uk_winter_discontent2": [
+  "Winter of Discontent",
+  "James Callaghan"
+ ],
+ "uk_blair2": [
+  "Tony Blair",
+  "Tony Blair 2003"
+ ],
+ "uk_crash_2008b": [
+  "Northern Rock",
+  "Northern Rock queue"
+ ],
+ "uk_eu_flags2": [
+  "Berlaymont",
+  "European Commission building"
+ ],
+ "uk_great_wall2": [
+  "Great Wall of China",
+  "Mutianyu"
+ ],
+ "uk_healey2": [
+  "John Healey",
+  "John Healey MP"
+ ],
+ "uk_holyrood2": [
+  "Scottish Parliament Building",
+  "Holyrood Edinburgh parliament"
+ ],
+ "uk_indyref2": [
+  "Scottish independence referendum",
+  "Yes Scotland"
+ ],
+ "uk_miners2": [
+  "Miners' strike 1984",
+  "miners strike"
+ ],
+ "uk_ve_day2": [
+  "VE Day London",
+  "VE Day 1945"
+ ],
+ "uk_suez_canal2": [
+  "Suez Canal",
+  "Suez canal ship"
+ ],
+ "uk_hastings2": [
+  "Battle of Hastings",
+  "Battle Abbey"
  ]
 }

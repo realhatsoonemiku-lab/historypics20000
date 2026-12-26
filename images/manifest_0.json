@@ -4539,7 +4539,22 @@
    "q": "House of Lords chamber"
   }
  ],
- "uk_king_charles": [],
+ "uk_king_charles": [
+  {
+   "file": "images/uk_king_charles/0.jpg",
+   "title": "File:President Joe Biden and His Majesty King Charles III pose for a photograph.jpg",
+   "w": 4096,
+   "h": 2731,
+   "q": "King Charles III 2023"
+  },
+  {
+   "file": "images/uk_king_charles/1.jpg",
+   "title": "File:King Charles III (July 2023).jpg",
+   "w": 727,
+   "h": 1025,
+   "q": "King Charles III 2023"
+  }
+ ],
  "uk_swinney": [],
  "uk_sutton_hoo": [],
  "uk_magna_carta": [

@@ -4481,5 +4481,21 @@
    "h": 3712,
    "q": "Theresa May 2017"
   }
+ ],
+ "uk_queen_funeral": [
+  {
+   "file": "images/uk_queen_funeral/0.jpg",
+   "title": "File:Queen Elizabeth II's Funeral and Procession (19.Sep.2022) - 09.jpg",
+   "w": 5472,
+   "h": 3648,
+   "q": "Funeral of Elizabeth II"
+  },
+  {
+   "file": "images/uk_queen_funeral/1.jpg",
+   "title": "File:List of dignitaries at the state funeral of Elizabeth II on a map (9).png",
+   "w": 7192,
+   "h": 3683,
+   "q": "Funeral of Elizabeth II"
+  }
  ]
 }

@@ -4633,5 +4633,21 @@
  ],
  "uk_adam_smith": [],
  "uk_alfred2": [],
- "uk_james_i2": []
+ "uk_james_i2": [],
+ "uk_gladstone2": [
+  {
+   "file": "images/uk_gladstone2/0.jpg",
+   "title": "File:Portrait of Gladstone (4672756).jpg",
+   "w": 1200,
+   "h": 1920,
+   "q": "Gladstone portrait"
+  },
+  {
+   "file": "images/uk_gladstone2/1.jpg",
+   "title": "File:Portrait of Herbert Gladstone (4670771).jpg",
+   "w": 1200,
+   "h": 1765,
+   "q": "Gladstone portrait"
+  }
+ ]
 }

@@ -4794,5 +4794,21 @@
    "h": 2784,
    "q": "Boris Johnson"
   }
+ ],
+ "uk_aukus": [
+  {
+   "file": "images/uk_aukus/0.jpg",
+   "title": "File:SSN-AUKUS submarine.jpg",
+   "w": 1500,
+   "h": 844,
+   "q": "AUKUS"
+  },
+  {
+   "file": "images/uk_aukus/1.jpg",
+   "title": "File:MV Stoker, ADV Cape Solander, USS Emory S. Land (AS-39), USS Hawaii (SSN-776) and HMAS Stalwart (A304) at HMAS Stirling, Western Australia, August 2024.jpg",
+   "w": 4608,
+   "h": 624,
+   "q": "AUKUS"
+  }
  ]
 }

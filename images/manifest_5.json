@@ -4288,7 +4288,22 @@
   }
  ],
  "uk_healey": [],
- "uk_hadrians_wall": [],
+ "uk_hadrians_wall": [
+  {
+   "file": "images/uk_hadrians_wall/0.jpg",
+   "title": "File:Hadrian's Wall on Housesteads Crags - 06.jpg",
+   "w": 6744,
+   "h": 4500,
+   "q": "Hadrian's Wall Northumberland"
+  },
+  {
+   "file": "images/uk_hadrians_wall/1.jpg",
+   "title": "File:2018-06-07 Sycamore Gap Tree (Acer pseudoplatanus), next to Hadrian\u2019s Wall UK.jpg",
+   "w": 5445,
+   "h": 2932,
+   "q": "Hadrian's Wall Northumberland"
+  }
+ ],
  "uk_domesday": [
   {
    "file": "images/uk_domesday/0.jpg",

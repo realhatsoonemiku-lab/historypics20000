@@ -4265,5 +4265,21 @@
    "q": "Brexit referendum"
   }
  ],
- "uk_sunak": []
+ "uk_sunak": [],
+ "uk_queen_elizabeth_carrier": [
+  {
+   "file": "images/uk_queen_elizabeth_carrier/0.jpg",
+   "title": "File:HMS Queen Elizabeth conducts vital system tests off the coast of Scotland MOD 45162795.jpg",
+   "w": 2918,
+   "h": 1945,
+   "q": "HMS Queen Elizabeth R08"
+  },
+  {
+   "file": "images/uk_queen_elizabeth_carrier/1.jpg",
+   "title": "File:HMS Queen Elizabeth Duqm Port Oman.jpg",
+   "w": 6575,
+   "h": 4298,
+   "q": "HMS Queen Elizabeth R08"
+  }
+ ]
 }

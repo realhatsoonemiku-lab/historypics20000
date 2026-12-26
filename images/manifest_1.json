@@ -4503,5 +4503,21 @@
  "uk_alfred": [],
  "uk_runnymede": [],
  "uk_armada": [],
- "uk_execution_1649": []
+ "uk_execution_1649": [],
+ "uk_bill_rights": [
+  {
+   "file": "images/uk_bill_rights/0.jpg",
+   "title": "File:English Bill of Rights of 1689.jpg",
+   "w": 304,
+   "h": 614,
+   "q": "Bill of Rights 1689 document"
+  },
+  {
+   "file": "images/uk_bill_rights/1.jpg",
+   "title": "File:Historic Documents From the House of Lords TR1142.jpg",
+   "w": 1300,
+   "h": 951,
+   "q": "Bill of Rights 1689 document"
+  }
+ ]
 }

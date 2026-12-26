@@ -2143,22 +2143,7 @@
    "q": "Holst Jupiter"
   }
  ],
- "uk_rule_britannia": [
-  {
-   "file": "music/uk_rule_britannia_0.oga",
-   "title": "File:'Rule, Britannia!' (United States Army Strings).oga",
-   "size": 3295894,
-   "length": 76.71,
-   "q": "Rule, Britannia"
-  },
-  {
-   "file": "music/uk_rule_britannia_1.ogg",
-   "title": "File:Rule, Britannia.ogg",
-   "size": 4141843,
-   "length": 247.13727891156464,
-   "q": "Rule, Britannia"
-  }
- ],
+ "uk_rule_britannia": [],
  "uk_lark": [],
  "uk_dambusters": []
 }

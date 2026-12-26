@@ -4281,5 +4281,21 @@
    "h": 4298,
    "q": "HMS Queen Elizabeth R08"
   }
+ ],
+ "uk_great_bible": [
+  {
+   "file": "images/uk_great_bible/0.jpg",
+   "title": "File:Great Bible 1539.jpg",
+   "w": 4378,
+   "h": 6511,
+   "q": "Great Bible 1539 title page"
+  },
+  {
+   "file": "images/uk_great_bible/1.jpg",
+   "title": "File:Great Bible title cover.jpg",
+   "w": 410,
+   "h": 600,
+   "q": "Great Bible 1539 title page"
+  }
  ]
 }

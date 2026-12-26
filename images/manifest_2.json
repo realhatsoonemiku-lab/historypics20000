@@ -4437,7 +4437,22 @@
    "q": "Iron Bridge Coalbrookdale"
   }
  ],
- "uk_reform_1832": [],
+ "uk_reform_1832": [
+  {
+   "file": "images/uk_reform_1832/0.jpg",
+   "title": "File:The House of Commons, 1833 by Sir George Hayter.jpg",
+   "w": 2400,
+   "h": 1439,
+   "q": "House of Commons 1833 Hayter"
+  },
+  {
+   "file": "images/uk_reform_1832/1.jpg",
+   "title": "File:Charles Hamilton, 1833 by Sir George Hayter (cropped).jpg",
+   "w": 67,
+   "h": 102,
+   "q": "House of Commons 1833 Hayter"
+  }
+ ],
  "uk_opium_war": [
   {
    "file": "images/uk_opium_war/0.jpg",
@@ -4511,22 +4526,7 @@
    "q": "Heath signing Treaty of Accession 1972"
   }
  ],
- "uk_miners": [
-  {
-   "file": "images/uk_miners/0.jpg",
-   "title": "File:Miners strike rally London 1984.jpg",
-   "w": 800,
-   "h": 577,
-   "q": "Miners' strike 1984"
-  },
-  {
-   "file": "images/uk_miners/1.jpg",
-   "title": "File:Badge, UK miners' strike (1984\u201385) J2.jpg",
-   "w": 3350,
-   "h": 3313,
-   "q": "Miners' strike 1984"
-  }
- ],
+ "uk_miners": [],
  "uk_cameron": [],
  "uk_covid": [
   {
@@ -4577,101 +4577,5 @@
    "q": "Surrender of Lord Cornwallis Trumbull"
   }
  ],
- "uk_windrush": [
-  {
-   "file": "images/uk_windrush/0.jpg",
-   "title": "File:HMT Empire Windrush FL9448.jpg",
-   "w": 3508,
-   "h": 1877,
-   "q": "Empire Windrush ship"
-  },
-  {
-   "file": "images/uk_windrush/1.jpg",
-   "title": "File:Windrush.jpg",
-   "w": 332,
-   "h": 200,
-   "q": "Empire Windrush ship"
-  }
- ],
- "uk_tower_london2": [
-  {
-   "file": "images/uk_tower_london2/0.jpg",
-   "title": "File:Jubilee and Munin, Ravens, Tower of London 2016-04-30.jpg",
-   "w": 2723,
-   "h": 2723,
-   "q": "Tower of London"
-  },
-  {
-   "file": "images/uk_tower_london2/1.jpg",
-   "title": "File:Tower of London viewed from the River Thames.jpg",
-   "w": 3948,
-   "h": 2479,
-   "q": "Tower of London"
-  }
- ],
- "uk_dreadnought2": [
-  {
-   "file": "images/uk_dreadnought2/0.jpg",
-   "title": "File:HMS Dreadnought 1906 H61017.jpg",
-   "w": 3001,
-   "h": 2258,
-   "q": "HMS Dreadnought 1906"
-  },
-  {
-   "file": "images/uk_dreadnought2/1.jpg",
-   "title": "File:EB1911 Ship Fig. 63 - HMS 'Dreadnought'.png",
-   "w": 909,
-   "h": 505,
-   "q": "HMS Dreadnought 1906"
-  }
- ],
- "uk_blitz2": [
-  {
-   "file": "images/uk_blitz2/0.jpg",
-   "title": "File:St Paul's Survives.jpg",
-   "w": 2626,
-   "h": 3219,
-   "q": "St Pauls Survives"
-  },
-  {
-   "file": "images/uk_blitz2/1.jpg",
-   "title": "File:London Burns, St.Paul's Survives - geograph.org.uk - 4777957.jpg",
-   "w": 3360,
-   "h": 2688,
-   "q": "St Pauls Survives"
-  }
- ],
- "uk_kennedy_macmillan2": [
-  {
-   "file": "images/uk_kennedy_macmillan2/0.jpg",
-   "title": "File:JFKWHP-ST-A22-1-61 President John F. Kennedy with Prime Minister Harold Macmillan of Great Britain in Bermuda.jpg",
-   "w": 6793,
-   "h": 6763,
-   "q": "Kennedy Macmillan"
-  },
-  {
-   "file": "images/uk_kennedy_macmillan2/1.jpg",
-   "title": "File:President John F. Kennedy and Prime Minister of Great Britain, Harold Macmillan, Inspect Honor Guard Troops - DPLA - a2ac838d99b79585ae06ad5082a89584.jpg",
-   "w": 3126,
-   "h": 3150,
-   "q": "Kennedy Macmillan"
-  }
- ],
- "uk_eu_flags2": [
-  {
-   "file": "images/uk_eu_flags2/0.jpg",
-   "title": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
-   "w": 5180,
-   "h": 2894,
-   "q": "Berlaymont"
-  },
-  {
-   "file": "images/uk_eu_flags2/1.jpg",
-   "title": "File:Berlaymont EU Building-Brussels.jpg",
-   "w": 3000,
-   "h": 3887,
-   "q": "Berlaymont"
-  }
- ],
- "uk_ve_day2": []
+ "uk_windrush": []
 }

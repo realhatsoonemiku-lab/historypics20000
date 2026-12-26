@@ -4201,5 +4201,21 @@
  ],
  "uk_gladstone": [],
  "uk_suffragettes": [],
- "uk_blitz": []
+ "uk_blitz": [],
+ "uk_suez_1956": [
+  {
+   "file": "images/uk_suez_1956/0.jpg",
+   "title": "File:Port Said from air.jpg",
+   "w": 1300,
+   "h": 956,
+   "q": "Port Said 1956"
+  },
+  {
+   "file": "images/uk_suez_1956/1.jpg",
+   "title": "File:British-Troops-Distribute-Food-In-Port-Said-1941-142341993629.jpg",
+   "w": 995,
+   "h": 865,
+   "q": "Port Said 1956"
+  }
+ ]
 }

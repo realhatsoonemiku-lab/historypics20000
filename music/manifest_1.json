@@ -2042,7 +2042,29 @@
    "q": "Can-can Offenbach"
   }
  ],
- "fr_bolero": [],
+ "fr_bolero": [
+  {
+   "file": "music/fr_bolero_0.ogg",
+   "title": "File:Bolero-Maurice Ravel-Paris Orchestra-Charles Munch-1956.ogg",
+   "size": 13030304,
+   "length": 1027.7355102040817,
+   "q": "Ravel Bolero orchestra"
+  },
+  {
+   "file": "music/fr_bolero_1.ogg",
+   "title": "File:Bolero-Maurice Ravel-Berlin Symphonic Orchestra-Ferenc Fricsay-November 1959.ogg",
+   "size": 8768114,
+   "length": 806.0,
+   "q": "Ravel Bolero orchestra"
+  },
+  {
+   "file": "music/fr_bolero_2.wav",
+   "title": "File:Bolero \"Torear por lo fino\" - original.wav",
+   "size": 30923474,
+   "length": 214.74604166666666,
+   "q": "Bol\u00e9ro"
+  }
+ ],
  "fr_lully": [
   {
    "file": "music/fr_lully_0.ogg",

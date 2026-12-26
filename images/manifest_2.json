@@ -4422,5 +4422,21 @@
   }
  ],
  "uk_ironbridge": [],
- "uk_reform_1832": []
+ "uk_reform_1832": [],
+ "uk_opium_war": [
+  {
+   "file": "images/uk_opium_war/0.jpg",
+   "title": "File:Destroying Chinese war junks, by E. Duncan (1843).jpg",
+   "w": 1040,
+   "h": 681,
+   "q": "First Opium War"
+  },
+  {
+   "file": "images/uk_opium_war/1.jpg",
+   "title": "File:Opium War cannon Windsor Castle.jpg",
+   "w": 2992,
+   "h": 2992,
+   "q": "First Opium War"
+  }
+ ]
 }

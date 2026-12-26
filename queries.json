@@ -2284,5 +2284,511 @@
   "Jean Moulin résistant",
   "Jean Moulin 1940",
   "Jean Moulin photo écharpe"
+ ],
+ "uk_westminster": [
+  "Palace of Westminster",
+  "Houses of Parliament London Thames"
+ ],
+ "uk_commons": [
+  "House of Commons chamber",
+  "House of Commons debate"
+ ],
+ "uk_lords": [
+  "House of Lords chamber",
+  "State Opening of Parliament House of Lords"
+ ],
+ "uk_downing": [
+  "10 Downing Street",
+  "Number 10 Downing Street door"
+ ],
+ "uk_city": [
+  "City of London skyline",
+  "City of London financial district"
+ ],
+ "uk_bank_england": [
+  "Bank of England building",
+  "Bank of England Threadneedle Street"
+ ],
+ "uk_white_cliffs": [
+  "White Cliffs of Dover",
+  "Dover cliffs"
+ ],
+ "uk_coronation_2023": [
+  "Coronation of Charles III",
+  "King Charles III coronation 2023"
+ ],
+ "uk_king_charles": [
+  "Charles III",
+  "King Charles III 2023"
+ ],
+ "uk_burnham": [
+  "Andy Burnham",
+  "Andy Burnham Mayor"
+ ],
+ "uk_starmer": [
+  "Keir Starmer",
+  "Keir Starmer 2024"
+ ],
+ "uk_farage": [
+  "Nigel Farage",
+  "Nigel Farage Reform UK"
+ ],
+ "uk_badenoch": [
+  "Kemi Badenoch",
+  "Kemi Badenoch 2024"
+ ],
+ "uk_healey": [
+  "John Healey",
+  "John Healey MP"
+ ],
+ "uk_swinney": [
+  "John Swinney",
+  "John Swinney First Minister"
+ ],
+ "uk_holyrood": [
+  "Scottish Parliament Building",
+  "Holyrood Scottish Parliament"
+ ],
+ "uk_senedd": [
+  "Senedd building Cardiff",
+  "Senedd Cardiff Bay"
+ ],
+ "uk_stormont": [
+  "Parliament Buildings Stormont",
+  "Stormont Belfast"
+ ],
+ "uk_stonehenge": [
+  "Stonehenge"
+ ],
+ "uk_hadrians_wall": [
+  "Hadrian's Wall",
+  "Hadrian's Wall Northumberland"
+ ],
+ "uk_sutton_hoo": [
+  "Sutton Hoo helmet",
+  "Sutton Hoo"
+ ],
+ "uk_alfred": [
+  "Alfred the Great statue Winchester",
+  "Alfred the Great"
+ ],
+ "uk_lindisfarne": [
+  "Lindisfarne Priory",
+  "Lindisfarne Gospels"
+ ],
+ "uk_bayeux": [
+  "Bayeux Tapestry Harold",
+  "Bayeux Tapestry"
+ ],
+ "uk_tower_london": [
+  "White Tower Tower of London",
+  "Tower of London"
+ ],
+ "uk_domesday": [
+  "Domesday Book",
+  "Domesday Book page"
+ ],
+ "uk_magna_carta": [
+  "Magna Carta 1215",
+  "Magna Carta British Library"
+ ],
+ "uk_runnymede": [
+  "Runnymede",
+  "King John signing Magna Carta"
+ ],
+ "uk_de_montfort": [
+  "Simon de Montfort",
+  "Simon de Montfort window"
+ ],
+ "uk_agincourt": [
+  "Battle of Agincourt",
+  "Henry V Agincourt"
+ ],
+ "uk_henry_viii": [
+  "Henry VIII Holbein",
+  "Portrait of Henry VIII Holbein"
+ ],
+ "uk_dissolution": [
+  "Fountains Abbey",
+  "Tintern Abbey ruins",
+  "Rievaulx Abbey"
+ ],
+ "uk_elizabeth_i": [
+  "Armada Portrait Elizabeth I",
+  "Elizabeth I Ditchley portrait"
+ ],
+ "uk_armada": [
+  "Spanish Armada",
+  "Defeat of the Spanish Armada Loutherbourg"
+ ],
+ "uk_shakespeare": [
+  "Shakespeare Chandos portrait",
+  "First Folio Shakespeare"
+ ],
+ "uk_drake": [
+  "Francis Drake",
+  "Golden Hind replica"
+ ],
+ "uk_james_i": [
+  "James VI and I",
+  "James I of England portrait"
+ ],
+ "uk_charles_i": [
+  "Charles I Van Dyck",
+  "Charles I in Three Positions"
+ ],
+ "uk_naseby": [
+  "Battle of Naseby",
+  "English Civil War battle painting"
+ ],
+ "uk_execution_1649": [
+  "Execution of Charles I",
+  "Charles I execution Banqueting House"
+ ],
+ "uk_banqueting": [
+  "Banqueting House Whitehall",
+  "Banqueting House ceiling Rubens"
+ ],
+ "uk_cromwell": [
+  "Oliver Cromwell",
+  "Oliver Cromwell portrait Walker"
+ ],
+ "uk_great_fire": [
+  "Great Fire of London",
+  "Great Fire of London 1666 painting"
+ ],
+ "uk_st_pauls": [
+  "St Paul's Cathedral London",
+  "St Paul's Cathedral dome"
+ ],
+ "uk_william_iii": [
+  "William III of England",
+  "William of Orange landing Torbay"
+ ],
+ "uk_bill_rights": [
+  "Bill of Rights 1689",
+  "Bill of Rights 1689 document"
+ ],
+ "uk_boe_1694": [
+  "Bank of England 1694 charter",
+  "Bank of England history",
+  "Old Bank of England"
+ ],
+ "uk_union_1707": [
+  "Acts of Union 1707",
+  "Treaty of Union 1707"
+ ],
+ "uk_union_jack": [
+  "Union Jack flag",
+  "Union Flag"
+ ],
+ "uk_walpole": [
+  "Robert Walpole",
+  "Sir Robert Walpole portrait"
+ ],
+ "uk_newton": [
+  "Isaac Newton Kneller",
+  "Isaac Newton portrait"
+ ],
+ "uk_quebec": [
+  "The Death of General Wolfe",
+  "Battle of Quebec 1759"
+ ],
+ "uk_pitt": [
+  "William Pitt the Younger",
+  "Pitt the Younger portrait"
+ ],
+ "uk_trafalgar": [
+  "Battle of Trafalgar Turner",
+  "Battle of Trafalgar painting"
+ ],
+ "uk_nelson": [
+  "Horatio Nelson",
+  "Nelson's Column Trafalgar Square"
+ ],
+ "uk_victory": [
+  "HMS Victory",
+  "HMS Victory Portsmouth"
+ ],
+ "uk_waterloo": [
+  "Battle of Waterloo",
+  "Wellington at Waterloo"
+ ],
+ "uk_wellington": [
+  "Duke of Wellington",
+  "Arthur Wellesley Duke of Wellington portrait"
+ ],
+ "uk_ironbridge": [
+  "Iron Bridge Coalbrookdale",
+  "The Iron Bridge Shropshire"
+ ],
+ "uk_spinning": [
+  "Spinning jenny",
+  "Cotton mill Manchester 19th century",
+  "Arkwright mill"
+ ],
+ "uk_watt": [
+  "James Watt steam engine",
+  "James Watt"
+ ],
+ "uk_rocket": [
+  "Stephenson's Rocket",
+  "Rocket locomotive"
+ ],
+ "uk_manchester_1850": [
+  "Manchester 1850 factories",
+  "Cottonopolis Manchester"
+ ],
+ "uk_peterloo": [
+  "Peterloo Massacre",
+  "Peterloo 1819"
+ ],
+ "uk_reform_1832": [
+  "Reform Act 1832",
+  "House of Commons 1833 Hayter"
+ ],
+ "uk_corn_laws": [
+  "Anti-Corn Law League",
+  "Repeal of the Corn Laws",
+  "Robert Peel"
+ ],
+ "uk_crystal_palace": [
+  "Crystal Palace Great Exhibition 1851",
+  "Great Exhibition 1851"
+ ],
+ "uk_victoria": [
+  "Queen Victoria",
+  "Queen Victoria Diamond Jubilee portrait"
+ ],
+ "uk_empire_map": [
+  "British Empire map 1886",
+  "Imperial Federation map 1886"
+ ],
+ "uk_india": [
+  "Delhi Durbar 1903",
+  "British Raj",
+  "Victoria Memorial Kolkata"
+ ],
+ "uk_opium_war": [
+  "First Opium War",
+  "Nemesis destroying Chinese war junks",
+  "Opium War battle"
+ ],
+ "uk_irish_famine": [
+  "Irish famine",
+  "Great Famine Ireland memorial Dublin"
+ ],
+ "uk_gladstone": [
+  "William Ewart Gladstone",
+  "Gladstone portrait"
+ ],
+ "uk_disraeli": [
+  "Benjamin Disraeli",
+  "Disraeli portrait"
+ ],
+ "uk_dreadnought": [
+  "HMS Dreadnought 1906",
+  "HMS Dreadnought battleship"
+ ],
+ "uk_darwin": [
+  "Charles Darwin",
+  "Charles Darwin 1880"
+ ],
+ "uk_suez_canal": [
+  "Suez Canal 1869",
+  "Suez Canal opening"
+ ],
+ "uk_somme": [
+  "Battle of the Somme",
+  "Somme 1916 British soldiers"
+ ],
+ "uk_suffragettes": [
+  "Suffragettes",
+  "Emmeline Pankhurst arrest"
+ ],
+ "uk_easter_rising": [
+  "Easter Rising 1916",
+  "GPO Dublin 1916"
+ ],
+ "uk_general_strike": [
+  "General Strike 1926",
+  "1926 general strike London"
+ ],
+ "uk_churchill": [
+  "Winston Churchill The Roaring Lion",
+  "Winston Churchill 1941"
+ ],
+ "uk_dunkirk": [
+  "Dunkirk evacuation",
+  "Dunkirk 1940 soldiers"
+ ],
+ "uk_battle_britain": [
+  "Battle of Britain Spitfire",
+  "Supermarine Spitfire"
+ ],
+ "uk_blitz": [
+  "The Blitz London",
+  "St Paul's Survives Blitz"
+ ],
+ "uk_dday": [
+  "D-Day landings",
+  "Normandy landings 1944 British"
+ ],
+ "uk_ve_day": [
+  "VE Day London Churchill",
+  "VE Day 1945 crowds London"
+ ],
+ "uk_attlee": [
+  "Clement Attlee",
+  "Attlee portrait"
+ ],
+ "uk_nhs": [
+  "Aneurin Bevan NHS 1948",
+  "Aneurin Bevan",
+  "NHS hospital 1948"
+ ],
+ "uk_india_1947": [
+  "Indian independence 1947",
+  "Mountbatten Nehru 1947",
+  "Partition of India 1947"
+ ],
+ "uk_suez_1956": [
+  "Suez Crisis 1956",
+  "Port Said 1956"
+ ],
+ "uk_eden": [
+  "Anthony Eden",
+  "Anthony Eden portrait"
+ ],
+ "uk_macmillan": [
+  "Harold Macmillan",
+  "Harold Macmillan 1959"
+ ],
+ "uk_coronation_1953": [
+  "Coronation of Elizabeth II",
+  "Queen Elizabeth II coronation 1953"
+ ],
+ "uk_heath_1973": [
+  "Edward Heath",
+  "Heath signing Treaty of Accession 1972"
+ ],
+ "uk_winter_discontent": [
+  "Winter of Discontent",
+  "Winter of Discontent rubbish 1979"
+ ],
+ "uk_vulcan": [
+  "Avro Vulcan",
+  "Vanguard-class submarine",
+  "HMS Vanguard submarine"
+ ],
+ "uk_kennedy_macmillan": [
+  "Macmillan Kennedy",
+  "Churchill Roosevelt Atlantic Charter"
+ ],
+ "uk_thatcher": [
+  "Margaret Thatcher",
+  "Margaret Thatcher 1983"
+ ],
+ "uk_falklands": [
+  "Falklands War",
+  "Falklands War 1982 HMS"
+ ],
+ "uk_miners": [
+  "Miners' strike 1984",
+  "UK miners strike 1984 picket"
+ ],
+ "uk_canary_wharf": [
+  "Canary Wharf",
+  "Canary Wharf skyline"
+ ],
+ "uk_blair": [
+  "Tony Blair",
+  "Tony Blair 2003"
+ ],
+ "uk_good_friday": [
+  "Good Friday Agreement",
+  "Belfast murals peace wall"
+ ],
+ "uk_iraq_2003": [
+  "Iraq war protest London 2003",
+  "Stop the War march 2003"
+ ],
+ "uk_crash_2008": [
+  "Northern Rock queue",
+  "Northern Rock 2007"
+ ],
+ "uk_cameron": [
+  "David Cameron",
+  "David Cameron 2015"
+ ],
+ "uk_indyref": [
+  "Scottish independence referendum 2014",
+  "Yes Scotland 2014 rally"
+ ],
+ "uk_brexit_vote": [
+  "Brexit referendum",
+  "Vote Leave bus",
+  "Brexit protest Westminster"
+ ],
+ "uk_may": [
+  "Theresa May",
+  "Theresa May 2017"
+ ],
+ "uk_johnson": [
+  "Boris Johnson",
+  "Boris Johnson 2019"
+ ],
+ "uk_brexit_day": [
+  "Brexit day 31 January 2020",
+  "Brexit celebration Parliament Square"
+ ],
+ "uk_covid": [
+  "COVID-19 London lockdown",
+  "London empty streets 2020"
+ ],
+ "uk_truss": [
+  "Liz Truss",
+  "Liz Truss 2022"
+ ],
+ "uk_sunak": [
+  "Rishi Sunak",
+  "Rishi Sunak 2023"
+ ],
+ "uk_queen_funeral": [
+  "Funeral of Elizabeth II",
+  "State funeral Elizabeth II 2022"
+ ],
+ "uk_aukus": [
+  "AUKUS",
+  "Astute-class submarine"
+ ],
+ "uk_small_boats": [
+  "Small boats English Channel migrants",
+  "Channel migrant crossing"
+ ],
+ "uk_eu_flags": [
+  "Berlaymont",
+  "Union Jack EU flag",
+  "European Commission Berlaymont"
+ ],
+ "uk_typhoon": [
+  "Eurofighter Typhoon RAF",
+  "RAF Typhoon"
+ ],
+ "uk_queen_elizabeth_carrier": [
+  "HMS Queen Elizabeth R08",
+  "HMS Queen Elizabeth carrier"
+ ],
+ "uk_manchester": [
+  "Manchester skyline",
+  "Manchester city centre"
+ ],
+ "uk_great_wall": [
+  "Great Wall of China",
+  "Great Wall Mutianyu"
+ ],
+ "uk_ukraine": [
+  "Zelensky London",
+  "Starmer Zelensky"
  ]
 }

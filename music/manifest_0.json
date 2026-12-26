@@ -2047,7 +2047,15 @@
    "q": "Carmen Prelude Bizet"
   }
  ],
- "faure_requiem": [],
+ "faure_requiem": [
+  {
+   "file": "music/faure_requiem_0.flac",
+   "title": "File:Faur\u00e9 - Requiem - IV. Pie Jesu.flac",
+   "size": 14414241,
+   "length": 181.0,
+   "q": "Requiem Faur\u00e9 Pie Jesu"
+  }
+ ],
  "marseillaise": [
   {
    "file": "music/marseillaise_0.ogg",

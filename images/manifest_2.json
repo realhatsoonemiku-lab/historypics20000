@@ -4640,5 +4640,21 @@
    "h": 2688,
    "q": "St Pauls Survives"
   }
+ ],
+ "uk_kennedy_macmillan2": [
+  {
+   "file": "images/uk_kennedy_macmillan2/0.jpg",
+   "title": "File:JFKWHP-ST-A22-1-61 President John F. Kennedy with Prime Minister Harold Macmillan of Great Britain in Bermuda.jpg",
+   "w": 6793,
+   "h": 6763,
+   "q": "Kennedy Macmillan"
+  },
+  {
+   "file": "images/uk_kennedy_macmillan2/1.jpg",
+   "title": "File:President John F. Kennedy and Prime Minister of Great Britain, Harold Macmillan, Inspect Honor Guard Troops - DPLA - a2ac838d99b79585ae06ad5082a89584.jpg",
+   "w": 3126,
+   "h": 3150,
+   "q": "Kennedy Macmillan"
+  }
  ]
 }

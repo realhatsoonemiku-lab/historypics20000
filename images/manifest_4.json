@@ -4087,5 +4087,21 @@
   }
  ],
  "uk_stonehenge": [],
- "uk_tower_london": []
+ "uk_tower_london": [],
+ "uk_henry_viii": [
+  {
+   "file": "images/uk_henry_viii/0.jpg",
+   "title": "File:After Hans Holbein the Younger - Portrait of Henry VIII - Google Art Project.jpg",
+   "w": 2040,
+   "h": 3588,
+   "q": "Portrait of Henry VIII Holbein"
+  },
+  {
+   "file": "images/uk_henry_viii/1.jpg",
+   "title": "File:Hans Holbein, the Younger, Around 1497-1543 - Portrait of Henry VIII of England - Google Art Project.jpg",
+   "w": 2994,
+   "h": 4203,
+   "q": "Portrait of Henry VIII Holbein"
+  }
+ ]
 }

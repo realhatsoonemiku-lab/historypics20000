@@ -2081,69 +2081,20 @@
    "q": "Lully"
   }
  ],
- "fr_debussy_arab": [],
- "uk_nimrod": [
+ "fr_debussy_arab": [
   {
-   "file": "music/uk_nimrod_0.ogg",
-   "title": "File:Elgar; Enigma variations, Theme IX. Nimrod.ogg",
-   "size": 1523858,
-   "length": 173.8187755102041,
-   "q": "Nimrod Elgar"
-  }
- ],
- "uk_water_music": [
-  {
-   "file": "music/uk_water_music_0.wav",
-   "title": "File:Handel Hornpipe from Water Music.wav",
-   "size": 4374572,
-   "length": 24.79891156462585,
-   "q": "Water Music Handel"
+   "file": "music/fr_debussy_arab_0.ogg",
+   "title": "File:Claude Debussy - Deuxi\u00e8me Arabesque - Patrizia Prati.ogg",
+   "size": 12851992,
+   "length": 240.07183333333333,
+   "q": "Arabesque No. 1 Debussy"
   },
   {
-   "file": "music/uk_water_music_1.ogg",
-   "title": "File:4-George Frideric Handel - Water Music Suite in F major (Presto) HWV348.ogg",
-   "size": 1745395,
-   "length": 161.22630385487528,
-   "q": "Water Music Handel"
-  }
- ],
- "uk_i_was_glad": [
-  {
-   "file": "music/uk_i_was_glad_0.oga",
-   "title": "File:Parry - I Was Glad (Elizabeth II).oga",
-   "size": 5553482,
-   "length": 429.336,
-   "q": "Parry I was glad"
-  },
-  {
-   "file": "music/uk_i_was_glad_1.oga",
-   "title": "File:Parry - I was Glad (No Vivats).oga",
-   "size": 3507557,
-   "length": 296.03120181405893,
-   "q": "Parry I was glad"
-  }
- ],
- "uk_grenadiers": [
-  {
-   "file": "music/uk_grenadiers_0.ogg",
-   "title": "File:British Grenadiers & Here's to the Maiden.ogg",
-   "size": 1239022,
-   "length": 82.8,
-   "q": "British Grenadiers"
-  },
-  {
-   "file": "music/uk_grenadiers_1.ogg",
-   "title": "File:British Grenadiers.ogg",
-   "size": 1806349,
-   "length": 104.35918367346939,
-   "q": "British Grenadiers"
-  },
-  {
-   "file": "music/uk_grenadiers_2.ogg",
-   "title": "File:The British Grenadeirs.ogg",
-   "size": 1729848,
-   "length": 124.30802721088435,
-   "q": "The British Grenadiers march"
+   "file": "music/fr_debussy_arab_1.ogg",
+   "title": "File:Claude Debussy - Premi\u00e8re Arabesque - Patrizia Prati.ogg",
+   "size": 15597859,
+   "length": 292.99133333333333,
+   "q": "Arabesque No. 1 Debussy"
   }
  ]
 }

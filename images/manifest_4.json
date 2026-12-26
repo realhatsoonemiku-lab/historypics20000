@@ -4212,22 +4212,7 @@
    "q": "Nelson's Column Trafalgar Square"
   }
  ],
- "uk_watt": [
-  {
-   "file": "images/uk_watt/0.jpg",
-   "title": "File:James Eckford Lauder - James Watt and the Steam Engine- the Dawn of the Nineteenth Century - Google Art Project.jpg",
-   "w": 4001,
-   "h": 2445,
-   "q": "James Watt steam engine"
-  },
-  {
-   "file": "images/uk_watt/1.jpg",
-   "title": "File:James Watt, inventor of the steam engine LCCN2002700142.jpg",
-   "w": 3611,
-   "h": 4491,
-   "q": "James Watt steam engine"
-  }
- ],
+ "uk_watt": [],
  "uk_crystal_palace": [
   {
    "file": "images/uk_crystal_palace/0.jpg",
@@ -4244,22 +4229,7 @@
    "q": "Crystal Palace Great Exhibition 1851"
   }
  ],
- "uk_gladstone": [
-  {
-   "file": "images/uk_gladstone/0.jpg",
-   "title": "File:William Ewart Gladstone, 1892 (cropped).jpg",
-   "w": 2176,
-   "h": 2932,
-   "q": "William Ewart Gladstone"
-  },
-  {
-   "file": "images/uk_gladstone/1.jpg",
-   "title": "File:William-Ewart-Gladstone (cropped).jpg",
-   "w": 503,
-   "h": 747,
-   "q": "William Ewart Gladstone"
-  }
- ],
+ "uk_gladstone": [],
  "uk_suffragettes": [],
  "uk_blitz": [],
  "uk_suez_1956": [

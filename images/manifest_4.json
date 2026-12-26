@@ -4053,5 +4053,21 @@
    "h": 2558,
    "q": "Houses of Parliament London Thames"
   }
+ ],
+ "uk_white_cliffs": [
+  {
+   "file": "images/uk_white_cliffs/0.jpg",
+   "title": "File:Dover White Cliffs 9.jpg",
+   "w": 5400,
+   "h": 3600,
+   "q": "White Cliffs of Dover"
+  },
+  {
+   "file": "images/uk_white_cliffs/1.jpg",
+   "title": "File:Dover White Cliffs 6.jpg",
+   "w": 5300,
+   "h": 3440,
+   "q": "White Cliffs of Dover"
+  }
  ]
 }

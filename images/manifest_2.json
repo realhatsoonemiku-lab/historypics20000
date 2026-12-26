@@ -4470,5 +4470,21 @@
    "h": 1704,
    "q": "Dunkirk evacuation"
   }
+ ],
+ "uk_nhs": [
+  {
+   "file": "images/uk_nhs/0.jpg",
+   "title": "File:Aneurin Bevan (1943).jpg",
+   "w": 580,
+   "h": 800,
+   "q": "Aneurin Bevan"
+  },
+  {
+   "file": "images/uk_nhs/1.jpg",
+   "title": "File:Aneurin Bevan and his wife Jenny Lee in Corwen (1466782).jpg",
+   "w": 1250,
+   "h": 1737,
+   "q": "Aneurin Bevan"
+  }
  ]
 }

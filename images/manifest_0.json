@@ -4827,5 +4827,21 @@
    "h": 1894,
    "q": "Mary I of England Antonis Mor"
   }
+ ],
+ "uk_bletchley": [
+  {
+   "file": "images/uk_bletchley/0.jpg",
+   "title": "File:Bletchley Park Mansion.jpg",
+   "w": 4248,
+   "h": 2502,
+   "q": "Bletchley Park mansion"
+  },
+  {
+   "file": "images/uk_bletchley/1.jpg",
+   "title": "File:Bletchley Park House home of the World War Two Codebreakers,.jpg",
+   "w": 4928,
+   "h": 3264,
+   "q": "Bletchley Park mansion"
+  }
  ]
 }

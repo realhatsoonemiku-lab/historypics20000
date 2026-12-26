@@ -4328,5 +4328,21 @@
    "h": 3059,
    "q": "Shakespeare Chandos portrait"
   }
+ ],
+ "uk_banqueting": [
+  {
+   "file": "images/uk_banqueting/0.jpg",
+   "title": "File:Thomas Malton - Banqueting House, Whitehall - B2001.2.1005 - Yale Center for British Art.jpg",
+   "w": 1920,
+   "h": 1347,
+   "q": "Banqueting House Whitehall"
+  },
+  {
+   "file": "images/uk_banqueting/1.jpg",
+   "title": "File:Banqueting House from Whitehall north.jpg",
+   "w": 3264,
+   "h": 1840,
+   "q": "Banqueting House Whitehall"
+  }
  ]
 }

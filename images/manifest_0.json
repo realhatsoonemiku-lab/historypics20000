@@ -4762,5 +4762,21 @@
    "h": 1099,
    "q": "Margaret Thatcher"
   }
+ ],
+ "uk_iraq_2003": [
+  {
+   "file": "images/uk_iraq_2003/0.jpg",
+   "title": "File:Palestinian flags at the 2003 Stop The War march (30873248).jpg",
+   "w": 1280,
+   "h": 516,
+   "q": "Stop the War march 2003"
+  },
+  {
+   "file": "images/uk_iraq_2003/1.jpg",
+   "title": "File:George Galloway addresses the 2003 Stop The War march (30873268).jpg",
+   "w": 1280,
+   "h": 549,
+   "q": "Stop the War march 2003"
+  }
  ]
 }

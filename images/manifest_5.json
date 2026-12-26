@@ -4462,7 +4462,22 @@
    "q": "Benjamin Disraeli"
   }
  ],
- "uk_easter_rising": [],
+ "uk_easter_rising": [
+  {
+   "file": "images/uk_easter_rising/0.jpg",
+   "title": "File:GPO 1916.jpg",
+   "w": 852,
+   "h": 640,
+   "q": "GPO Dublin 1916"
+  },
+  {
+   "file": "images/uk_easter_rising/1.jpg",
+   "title": "File:1916 Easter Rising Commeration and Wreath Laying GPO 2010 (4489785396).jpg",
+   "w": 1800,
+   "h": 1199,
+   "q": "GPO Dublin 1916"
+  }
+ ],
  "uk_dday": [],
  "uk_eden": [
   {

@@ -2089,5 +2089,13 @@
    "q": "Toreador Carmen orchestra"
   }
  ],
- "fr_dukas": []
+ "fr_dukas": [
+  {
+   "file": "music/fr_dukas_0.flac",
+   "title": "File:Paul Dukas - Villanelle for horn & piano (Dennis Brain, Gerald Moore, 1952).flac",
+   "size": 11786158,
+   "length": 366.5037641723356,
+   "q": "Dukas"
+  }
+ ]
 }

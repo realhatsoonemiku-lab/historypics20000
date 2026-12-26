@@ -2037,7 +2037,29 @@
    "q": "Handel Royal Fireworks"
   }
  ],
- "debussy_faune": [],
+ "debussy_faune": [
+  {
+   "file": "music/debussy_faune_0.ogg",
+   "title": "File:Columbia-dwx1550ix-c-wlx1289.ogg",
+   "size": 4184128,
+   "length": 269.952,
+   "q": "Pr\u00e9lude \u00e0 l'apr\u00e8s-midi d'un faune"
+  },
+  {
+   "file": "music/debussy_faune_1.ogg",
+   "title": "File:Columbia-dwx1550iix-c-wlx1290.ogg",
+   "size": 4042016,
+   "length": 258.752,
+   "q": "Pr\u00e9lude \u00e0 l'apr\u00e8s-midi d'un faune"
+  },
+  {
+   "file": "music/debussy_faune_2.mp3",
+   "title": "File:Inleiding Les Si\u00e8cles olv. Fran\u00e7ois-Xavier Roth (audio).mp3",
+   "size": 18818880,
+   "length": 2352.02575,
+   "q": "Debussy Faune"
+  }
+ ],
  "faure_pavane": [],
  "rameau": [],
  "chant_du_depart": [

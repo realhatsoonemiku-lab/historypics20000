@@ -2090,5 +2090,21 @@
    "length": 173.8187755102041,
    "q": "Nimrod Elgar"
   }
+ ],
+ "uk_water_music": [
+  {
+   "file": "music/uk_water_music_0.wav",
+   "title": "File:Handel Hornpipe from Water Music.wav",
+   "size": 4374572,
+   "length": 24.79891156462585,
+   "q": "Water Music Handel"
+  },
+  {
+   "file": "music/uk_water_music_1.ogg",
+   "title": "File:4-George Frideric Handel - Water Music Suite in F major (Presto) HWV348.ogg",
+   "size": 1745395,
+   "length": 161.22630385487528,
+   "q": "Water Music Handel"
+  }
  ]
 }

@@ -4502,5 +4502,21 @@
    "h": 5184,
    "q": "Great Famine Ireland memorial Dublin"
   }
+ ],
+ "uk_somme": [
+  {
+   "file": "images/uk_somme/0.jpg",
+   "title": "File:Cheshire Regiment trench Somme 1916.jpg",
+   "w": 1400,
+   "h": 1069,
+   "q": "Somme 1916 British soldiers"
+  },
+  {
+   "file": "images/uk_somme/1.jpg",
+   "title": "File:British wounded Bernafay Wood 19 July 1916.jpg",
+   "w": 3508,
+   "h": 2459,
+   "q": "Somme 1916 British soldiers"
+  }
  ]
 }

@@ -4559,7 +4559,22 @@
    "q": "Holyrood Scottish Parliament"
   }
  ],
- "uk_alfred": [],
+ "uk_alfred": [
+  {
+   "file": "images/uk_alfred/0.jpg",
+   "title": "File:Statue of King Alfred at Alfred University.jpg",
+   "w": 1872,
+   "h": 2500,
+   "q": "Alfred the Great"
+  },
+  {
+   "file": "images/uk_alfred/1.jpg",
+   "title": "File:Alfred the Great silver coin.jpg",
+   "w": 471,
+   "h": 449,
+   "q": "Alfred the Great"
+  }
+ ],
  "uk_runnymede": [
   {
    "file": "images/uk_runnymede/0.jpg",

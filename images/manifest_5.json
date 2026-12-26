@@ -4528,5 +4528,20 @@
    "q": "Funeral of Elizabeth II"
   }
  ],
- "uk_manchester": []
+ "uk_manchester": [
+  {
+   "file": "images/uk_manchester/0.jpg",
+   "title": "File:Manchester Skyline Night.jpg",
+   "w": 4288,
+   "h": 2848,
+   "q": "Manchester skyline"
+  },
+  {
+   "file": "images/uk_manchester/1.jpg",
+   "title": "File:Manchester Skyline Evening 2020.png",
+   "w": 1440,
+   "h": 957,
+   "q": "Manchester skyline"
+  }
+ ]
 }

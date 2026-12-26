@@ -2129,5 +2129,21 @@
    "q": "Alla Hornpipe"
   }
  ],
- "uk_i_was_glad": []
+ "uk_i_was_glad": [],
+ "uk_grenadiers": [
+  {
+   "file": "music/uk_grenadiers_0.ogg",
+   "title": "File:British Grenadiers & Here's to the Maiden.ogg",
+   "size": 1239022,
+   "length": 82.8,
+   "q": "British Grenadiers"
+  },
+  {
+   "file": "music/uk_grenadiers_1.ogg",
+   "title": "File:British Grenadiers.ogg",
+   "size": 1806349,
+   "length": 104.35918367346939,
+   "q": "British Grenadiers"
+  }
+ ]
 }

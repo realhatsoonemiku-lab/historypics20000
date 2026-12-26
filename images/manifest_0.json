@@ -4511,5 +4511,21 @@
  ],
  "uk_king_charles": [],
  "uk_swinney": [],
- "uk_sutton_hoo": []
+ "uk_sutton_hoo": [],
+ "uk_magna_carta": [
+  {
+   "file": "images/uk_magna_carta/0.jpg",
+   "title": "File:Magna Carta (British Library Cotton MS Augustus II.106).jpg",
+   "w": 7200,
+   "h": 4800,
+   "q": "Magna Carta British Library"
+  },
+  {
+   "file": "images/uk_magna_carta/1.jpg",
+   "title": "File:Entire-embroidery-magna-carta-cornelia-parker - edit1.jpg",
+   "w": 2677,
+   "h": 20595,
+   "q": "Magna Carta British Library"
+  }
+ ]
 }

@@ -2170,5 +2170,21 @@
    "length": 16.34684807256236,
    "q": "Hallelujah chorus Handel"
   }
+ ],
+ "uk_god_save": [
+  {
+   "file": "music/uk_god_save_0.wav",
+   "title": "File:National Anthem of British Raj.wav",
+   "size": 7197198,
+   "length": 40.8,
+   "q": "British national anthem"
+  },
+  {
+   "file": "music/uk_god_save_1.oga",
+   "title": "File:Former national anthem of Nigeria (1978\u20132024).oga",
+   "size": 9003096,
+   "length": 48.41360544217687,
+   "q": "British national anthem"
+  }
  ]
 }

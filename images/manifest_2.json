@@ -4454,5 +4454,21 @@
    "h": 716,
    "q": "Suez Canal opening"
   }
+ ],
+ "uk_dunkirk": [
+  {
+   "file": "images/uk_dunkirk/0.jpg",
+   "title": "File:Dunkirk 1940 HU1137.jpg",
+   "w": 1300,
+   "h": 854,
+   "q": "Dunkirk evacuation"
+  },
+  {
+   "file": "images/uk_dunkirk/1.jpg",
+   "title": "File:Dunkirk Evacuation Memorial, Dover - geograph.org.uk - 4285583.jpg",
+   "w": 2272,
+   "h": 1704,
+   "q": "Dunkirk evacuation"
+  }
  ]
 }

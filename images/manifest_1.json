@@ -4696,5 +4696,20 @@
    "q": "Small boats English Channel migrants"
   }
  ],
- "uk_ukraine": []
+ "uk_ukraine": [
+  {
+   "file": "images/uk_ukraine/0.jpg",
+   "title": "File:Volodymyr Zelensky arrived at 10 Downing Street (2020-10-08) 10 (cropped).jpg",
+   "w": 574,
+   "h": 698,
+   "q": "Zelensky London"
+  },
+  {
+   "file": "images/uk_ukraine/1.jpg",
+   "title": "File:Prime Minister Keir Starmer meets President Zelenskyy for a bilateral and a meeting with Interflex troops in 10 Downing Street in London, United Kingdom on 23 June 2025 (54609302289).jpg",
+   "w": 3909,
+   "h": 4886,
+   "q": "Zelensky London"
+  }
+ ]
 }

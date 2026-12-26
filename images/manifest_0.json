@@ -4667,7 +4667,22 @@
    "q": "Isaac Newton Kneller"
   }
  ],
- "uk_waterloo": [],
+ "uk_waterloo": [
+  {
+   "file": "images/uk_waterloo/0.jpg",
+   "title": "File:2 - 12 Wellington Street, Waterloo, Merseyside pano.jpg",
+   "w": 15437,
+   "h": 4166,
+   "q": "Wellington at Waterloo"
+  },
+  {
+   "file": "images/uk_waterloo/1.jpg",
+   "title": "File:9 Wellington Street, Waterloo.jpg",
+   "w": 4596,
+   "h": 3308,
+   "q": "Wellington at Waterloo"
+  }
+ ],
  "uk_manchester_1850": [
   {
    "file": "images/uk_manchester_1850/0.jpg",

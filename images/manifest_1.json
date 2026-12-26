@@ -4516,7 +4516,22 @@
  ],
  "uk_holyrood": [],
  "uk_alfred": [],
- "uk_runnymede": [],
+ "uk_runnymede": [
+  {
+   "file": "images/uk_runnymede/0.jpg",
+   "title": "File:Runnymede Station.jpg",
+   "w": 2892,
+   "h": 1261,
+   "q": "Runnymede"
+  },
+  {
+   "file": "images/uk_runnymede/1.jpg",
+   "title": "File:Runnymede meadows - geograph.org.uk - 847402.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "Runnymede"
+  }
+ ],
  "uk_armada": [],
  "uk_execution_1649": [],
  "uk_bill_rights": [

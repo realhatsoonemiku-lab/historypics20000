@@ -2088,5 +2088,28 @@
    "length": 123.216,
    "q": "Spem in alium"
   }
+ ],
+ "uk_holst2": [
+  {
+   "file": "music/uk_holst2_0.ogg",
+   "title": "File:Gustav Holst - the planets, op. 32 - i. mars, the bringer of war.ogg",
+   "size": 11020465,
+   "length": 498.2334693877551,
+   "q": "Holst Planets"
+  },
+  {
+   "file": "music/uk_holst2_1.ogg",
+   "title": "File:Gustav Holst - the planets, op. 32 - iv. jupiter, the bringer of jollity.ogg",
+   "size": 11459557,
+   "length": 508.4734693877551,
+   "q": "Holst Planets"
+  },
+  {
+   "file": "music/uk_holst2_2.mp3",
+   "title": "File:Thaxted, by Gustav Holst.mp3",
+   "size": 10640783,
+   "length": 332.8,
+   "q": "Gustav Holst"
+  }
  ]
 }

@@ -4383,5 +4383,21 @@
    "h": 3365,
    "q": "HMS Victory Portsmouth"
   }
+ ],
+ "uk_rocket": [
+  {
+   "file": "images/uk_rocket/0.jpg",
+   "title": "File:Stephenson's Rocket drawing.jpg",
+   "w": 531,
+   "h": 371,
+   "q": "Rocket locomotive"
+  },
+  {
+   "file": "images/uk_rocket/1.jpg",
+   "title": "File:Steam locomotive rocket.png",
+   "w": 888,
+   "h": 755,
+   "q": "Rocket locomotive"
+  }
  ]
 }

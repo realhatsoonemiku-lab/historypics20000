@@ -4275,7 +4275,22 @@
   }
  ],
  "uk_suffragettes": [],
- "uk_blitz": [],
+ "uk_blitz": [
+  {
+   "file": "images/uk_blitz/0.jpg",
+   "title": "File:London Blitz 9 September 1940.jpg",
+   "w": 4779,
+   "h": 2867,
+   "q": "The Blitz London"
+  },
+  {
+   "file": "images/uk_blitz/1.jpg",
+   "title": "File:London - King Edward Street - Christ Church Greyfriars 1687 by Sir Christopher Wren - Firebombed december 29, 1940 during the Blitz - View NNE from the Main Nave.jpg",
+   "w": 5760,
+   "h": 3839,
+   "q": "The Blitz London"
+  }
+ ],
  "uk_suez_1956": [
   {
    "file": "images/uk_suez_1956/0.jpg",

@@ -4943,5 +4943,21 @@
    "h": 2858,
    "q": "Palace of Westminster painting"
   }
+ ],
+ "uk_general_strike2": [
+  {
+   "file": "images/uk_general_strike2/0.jpg",
+   "title": "File:Rally in Hyde Park during the General Strike of 1926.jpg",
+   "w": 279,
+   "h": 209,
+   "q": "1926 United Kingdom general strike"
+  },
+  {
+   "file": "images/uk_general_strike2/1.jpg",
+   "title": "File:Tyldesley miners outside the Miners Hall during the 1926 General Strike.jpg",
+   "w": 420,
+   "h": 306,
+   "q": "1926 United Kingdom general strike"
+  }
  ]
 }

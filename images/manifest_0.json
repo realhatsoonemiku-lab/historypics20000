@@ -4555,7 +4555,22 @@
    "q": "King Charles III 2023"
   }
  ],
- "uk_swinney": [],
+ "uk_swinney": [
+  {
+   "file": "images/uk_swinney/0.jpg",
+   "title": "File:John Swinney - First Minister (53720492021) (cropped).jpg",
+   "w": 2382,
+   "h": 3076,
+   "q": "John Swinney"
+  },
+  {
+   "file": "images/uk_swinney/1.jpg",
+   "title": "File:John Swinney (2016).jpg",
+   "w": 4256,
+   "h": 2832,
+   "q": "John Swinney"
+  }
+ ],
  "uk_sutton_hoo": [
   {
    "file": "images/uk_sutton_hoo/0.jpg",

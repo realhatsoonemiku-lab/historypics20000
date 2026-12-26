@@ -4212,7 +4212,22 @@
    "q": "Nelson's Column Trafalgar Square"
   }
  ],
- "uk_watt": [],
+ "uk_watt": [
+  {
+   "file": "images/uk_watt/0.jpg",
+   "title": "File:James Eckford Lauder - James Watt and the Steam Engine- the Dawn of the Nineteenth Century - Google Art Project.jpg",
+   "w": 4001,
+   "h": 2445,
+   "q": "James Watt steam engine"
+  },
+  {
+   "file": "images/uk_watt/1.jpg",
+   "title": "File:James Watt, inventor of the steam engine LCCN2002700142.jpg",
+   "w": 3611,
+   "h": 4491,
+   "q": "James Watt steam engine"
+  }
+ ],
  "uk_crystal_palace": [
   {
    "file": "images/uk_crystal_palace/0.jpg",

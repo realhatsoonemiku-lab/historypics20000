@@ -4337,7 +4337,22 @@
    "q": "Nigel Farage Reform UK"
   }
  ],
- "uk_stormont": [],
+ "uk_stormont": [
+  {
+   "file": "images/uk_stormont/0.jpg",
+   "title": "File:Stormont Castle - geograph.org.uk - 964434.jpg",
+   "w": 640,
+   "h": 505,
+   "q": "Stormont Belfast"
+  },
+  {
+   "file": "images/uk_stormont/1.jpg",
+   "title": "File:Stormont Castle Stormont Estate.jpg",
+   "w": 4130,
+   "h": 2661,
+   "q": "Stormont Belfast"
+  }
+ ],
  "uk_bayeux": [
   {
    "file": "images/uk_bayeux/0.jpg",

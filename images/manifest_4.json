@@ -4117,7 +4117,22 @@
    "q": "Stonehenge"
   }
  ],
- "uk_tower_london": [],
+ "uk_tower_london": [
+  {
+   "file": "images/uk_tower_london/0.jpg",
+   "title": "File:Jubilee and Munin, Ravens, Tower of London 2016-04-30.jpg",
+   "w": 2723,
+   "h": 2723,
+   "q": "Tower of London"
+  },
+  {
+   "file": "images/uk_tower_london/1.jpg",
+   "title": "File:Tower of London viewed from the River Thames.jpg",
+   "w": 3948,
+   "h": 2479,
+   "q": "Tower of London"
+  }
+ ],
  "uk_henry_viii": [
   {
    "file": "images/uk_henry_viii/0.jpg",

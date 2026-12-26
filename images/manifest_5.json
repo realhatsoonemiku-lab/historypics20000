@@ -4681,5 +4681,21 @@
    "h": 9000,
    "q": "Peterloo"
   }
+ ],
+ "uk_easter_rising2": [
+  {
+   "file": "images/uk_easter_rising2/0.jpg",
+   "title": "File:Dublin General Post Office, pre 1900.jpg",
+   "w": 4527,
+   "h": 3281,
+   "q": "General Post Office Dublin 1916"
+  },
+  {
+   "file": "images/uk_easter_rising2/1.jpg",
+   "title": "File:The General Post Office, Dublin - geograph.org.uk - 302291.jpg",
+   "w": 640,
+   "h": 413,
+   "q": "General Post Office Dublin 1916"
+  }
  ]
 }

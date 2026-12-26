@@ -2078,7 +2078,22 @@
    "q": "Chant du d\u00e9part"
   }
  ],
- "fr_faune": [],
+ "fr_faune": [
+  {
+   "file": "music/fr_faune_0.ogg",
+   "title": "File:Columbia-dwx1550ix-c-wlx1289.ogg",
+   "size": 4184128,
+   "length": 269.952,
+   "q": "Debussy Faune Prelude"
+  },
+  {
+   "file": "music/fr_faune_1.ogg",
+   "title": "File:Columbia-dwx1550iix-c-wlx1290.ogg",
+   "size": 4042016,
+   "length": 258.752,
+   "q": "Debussy Faune Prelude"
+  }
+ ],
  "fr_widor": [
   {
    "file": "music/fr_widor_0.mp3",

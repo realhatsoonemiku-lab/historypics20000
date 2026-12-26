@@ -2183,5 +2183,21 @@
    "length": 62.31219954648526,
    "q": "Greensleeves song"
   }
+ ],
+ "uk_handel2": [
+  {
+   "file": "music/uk_handel2_0.ogg",
+   "title": "File:Handel - messiah - 44 hallelujah.ogg",
+   "size": 3388072,
+   "length": 227.38553287981858,
+   "q": "Handel Messiah"
+  },
+  {
+   "file": "music/uk_handel2_1.ogg",
+   "title": "File:Handel - messiah - 14a and lo, the angel of the lord came upon them.ogg",
+   "size": 291821,
+   "length": 19.435102040816325,
+   "q": "Handel Messiah"
+  }
  ]
 }

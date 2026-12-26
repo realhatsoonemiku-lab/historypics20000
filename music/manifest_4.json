@@ -2021,7 +2021,29 @@
    "q": "Massenet Tha\u00efs Meditation"
   }
  ],
- "fr_fantastique": [],
+ "fr_fantastique": [
+  {
+   "file": "music/fr_fantastique_0.ogg",
+   "title": "File:Hector Berlioz - Symphonie fantastique, op. 14 - 4. Marche au supplice (Igor Markevitch, Orchestre Lamoureux, 1962).ogg",
+   "size": 3255741,
+   "length": 288.0,
+   "q": "Marche au supplice"
+  },
+  {
+   "file": "music/fr_fantastique_1.flac",
+   "title": "File:Hector Berlioz - Symphonie fantastique, op. 14 - 4. Marche au supplice (Igor Markevitch, Orchestre Lamoureux, 1962).flac",
+   "size": 25646183,
+   "length": 288.0,
+   "q": "Marche au supplice"
+  },
+  {
+   "file": "music/fr_fantastique_2.mp3",
+   "title": "File:Hector Berlioz Symphonie fantastique 2nd movement excerpt.mp3",
+   "size": 2919313,
+   "length": 182.4570625,
+   "q": "Berlioz Symphonie"
+  }
+ ],
  "fr_requiem": [],
  "fr_chopin_nocturne": [
   {

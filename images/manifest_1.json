@@ -4562,7 +4562,22 @@
    "q": "Defeat of the Spanish Armada Loutherbourg"
   }
  ],
- "uk_execution_1649": [],
+ "uk_execution_1649": [
+  {
+   "file": "images/uk_execution_1649/0.jpg",
+   "title": "File:Charles I execution, and execution of regicides (detail).jpg",
+   "w": 553,
+   "h": 573,
+   "q": "Execution of Charles I"
+  },
+  {
+   "file": "images/uk_execution_1649/1.jpg",
+   "title": "File:The Execution of Charles I of England.jpg",
+   "w": 2000,
+   "h": 1090,
+   "q": "Execution of Charles I"
+  }
+ ],
  "uk_bill_rights": [
   {
    "file": "images/uk_bill_rights/0.jpg",

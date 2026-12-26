@@ -4518,5 +4518,28 @@
    "h": 2459,
    "q": "Somme 1916 British soldiers"
   }
+ ],
+ "uk_battle_britain": [
+  {
+   "file": "images/uk_battle_britain/0.jpg",
+   "title": "File:Air to air image of a Spitfire, taken over RAF Coningsby. MOD 45147974.jpg",
+   "w": 4800,
+   "h": 3600,
+   "q": "Battle of Britain Spitfire"
+  },
+  {
+   "file": "images/uk_battle_britain/1.jpg",
+   "title": "File:Spitfire replica, Battle of Britain memorial - geograph.org.uk - 2033911.jpg",
+   "w": 3488,
+   "h": 2616,
+   "q": "Battle of Britain Spitfire"
+  },
+  {
+   "file": "images/uk_battle_britain/2.jpg",
+   "title": "File:Supermarine Spitfire Mk XVI NR.jpg",
+   "w": 3367,
+   "h": 2112,
+   "q": "Supermarine Spitfire"
+  }
  ]
 }

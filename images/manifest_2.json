@@ -4692,5 +4692,21 @@
    "h": 982,
    "q": "Macmillan Kennedy Bermuda"
   }
+ ],
+ "uk_eu_flags2": [
+  {
+   "file": "images/uk_eu_flags2/0.jpg",
+   "title": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+   "w": 5180,
+   "h": 2894,
+   "q": "Berlaymont"
+  },
+  {
+   "file": "images/uk_eu_flags2/1.jpg",
+   "title": "File:Berlaymont EU Building-Brussels.jpg",
+   "w": 3000,
+   "h": 3887,
+   "q": "Berlaymont"
+  }
  ]
 }

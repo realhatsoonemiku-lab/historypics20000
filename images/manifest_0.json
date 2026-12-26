@@ -4527,5 +4527,21 @@
    "h": 20595,
    "q": "Magna Carta British Library"
   }
+ ],
+ "uk_elizabeth_i": [
+  {
+   "file": "images/uk_elizabeth_i/0.jpg",
+   "title": "File:Elizabeth I (Armada Portrait).jpg",
+   "w": 4353,
+   "h": 3467,
+   "q": "Armada Portrait Elizabeth I"
+  },
+  {
+   "file": "images/uk_elizabeth_i/1.jpg",
+   "title": "File:Armada Portrait Elizabeth I Queens House.jpg",
+   "w": 1440,
+   "h": 1270,
+   "q": "Armada Portrait Elizabeth I"
+  }
  ]
 }

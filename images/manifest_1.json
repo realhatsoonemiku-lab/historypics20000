@@ -4571,5 +4571,21 @@
    "h": 1024,
    "q": "Clement Attlee"
   }
+ ],
+ "uk_coronation_1953": [
+  {
+   "file": "images/uk_coronation_1953/0.jpg",
+   "title": "File:Queen Elizabeth II on her Coronation Day (cropped).jpg",
+   "w": 875,
+   "h": 1093,
+   "q": "Queen Elizabeth II coronation 1953"
+  },
+  {
+   "file": "images/uk_coronation_1953/1.jpg",
+   "title": "File:The Queen Elizabeth II Coronation Fountain in Platt Fields Park, Manchester 05.jpg",
+   "w": 4160,
+   "h": 3120,
+   "q": "Queen Elizabeth II coronation 1953"
+  }
  ]
 }

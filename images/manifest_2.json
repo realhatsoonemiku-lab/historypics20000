@@ -4559,7 +4559,29 @@
    "q": "London empty streets 2020"
   }
  ],
- "uk_eu_flags": [],
+ "uk_eu_flags": [
+  {
+   "file": "images/uk_eu_flags/0.jpg",
+   "title": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+   "w": 5180,
+   "h": 2894,
+   "q": "Berlaymont"
+  },
+  {
+   "file": "images/uk_eu_flags/1.jpg",
+   "title": "File:Berlaymont EU Building-Brussels.jpg",
+   "w": 3000,
+   "h": 3887,
+   "q": "Berlaymont"
+  },
+  {
+   "file": "images/uk_eu_flags/2.jpg",
+   "title": "File:European Commission headquarters, The Berlaymont Building, Brussels, Belgium ( Ank Kumar, Infosys Limited ).jpg",
+   "w": 1958,
+   "h": 1306,
+   "q": "European Commission Berlaymont"
+  }
+ ],
  "uk_boudica": [
   {
    "file": "images/uk_boudica/0.jpg",

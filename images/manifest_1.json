@@ -4529,7 +4529,36 @@
    "q": "Andy Burnham"
   }
  ],
- "uk_holyrood": [],
+ "uk_holyrood": [
+  {
+   "file": "images/uk_holyrood/0.jpg",
+   "title": "File:Edinburgh Scottish Parliament-20110902-RM-155721.jpg",
+   "w": 3828,
+   "h": 2806,
+   "q": "Scottish Parliament Building"
+  },
+  {
+   "file": "images/uk_holyrood/1.jpg",
+   "title": "File:Scottish Parliament Debating Chamber 3.jpg",
+   "w": 4544,
+   "h": 3024,
+   "q": "Scottish Parliament Building"
+  },
+  {
+   "file": "images/uk_holyrood/2.jpg",
+   "title": "File:Scottish Parliament, Holyrood - geograph.org.uk - 7279063.jpg",
+   "w": 1600,
+   "h": 1067,
+   "q": "Holyrood Scottish Parliament"
+  },
+  {
+   "file": "images/uk_holyrood/3.jpg",
+   "title": "File:Scotland Parliament Holyrood.jpg",
+   "w": 1500,
+   "h": 1500,
+   "q": "Holyrood Scottish Parliament"
+  }
+ ],
  "uk_alfred": [],
  "uk_runnymede": [
   {

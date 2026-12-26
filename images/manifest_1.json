@@ -4605,5 +4605,21 @@
   }
  ],
  "uk_crash_2008": [],
- "uk_brexit_day": []
+ "uk_brexit_day": [],
+ "uk_small_boats": [
+  {
+   "file": "images/uk_small_boats/0.jpg",
+   "title": "File:Journey - Risk of Ship Collision in the English Channel.jpg",
+   "w": 4316,
+   "h": 3038,
+   "q": "Small boats English Channel migrants"
+  },
+  {
+   "file": "images/uk_small_boats/1.jpg",
+   "title": "File:Doha, Qatar.JPG",
+   "w": 2850,
+   "h": 4288,
+   "q": "Small boats English Channel migrants"
+  }
+ ]
 }

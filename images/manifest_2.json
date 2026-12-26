@@ -4265,5 +4265,35 @@
    "h": 1280,
    "q": "Keir Starmer 2024"
   }
+ ],
+ "uk_senedd": [
+  {
+   "file": "images/uk_senedd/0.jpg",
+   "title": "File:Senedd building, Cardiff Bay (2).jpg",
+   "w": 4032,
+   "h": 2268,
+   "q": "Senedd building Cardiff"
+  },
+  {
+   "file": "images/uk_senedd/1.jpg",
+   "title": "File:Senedd building, Cardiff Bay (1).jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Senedd building Cardiff"
+  },
+  {
+   "file": "images/uk_senedd/2.jpg",
+   "title": "File:The Senedd, Cardiff Bay, South Wales. View from the east.jpg",
+   "w": 4896,
+   "h": 2752,
+   "q": "Senedd Cardiff Bay"
+  },
+  {
+   "file": "images/uk_senedd/3.jpg",
+   "title": "File:The Senedd, Cardiff Bay, South Wales. Frontage.jpg",
+   "w": 4896,
+   "h": 2752,
+   "q": "Senedd Cardiff Bay"
+  }
  ]
 }

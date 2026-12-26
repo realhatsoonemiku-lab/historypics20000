@@ -4337,5 +4337,21 @@
    "h": 6009,
    "q": "St Paul's Cathedral dome"
   }
+ ],
+ "uk_walpole": [
+  {
+   "file": "images/uk_walpole/0.jpg",
+   "title": "File:Retuched Painting of Robert Walpole.jpg",
+   "w": 1197,
+   "h": 1920,
+   "q": "Sir Robert Walpole portrait"
+  },
+  {
+   "file": "images/uk_walpole/1.jpg",
+   "title": "File:Robert Walpole detail.jpg",
+   "w": 232,
+   "h": 285,
+   "q": "Sir Robert Walpole portrait"
+  }
  ]
 }

@@ -4417,5 +4417,28 @@
    "h": 1225,
    "q": "Acts of Union 1707"
   }
+ ],
+ "uk_trafalgar": [
+  {
+   "file": "images/uk_trafalgar/0.jpg",
+   "title": "File:Turner, The Battle of Trafalgar (1822).jpg",
+   "w": 1800,
+   "h": 1269,
+   "q": "Battle of Trafalgar Turner"
+  },
+  {
+   "file": "images/uk_trafalgar/1.jpg",
+   "title": "File:The Battle of Trafalgar engraving by William Miller after J M W Turner R698.jpg",
+   "w": 4124,
+   "h": 3022,
+   "q": "Battle of Trafalgar Turner"
+  },
+  {
+   "file": "images/uk_trafalgar/2.jpg",
+   "title": "File:The Battle of Trafalgar by William Clarkson Stanfield.jpg",
+   "w": 5317,
+   "h": 3048,
+   "q": "Battle of Trafalgar painting"
+  }
  ]
 }

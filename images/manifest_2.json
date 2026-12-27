@@ -4787,5 +4787,28 @@
    "h": 403,
    "q": "Battle of Culloden painting"
   }
+ ],
+ "uk_world_cup_1966": [
+  {
+   "file": "images/uk_world_cup_1966/0.jpg",
+   "title": "File:Qualification for the 1966 FIFA World Cup.png",
+   "w": 1357,
+   "h": 628,
+   "q": "1966 FIFA World Cup Final"
+  },
+  {
+   "file": "images/uk_world_cup_1966/1.jpg",
+   "title": "File:FIFA World cup hosts.png",
+   "w": 1461,
+   "h": 643,
+   "q": "1966 FIFA World Cup Final"
+  },
+  {
+   "file": "images/uk_world_cup_1966/2.jpg",
+   "title": "File:Champions statue.jpg",
+   "w": 400,
+   "h": 300,
+   "q": "Bobby Moore 1966 World Cup statue"
+  }
  ]
 }

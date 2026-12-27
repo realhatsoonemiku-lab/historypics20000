@@ -4869,5 +4869,35 @@
    "h": 3313,
    "q": "miners strike"
   }
+ ],
+ "uk_peel": [
+  {
+   "file": "images/uk_peel/0.jpg",
+   "title": "File:Portrait of Robert Peel (4674713).jpg",
+   "w": 949,
+   "h": 1721,
+   "q": "Robert Peel"
+  },
+  {
+   "file": "images/uk_peel/1.jpg",
+   "title": "File:Robert Peel portrait glass slide PN2022 00144.jpg",
+   "w": 11915,
+   "h": 18976,
+   "q": "Robert Peel"
+  },
+  {
+   "file": "images/uk_peel/2.jpg",
+   "title": "File:Right Honourable Sir Robert Peel - Bart. M.P. (4674714).jpg",
+   "w": 1200,
+   "h": 1619,
+   "q": "Sir Robert Peel portrait"
+  },
+  {
+   "file": "images/uk_peel/3.jpg",
+   "title": "File:Portrait of Sir Robert Peel (4674715).jpg",
+   "w": 1200,
+   "h": 1541,
+   "q": "Sir Robert Peel portrait"
+  }
  ]
 }

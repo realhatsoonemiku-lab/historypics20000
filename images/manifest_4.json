@@ -4212,7 +4212,22 @@
    "q": "Nelson's Column Trafalgar Square"
   }
  ],
- "uk_watt": [],
+ "uk_watt": [
+  {
+   "file": "images/uk_watt/0.jpg",
+   "title": "File:James Watt \u00e9talon ph. Jean Delton.jpg",
+   "w": 845,
+   "h": 730,
+   "q": "James Watt"
+  },
+  {
+   "file": "images/uk_watt/1.jpg",
+   "title": "File:James Watt by Henry Howard.jpg",
+   "w": 2400,
+   "h": 3056,
+   "q": "James Watt"
+  }
+ ],
  "uk_crystal_palace": [
   {
    "file": "images/uk_crystal_palace/0.jpg",

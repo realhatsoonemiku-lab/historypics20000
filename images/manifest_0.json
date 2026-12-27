@@ -5021,5 +5021,20 @@
    "q": "Yes Scotland"
   }
  ],
- "uk_william_iii2": []
+ "uk_william_iii2": [
+  {
+   "file": "images/uk_william_iii2/0.jpg",
+   "title": "File:W. Wissing - Willem III (1650-1702), prins van Oranje, koning van Engeland - R4773 - Cultural Heritage Agency of the Netherlands Art Collection.jpg",
+   "w": 373,
+   "h": 485,
+   "q": "William III of England Kneller"
+  },
+  {
+   "file": "images/uk_william_iii2/1.jpg",
+   "title": "File:Godfrey Kneller (1646-1723) - William III (1650\u20131702) - 0362 - Bank of England Museum.jpg",
+   "w": 534,
+   "h": 685,
+   "q": "William III of England Kneller"
+  }
+ ]
 }

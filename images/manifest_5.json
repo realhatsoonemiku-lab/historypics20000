@@ -4865,5 +4865,35 @@
    "h": 6000,
    "q": "UK House of Commons interior"
   }
+ ],
+ "uk_olympics": [
+  {
+   "file": "images/uk_olympics/0.jpg",
+   "title": "File:Olympic Stadium London 2012.jpg",
+   "w": 960,
+   "h": 720,
+   "q": "London 2012 Olympic Stadium"
+  },
+  {
+   "file": "images/uk_olympics/1.jpg",
+   "title": "File:Olympic Stadium (London) illuminated, 3 August 2012.jpg",
+   "w": 7360,
+   "h": 4912,
+   "q": "London 2012 Olympic Stadium"
+  },
+  {
+   "file": "images/uk_olympics/2.jpg",
+   "title": "File:Olympic stadium and The Orbit during London Olympics opening ceremony (2012-07-27).jpg",
+   "w": 13600,
+   "h": 7051,
+   "q": "London 2012 Olympics opening ceremony"
+  },
+  {
+   "file": "images/uk_olympics/3.jpg",
+   "title": "File:Olympic stadium and The Orbit during London Olympics opening ceremony (2012-07-27) 2.jpg",
+   "w": 3500,
+   "h": 2318,
+   "q": "London 2012 Olympics opening ceremony"
+  }
  ]
 }

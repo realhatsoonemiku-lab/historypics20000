@@ -4853,5 +4853,21 @@
    "h": 960,
    "q": "Northern Rock queue"
   }
+ ],
+ "uk_miners2": [
+  {
+   "file": "images/uk_miners2/0.jpg",
+   "title": "File:Miners strike rally London 1984.jpg",
+   "w": 800,
+   "h": 577,
+   "q": "miners strike"
+  },
+  {
+   "file": "images/uk_miners2/1.jpg",
+   "title": "File:Badge, UK miners' strike (1984\u201385) J2.jpg",
+   "w": 3350,
+   "h": 3313,
+   "q": "miners strike"
+  }
  ]
 }

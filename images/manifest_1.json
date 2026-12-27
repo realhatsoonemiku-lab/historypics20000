@@ -4821,5 +4821,21 @@
    "q": "Boer War"
   }
  ],
- "uk_watt2": []
+ "uk_watt2": [],
+ "uk_india_1947b": [
+  {
+   "file": "images/uk_india_1947b/0.jpg",
+   "title": "File:Indian Independence Day celebration at BCOF base in Bofu, Japan, 15 August 1947.jpg",
+   "w": 768,
+   "h": 576,
+   "q": "Indian independence 1947"
+  },
+  {
+   "file": "images/uk_india_1947b/1.jpg",
+   "title": "File:PM Nehru addresses the nation from the Red Fort on 15 August 1947.jpg",
+   "w": 690,
+   "h": 453,
+   "q": "Indian independence 1947"
+  }
+ ]
 }

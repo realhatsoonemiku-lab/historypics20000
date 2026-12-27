@@ -5092,5 +5092,21 @@
    "h": 3144,
    "q": "Peasants Revolt 1381 Wat Tyler"
   }
+ ],
+ "uk_nightingale": [
+  {
+   "file": "images/uk_nightingale/0.jpg",
+   "title": "File:Florence Nightingale. Coloured lithograph. Wellcome V0006579.jpg",
+   "w": 2362,
+   "h": 3008,
+   "q": "Florence Nightingale Scutari"
+  },
+  {
+   "file": "images/uk_nightingale/1.jpg",
+   "title": "File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg",
+   "w": 3970,
+   "h": 2609,
+   "q": "Florence Nightingale Scutari"
+  }
  ]
 }

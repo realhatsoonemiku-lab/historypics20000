@@ -4986,5 +4986,21 @@
    "q": "Northern Rock"
   }
  ],
- "uk_miners2": []
+ "uk_miners2": [],
+ "uk_peel": [
+  {
+   "file": "images/uk_peel/0.jpg",
+   "title": "File:Portrait of Robert Peel (4674713).jpg",
+   "w": 949,
+   "h": 1721,
+   "q": "Robert Peel"
+  },
+  {
+   "file": "images/uk_peel/1.jpg",
+   "title": "File:Robert Peel portrait glass slide PN2022 00144.jpg",
+   "w": 11915,
+   "h": 18976,
+   "q": "Robert Peel"
+  }
+ ]
 }

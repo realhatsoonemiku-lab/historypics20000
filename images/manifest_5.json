@@ -4508,7 +4508,22 @@
    "q": "GPO Dublin 1916"
   }
  ],
- "uk_dday": [],
+ "uk_dday": [
+  {
+   "file": "images/uk_dday/0.jpg",
+   "title": "File:Into the Jaws of Death 23-0455M edit.jpg",
+   "w": 2963,
+   "h": 2385,
+   "q": "D-Day landings"
+  },
+  {
+   "file": "images/uk_dday/1.jpg",
+   "title": "File:'D-Day' Normandy Landings, 6 June 1944 (42410920432).jpg",
+   "w": 8000,
+   "h": 3945,
+   "q": "D-Day landings"
+  }
+ ],
  "uk_eden": [
   {
    "file": "images/uk_eden/0.jpg",

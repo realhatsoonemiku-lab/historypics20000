@@ -4724,5 +4724,21 @@
    "h": 2201,
    "q": "VE Day 1945"
   }
+ ],
+ "uk_nhs_today": [
+  {
+   "file": "images/uk_nhs_today/0.jpg",
+   "title": "File:NHS Nightingale Hospital London main entrance (1) (cropped).jpg",
+   "w": 2120,
+   "h": 1589,
+   "q": "NHS hospital London"
+  },
+  {
+   "file": "images/uk_nhs_today/1.jpg",
+   "title": "File:NHS Nightingale Hospital London main entrance (1).jpg",
+   "w": 2304,
+   "h": 3072,
+   "q": "NHS hospital London"
+  }
  ]
 }

@@ -5113,5 +5113,35 @@
    "h": 2005,
    "q": "Captain James Cook portrait"
   }
+ ],
+ "uk_cook2": [
+  {
+   "file": "images/uk_cook2/0.jpg",
+   "title": "File:Captainjamescookportrait.jpg",
+   "w": 6131,
+   "h": 7692,
+   "q": "James Cook"
+  },
+  {
+   "file": "images/uk_cook2/1.jpg",
+   "title": "File:James Cook Georgia.jpg",
+   "w": 792,
+   "h": 721,
+   "q": "James Cook"
+  },
+  {
+   "file": "images/uk_cook2/2.jpg",
+   "title": "File:\"HMS Endeavour\" replica , Whitby.jpg",
+   "w": 3089,
+   "h": 2190,
+   "q": "HMS Endeavour replica"
+  },
+  {
+   "file": "images/uk_cook2/3.jpg",
+   "title": "File:HMS Endeavour replica at Darling Harbour, Sydney.jpg",
+   "w": 1000,
+   "h": 759,
+   "q": "HMS Endeavour replica"
+  }
  ]
 }

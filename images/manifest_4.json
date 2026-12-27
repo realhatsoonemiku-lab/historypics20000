@@ -4662,5 +4662,28 @@
    "h": 2173,
    "q": "Adam Smith 1787"
   }
+ ],
+ "uk_beatles": [
+  {
+   "file": "images/uk_beatles/0.jpg",
+   "title": "File:The Beatles arrive at JFK Airport.jpg",
+   "w": 3578,
+   "h": 2526,
+   "q": "The Beatles 1964"
+  },
+  {
+   "file": "images/uk_beatles/1.jpg",
+   "title": "File:The Beatles members at New York City in 1964.jpg",
+   "w": 1110,
+   "h": 1110,
+   "q": "The Beatles 1964"
+  },
+  {
+   "file": "images/uk_beatles/2.jpg",
+   "title": "File:The Beatles arrive at JFK Airport (cropped).jpg",
+   "w": 3497,
+   "h": 499,
+   "q": "The Beatles arrive JFK 1964"
+  }
  ]
 }

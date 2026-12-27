@@ -4681,7 +4681,29 @@
    "q": "Winston Churchill"
   }
  ],
- "uk_suffragettes2": [],
+ "uk_suffragettes2": [
+  {
+   "file": "images/uk_suffragettes2/0.jpg",
+   "title": "File:Emmeline Pankhurst, seated (1913).jpg",
+   "w": 3125,
+   "h": 4122,
+   "q": "Emmeline Pankhurst"
+  },
+  {
+   "file": "images/uk_suffragettes2/1.jpg",
+   "title": "File:Mrs Emmeline Pankhurst, Leader of the Women's Suffragette movement, is arrested outside Buckingham Palace while trying to present a petition to King George V in May 1914. Q81486.jpg",
+   "w": 3926,
+   "h": 5317,
+   "q": "Emmeline Pankhurst"
+  },
+  {
+   "file": "images/uk_suffragettes2/2.jpg",
+   "title": "File:Norah Smyth suffragette.jpg",
+   "w": 1866,
+   "h": 3156,
+   "q": "Suffragette"
+  }
+ ],
  "uk_great_wall2": [
   {
    "file": "images/uk_great_wall2/0.jpg",

@@ -5002,5 +5002,21 @@
    "h": 18976,
    "q": "Robert Peel"
   }
+ ],
+ "uk_winter3": [
+  {
+   "file": "images/uk_winter3/0.jpg",
+   "title": "File:James Callaghan (1975).jpg",
+   "w": 850,
+   "h": 1155,
+   "q": "James Callaghan"
+  },
+  {
+   "file": "images/uk_winter3/1.jpg",
+   "title": "File:James Callaghan by Elliott & Fry.jpg",
+   "w": 9001,
+   "h": 12290,
+   "q": "James Callaghan"
+  }
  ]
 }

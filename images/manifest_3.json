@@ -4684,7 +4684,22 @@
    "q": "Adam Smith The Muir portrait"
   }
  ],
- "uk_alfred2": [],
+ "uk_alfred2": [
+  {
+   "file": "images/uk_alfred2/0.jpg",
+   "title": "File:Statue of King Alfred at Alfred University.jpg",
+   "w": 1872,
+   "h": 2500,
+   "q": "Alfred the Great"
+  },
+  {
+   "file": "images/uk_alfred2/1.jpg",
+   "title": "File:Alfred the Great silver coin.jpg",
+   "w": 471,
+   "h": 449,
+   "q": "Alfred the Great"
+  }
+ ],
  "uk_james_i2": [],
  "uk_gladstone2": [
   {

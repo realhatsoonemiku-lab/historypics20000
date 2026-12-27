@@ -4661,7 +4661,29 @@
    "q": "Canterbury Cathedral"
   }
  ],
- "uk_adam_smith": [],
+ "uk_adam_smith": [
+  {
+   "file": "images/uk_adam_smith/0.jpg",
+   "title": "File:Adam Smith, 1723 - 1790. Political economist - Google Art Project.jpg",
+   "w": 3281,
+   "h": 4001,
+   "q": "Adam Smith portrait"
+  },
+  {
+   "file": "images/uk_adam_smith/1.jpg",
+   "title": "File:Adam Smith The Muir portrait.jpg",
+   "w": 1893,
+   "h": 2307,
+   "q": "Adam Smith portrait"
+  },
+  {
+   "file": "images/uk_adam_smith/2.jpg",
+   "title": "File:Adam Smith The Muir portrait (cropped).jpg",
+   "w": 502,
+   "h": 694,
+   "q": "Adam Smith The Muir portrait"
+  }
+ ],
  "uk_alfred2": [],
  "uk_james_i2": [],
  "uk_gladstone2": [

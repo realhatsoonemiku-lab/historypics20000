@@ -4787,7 +4787,22 @@
    "q": "Zelensky London"
   }
  ],
- "uk_royal_navy": [],
+ "uk_royal_navy": [
+  {
+   "file": "images/uk_royal_navy/0.jpg",
+   "title": "File:Phillip James De Loutherbourg - The Battle of the Nile - Google Art Project.jpg",
+   "w": 2200,
+   "h": 1546,
+   "q": "Battle of the Nile painting"
+  },
+  {
+   "file": "images/uk_royal_navy/1.jpg",
+   "title": "File:Loutherbourg - The Battle of the Nile - with frame.jpg",
+   "w": 3190,
+   "h": 2388,
+   "q": "Battle of the Nile painting"
+  }
+ ],
  "uk_wilson": [
   {
    "file": "images/uk_wilson/0.jpg",

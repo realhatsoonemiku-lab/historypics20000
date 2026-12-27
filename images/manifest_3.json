@@ -4736,5 +4736,20 @@
    "q": "Suez canal ship"
   }
  ],
- "uk_wilson2": []
+ "uk_wilson2": [
+  {
+   "file": "images/uk_wilson2/0.jpg",
+   "title": "File:President Gerald Ford and British Prime Minister Harold Wilson (crop).jpg",
+   "w": 1810,
+   "h": 2612,
+   "q": "Harold Wilson Prime Minister portrait"
+  },
+  {
+   "file": "images/uk_wilson2/1.jpg",
+   "title": "File:Harold Wilson 1975.jpg",
+   "w": 722,
+   "h": 1074,
+   "q": "Harold Wilson Prime Minister portrait"
+  }
+ ]
 }

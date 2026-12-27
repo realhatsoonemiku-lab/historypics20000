@@ -4720,6 +4720,21 @@
    "q": "Great Wall of China"
   }
  ],
- "uk_suez_canal2": [],
+ "uk_suez_canal2": [
+  {
+   "file": "images/uk_suez_canal2/0.jpg",
+   "title": "File:A Ship in the Suez Canal.tif",
+   "w": 4560,
+   "h": 2919,
+   "q": "Suez canal ship"
+  },
+  {
+   "file": "images/uk_suez_canal2/1.jpg",
+   "title": "File:German floating cranes raise ship in the Suez Canal 1974.jpg",
+   "w": 1294,
+   "h": 1212,
+   "q": "Suez canal ship"
+  }
+ ],
  "uk_wilson2": []
 }

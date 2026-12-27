@@ -4676,7 +4676,22 @@
    "q": "HMS Dreadnought"
   }
  ],
- "uk_blitz2": [],
+ "uk_blitz2": [
+  {
+   "file": "images/uk_blitz2/0.jpg",
+   "title": "File:London - St. Paul's Churchyard - View WSW along St Paul's Cathedral 1697 by Sir Christopher Wren - Night Watch Memorial for the volunteers who guarded St Paul during the Blitz 1939-45.jpg",
+   "w": 3848,
+   "h": 5773,
+   "q": "The Blitz London"
+  },
+  {
+   "file": "images/uk_blitz2/1.jpg",
+   "title": "File:London Blitz 9 September 1940.jpg",
+   "w": 4779,
+   "h": 2867,
+   "q": "The Blitz London"
+  }
+ ],
  "uk_kennedy_macmillan2": [
   {
    "file": "images/uk_kennedy_macmillan2/0.jpg",

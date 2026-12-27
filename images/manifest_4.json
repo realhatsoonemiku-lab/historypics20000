@@ -4498,7 +4498,29 @@
    "q": "Second Boer War"
   }
  ],
- "uk_commons2": [],
+ "uk_commons2": [
+  {
+   "file": "images/uk_commons2/0.jpg",
+   "title": "File:Australian House of Representatives - Parliament of Australia.jpg",
+   "w": 4202,
+   "h": 2500,
+   "q": "House of Commons chamber"
+  },
+  {
+   "file": "images/uk_commons2/1.jpg",
+   "title": "File:House of Commons Chamber 1.png",
+   "w": 1920,
+   "h": 1080,
+   "q": "House of Commons chamber"
+  },
+  {
+   "file": "images/uk_commons2/2.jpg",
+   "title": "File:House of Commons debating Brexit deal - 19 October 2019.jpg",
+   "w": 5568,
+   "h": 3712,
+   "q": "House of Commons of the United Kingdom"
+  }
+ ],
  "uk_royal_navy2": [
   {
    "file": "images/uk_royal_navy2/0.jpg",
@@ -4563,52 +4585,6 @@
    "w": 4032,
    "h": 3024,
    "q": "Battle Abbey"
-  }
- ],
- "uk_falklands2": [
-  {
-   "file": "images/uk_falklands2/0.jpg",
-   "title": "File:After war clean up Falklands 1982.jpg",
-   "w": 796,
-   "h": 831,
-   "q": "Falklands War 1982"
-  },
-  {
-   "file": "images/uk_falklands2/1.jpg",
-   "title": "File:Falklands 1982.jpg",
-   "w": 1546,
-   "h": 944,
-   "q": "Falklands War 1982"
-  },
-  {
-   "file": "images/uk_falklands2/2.jpg",
-   "title": "File:HMS Hermes (R12) underway on 16 March 1982 (6350754).jpg",
-   "w": 3003,
-   "h": 2346,
-   "q": "HMS Hermes 1982"
-  },
-  {
-   "file": "images/uk_falklands2/3.jpg",
-   "title": "File:HMS Broadsword and Hermes, 1982 (IWM).jpg",
-   "w": 800,
-   "h": 628,
-   "q": "HMS Hermes 1982"
-  }
- ],
- "uk_adam_smith3": [
-  {
-   "file": "images/uk_adam_smith3/0.jpg",
-   "title": "File:Statue of Adam Smith, Royal Mile - geograph.org.uk - 2311000.jpg",
-   "w": 640,
-   "h": 430,
-   "q": "Adam Smith Royal Mile statue"
-  },
-  {
-   "file": "images/uk_adam_smith3/1.jpg",
-   "title": "File:Statue of Adam Smith, The Royal Mile - geograph.org.uk - 2469034.jpg",
-   "w": 640,
-   "h": 430,
-   "q": "Adam Smith Royal Mile statue"
   }
  ]
 }

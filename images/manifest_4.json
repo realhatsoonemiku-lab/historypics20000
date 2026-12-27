@@ -4615,5 +4615,21 @@
    "h": 3024,
    "q": "Battle Abbey"
   }
+ ],
+ "uk_falklands2": [
+  {
+   "file": "images/uk_falklands2/0.jpg",
+   "title": "File:After war clean up Falklands 1982.jpg",
+   "w": 796,
+   "h": 831,
+   "q": "Falklands War 1982"
+  },
+  {
+   "file": "images/uk_falklands2/1.jpg",
+   "title": "File:Falklands 1982.jpg",
+   "w": 1546,
+   "h": 944,
+   "q": "Falklands War 1982"
+  }
  ]
 }

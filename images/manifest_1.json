@@ -4804,5 +4804,21 @@
    "q": "Harold Wilson prime minister"
   }
  ],
- "uk_henry_ii2": []
+ "uk_henry_ii2": [],
+ "uk_boer_war2": [
+  {
+   "file": "images/uk_boer_war2/0.jpg",
+   "title": "File:SA-S654b-Boer War-Mafeking-10 Shillings (1900).jpg",
+   "w": 5332,
+   "h": 4018,
+   "q": "Boer War"
+  },
+  {
+   "file": "images/uk_boer_war2/1.jpg",
+   "title": "File:Boer War Troops Sydney slnsw.jpg",
+   "w": 5631,
+   "h": 4511,
+   "q": "Boer War"
+  }
+ ]
 }

@@ -4337,7 +4337,22 @@
    "q": "Nigel Farage Reform UK"
   }
  ],
- "uk_stormont": [],
+ "uk_stormont": [
+  {
+   "file": "images/uk_stormont/0.jpg",
+   "title": "File:Stormont Parliament Buildings during Giro d'Italia, May 2014(6).jpg",
+   "w": 4338,
+   "h": 2932,
+   "q": "Parliament Buildings Stormont"
+  },
+  {
+   "file": "images/uk_stormont/1.jpg",
+   "title": "File:Parliament Buildings, Stormont - interior - geograph.org.uk - 871601.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "Parliament Buildings Stormont"
+  }
+ ],
  "uk_bayeux": [
   {
    "file": "images/uk_bayeux/0.jpg",

@@ -4434,5 +4434,21 @@
    "q": "Battle of the Nile"
   }
  ],
- "uk_ironbridge2": []
+ "uk_ironbridge2": [],
+ "uk_dday2": [
+  {
+   "file": "images/uk_dday2/0.jpg",
+   "title": "File:1944 NormandyLST.jpg",
+   "w": 3000,
+   "h": 2274,
+   "q": "Omaha Beach 1944"
+  },
+  {
+   "file": "images/uk_dday2/1.jpg",
+   "title": "File:2nd Infantry Division, E-1 draw, Easy Red sector, Omaha Beach, D+1, June 7, 1944.jpg",
+   "w": 2640,
+   "h": 1824,
+   "q": "Omaha Beach 1944"
+  }
+ ]
 }

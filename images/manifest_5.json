@@ -4619,7 +4619,22 @@
    "q": "Manchester skyline"
   }
  ],
- "uk_henry_ii": [],
+ "uk_henry_ii": [
+  {
+   "file": "images/uk_henry_ii/0.jpg",
+   "title": "File:After Hans Holbein the Younger - Portrait of Henry VIII - Google Art Project.jpg",
+   "w": 2040,
+   "h": 3588,
+   "q": "Henry II of England portrait"
+  },
+  {
+   "file": "images/uk_henry_ii/1.jpg",
+   "title": "File:Hans Holbein, the Younger, Around 1497-1543 - Portrait of Henry VIII of England - Google Art Project.jpg",
+   "w": 2994,
+   "h": 4203,
+   "q": "Henry II of England portrait"
+  }
+ ],
  "uk_slave_trade": [
   {
    "file": "images/uk_slave_trade/0.jpg",

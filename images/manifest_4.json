@@ -4453,7 +4453,22 @@
    "q": "Great Bible 1539 title page"
   }
  ],
- "uk_boer_war": [],
+ "uk_boer_war": [
+  {
+   "file": "images/uk_boer_war/0.jpg",
+   "title": "File:SA-S654b-Boer War-Mafeking-10 Shillings (1900).jpg",
+   "w": 5332,
+   "h": 4018,
+   "q": "Second Boer War"
+  },
+  {
+   "file": "images/uk_boer_war/1.jpg",
+   "title": "File:The Second Anglo - Boer War, South Africa 1899 - 1902 Q82943.jpg",
+   "w": 1992,
+   "h": 2400,
+   "q": "Second Boer War"
+  }
+ ],
  "uk_commons2": [],
  "uk_royal_navy2": [
   {

@@ -4417,5 +4417,21 @@
   }
  ],
  "uk_boer_war": [],
- "uk_commons2": []
+ "uk_commons2": [],
+ "uk_royal_navy2": [
+  {
+   "file": "images/uk_royal_navy2/0.jpg",
+   "title": "File:Battle of the Nile (M. Merian).png",
+   "w": 1134,
+   "h": 565,
+   "q": "Battle of the Nile"
+  },
+  {
+   "file": "images/uk_royal_navy2/1.jpg",
+   "title": "File:Battle of the Nile in 47 BC (Caesar\u02d0 A History Of The Art Of War Among The Romans Down To The End, vol. II, 1892).jpg",
+   "w": 599,
+   "h": 811,
+   "q": "Battle of the Nile"
+  }
+ ]
 }

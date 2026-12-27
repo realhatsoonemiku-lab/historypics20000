@@ -4542,7 +4542,36 @@
    "q": "Miners' strike 1984"
   }
  ],
- "uk_cameron": [],
+ "uk_cameron": [
+  {
+   "file": "images/uk_cameron/0.jpg",
+   "title": "File:David Cameron portrait (cropped).jpg",
+   "w": 867,
+   "h": 1168,
+   "q": "David Cameron"
+  },
+  {
+   "file": "images/uk_cameron/1.jpg",
+   "title": "File:David Cameron official.jpg",
+   "w": 1440,
+   "h": 1920,
+   "q": "David Cameron"
+  },
+  {
+   "file": "images/uk_cameron/2.jpg",
+   "title": "File:Vladimir Putin and David Cameron (2015-11-16) 03.jpg",
+   "w": 1880,
+   "h": 1160,
+   "q": "David Cameron 2015"
+  },
+  {
+   "file": "images/uk_cameron/3.jpg",
+   "title": "File:David Cameron at Chatham House 2015.jpg",
+   "w": 3872,
+   "h": 2592,
+   "q": "David Cameron 2015"
+  }
+ ],
  "uk_covid": [
   {
    "file": "images/uk_covid/0.jpg",

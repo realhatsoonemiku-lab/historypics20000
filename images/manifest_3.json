@@ -4849,5 +4849,21 @@
    "h": 3456,
    "q": "Yes Scotland rally"
   }
+ ],
+ "uk_chartists": [
+  {
+   "file": "images/uk_chartists/0.jpg",
+   "title": "File:Btv1b530849639 plan du port et de la ville de Brest 1855 restored.jpg",
+   "w": 9526,
+   "h": 6928,
+   "q": "Chartism"
+  },
+  {
+   "file": "images/uk_chartists/1.jpg",
+   "title": "File:National Charter Association.jpg",
+   "w": 1508,
+   "h": 2048,
+   "q": "Chartism"
+  }
  ]
 }

@@ -4685,5 +4685,21 @@
    "h": 499,
    "q": "The Beatles arrive JFK 1964"
   }
+ ],
+ "uk_beatles2": [
+  {
+   "file": "images/uk_beatles2/0.jpg",
+   "title": "File:The Beatles 1963 publicity photo.jpg",
+   "w": 3621,
+   "h": 2817,
+   "q": "The Beatles 1963"
+  },
+  {
+   "file": "images/uk_beatles2/1.jpg",
+   "title": "File:The Beatles 1963 Dezo Hoffman Capitol Records press photo 4-3 crop.jpg",
+   "w": 3621,
+   "h": 2717,
+   "q": "The Beatles 1963"
+  }
  ]
 }

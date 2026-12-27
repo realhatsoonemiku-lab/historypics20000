@@ -4975,5 +4975,35 @@
    "h": 334,
    "q": "Tony Blair 2003"
   }
+ ],
+ "uk_indyref2": [
+  {
+   "file": "images/uk_indyref2/0.jpg",
+   "title": "File:Scottish independence referendum results.png",
+   "w": 1128,
+   "h": 1483,
+   "q": "Scottish independence referendum"
+  },
+  {
+   "file": "images/uk_indyref2/1.jpg",
+   "title": "File:Scottish Independence Referendum Results.png",
+   "w": 1526,
+   "h": 997,
+   "q": "Scottish independence referendum"
+  },
+  {
+   "file": "images/uk_indyref2/2.jpg",
+   "title": "File:Yes Scotland 2014 - geograph.org.uk - 4147010.jpg",
+   "w": 480,
+   "h": 640,
+   "q": "Yes Scotland"
+  },
+  {
+   "file": "images/uk_indyref2/3.jpg",
+   "title": "File:Yes Scotland 2014 - geograph.org.uk - 4157389.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "Yes Scotland"
+  }
  ]
 }

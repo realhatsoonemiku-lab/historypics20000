@@ -4752,7 +4752,22 @@
    "q": "HMS Dreadnought battleship"
   }
  ],
- "uk_general_strike": [],
+ "uk_general_strike": [
+  {
+   "file": "images/uk_general_strike/0.jpg",
+   "title": "File:Volunteers discharging a ship in the London Docks during the General Strike of 1926 (6105421173).jpg",
+   "w": 600,
+   "h": 440,
+   "q": "1926 general strike London"
+  },
+  {
+   "file": "images/uk_general_strike/1.jpg",
+   "title": "File:Rally in Hyde Park during the General Strike of 1926.jpg",
+   "w": 279,
+   "h": 209,
+   "q": "1926 general strike London"
+  }
+ ],
  "uk_ve_day": [
   {
    "file": "images/uk_ve_day/0.jpg",

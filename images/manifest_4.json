@@ -4520,5 +4520,20 @@
  ],
  "uk_windrush2": [],
  "uk_healey2": [],
- "uk_hastings2": []
+ "uk_hastings2": [
+  {
+   "file": "images/uk_hastings2/0.jpg",
+   "title": "File:Battle Abbey Dormitory, Battle, Sussex, England - 23-04-2017.jpg",
+   "w": 5416,
+   "h": 3572,
+   "q": "Battle Abbey"
+  },
+  {
+   "file": "images/uk_hastings2/1.jpg",
+   "title": "File:Battle Abbey 2018.jpg",
+   "w": 4032,
+   "h": 3024,
+   "q": "Battle Abbey"
+  }
+ ]
 }

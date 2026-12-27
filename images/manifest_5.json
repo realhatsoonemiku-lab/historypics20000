@@ -4302,7 +4302,22 @@
    "q": "King Charles III coronation 2023"
   }
  ],
- "uk_healey": [],
+ "uk_healey": [
+  {
+   "file": "images/uk_healey/0.jpg",
+   "title": "File:Official portrait of John Healey crop 2.jpg",
+   "w": 1554,
+   "h": 2072,
+   "q": "John Healey MP"
+  },
+  {
+   "file": "images/uk_healey/1.jpg",
+   "title": "File:Official portrait of Rt Hon John Healey MP crop 3.jpg",
+   "w": 1500,
+   "h": 1500,
+   "q": "John Healey MP"
+  }
+ ],
  "uk_hadrians_wall": [
   {
    "file": "images/uk_hadrians_wall/0.jpg",

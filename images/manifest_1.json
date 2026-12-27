@@ -4938,7 +4938,22 @@
   }
  ],
  "uk_boer_war2": [],
- "uk_watt2": [],
+ "uk_watt2": [
+  {
+   "file": "images/uk_watt2/0.jpg",
+   "title": "File:James Watt Thomas Lawrence (1812).jpg",
+   "w": 400,
+   "h": 510,
+   "q": "James Watt portrait"
+  },
+  {
+   "file": "images/uk_watt2/1.jpg",
+   "title": "File:Portrait of a Girl by James Cromar Watt - James Cromar Watt - ABDAG011389.jpg",
+   "w": 479,
+   "h": 800,
+   "q": "James Watt portrait"
+  }
+ ],
  "uk_india_1947b": [
   {
    "file": "images/uk_india_1947b/0.jpg",

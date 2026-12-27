@@ -4212,22 +4212,7 @@
    "q": "Nelson's Column Trafalgar Square"
   }
  ],
- "uk_watt": [
-  {
-   "file": "images/uk_watt/0.jpg",
-   "title": "File:James Eckford Lauder - James Watt and the Steam Engine- the Dawn of the Nineteenth Century - Google Art Project.jpg",
-   "w": 4001,
-   "h": 2445,
-   "q": "James Watt steam engine"
-  },
-  {
-   "file": "images/uk_watt/1.jpg",
-   "title": "File:James Watt, inventor of the steam engine LCCN2002700142.jpg",
-   "w": 3611,
-   "h": 4491,
-   "q": "James Watt steam engine"
-  }
- ],
+ "uk_watt": [],
  "uk_crystal_palace": [
   {
    "file": "images/uk_crystal_palace/0.jpg",
@@ -4244,7 +4229,22 @@
    "q": "Crystal Palace Great Exhibition 1851"
   }
  ],
- "uk_gladstone": [],
+ "uk_gladstone": [
+  {
+   "file": "images/uk_gladstone/0.jpg",
+   "title": "File:Portrait of Gladstone (4672756).jpg",
+   "w": 1200,
+   "h": 1920,
+   "q": "Gladstone portrait"
+  },
+  {
+   "file": "images/uk_gladstone/1.jpg",
+   "title": "File:Portrait of Herbert Gladstone (4670771).jpg",
+   "w": 1200,
+   "h": 1765,
+   "q": "Gladstone portrait"
+  }
+ ],
  "uk_suffragettes": [],
  "uk_blitz": [
   {
@@ -4354,7 +4354,36 @@
    "q": "Brexit referendum"
   }
  ],
- "uk_sunak": [],
+ "uk_sunak": [
+  {
+   "file": "images/uk_sunak/0.jpg",
+   "title": "File:PM Rishi Sunak (cropped 2).jpg",
+   "w": 1071,
+   "h": 1464,
+   "q": "Rishi Sunak"
+  },
+  {
+   "file": "images/uk_sunak/1.jpg",
+   "title": "File:Portrait of Prime Minister Rishi Sunak (cropped).jpg",
+   "w": 2331,
+   "h": 3153,
+   "q": "Rishi Sunak"
+  },
+  {
+   "file": "images/uk_sunak/2.jpg",
+   "title": "File:Rishi Sunak 2023.jpg",
+   "w": 2028,
+   "h": 2769,
+   "q": "Rishi Sunak 2023"
+  },
+  {
+   "file": "images/uk_sunak/3.jpg",
+   "title": "File:Jos Buttler with Rishi Sunak in 2023.jpg",
+   "w": 6000,
+   "h": 4000,
+   "q": "Rishi Sunak 2023"
+  }
+ ],
  "uk_queen_elizabeth_carrier": [
   {
    "file": "images/uk_queen_elizabeth_carrier/0.jpg",

@@ -4260,7 +4260,29 @@
    "q": "Gladstone portrait"
   }
  ],
- "uk_suffragettes": [],
+ "uk_suffragettes": [
+  {
+   "file": "images/uk_suffragettes/0.jpg",
+   "title": "File:Mrs Emmeline Pankhurst, Leader of the Women's Suffragette movement, is arrested outside Buckingham Palace while trying to present a petition to King George V in May 1914. Q81486.jpg",
+   "w": 3926,
+   "h": 5317,
+   "q": "Suffragettes"
+  },
+  {
+   "file": "images/uk_suffragettes/1.jpg",
+   "title": "File:Suffragettes taking part in a pageant by the National Union of Women\u2019s Suffrage Societies, June 1908.jpg",
+   "w": 2060,
+   "h": 1591,
+   "q": "Suffragettes"
+  },
+  {
+   "file": "images/uk_suffragettes/2.jpg",
+   "title": "File:Emmeline Pankhurst Arrested 1907-1914.jpg",
+   "w": 638,
+   "h": 871,
+   "q": "Emmeline Pankhurst arrest"
+  }
+ ],
  "uk_blitz": [
   {
    "file": "images/uk_blitz/0.jpg",

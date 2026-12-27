@@ -4785,5 +4785,20 @@
    "q": "NHS hospital London"
   }
  ],
- "uk_healey3": []
+ "uk_healey3": [
+  {
+   "file": "images/uk_healey3/0.jpg",
+   "title": "File:U.S. Secretary of Defense Pete Hegseth with UK Secretary of State for Defence John Healey, February 2025.jpg",
+   "w": 2048,
+   "h": 1366,
+   "q": "John Healey Secretary of State for Defence"
+  },
+  {
+   "file": "images/uk_healey3/1.jpg",
+   "title": "File:Secretary of State for Defence John Healey meets with US Defense Secretary Pete Hegseth (54377967763).jpg",
+   "w": 1200,
+   "h": 801,
+   "q": "John Healey Secretary of State for Defence"
+  }
+ ]
 }

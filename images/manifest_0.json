@@ -5082,5 +5082,21 @@
    "h": 770,
    "q": "Caernarfon Castle"
   }
+ ],
+ "uk_cook": [
+  {
+   "file": "images/uk_cook/0.jpg",
+   "title": "File:Portrait of Captain James Cook (4671407).jpg",
+   "w": 1200,
+   "h": 1505,
+   "q": "Captain James Cook portrait"
+  },
+  {
+   "file": "images/uk_cook/1.jpg",
+   "title": "File:Portrait of Capt. James Cook, F.R.S (4672448).jpg",
+   "w": 1200,
+   "h": 2005,
+   "q": "Captain James Cook portrait"
+  }
  ]
 }

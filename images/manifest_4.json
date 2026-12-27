@@ -4486,7 +4486,22 @@
    "q": "Battle of the Nile"
   }
  ],
- "uk_ironbridge2": [],
+ "uk_ironbridge2": [
+  {
+   "file": "images/uk_ironbridge2/0.jpg",
+   "title": "File:Ironbridge, River Severn - geograph.org.uk - 1239701.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "Ironbridge"
+  },
+  {
+   "file": "images/uk_ironbridge2/1.jpg",
+   "title": "File:Swans on The Severn at Ironbridge - geograph.org.uk - 1462661.jpg",
+   "w": 640,
+   "h": 480,
+   "q": "Ironbridge"
+  }
+ ],
  "uk_dday2": [
   {
    "file": "images/uk_dday2/0.jpg",

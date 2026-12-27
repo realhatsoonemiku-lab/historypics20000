@@ -4597,7 +4597,22 @@
    "q": "Canary Wharf skyline"
   }
  ],
- "uk_indyref": [],
+ "uk_indyref": [
+  {
+   "file": "images/uk_indyref/0.jpg",
+   "title": "File:Scottish independence referendum results.png",
+   "w": 1128,
+   "h": 1483,
+   "q": "Scottish independence referendum 2014"
+  },
+  {
+   "file": "images/uk_indyref/1.jpg",
+   "title": "File:Scottish independence referendum 2014 Results by Area.png",
+   "w": 766,
+   "h": 654,
+   "q": "Scottish independence referendum 2014"
+  }
+ ],
  "uk_truss": [
   {
    "file": "images/uk_truss/0.jpg",

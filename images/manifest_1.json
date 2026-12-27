@@ -4986,7 +4986,22 @@
    "q": "Northern Rock"
   }
  ],
- "uk_miners2": [],
+ "uk_miners2": [
+  {
+   "file": "images/uk_miners2/0.jpg",
+   "title": "File:Miners strike rally London 1984.jpg",
+   "w": 800,
+   "h": 577,
+   "q": "Miners' strike 1984"
+  },
+  {
+   "file": "images/uk_miners2/1.jpg",
+   "title": "File:Badge, UK miners' strike (1984\u201385) J3.jpg",
+   "w": 3471,
+   "h": 3350,
+   "q": "Miners' strike 1984"
+  }
+ ],
  "uk_peel": [
   {
    "file": "images/uk_peel/0.jpg",
